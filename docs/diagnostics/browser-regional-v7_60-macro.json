@@ -1,0 +1,14 @@
+{
+  "installedUTC": "2026-09-17T17:50:34.094Z",
+  "url": "http://127.0.0.1:51911/index.html?seed=20260806&stage=baker_stjoe&era=7&month=7&diff=1&hour=14",
+  "stage": "guide_sr539",
+  "kernel": 760,
+  "render": {
+    "hz": 4,
+    "calls": 125,
+    "skipped": 0,
+    "milliseconds": 27844.199999898672,
+    "stage": "pole_guide_sb_through"
+  },
+  "note": "During the existing owned browser command run, render updates capped at4Hz; every new track still updates immediately. Physics and all path/console checks unchanged. This is macro driving validation, not frame-by-frame animation certification."
+}

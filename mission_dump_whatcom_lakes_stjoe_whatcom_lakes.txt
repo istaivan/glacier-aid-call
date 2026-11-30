@@ -1,0 +1,36 @@
+MISSION DUMP  2026-09-18T12:17:22.990Z
+requested: mission=(rolled)  stage=harborview_i5  era=7  seed=20260806
+
+-- IDENTITY (the mismatch that hides) --
+  mission.id                     whatcom_lakes_stjoe
+  mission.stage DECLARED         whatcom_lakes
+  track LOADED                   whatcom_lakes
+  STAGE MATCH                    ok
+
+-- GEOMETRY --
+  dir                            1
+  distance                       450
+  startDistance                  447
+  goal                           10831
+  milepost now                   0.28
+  milepost at goal               6.73
+  track length m                 11166
+
+-- DESTINATION --
+  careDest                       PEACEHEALTH ST JOSEPH
+  mission.dest                   PEACEHEALTH ST JOSEPH
+  campus resolves to             null
+  needReverse                    false
+  next checkpoint                YEW STREET
+
+-- AFTER 5s OF THROTTLE --
+  distance                       459
+  milepost                       0.29
+  distance moved                 9 m
+  milepost moved                 0.01 (COUNTING UP)
+
+-- CONSOLE (0 line(s)) --
+  (clean)
+
+-- NaN --
+  0 NaN geometry report(s)

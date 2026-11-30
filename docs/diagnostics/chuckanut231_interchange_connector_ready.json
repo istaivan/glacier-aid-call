@@ -1,0 +1,227 @@
+{
+  "note": "Prepared geometry only; runtime registration and driving checks are separate. No existing corridor changed.",
+  "rows": [
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "lengthM": 403.72027324258914,
+      "count": 82,
+      "maxGrade": 0.060174365705984785,
+      "minRadiusM": 16.84755815473874,
+      "adaptation": [
+        {
+          "delta": [
+            -0.3387033922285809,
+            0.13205169087882496
+          ],
+          "dz": -0.06364936423229928,
+          "host": "harborview_i5",
+          "metres": 38382.77808998888,
+          "planarM": 0.3635349185031676
+        },
+        {
+          "delta": [
+            0.12543340476668519,
+            0.08905599945876475
+          ],
+          "dz": 2.75,
+          "host": "chuckanut_sr11",
+          "metres": 1240,
+          "planarM": 0.15383273406841141
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 1.8668102974572776e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3,
+        "reason": "chuckanut_sr11 km 1.24-1.33 is the structure approach descending from the SR-11 overpass of I-5 (deck 14.3-16 m; bare DEM 12 m); the host ease holds the seam sample 2.6-2.75 m above the bare-earth ramp end. Measured 2026-09-18; ramp end blends up to the host."
+      }
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "lengthM": 545.176679446675,
+      "count": 111,
+      "maxGrade": 0.05452211529693096,
+      "minRadiusM": 18.521142756564494,
+      "adaptation": [
+        {
+          "delta": [
+            -14.46214822798396,
+            10.225569195417847
+          ],
+          "dz": 0.1920569168333266,
+          "host": "harborview_i5",
+          "metres": 38912.712342561674,
+          "planarM": 17.712029718201638
+        },
+        {
+          "delta": [
+            -0.27358653035391445,
+            -0.2510805522939563
+          ],
+          "dz": 0.43636724868594357,
+          "host": "chuckanut_sr11",
+          "metres": 1022.5453100525623,
+          "planarM": 0.3713368192508406
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 2.609495375338611e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 2.1377383419007856e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "lengthM": 408.5630787529523,
+      "count": 83,
+      "maxGrade": 0.05226797498239767,
+      "minRadiusM": 16.66171697937595,
+      "adaptation": [
+        {
+          "delta": [
+            1.0423557435019575,
+            0.16255663617926075
+          ],
+          "dz": 2.5873811863507274,
+          "host": "chuckanut_sr11",
+          "metres": 1244.336501697314,
+          "planarM": 1.0549550492686572
+        },
+        {
+          "delta": [
+            -0.1330880623570465,
+            0.12215163060204759
+          ],
+          "dz": -0.01800968767929234,
+          "host": "harborview_i5",
+          "metres": 38858.20041511512,
+          "planarM": 0.18064731716992696
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 1.765643116158344e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 4.5178603969020514e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 3,
+        "reason": "chuckanut_sr11 km 1.24-1.33 is the structure approach descending from the SR-11 overpass of I-5 (deck 14.3-16 m; bare DEM 12 m); the host ease holds the seam sample 2.6-2.75 m above the bare-earth ramp end. Measured 2026-09-18; ramp end blends up to the host."
+      }
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "lengthM": 463.92660828973067,
+      "count": 94,
+      "maxGrade": 0.032811862593794504,
+      "minRadiusM": 17.094175336485954,
+      "adaptation": [
+        {
+          "delta": [
+            0.7702070339341098,
+            0.15013953310528905
+          ],
+          "dz": 0.72015835117368,
+          "host": "chuckanut_sr11",
+          "metres": 1327.0645553176842,
+          "planarM": 0.7847042465302791
+        },
+        {
+          "delta": [
+            -0.13308763802122314,
+            0.12215163060204759
+          ],
+          "dz": -0.01800968767929234,
+          "host": "harborview_i5",
+          "metres": 38858.20041511512,
+          "planarM": 0.18064700454977717
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 2.257916520420622e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 4.5178603969020514e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "lengthM": 1179.4649885102694,
+      "count": 237,
+      "maxGrade": 0.06261599470652296,
+      "minRadiusM": 16.232285902977544,
+      "adaptation": [
+        {
+          "delta": [
+            1.0423509601256313,
+            0.16255663617926075
+          ],
+          "dz": 2.5873811863507274,
+          "host": "chuckanut_sr11",
+          "metres": 1244.336501697314,
+          "planarM": 1.0549503230203505
+        },
+        {
+          "delta": [
+            -19.582360801071815,
+            0
+          ],
+          "dz": -0.0596036338805348,
+          "host": "harborview_i5",
+          "metres": 38057.43333333338,
+          "planarM": 19.582360801071815
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 1.765643116158344e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 5.722053941781269e-8
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 3,
+        "reason": "chuckanut_sr11 km 1.24-1.33 is the structure approach descending from the SR-11 overpass of I-5 (deck 14.3-16 m; bare DEM 12 m); the host ease holds the seam sample 2.6-2.75 m above the bare-earth ramp end. Measured 2026-09-18; ramp end blends up to the host."
+      }
+    }
+  ]
+}

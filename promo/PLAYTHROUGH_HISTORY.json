@@ -1,0 +1,30 @@
+{
+  "schema": "dps-playthrough-history/v1",
+  "game": "Glacier Aid Call",
+  "takes": [
+    {
+      "recordedAt": "2026-11-22T09:38:00-08:00",
+      "version": "8.17",
+      "takeN": 1,
+      "takeSeed": "#735594FE",
+      "runSeed": "#ED62ED4F",
+      "tracks": [
+        "bgm05",
+        "bgm09",
+        "bgm15",
+        "old06",
+        "bgm31",
+        "bgm01",
+        "old12"
+      ],
+      "branches": [
+        "deception_pass_1950s",
+        "peace_arch_canada",
+        "sea_to_sky_whistler"
+      ],
+      "mp4_16x9": "GlacierAidCall_Gameplay v8.17 - Y8 Itch GameJolt 1280 x 720.mp4",
+      "mp4_4x3": "GlacierAidCall_Gameplay v8.17 - Y8 960 x 720.mp4",
+      "contactSheet": "D:\\Dps phaser projects\\SPEED Micro Jam 62 2026-07-31\\_out\\storeart-v8_17-1795369080858\\contact_sheet.jpg"
+    }
+  ]
+}

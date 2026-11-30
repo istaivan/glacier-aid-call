@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "transport_stjoe",
+    "stage": "baker_stjoe",
+    "distance": 54494.20345841965
+  },
+  "musicHover": [],
+  "roundaboutView": {
+    "stage": "baker_stjoe",
+    "id": "circle_1220666966",
+    "name": "SR-547 / KENDALL",
+    "year": 2025,
+    "metadata": {
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "modern": true,
+      "ringPoints": 22,
+      "approachCount": 3,
+      "mapped": true
+    },
+    "extent": [
+      53.224386824007524,
+      2.8778332207809285,
+      53.03717922775286
+    ]
+  },
+  "checks": {
+    "roundaboutView": true,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 1
+  },
+  "kernelVersion": 750
+}

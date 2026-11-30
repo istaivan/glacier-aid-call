@@ -1,0 +1,974 @@
+{
+  "tally": {
+    "version": "8.17",
+    "rows": [
+      {
+        "language": "JavaScript",
+        "lines": 73558,
+        "files": 91
+      },
+      {
+        "language": "Python",
+        "lines": 12212,
+        "files": 74
+      },
+      {
+        "language": "C",
+        "lines": 2325,
+        "files": 2
+      },
+      {
+        "language": "CSS",
+        "lines": 392,
+        "files": 1
+      },
+      {
+        "language": "C/C++ headers",
+        "lines": 379,
+        "files": 3
+      },
+      {
+        "language": "C++",
+        "lines": 281,
+        "files": 2
+      },
+      {
+        "language": "PowerShell",
+        "lines": 247,
+        "files": 4
+      },
+      {
+        "language": "HTML",
+        "lines": 213,
+        "files": 3
+      },
+      {
+        "language": "C#",
+        "lines": 60,
+        "files": 3
+      }
+    ],
+    "sourceLines": 89667,
+    "programLines": 89062,
+    "markupLines": 605,
+    "files": 183
+  },
+  "scope": "live, desktop, tools, UE Source; unique authored files",
+  "files": [
+    {
+      "path": "live/css/style.css",
+      "language": "CSS",
+      "lines": 392
+    },
+    {
+      "path": "live/index.html",
+      "language": "HTML",
+      "lines": 172
+    },
+    {
+      "path": "live/js/aircraft.js",
+      "language": "JavaScript",
+      "lines": 488
+    },
+    {
+      "path": "live/js/bridges.js",
+      "language": "JavaScript",
+      "lines": 1256
+    },
+    {
+      "path": "live/js/cars.js",
+      "language": "JavaScript",
+      "lines": 2467
+    },
+    {
+      "path": "live/js/choppers.js",
+      "language": "JavaScript",
+      "lines": 245
+    },
+    {
+      "path": "live/js/city.js",
+      "language": "JavaScript",
+      "lines": 5278
+    },
+    {
+      "path": "live/js/city_metro.js",
+      "language": "JavaScript",
+      "lines": 953
+    },
+    {
+      "path": "live/js/combat.js",
+      "language": "JavaScript",
+      "lines": 455
+    },
+    {
+      "path": "live/js/copyright.js",
+      "language": "JavaScript",
+      "lines": 109
+    },
+    {
+      "path": "live/js/cutscene.js",
+      "language": "JavaScript",
+      "lines": 990
+    },
+    {
+      "path": "live/js/daylight.js",
+      "language": "JavaScript",
+      "lines": 397
+    },
+    {
+      "path": "live/js/deer.js",
+      "language": "JavaScript",
+      "lines": 1001
+    },
+    {
+      "path": "live/js/era.js",
+      "language": "JavaScript",
+      "lines": 506
+    },
+    {
+      "path": "live/js/flares.js",
+      "language": "JavaScript",
+      "lines": 1317
+    },
+    {
+      "path": "live/js/flora.js",
+      "language": "JavaScript",
+      "lines": 1190
+    },
+    {
+      "path": "live/js/furniture.js",
+      "language": "JavaScript",
+      "lines": 5389
+    },
+    {
+      "path": "live/js/game.js",
+      "language": "JavaScript",
+      "lines": 12779
+    },
+    {
+      "path": "live/js/geo.js",
+      "language": "JavaScript",
+      "lines": 260
+    },
+    {
+      "path": "live/js/hazmat.js",
+      "language": "JavaScript",
+      "lines": 860
+    },
+    {
+      "path": "live/js/input.js",
+      "language": "JavaScript",
+      "lines": 323
+    },
+    {
+      "path": "live/js/kernel.js",
+      "language": "JavaScript",
+      "lines": 1050
+    },
+    {
+      "path": "live/js/livestock.js",
+      "language": "JavaScript",
+      "lines": 335
+    },
+    {
+      "path": "live/js/main.js",
+      "language": "JavaScript",
+      "lines": 1210
+    },
+    {
+      "path": "live/js/MusicManager.js",
+      "language": "JavaScript",
+      "lines": 618
+    },
+    {
+      "path": "live/js/nooksack_site.js",
+      "language": "JavaScript",
+      "lines": 505
+    },
+    {
+      "path": "live/js/poles.js",
+      "language": "JavaScript",
+      "lines": 2093
+    },
+    {
+      "path": "live/js/render3d.js",
+      "language": "JavaScript",
+      "lines": 7187
+    },
+    {
+      "path": "live/js/scores.js",
+      "language": "JavaScript",
+      "lines": 190
+    },
+    {
+      "path": "live/js/sfx.js",
+      "language": "JavaScript",
+      "lines": 1146
+    },
+    {
+      "path": "live/js/signs.js",
+      "language": "JavaScript",
+      "lines": 1674
+    },
+    {
+      "path": "live/js/skytrain.js",
+      "language": "JavaScript",
+      "lines": 337
+    },
+    {
+      "path": "live/js/striping.js",
+      "language": "JavaScript",
+      "lines": 219
+    },
+    {
+      "path": "live/js/tex.js",
+      "language": "JavaScript",
+      "lines": 443
+    },
+    {
+      "path": "live/js/track.js",
+      "language": "JavaScript",
+      "lines": 1557
+    },
+    {
+      "path": "live/js/trees.js",
+      "language": "JavaScript",
+      "lines": 1179
+    },
+    {
+      "path": "live/js/ui.js",
+      "language": "JavaScript",
+      "lines": 4055
+    },
+    {
+      "path": "live/js/warkit.js",
+      "language": "JavaScript",
+      "lines": 219
+    },
+    {
+      "path": "live/js/weather.js",
+      "language": "JavaScript",
+      "lines": 613
+    },
+    {
+      "path": "live/js/worldsurface.js",
+      "language": "JavaScript",
+      "lines": 183
+    },
+    {
+      "path": "live/native/aidgl.html",
+      "language": "HTML",
+      "lines": 1
+    },
+    {
+      "path": "live/native/aidgl.js",
+      "language": "JavaScript",
+      "lines": 1
+    },
+    {
+      "path": "desktop/main.cjs",
+      "language": "JavaScript",
+      "lines": 109
+    },
+    {
+      "path": "desktop/preload.cjs",
+      "language": "JavaScript",
+      "lines": 8
+    },
+    {
+      "path": "desktop/probe.cjs",
+      "language": "JavaScript",
+      "lines": 96
+    },
+    {
+      "path": "desktop/storage.cjs",
+      "language": "JavaScript",
+      "lines": 56
+    },
+    {
+      "path": "tools/_loc_inventory.py",
+      "language": "Python",
+      "lines": 328
+    },
+    {
+      "path": "tools/_patch_places_v540.py",
+      "language": "Python",
+      "lines": 296
+    },
+    {
+      "path": "tools/_patch_scratch.py",
+      "language": "Python",
+      "lines": 59
+    },
+    {
+      "path": "tools/adapt_music.py",
+      "language": "Python",
+      "lines": 89
+    },
+    {
+      "path": "tools/audit_connector_routes.py",
+      "language": "Python",
+      "lines": 79
+    },
+    {
+      "path": "tools/audit_corner_displacement.mjs",
+      "language": "JavaScript",
+      "lines": 37
+    },
+    {
+      "path": "tools/audit_corner_survey_fit.mjs",
+      "language": "JavaScript",
+      "lines": 85
+    },
+    {
+      "path": "tools/audit_fork_geography.mjs",
+      "language": "JavaScript",
+      "lines": 42
+    },
+    {
+      "path": "tools/audit_grade_crossings.mjs",
+      "language": "JavaScript",
+      "lines": 108
+    },
+    {
+      "path": "tools/audit_junction_topology.mjs",
+      "language": "JavaScript",
+      "lines": 66
+    },
+    {
+      "path": "tools/audit_mission_starts.mjs",
+      "language": "JavaScript",
+      "lines": 415
+    },
+    {
+      "path": "tools/audit_pathing.mjs",
+      "language": "JavaScript",
+      "lines": 139
+    },
+    {
+      "path": "tools/audit_roundabout_meshes.mjs",
+      "language": "JavaScript",
+      "lines": 39
+    },
+    {
+      "path": "tools/audit_roundabout_routes.py",
+      "language": "Python",
+      "lines": 56
+    },
+    {
+      "path": "tools/audit_route_inflation.py",
+      "language": "Python",
+      "lines": 48
+    },
+    {
+      "path": "tools/audit_terrain_surface.mjs",
+      "language": "JavaScript",
+      "lines": 82
+    },
+    {
+      "path": "tools/author_corridor_handoffs.py",
+      "language": "Python",
+      "lines": 71
+    },
+    {
+      "path": "tools/author_interchange_ramps.py",
+      "language": "Python",
+      "lines": 146
+    },
+    {
+      "path": "tools/author_missing_approaches.py",
+      "language": "Python",
+      "lines": 93
+    },
+    {
+      "path": "tools/author_roundabout_approaches.py",
+      "language": "Python",
+      "lines": 84
+    },
+    {
+      "path": "tools/author_roundabout_network.py",
+      "language": "Python",
+      "lines": 154
+    },
+    {
+      "path": "tools/build_desktop.ps1",
+      "language": "PowerShell",
+      "lines": 22
+    },
+    {
+      "path": "tools/build_desktop_icon.py",
+      "language": "Python",
+      "lines": 24
+    },
+    {
+      "path": "tools/build_lyrics.py",
+      "language": "Python",
+      "lines": 202
+    },
+    {
+      "path": "tools/build_wasm.ps1",
+      "language": "PowerShell",
+      "lines": 101
+    },
+    {
+      "path": "tools/data_inventory.py",
+      "language": "Python",
+      "lines": 16
+    },
+    {
+      "path": "tools/fix_encoding.py",
+      "language": "Python",
+      "lines": 106
+    },
+    {
+      "path": "tools/geo/_audit_entry_gaps.py",
+      "language": "Python",
+      "lines": 151
+    },
+    {
+      "path": "tools/geo/_audit_real_entries.py",
+      "language": "Python",
+      "lines": 79
+    },
+    {
+      "path": "tools/geo/_bow_woburn_pins.py",
+      "language": "Python",
+      "lines": 41
+    },
+    {
+      "path": "tools/geo/_clean_sr20_bridges.py",
+      "language": "Python",
+      "lines": 69
+    },
+    {
+      "path": "tools/geo/_diag_border.py",
+      "language": "Python",
+      "lines": 96
+    },
+    {
+      "path": "tools/geo/_extend_chuckanut_south.py",
+      "language": "Python",
+      "lines": 157
+    },
+    {
+      "path": "tools/geo/_fetch_declone.py",
+      "language": "Python",
+      "lines": 99
+    },
+    {
+      "path": "tools/geo/_fetch_sr11_chuckanut.py",
+      "language": "Python",
+      "lines": 79
+    },
+    {
+      "path": "tools/geo/_fetch_sr20_whidbey.py",
+      "language": "Python",
+      "lines": 111
+    },
+    {
+      "path": "tools/geo/_fix_deception_pass_deck.py",
+      "language": "Python",
+      "lines": 136
+    },
+    {
+      "path": "tools/geo/_fix_dest_labels.py",
+      "language": "Python",
+      "lines": 9
+    },
+    {
+      "path": "tools/geo/_list_whidbey_places.py",
+      "language": "Python",
+      "lines": 6
+    },
+    {
+      "path": "tools/geo/_nearest_junctions.py",
+      "language": "Python",
+      "lines": 61
+    },
+    {
+      "path": "tools/geo/_patch_whidbey_civilian.py",
+      "language": "Python",
+      "lines": 356
+    },
+    {
+      "path": "tools/geo/_probe_wsdot.py",
+      "language": "Python",
+      "lines": 45
+    },
+    {
+      "path": "tools/geo/_roadmap628.py",
+      "language": "Python",
+      "lines": 47
+    },
+    {
+      "path": "tools/geo/apply_wsdot_structures.py",
+      "language": "Python",
+      "lines": 381
+    },
+    {
+      "path": "tools/geo/audit_junctions.py",
+      "language": "Python",
+      "lines": 160
+    },
+    {
+      "path": "tools/geo/build_connectors.py",
+      "language": "Python",
+      "lines": 37
+    },
+    {
+      "path": "tools/geo/build_crossings.py",
+      "language": "Python",
+      "lines": 209
+    },
+    {
+      "path": "tools/geo/build_furniture.py",
+      "language": "Python",
+      "lines": 679
+    },
+    {
+      "path": "tools/geo/build_junctions.py",
+      "language": "Python",
+      "lines": 195
+    },
+    {
+      "path": "tools/geo/build_poles.py",
+      "language": "Python",
+      "lines": 307
+    },
+    {
+      "path": "tools/geo/build_river.py",
+      "language": "Python",
+      "lines": 196
+    },
+    {
+      "path": "tools/geo/build_roundabout_models.py",
+      "language": "Python",
+      "lines": 184
+    },
+    {
+      "path": "tools/geo/build_track.py",
+      "language": "Python",
+      "lines": 1162
+    },
+    {
+      "path": "tools/geo/calibrate_sr20_mileposts.py",
+      "language": "Python",
+      "lines": 206
+    },
+    {
+      "path": "tools/geo/directed_roads.py",
+      "language": "Python",
+      "lines": 154
+    },
+    {
+      "path": "tools/geo/extend_track_suture.py",
+      "language": "Python",
+      "lines": 184
+    },
+    {
+      "path": "tools/geo/fetch_bellingham.py",
+      "language": "Python",
+      "lines": 117
+    },
+    {
+      "path": "tools/geo/fetch_crossings.py",
+      "language": "Python",
+      "lines": 219
+    },
+    {
+      "path": "tools/geo/fetch_junctions.py",
+      "language": "Python",
+      "lines": 157
+    },
+    {
+      "path": "tools/geo/fetch_osm_features.py",
+      "language": "Python",
+      "lines": 159
+    },
+    {
+      "path": "tools/geo/fetch_osm_power.py",
+      "language": "Python",
+      "lines": 112
+    },
+    {
+      "path": "tools/geo/fetch_osm_routes.py",
+      "language": "Python",
+      "lines": 463
+    },
+    {
+      "path": "tools/geo/fetch_roundabout_models.py",
+      "language": "Python",
+      "lines": 68
+    },
+    {
+      "path": "tools/geo/fetch_sr20_mileposts.py",
+      "language": "Python",
+      "lines": 134
+    },
+    {
+      "path": "tools/geo/fetch_water.py",
+      "language": "Python",
+      "lines": 140
+    },
+    {
+      "path": "tools/geo/fetch_wsdot.py",
+      "language": "Python",
+      "lines": 116
+    },
+    {
+      "path": "tools/geo/fetch_wsdot_bridges.py",
+      "language": "Python",
+      "lines": 166
+    },
+    {
+      "path": "tools/geo/lift_elevated_i5.py",
+      "language": "Python",
+      "lines": 19
+    },
+    {
+      "path": "tools/geo/probe_mileposts.py",
+      "language": "Python",
+      "lines": 122
+    },
+    {
+      "path": "tools/geo/recalibrate_mileposts.py",
+      "language": "Python",
+      "lines": 128
+    },
+    {
+      "path": "tools/geo/survey_county_spurs.py",
+      "language": "Python",
+      "lines": 334
+    },
+    {
+      "path": "tools/geo/terrain_tiles.py",
+      "language": "Python",
+      "lines": 231
+    },
+    {
+      "path": "tools/geo/usgs3dep.py",
+      "language": "Python",
+      "lines": 151
+    },
+    {
+      "path": "tools/harness.mjs",
+      "language": "JavaScript",
+      "lines": 547
+    },
+    {
+      "path": "tools/harness_assets.mjs",
+      "language": "JavaScript",
+      "lines": 80
+    },
+    {
+      "path": "tools/harness_attract.mjs",
+      "language": "JavaScript",
+      "lines": 51
+    },
+    {
+      "path": "tools/harness_care_geography.mjs",
+      "language": "JavaScript",
+      "lines": 54
+    },
+    {
+      "path": "tools/harness_combat.mjs",
+      "language": "JavaScript",
+      "lines": 226
+    },
+    {
+      "path": "tools/harness_compass.mjs",
+      "language": "JavaScript",
+      "lines": 51
+    },
+    {
+      "path": "tools/harness_control.mjs",
+      "language": "JavaScript",
+      "lines": 471
+    },
+    {
+      "path": "tools/harness_desktop.cjs",
+      "language": "JavaScript",
+      "lines": 27
+    },
+    {
+      "path": "tools/harness_directed_roads.py",
+      "language": "Python",
+      "lines": 132
+    },
+    {
+      "path": "tools/harness_faults.mjs",
+      "language": "JavaScript",
+      "lines": 1109
+    },
+    {
+      "path": "tools/harness_flight.mjs",
+      "language": "JavaScript",
+      "lines": 32
+    },
+    {
+      "path": "tools/harness_highway_profiles.mjs",
+      "language": "JavaScript",
+      "lines": 71
+    },
+    {
+      "path": "tools/harness_itineraries.mjs",
+      "language": "JavaScript",
+      "lines": 122
+    },
+    {
+      "path": "tools/harness_junction_entries.mjs",
+      "language": "JavaScript",
+      "lines": 49
+    },
+    {
+      "path": "tools/harness_land.mjs",
+      "language": "JavaScript",
+      "lines": 1365
+    },
+    {
+      "path": "tools/harness_missions.mjs",
+      "language": "JavaScript",
+      "lines": 914
+    },
+    {
+      "path": "tools/harness_parity.mjs",
+      "language": "JavaScript",
+      "lines": 268
+    },
+    {
+      "path": "tools/harness_physical_routes.mjs",
+      "language": "JavaScript",
+      "lines": 95
+    },
+    {
+      "path": "tools/harness_placement.mjs",
+      "language": "JavaScript",
+      "lines": 472
+    },
+    {
+      "path": "tools/harness_poles.mjs",
+      "language": "JavaScript",
+      "lines": 629
+    },
+    {
+      "path": "tools/harness_redispatch.mjs",
+      "language": "JavaScript",
+      "lines": 84
+    },
+    {
+      "path": "tools/harness_render.mjs",
+      "language": "JavaScript",
+      "lines": 638
+    },
+    {
+      "path": "tools/harness_road_choices.mjs",
+      "language": "JavaScript",
+      "lines": 86
+    },
+    {
+      "path": "tools/harness_roundabout_routes.mjs",
+      "language": "JavaScript",
+      "lines": 65
+    },
+    {
+      "path": "tools/harness_route_intent.mjs",
+      "language": "JavaScript",
+      "lines": 109
+    },
+    {
+      "path": "tools/harness_route_logic.mjs",
+      "language": "JavaScript",
+      "lines": 57
+    },
+    {
+      "path": "tools/harness_scenes.mjs",
+      "language": "JavaScript",
+      "lines": 302
+    },
+    {
+      "path": "tools/harness_signs.mjs",
+      "language": "JavaScript",
+      "lines": 227
+    },
+    {
+      "path": "tools/harness_stage_transition.mjs",
+      "language": "JavaScript",
+      "lines": 100
+    },
+    {
+      "path": "tools/harness_text.mjs",
+      "language": "JavaScript",
+      "lines": 289
+    },
+    {
+      "path": "tools/harness_wildlife.mjs",
+      "language": "JavaScript",
+      "lines": 270
+    },
+    {
+      "path": "tools/install_missing_approaches.py",
+      "language": "Python",
+      "lines": 73
+    },
+    {
+      "path": "tools/install_roundabout_routes.py",
+      "language": "Python",
+      "lines": 62
+    },
+    {
+      "path": "tools/match_lyrics.py",
+      "language": "Python",
+      "lines": 193
+    },
+    {
+      "path": "tools/mission_dump.mjs",
+      "language": "JavaScript",
+      "lines": 372
+    },
+    {
+      "path": "tools/native/aidgl.c",
+      "language": "C",
+      "lines": 535
+    },
+    {
+      "path": "tools/native/build_web.ps1",
+      "language": "PowerShell",
+      "lines": 88
+    },
+    {
+      "path": "tools/native/export_track_bin.py",
+      "language": "Python",
+      "lines": 95
+    },
+    {
+      "path": "tools/native/shell.html",
+      "language": "HTML",
+      "lines": 40
+    },
+    {
+      "path": "tools/package_zips.py",
+      "language": "Python",
+      "lines": 570
+    },
+    {
+      "path": "tools/prepare_connectors.mjs",
+      "language": "JavaScript",
+      "lines": 205
+    },
+    {
+      "path": "tools/prepare_county_ends.mjs",
+      "language": "JavaScript",
+      "lines": 42
+    },
+    {
+      "path": "tools/prepare_terminal_connections.mjs",
+      "language": "JavaScript",
+      "lines": 52
+    },
+    {
+      "path": "tools/probe_browser.mjs",
+      "language": "JavaScript",
+      "lines": 1146
+    },
+    {
+      "path": "tools/probe_desktop.ps1",
+      "language": "PowerShell",
+      "lines": 36
+    },
+    {
+      "path": "tools/probe_mixed_chain.mjs",
+      "language": "JavaScript",
+      "lines": 340
+    },
+    {
+      "path": "tools/refresh_connector_heights.mjs",
+      "language": "JavaScript",
+      "lines": 52
+    },
+    {
+      "path": "tools/run_network_tour.py",
+      "language": "Python",
+      "lines": 73
+    },
+    {
+      "path": "tools/smoke_kernel.mjs",
+      "language": "JavaScript",
+      "lines": 94
+    },
+    {
+      "path": "tools/source_tally.py",
+      "language": "Python",
+      "lines": 75
+    },
+    {
+      "path": "tools/tour_forensics.py",
+      "language": "Python",
+      "lines": 151
+    },
+    {
+      "path": "tools/tour_log_to_checkpoint.py",
+      "language": "Python",
+      "lines": 40
+    },
+    {
+      "path": "tools/ue5/new_ue_project.py",
+      "language": "Python",
+      "lines": 343
+    },
+    {
+      "path": "tools/ue5/uht_lint.py",
+      "language": "Python",
+      "lines": 122
+    },
+    {
+      "path": "tools/verify_desktop_payload.cjs",
+      "language": "JavaScript",
+      "lines": 36
+    },
+    {
+      "path": "tools/wasm/aid_kernel.c",
+      "language": "C",
+      "lines": 1790
+    },
+    {
+      "path": "ue5/Source/GlacierAidCall/GlacierAidCall.Build.cs",
+      "language": "C#",
+      "lines": 30
+    },
+    {
+      "path": "ue5/Source/GlacierAidCall/GlacierAidCall.cpp",
+      "language": "C++",
+      "lines": 6
+    },
+    {
+      "path": "ue5/Source/GlacierAidCall/GlacierAidCall.h",
+      "language": "C/C++ headers",
+      "lines": 6
+    },
+    {
+      "path": "ue5/Source/GlacierAidCall/Private/ACRunSubsystem.cpp",
+      "language": "C++",
+      "lines": 275
+    },
+    {
+      "path": "ue5/Source/GlacierAidCall/Public/ACKernel.h",
+      "language": "C/C++ headers",
+      "lines": 197
+    },
+    {
+      "path": "ue5/Source/GlacierAidCall/Public/ACRunSubsystem.h",
+      "language": "C/C++ headers",
+      "lines": 176
+    },
+    {
+      "path": "ue5/Source/GlacierAidCall.Target.cs",
+      "language": "C#",
+      "lines": 15
+    },
+    {
+      "path": "ue5/Source/GlacierAidCallEditor.Target.cs",
+      "language": "C#",
+      "lines": 15
+    }
+  ]
+}

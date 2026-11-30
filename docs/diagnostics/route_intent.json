@@ -1,0 +1,464 @@
+{
+  "pass": 303,
+  "fail": 0,
+  "failures": [],
+  "rows": [
+    {
+      "kind": "stay",
+      "explicitArm": false,
+      "dir": -1,
+      "goal": 100,
+      "choiceStillActive": false
+    },
+    {
+      "kind": "stay",
+      "explicitArm": false,
+      "dir": 1,
+      "goal": 92341.1,
+      "choiceStillActive": false
+    },
+    {
+      "kind": "stay",
+      "explicitArm": true,
+      "dir": -1,
+      "goal": 100,
+      "choiceStillActive": false
+    },
+    {
+      "kind": "stay",
+      "explicitArm": true,
+      "dir": 1,
+      "goal": 92341.1,
+      "choiceStillActive": false
+    },
+    {
+      "kind": "circle",
+      "id": "kendall_542_wb_through",
+      "originalM": 54568.59414719319,
+      "goal": 54658.05190973291,
+      "spawnM": 54658.05190973291
+    },
+    {
+      "kind": "circle",
+      "id": "kendall_542_eb_through",
+      "originalM": 54568.59414719319,
+      "goal": 54479.136384653466,
+      "spawnM": 54479.136384653466
+    },
+    {
+      "kind": "circle",
+      "id": "pole_guide_nb_through",
+      "originalM": 11774.655643179296,
+      "goal": 11834.028596449552,
+      "spawnM": 11834.028596449552
+    },
+    {
+      "kind": "circle",
+      "id": "pole_guide_sb_through",
+      "originalM": 11774.655643179296,
+      "goal": 11715.28268990904,
+      "spawnM": 11715.28268990904
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_865165246_forward",
+      "originalM": 67970.54637104877,
+      "goal": 68038.12977913469,
+      "spawnM": 68038.12977913469
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "originalM": 67968.0851477941,
+      "goal": 67886.66809855656,
+      "spawnM": 67886.66809855656
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_685999132_forward",
+      "originalM": 75354.0716131517,
+      "goal": 75427.93339110143,
+      "spawnM": 75427.93339110143
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "originalM": 75350.02884399207,
+      "goal": 75273.86537187923,
+      "spawnM": 75273.86537187923
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_755687139_forward",
+      "originalM": 77127.509304751,
+      "goal": 77207.30601065281,
+      "spawnM": 77207.30601065281
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "originalM": 77123.61241489364,
+      "goal": 77040.54248429865,
+      "spawnM": 77040.54248429865
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121294945_forward",
+      "originalM": 9339.363715484522,
+      "goal": 9421.154814673213,
+      "spawnM": 9421.154814673213
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121294945_reverse",
+      "originalM": 9335.112342215307,
+      "goal": 9249.94047329338,
+      "spawnM": 9249.94047329338
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121297301_forward",
+      "originalM": 13485.942856944199,
+      "goal": 13566.879949591867,
+      "spawnM": 13566.879949591867
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121297301_reverse",
+      "originalM": 13490.712486803708,
+      "goal": 13401.425282221748,
+      "spawnM": 13401.425282221748
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121297328_forward",
+      "originalM": 15278.062090795444,
+      "goal": 15359.210198609611,
+      "spawnM": 15359.210198609611
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121297328_reverse",
+      "originalM": 15278.344487524613,
+      "goal": 15196.688975049226,
+      "spawnM": 15196.688975049226
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_west_circle_275087763_forward",
+      "originalM": 3238.7425708829965,
+      "goal": 3317.0590488322055,
+      "spawnM": 3317.0590488322055
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_west_circle_275087763_reverse",
+      "originalM": 3235.063025947883,
+      "goal": 3154.5124217456378,
+      "spawnM": 3154.5124217456378
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_west_circle_1340015167_forward",
+      "originalM": 5700.784461316851,
+      "goal": 5773.716118801216,
+      "spawnM": 5773.716118801216
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121294945_forward",
+      "originalM": 9749.658603247728,
+      "goal": 9831.18379308838,
+      "spawnM": 9831.18379308838
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "originalM": 9745.485525778888,
+      "goal": 9660,
+      "spawnM": 9660
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297320_forward",
+      "originalM": 12185.227264633508,
+      "goal": 12266.24625982844,
+      "spawnM": 12266.24625982844
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "originalM": 12184.067316883678,
+      "goal": 12100.613050421382,
+      "spawnM": 12100.613050421382
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297301_forward",
+      "originalM": 13896.611271307756,
+      "goal": 13977.352152378968,
+      "spawnM": 13977.352152378968
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "originalM": 13897.456500721157,
+      "goal": 13814.913001442315,
+      "spawnM": 13814.913001442315
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297328_forward",
+      "originalM": 15688.063449653178,
+      "goal": 15769.856209464671,
+      "spawnM": 15769.856209464671
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "originalM": 15685.200434009672,
+      "goal": 15598.99705443509,
+      "spawnM": 15598.99705443509
+    },
+    {
+      "kind": "circle",
+      "id": "skagit_sr20_circle_590249261_forward",
+      "originalM": 28592.800510885663,
+      "goal": 28680,
+      "spawnM": 28680
+    },
+    {
+      "kind": "circle",
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "originalM": 28593.34159617946,
+      "goal": 28507.93791295143,
+      "spawnM": 28507.93791295143
+    },
+    {
+      "kind": "scripted-circle",
+      "id": "hannegan_high_sumas",
+      "next": "kendall_542_wb_to_547"
+    },
+    {
+      "kind": "scripted-circle",
+      "id": "flood_grid_stjoe",
+      "next": "smith_542_east_to_smith_rd"
+    },
+    {
+      "kind": "handoff",
+      "id": "baker_stjoe",
+      "dir": -1,
+      "offset": -500,
+      "beforeM": 46720.55,
+      "afterM": 46720.55,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "baker_stjoe",
+      "dir": -1,
+      "offset": 500,
+      "beforeM": 45720.55,
+      "afterM": 45720.55,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "baker_stjoe",
+      "dir": -1,
+      "offset": 5000,
+      "beforeM": 41220.55,
+      "afterM": 41220.55,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "baker_stjoe",
+      "dir": 1,
+      "offset": -500,
+      "beforeM": 45720.55,
+      "afterM": 45720.55,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "baker_stjoe",
+      "dir": 1,
+      "offset": 500,
+      "beforeM": 46720.55,
+      "afterM": 46720.55,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "baker_stjoe",
+      "dir": 1,
+      "offset": 5000,
+      "beforeM": 51220.55,
+      "afterM": 51220.55,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "harborview_i5",
+      "dir": -1,
+      "offset": -500,
+      "beforeM": 72939.35,
+      "afterM": 72939.35,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "harborview_i5",
+      "dir": -1,
+      "offset": 500,
+      "beforeM": 71939.35,
+      "afterM": 71939.35,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "harborview_i5",
+      "dir": -1,
+      "offset": 5000,
+      "beforeM": 67439.35,
+      "afterM": 67439.35,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "harborview_i5",
+      "dir": 1,
+      "offset": -500,
+      "beforeM": 71939.35,
+      "afterM": 71939.35,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "harborview_i5",
+      "dir": 1,
+      "offset": 500,
+      "beforeM": 72939.35,
+      "afterM": 72939.35,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "harborview_i5",
+      "dir": 1,
+      "offset": 5000,
+      "beforeM": 77439.35,
+      "afterM": 77439.35,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "point_roberts_vgh",
+      "dir": -1,
+      "offset": -500,
+      "beforeM": 19292.6,
+      "afterM": 19292.6,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "point_roberts_vgh",
+      "dir": -1,
+      "offset": 500,
+      "beforeM": 18292.6,
+      "afterM": 18292.6,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "point_roberts_vgh",
+      "dir": -1,
+      "offset": 5000,
+      "beforeM": 13792.599999999999,
+      "afterM": 13792.599999999999,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "point_roberts_vgh",
+      "dir": 1,
+      "offset": -500,
+      "beforeM": 18292.6,
+      "afterM": 18292.6,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "point_roberts_vgh",
+      "dir": 1,
+      "offset": 500,
+      "beforeM": 19292.6,
+      "afterM": 19292.6,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "point_roberts_vgh",
+      "dir": 1,
+      "offset": 5000,
+      "beforeM": 23792.6,
+      "afterM": 23792.6,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "smith_rd",
+      "dir": -1,
+      "offset": -500,
+      "beforeM": 7130,
+      "afterM": 7130,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "smith_rd",
+      "dir": -1,
+      "offset": 500,
+      "beforeM": 6130,
+      "afterM": 6130,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "smith_rd",
+      "dir": -1,
+      "offset": 5000,
+      "beforeM": 1630,
+      "afterM": 1630,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "smith_rd",
+      "dir": 1,
+      "offset": -500,
+      "beforeM": 6130,
+      "afterM": 6130,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "smith_rd",
+      "dir": 1,
+      "offset": 500,
+      "beforeM": 7130,
+      "afterM": 7130,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "kind": "handoff",
+      "id": "smith_rd",
+      "dir": 1,
+      "offset": 5000,
+      "beforeM": 11630,
+      "afterM": 11630,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    }
+  ]
+}

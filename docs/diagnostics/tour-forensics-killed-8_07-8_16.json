@@ -1,0 +1,92 @@
+{
+ "files": [
+  "_out/tour-v8_07-interrupted.checkpoint.json",
+  "_out/tour-v8_16-killed-133.checkpoint.json"
+ ],
+ "trees": [
+  {
+   "links": null,
+   "steps": 299
+  },
+  {
+   "links": null,
+   "steps": null
+  }
+ ],
+ "totals": {
+  "steps": 299,
+  "done": 296,
+  "failed": 0,
+  "remaining": 3,
+  "runs": 2
+ },
+ "runs": [
+  {
+   "run": 1,
+   "file": 0,
+   "endReason": "killed",
+   "loads": 172,
+   "lastKey": "kincaid_i5_sb_entry_from_west>harborview_i5@?172",
+   "lastHeapMB": null,
+   "firstHeapMB": null,
+   "secondsAlive": null
+  },
+  {
+   "run": 1,
+   "file": 1,
+   "endReason": "killed",
+   "loads": 133,
+   "lastKey": "lynden_vgh>meridian_i5_nb_entry@?133",
+   "lastHeapMB": null,
+   "firstHeapMB": null,
+   "secondsAlive": null
+  }
+ ],
+ "killMap": {
+  "killedRuns": 2,
+  "diedAfter": [
+   {
+    "run": 1,
+    "lastKey": "kincaid_i5_sb_entry_from_west>harborview_i5@?172",
+    "loadsIntoRun": 172,
+    "heapMB": null
+   },
+   {
+    "run": 1,
+    "lastKey": "lynden_vgh>meridian_i5_nb_entry@?133",
+    "loadsIntoRun": 133,
+    "heapMB": null
+   }
+  ],
+  "samePlaceTwice": []
+ },
+ "growth": {
+  "heapMBPerLoadByRun": [],
+  "medianHeapMBPerLoad": null,
+  "heapAtRunEnds": [
+   null,
+   null
+  ],
+  "verdict": "no heap samples"
+ },
+ "costByStage": [],
+ "slowest": [],
+ "arrival": {
+  "count": 296,
+  "maxM": 0.0,
+  "meanM": 0.0,
+  "above0_5m": []
+ },
+ "failures": {
+  "byClass": {},
+  "byDestination": {},
+  "consoleErrorsSeen": []
+ },
+ "learnings": [
+  "296 of 299 steps done, 0 failed, 3 remaining, across 2 run(s); 2 run(s) killed.",
+  "Kill map: run 1 died after kincaid_i5_sb_entry_from_west>harborview_i5@?172 (172 loads in, heap None MB); run 1 died after lynden_vgh>meridian_i5_nb_entry@?133 (133 loads in, heap None MB).",
+  "No two kills at the same place: consistent with host memory pressure rather than a road.",
+  "Growth: no heap samples.",
+  "Arrival truth: max 0.00 m over 296 arrivals."
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "whatcom_lakes_stjoe",
+    "stage": "point_roberts_vgh",
+    "distance": 18633.878148565746
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "checks": {
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": true,
+    "rampSelection": "i5_peacearch_north,peacearch_i5_south,point_roberts_bc99_north,bc99_point_roberts_south,sunset_i5_nb_entry,sunset_i5_nb_exit,sunset_i5_sb_entry_loop,sunset_i5_sb_entry_west,lynden_vgh_circle_121294945_forward,lynden_vgh_circle_121294945_reverse,lynden_vgh_circle_121297320_forward,lynden_vgh_circle_121297320_reverse,lynden_vgh_circle_121297301_forward,lynden_vgh_circle_121297301_reverse,lynden_vgh_circle_121297328_forward,lynden_vgh_circle_121297328_reverse",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 3
+  },
+  "kernelVersion": 769
+}

@@ -1,0 +1,496 @@
+{
+  "review": [
+    {
+      "id": "burlington_i5_nb_entry_from_east",
+      "maxGrade": 0.1028627772782868,
+      "minRadiusM": 51.46523982568609
+    },
+    {
+      "id": "burlington_i5_nb_entry_from_west",
+      "maxGrade": 0.10353131943862315,
+      "minRadiusM": 27.322503336410524
+    }
+  ],
+  "rows": [
+    {
+      "id": "meridian_i5_nb_exit",
+      "lengthM": 612.1765811799976,
+      "count": 32,
+      "maxGrade": 0.05562985136761516,
+      "minRadiusM": 57.743680504242974,
+      "adaptation": [
+        {
+          "delta": [
+            -4.417838685076504,
+            -19.64996639292707
+          ],
+          "dz": 0.0250961176386042,
+          "host": "i5_north_peacearch",
+          "metres": 1289.0910780042882,
+          "planarM": 20.140468661143956
+        },
+        {
+          "delta": [
+            -9.286112035540953,
+            0
+          ],
+          "dz": -0.3908500162749462,
+          "host": "lynden_vgh",
+          "metres": 187.8444444445343,
+          "planarM": 9.286112035540953
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 7.756719426765812e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 5.086372567575381e-8
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "meridian_i5_sb_exit",
+      "lengthM": 495.2306678968229,
+      "count": 26,
+      "maxGrade": 0.025405029742786973,
+      "minRadiusM": 62.56548084143952,
+      "adaptation": [
+        {
+          "delta": [
+            0.0032343102681124947,
+            0.057539684338792085
+          ],
+          "dz": -0.04136549641885523,
+          "host": "i5_north_peacearch",
+          "metres": 2303.233770828427,
+          "planarM": 0.0576305130700591
+        },
+        {
+          "delta": [
+            -0.4308272537361404,
+            -0.01669894343422129
+          ],
+          "dz": 0.009385946590256822,
+          "host": "lynden_vgh",
+          "metres": 19.947057826963245,
+          "planarM": 0.43115075933325697
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0.0000010807295822701235
+        },
+        {
+          "planarM": 0,
+          "heightM": 0.0000017913168193217643
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "meridian_i5_nb_entry",
+      "lengthM": 528.8828943965299,
+      "count": 28,
+      "maxGrade": 0.02545885481593384,
+      "minRadiusM": 51.91912035021231,
+      "adaptation": [
+        {
+          "delta": [
+            -0.17091991451695776,
+            0.006256609667332214
+          ],
+          "dz": -0.1772811321742651,
+          "host": "lynden_vgh",
+          "metres": 166.3395782025164,
+          "planarM": 0.17103438935785253
+        },
+        {
+          "delta": [
+            -1.1415194002790372,
+            -20.308220021710497
+          ],
+          "dz": -0.012022110197079883,
+          "host": "i5_north_peacearch",
+          "metres": 2347.7379801980073,
+          "planarM": 20.340276964471663
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 7.061488744852795e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0.0000018155841701172903
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "meridian_i5_sb_entry",
+      "lengthM": 538.0764261042877,
+      "count": 28,
+      "maxGrade": 0.050205370257105676,
+      "minRadiusM": 1446.1561817399902,
+      "adaptation": [
+        {
+          "delta": [
+            -0.3054596375219205,
+            -0.011839576566785581
+          ],
+          "dz": 0.006365816883040054,
+          "host": "lynden_vgh",
+          "metres": 13.528663972335785,
+          "planarM": 0.3056890016475959
+        },
+        {
+          "delta": [
+            -0.030794397655995454,
+            -0.13696779684011062
+          ],
+          "dz": 0.02565805927396525,
+          "host": "i5_north_peacearch",
+          "metres": 1287.9348014889022,
+          "planarM": 0.14038686654466434
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 9.128532880708917e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 4.054653715002132e-7
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "burlington_i5_sb_exit_east",
+      "lengthM": 970.3173196617472,
+      "count": 50,
+      "maxGrade": 0.07533291775125034,
+      "minRadiusM": 35.02786060095154,
+      "adaptation": [
+        {
+          "delta": [
+            -0.022838718656203127,
+            -0.0016823770548057837
+          ],
+          "dz": -1.7404485194096502,
+          "host": "harborview_i5",
+          "metres": 40230.19056810941,
+          "planarM": 0.022900599608126807
+        },
+        {
+          "delta": [
+            -0.01787027851118239,
+            0.03554385901338719
+          ],
+          "dz": 0,
+          "host": "skagit_sr20",
+          "metres": 9069.495176387454,
+          "planarM": 0.039783322732406014
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 5.213627751743388e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "burlington_i5_sb_exit_west",
+      "lengthM": 970.3173196617472,
+      "count": 50,
+      "maxGrade": 0.07533291775125034,
+      "minRadiusM": 35.02786060095154,
+      "adaptation": [
+        {
+          "delta": [
+            -0.022838718656203127,
+            -0.0016823770548057837
+          ],
+          "dz": -1.7404485194096502,
+          "host": "harborview_i5",
+          "metres": 40230.19056810941,
+          "planarM": 0.022900599608126807
+        },
+        {
+          "delta": [
+            -0.01787027851118239,
+            0.03554385901338719
+          ],
+          "dz": 0,
+          "host": "skagit_sr20",
+          "metres": 9069.495176387454,
+          "planarM": 0.039783322732406014
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 5.213627751743388e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "burlington_i5_nb_exit_east",
+      "lengthM": 715.1034188064385,
+      "count": 37,
+      "maxGrade": 0.037819059939615256,
+      "minRadiusM": 76.73722074536666,
+      "adaptation": [
+        {
+          "delta": [
+            -15.409832140313,
+            -0.5677078177922112
+          ],
+          "dz": -0.12534020249685085,
+          "host": "harborview_i5",
+          "metres": 40885.033309197264,
+          "planarM": 15.420285949326813
+        },
+        {
+          "delta": [
+            0.15934799504367092,
+            -0.31692953308805727
+          ],
+          "dz": 0,
+          "host": "skagit_sr20",
+          "metres": 8760.13675335351,
+          "planarM": 0.3547338614621555
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 2.592341061813386e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "burlington_i5_nb_exit_west",
+      "lengthM": 715.1034188064385,
+      "count": 37,
+      "maxGrade": 0.037819059939615256,
+      "minRadiusM": 76.73722074536666,
+      "adaptation": [
+        {
+          "delta": [
+            -15.409832140313,
+            -0.5677078177922112
+          ],
+          "dz": -0.12534020249685085,
+          "host": "harborview_i5",
+          "metres": 40885.033309197264,
+          "planarM": 15.420285949326813
+        },
+        {
+          "delta": [
+            0.15934799504367092,
+            -0.31692953308805727
+          ],
+          "dz": 0,
+          "host": "skagit_sr20",
+          "metres": 8760.13675335351,
+          "planarM": 0.3547338614621555
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 2.592341061813386e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "burlington_i5_sb_entry_from_east",
+      "lengthM": 980.4931292569147,
+      "count": 51,
+      "maxGrade": 0.07588807728759162,
+      "minRadiusM": 27.029948942498415,
+      "adaptation": [
+        {
+          "delta": [
+            -0.017870539576648525,
+            0.03554385901338719
+          ],
+          "dz": 0,
+          "host": "skagit_sr20",
+          "metres": 9069.495176387454,
+          "planarM": 0.039783440001137496
+        },
+        {
+          "delta": [
+            0.1550002118589191,
+            0
+          ],
+          "dz": -0.07014991971941775,
+          "host": "harborview_i5",
+          "metres": 40923.94444444396,
+          "planarM": 0.1550002118589191
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0
+        },
+        {
+          "planarM": 0,
+          "heightM": 4.556467931848829e-7
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "burlington_i5_sb_entry_from_west",
+      "lengthM": 1285.6288285204232,
+      "count": 66,
+      "maxGrade": 0.08162680936739163,
+      "minRadiusM": 40.49644373332008,
+      "adaptation": [
+        {
+          "delta": [
+            0.15935076101789036,
+            -0.31692953308805727
+          ],
+          "dz": 0,
+          "host": "skagit_sr20",
+          "metres": 8760.13675335351,
+          "planarM": 0.3547351039584253
+        },
+        {
+          "delta": [
+            0.1549989965898817,
+            0
+          ],
+          "dz": -0.07014991971941775,
+          "host": "harborview_i5",
+          "metres": 40923.94444444396,
+          "planarM": 0.1549989965898817
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0
+        },
+        {
+          "planarM": 0,
+          "heightM": 4.556467931848829e-7
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "burlington_i5_nb_entry_from_east",
+      "lengthM": 604.8812827946426,
+      "count": 32,
+      "maxGrade": 0.1028627772782868,
+      "minRadiusM": 51.46523982568609,
+      "adaptation": [
+        {
+          "delta": [
+            0.06105691392902557,
+            -0.12144034290514583
+          ],
+          "dz": 0,
+          "host": "skagit_sr20",
+          "metres": 8773.747728042523,
+          "planarM": 0.13592536048676065
+        },
+        {
+          "delta": [
+            -13.798989457120413,
+            -1.016416493517056
+          ],
+          "dz": 0.11011998069596807,
+          "host": "harborview_i5",
+          "metres": 39951.03673143854,
+          "planarM": 13.836372809591891
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0
+        },
+        {
+          "planarM": 0,
+          "heightM": 1.6105485478590253e-7
+        }
+      ],
+      "structureApproachLiftM": 0.5885564825480998
+    },
+    {
+      "id": "burlington_i5_nb_entry_from_west",
+      "lengthM": 620.2349398646401,
+      "count": 33,
+      "maxGrade": 0.10353131943862315,
+      "minRadiusM": 27.322503336410524,
+      "adaptation": [
+        {
+          "delta": [
+            -0.15785367957322194,
+            0.31396805501657354
+          ],
+          "dz": 0,
+          "host": "skagit_sr20",
+          "metres": 8804.344897467934,
+          "planarM": 0.3514167379703129
+        },
+        {
+          "delta": [
+            -13.798980431443582,
+            -1.016416493517056
+          ],
+          "dz": 0.11011998069596807,
+          "host": "harborview_i5",
+          "metres": 39951.03673143854,
+          "planarM": 13.836363808300806
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0
+        },
+        {
+          "planarM": 0,
+          "heightM": 1.6105485478590253e-7
+        }
+      ],
+      "structureApproachLiftM": 0
+    }
+  ]
+}

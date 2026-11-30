@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "vip_whistler",
+    "stage": "whistler_vgh",
+    "distance": 122757.98238592147
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "routeIntent": [],
+  "checks": {
+    "intent": false,
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 4
+  },
+  "skytrain": {
+    "loaded": true,
+    "stage": "whistler_vgh",
+    "distance": 122754,
+    "year": 2025,
+    "sections": [
+      "northshore_parkroyal",
+      "northshore_inlet",
+      "broadway_granville"
+    ],
+    "groupVisible": true,
+    "girders": 30,
+    "trains": 2,
+    "cars": 8
+  },
+  "kernelVersion": 778
+}

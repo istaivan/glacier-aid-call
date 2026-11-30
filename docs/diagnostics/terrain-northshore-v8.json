@@ -1,0 +1,911 @@
+{
+  "note": "Actual rendered triangle intersections; no props or scenery instantiated. Ground-only diagnostic, not a visual acceptance result.",
+  "stage": "hwy1_northshore",
+  "radiusExperiment": false,
+  "summary": {
+    "samples": 16,
+    "roadSamplesObscured": 0,
+    "overheadHits": 0,
+    "maxOverheadM": 0,
+    "missingPropSurfaces": 0,
+    "maxPropErrorM": 0.000004718625660871112
+  },
+  "rows": [
+    {
+      "mp": 0.5,
+      "station": 25,
+      "roadY": 39.530094146728516,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 40.68238350452887,
+          "nearestSurfaceY": 40.68238335594076,
+          "errorM": 1.4858811425710883e-7
+        },
+        {
+          "lateral": -90,
+          "placementY": 40.211252226120216,
+          "nearestSurfaceY": 40.21125280715212,
+          "errorM": -5.810319052557134e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 37.380646525093084,
+          "nearestSurfaceY": 37.380646525093084,
+          "errorM": 0
+        },
+        {
+          "lateral": -18,
+          "placementY": 37.019846826343986,
+          "nearestSurfaceY": 37.01984682634399,
+          "errorM": -7.105427357601002e-15
+        },
+        {
+          "lateral": 18,
+          "placementY": 37.00321155740357,
+          "nearestSurfaceY": 37.00321071361149,
+          "errorM": 8.437920797632614e-7
+        },
+        {
+          "lateral": 40,
+          "placementY": 37.058166002892726,
+          "nearestSurfaceY": 37.05816487737813,
+          "errorM": 0.0000011255145935251676
+        },
+        {
+          "lateral": 90,
+          "placementY": 35.36648248014002,
+          "nearestSurfaceY": 35.36648356852548,
+          "errorM": -0.0000010883854599796905
+        },
+        {
+          "lateral": 170,
+          "placementY": 36.26898838300023,
+          "nearestSurfaceY": 36.268987614233865,
+          "errorM": 7.687663625688401e-7
+        }
+      ]
+    },
+    {
+      "mp": 1.5,
+      "station": 75,
+      "roadY": 28.041751861572266,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 12.666040957047358,
+          "nearestSurfaceY": 12.666040948021175,
+          "errorM": 9.02618246811926e-9
+        },
+        {
+          "lateral": -90,
+          "placementY": 17.572147942114423,
+          "nearestSurfaceY": 17.57214772401101,
+          "errorM": 2.18103412663595e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 21.571242880383696,
+          "nearestSurfaceY": 21.571242417985715,
+          "errorM": 4.623979812379275e-7
+        },
+        {
+          "lateral": -18,
+          "placementY": 24.328337582491805,
+          "nearestSurfaceY": 24.328337272079356,
+          "errorM": 3.104124495223459e-7
+        },
+        {
+          "lateral": 18,
+          "placementY": 26.420471022016656,
+          "nearestSurfaceY": 26.420471203914985,
+          "errorM": -1.818983292878329e-7
+        },
+        {
+          "lateral": 40,
+          "placementY": 25.946849464941288,
+          "nearestSurfaceY": 25.946850054039686,
+          "errorM": -5.890983985068488e-7
+        },
+        {
+          "lateral": 90,
+          "placementY": 27.776216666282583,
+          "nearestSurfaceY": 27.776216814466718,
+          "errorM": -1.4818413518469242e-7
+        },
+        {
+          "lateral": 170,
+          "placementY": 33.33733771833366,
+          "nearestSurfaceY": 33.337337745504705,
+          "errorM": -2.7171047634055867e-8
+        }
+      ]
+    },
+    {
+      "mp": 2.5,
+      "station": 125,
+      "roadY": 26.961891174316406,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 34.97372006370563,
+          "nearestSurfaceY": 34.97371877059652,
+          "errorM": 0.000001293109107791679
+        },
+        {
+          "lateral": -90,
+          "placementY": 28.765268256536658,
+          "nearestSurfaceY": 28.76526801619087,
+          "errorM": 2.403457877164783e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 25.24405621032461,
+          "nearestSurfaceY": 25.24405621032461,
+          "errorM": 0
+        },
+        {
+          "lateral": -18,
+          "placementY": 25.081275991963366,
+          "nearestSurfaceY": 25.081275991963366,
+          "errorM": 0
+        },
+        {
+          "lateral": 18,
+          "placementY": 24.780169898521773,
+          "nearestSurfaceY": 24.780169997476637,
+          "errorM": -9.895486385858021e-8
+        },
+        {
+          "lateral": 40,
+          "placementY": 23.412570803118754,
+          "nearestSurfaceY": 23.412571251133265,
+          "errorM": -4.4801451082321364e-7
+        },
+        {
+          "lateral": 90,
+          "placementY": 21.886027279677275,
+          "nearestSurfaceY": 21.886027381778867,
+          "errorM": -1.0210159118173578e-7
+        },
+        {
+          "lateral": 170,
+          "placementY": 22.47683485748139,
+          "nearestSurfaceY": 22.476834576032267,
+          "errorM": 2.814491217861814e-7
+        }
+      ]
+    },
+    {
+      "mp": 3.5,
+      "station": 175,
+      "roadY": 41.46799850463867,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 43.072495313174514,
+          "nearestSurfaceY": 43.07249614172747,
+          "errorM": -8.285529560225768e-7
+        },
+        {
+          "lateral": -90,
+          "placementY": 39.37736271848826,
+          "nearestSurfaceY": 39.37736265345772,
+          "errorM": 6.503053384676605e-8
+        },
+        {
+          "lateral": -40,
+          "placementY": 39.460328000696904,
+          "nearestSurfaceY": 39.46032799588252,
+          "errorM": 4.814381782125565e-9
+        },
+        {
+          "lateral": -18,
+          "placementY": 39.282364134243416,
+          "nearestSurfaceY": 39.28236413424342,
+          "errorM": -7.105427357601002e-15
+        },
+        {
+          "lateral": 18,
+          "placementY": 39.03780977920843,
+          "nearestSurfaceY": 39.037809823703206,
+          "errorM": -4.4494775863768155e-8
+        },
+        {
+          "lateral": 40,
+          "placementY": 38.426535475281966,
+          "nearestSurfaceY": 38.4265352336907,
+          "errorM": 2.4159126610356907e-7
+        },
+        {
+          "lateral": 90,
+          "placementY": 35.65835593307371,
+          "nearestSurfaceY": 35.65835501060488,
+          "errorM": 9.224688284348304e-7
+        },
+        {
+          "lateral": 170,
+          "placementY": 37.94317727515717,
+          "nearestSurfaceY": 37.943178384081584,
+          "errorM": -0.0000011089244154049993
+        }
+      ]
+    },
+    {
+      "mp": 4.5,
+      "station": 225,
+      "roadY": 50.40013122558594,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 47.32492110226119,
+          "nearestSurfaceY": 47.32492166623951,
+          "errorM": -5.639783182687097e-7
+        },
+        {
+          "lateral": -90,
+          "placementY": 45.68118870730556,
+          "nearestSurfaceY": 45.68118848099007,
+          "errorM": 2.2631548546314662e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 46.02939784837787,
+          "nearestSurfaceY": 46.02939784837787,
+          "errorM": 0
+        },
+        {
+          "lateral": -18,
+          "placementY": 45.81763282001876,
+          "nearestSurfaceY": 45.81763282001876,
+          "errorM": 0
+        },
+        {
+          "lateral": 18,
+          "placementY": 45.47110822815833,
+          "nearestSurfaceY": 45.471108228158336,
+          "errorM": -7.105427357601002e-15
+        },
+        {
+          "lateral": 40,
+          "placementY": 38.464627835872115,
+          "nearestSurfaceY": 38.46462864514826,
+          "errorM": -8.09276144764226e-7
+        },
+        {
+          "lateral": 90,
+          "placementY": 27.547943743766897,
+          "nearestSurfaceY": 27.547943795026434,
+          "errorM": -5.1259537059422655e-8
+        },
+        {
+          "lateral": 170,
+          "placementY": 23.124910186757134,
+          "nearestSurfaceY": 23.124910989016072,
+          "errorM": -8.02258938392697e-7
+        }
+      ]
+    },
+    {
+      "mp": 5.5,
+      "station": 275,
+      "roadY": 30.445842742919922,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 8.232353472535252,
+          "nearestSurfaceY": 8.232353268176496,
+          "errorM": 2.0435875569546624e-7
+        },
+        {
+          "lateral": -90,
+          "placementY": 5.406993624750044,
+          "nearestSurfaceY": 5.406993548147117,
+          "errorM": 7.660292666855639e-8
+        },
+        {
+          "lateral": -40,
+          "placementY": 5.55232127265365,
+          "nearestSurfaceY": 5.552321268153074,
+          "errorM": 4.500575911947635e-9
+        },
+        {
+          "lateral": -18,
+          "placementY": 5.732469256614991,
+          "nearestSurfaceY": 5.732469049146062,
+          "errorM": 2.0746892825940222e-7
+        },
+        {
+          "lateral": 18,
+          "placementY": 5.555192367939046,
+          "nearestSurfaceY": 5.555192206978285,
+          "errorM": 1.609607611641195e-7
+        },
+        {
+          "lateral": 40,
+          "placementY": 2.0054791115579356,
+          "nearestSurfaceY": 2.0054790588526235,
+          "errorM": 5.270531211465368e-8
+        },
+        {
+          "lateral": 90,
+          "placementY": 0.482722780407272,
+          "nearestSurfaceY": 0.48272276752645144,
+          "errorM": 1.2880820576821606e-8
+        },
+        {
+          "lateral": 170,
+          "placementY": 5.664734787195904,
+          "nearestSurfaceY": 5.66473474763411,
+          "errorM": 3.956179384090319e-8
+        }
+      ]
+    },
+    {
+      "mp": 6.5,
+      "station": 325,
+      "roadY": 11.368253707885742,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 7.408171257610041,
+          "nearestSurfaceY": 7.408171273889516,
+          "errorM": -1.6279474657210358e-8
+        },
+        {
+          "lateral": -90,
+          "placementY": 8.731210466903878,
+          "nearestSurfaceY": 8.731210438333818,
+          "errorM": 2.857006009548968e-8
+        },
+        {
+          "lateral": -40,
+          "placementY": 9.364597277729256,
+          "nearestSurfaceY": 9.36459727009231,
+          "errorM": 7.636947074729505e-9
+        },
+        {
+          "lateral": -18,
+          "placementY": 9.196582746585282,
+          "nearestSurfaceY": 9.196582746585282,
+          "errorM": 0
+        },
+        {
+          "lateral": 18,
+          "placementY": 9.184865918096625,
+          "nearestSurfaceY": 9.184865918096621,
+          "errorM": 3.552713678800501e-15
+        },
+        {
+          "lateral": 40,
+          "placementY": 9.26422362527136,
+          "nearestSurfaceY": 9.264223625271361,
+          "errorM": -1.7763568394002505e-15
+        },
+        {
+          "lateral": 90,
+          "placementY": 11.144425496302636,
+          "nearestSurfaceY": 11.144425631645458,
+          "errorM": -1.3534282139460174e-7
+        },
+        {
+          "lateral": 170,
+          "placementY": 13.295461241993344,
+          "nearestSurfaceY": 13.295461319155287,
+          "errorM": -7.716194261320197e-8
+        }
+      ]
+    },
+    {
+      "mp": 7.5,
+      "station": 375,
+      "roadY": 43.13386535644531,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 43.78814616594713,
+          "nearestSurfaceY": 43.788146607004926,
+          "errorM": -4.4105779295477987e-7
+        },
+        {
+          "lateral": -90,
+          "placementY": 34.77432204448854,
+          "nearestSurfaceY": 34.774322735439256,
+          "errorM": -6.909507135333115e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 29.35505942616764,
+          "nearestSurfaceY": 29.355059183778245,
+          "errorM": 2.4238939388965264e-7
+        },
+        {
+          "lateral": -18,
+          "placementY": 25.981387519374096,
+          "nearestSurfaceY": 25.981387876943437,
+          "errorM": -3.575693412471992e-7
+        },
+        {
+          "lateral": 18,
+          "placementY": 19.94755070988285,
+          "nearestSurfaceY": 19.947551238914176,
+          "errorM": -5.290313254135981e-7
+        },
+        {
+          "lateral": 40,
+          "placementY": 16.12733348817055,
+          "nearestSurfaceY": 16.127333876542608,
+          "errorM": -3.883720580688532e-7
+        },
+        {
+          "lateral": 90,
+          "placementY": 13.234925888882323,
+          "nearestSurfaceY": 13.23492552975892,
+          "errorM": 3.5912340301536005e-7
+        },
+        {
+          "lateral": 170,
+          "placementY": 6.143803284288335,
+          "nearestSurfaceY": 6.143803325507431,
+          "errorM": -4.121909569221316e-8
+        }
+      ]
+    },
+    {
+      "mp": 8.5,
+      "station": 425,
+      "roadY": 93.09017944335938,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 99.7840349779862,
+          "nearestSurfaceY": 99.78403620721369,
+          "errorM": -0.0000012292274931269276
+        },
+        {
+          "lateral": -90,
+          "placementY": 92.72766530441092,
+          "nearestSurfaceY": 92.72766441950867,
+          "errorM": 8.849022492540826e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 88.53984487358281,
+          "nearestSurfaceY": 88.53984487358278,
+          "errorM": 2.842170943040401e-14
+        },
+        {
+          "lateral": -18,
+          "placementY": 88.43850423026382,
+          "nearestSurfaceY": 88.43850423026382,
+          "errorM": 0
+        },
+        {
+          "lateral": 18,
+          "placementY": 88.58778770683426,
+          "nearestSurfaceY": 88.58778770683428,
+          "errorM": -1.4210854715202004e-14
+        },
+        {
+          "lateral": 40,
+          "placementY": 89.02513501728507,
+          "nearestSurfaceY": 89.02513501728505,
+          "errorM": 1.4210854715202004e-14
+        },
+        {
+          "lateral": 90,
+          "placementY": 93.06762011253421,
+          "nearestSurfaceY": 93.06761848011936,
+          "errorM": 0.0000016324148504054392
+        },
+        {
+          "lateral": 170,
+          "placementY": 100.5237103274161,
+          "nearestSurfaceY": 100.52371084755218,
+          "errorM": -5.201360835371815e-7
+        }
+      ]
+    },
+    {
+      "mp": 9.5,
+      "station": 475,
+      "roadY": 136.98248291015625,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 152.65632122522985,
+          "nearestSurfaceY": 152.6563255284152,
+          "errorM": -0.00000430318536359664
+        },
+        {
+          "lateral": -90,
+          "placementY": 139.00293937699522,
+          "nearestSurfaceY": 139.00293678954128,
+          "errorM": 0.000002587453934665973
+        },
+        {
+          "lateral": -40,
+          "placementY": 132.99827371904757,
+          "nearestSurfaceY": 132.99827371904755,
+          "errorM": 2.842170943040401e-14
+        },
+        {
+          "lateral": -18,
+          "placementY": 133.11275674044177,
+          "nearestSurfaceY": 133.1127567404418,
+          "errorM": -2.842170943040401e-14
+        },
+        {
+          "lateral": 18,
+          "placementY": 133.00598646581162,
+          "nearestSurfaceY": 133.0059864658116,
+          "errorM": 2.842170943040401e-14
+        },
+        {
+          "lateral": 40,
+          "placementY": 133.29690016578505,
+          "nearestSurfaceY": 133.29690016578505,
+          "errorM": 0
+        },
+        {
+          "lateral": 90,
+          "placementY": 132.47223198637855,
+          "nearestSurfaceY": 132.4722333505775,
+          "errorM": -0.0000013641989653478959
+        },
+        {
+          "lateral": 170,
+          "placementY": 133.3576149302762,
+          "nearestSurfaceY": 133.3576120222358,
+          "errorM": 0.0000029080404146952787
+        }
+      ]
+    },
+    {
+      "mp": 10.5,
+      "station": 525,
+      "roadY": 149.67050170898438,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 159.22757314852407,
+          "nearestSurfaceY": 159.22757411859462,
+          "errorM": -9.700705447812652e-7
+        },
+        {
+          "lateral": -90,
+          "placementY": 151.49363701859875,
+          "nearestSurfaceY": 151.49363704789766,
+          "errorM": -2.9298917070263997e-8
+        },
+        {
+          "lateral": -40,
+          "placementY": 148.62500901337899,
+          "nearestSurfaceY": 148.62500901337899,
+          "errorM": 0
+        },
+        {
+          "lateral": -18,
+          "placementY": 148.46801715126568,
+          "nearestSurfaceY": 148.46801715126568,
+          "errorM": 0
+        },
+        {
+          "lateral": 18,
+          "placementY": 147.60529227074346,
+          "nearestSurfaceY": 147.60529207629426,
+          "errorM": 1.9444919985289744e-7
+        },
+        {
+          "lateral": 40,
+          "placementY": 146.35206511690754,
+          "nearestSurfaceY": 146.35206431276777,
+          "errorM": 8.041397734359634e-7
+        },
+        {
+          "lateral": 90,
+          "placementY": 141.17554742104977,
+          "nearestSurfaceY": 141.175544643293,
+          "errorM": 0.000002777756776595197
+        },
+        {
+          "lateral": 170,
+          "placementY": 134.31185939924782,
+          "nearestSurfaceY": 134.31186411787348,
+          "errorM": -0.000004718625660871112
+        }
+      ]
+    },
+    {
+      "mp": 11.5,
+      "station": 575,
+      "roadY": 113.66654968261719,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 119.8133083380291,
+          "nearestSurfaceY": 119.81330724547607,
+          "errorM": 0.0000010925530347094536
+        },
+        {
+          "lateral": -90,
+          "placementY": 112.96882068818881,
+          "nearestSurfaceY": 112.96882060266705,
+          "errorM": 8.552176211651386e-8
+        },
+        {
+          "lateral": -40,
+          "placementY": 109.79271349034094,
+          "nearestSurfaceY": 109.79271349034097,
+          "errorM": -2.842170943040401e-14
+        },
+        {
+          "lateral": -18,
+          "placementY": 109.5693795479584,
+          "nearestSurfaceY": 109.56937954795839,
+          "errorM": 1.4210854715202004e-14
+        },
+        {
+          "lateral": 18,
+          "placementY": 109.42455867139068,
+          "nearestSurfaceY": 109.42455867139074,
+          "errorM": -5.684341886080802e-14
+        },
+        {
+          "lateral": 40,
+          "placementY": 109.11219268046342,
+          "nearestSurfaceY": 109.11219243684044,
+          "errorM": 2.436229777913468e-7
+        },
+        {
+          "lateral": 90,
+          "placementY": 107.81021554910691,
+          "nearestSurfaceY": 107.8102147976116,
+          "errorM": 7.514953210829844e-7
+        },
+        {
+          "lateral": 170,
+          "placementY": 104.47115547658203,
+          "nearestSurfaceY": 104.47115376019205,
+          "errorM": 0.000001716389974149024
+        }
+      ]
+    },
+    {
+      "mp": 12.5,
+      "station": 625,
+      "roadY": 81.8214111328125,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 71.77972417870367,
+          "nearestSurfaceY": 71.77972552756441,
+          "errorM": -0.0000013488607351064275
+        },
+        {
+          "lateral": -90,
+          "placementY": 66.18720034981219,
+          "nearestSurfaceY": 66.18719960468019,
+          "errorM": 7.45131998769466e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 65.56886299156126,
+          "nearestSurfaceY": 65.56886319075575,
+          "errorM": -1.991944884593977e-7
+        },
+        {
+          "lateral": -18,
+          "placementY": 65.22531858985703,
+          "nearestSurfaceY": 65.22531780040897,
+          "errorM": 7.894480518189084e-7
+        },
+        {
+          "lateral": 18,
+          "placementY": 64.16303658816159,
+          "nearestSurfaceY": 64.16303593907665,
+          "errorM": 6.490849386864284e-7
+        },
+        {
+          "lateral": 40,
+          "placementY": 66.38155473429028,
+          "nearestSurfaceY": 66.38155385463116,
+          "errorM": 8.796591117743446e-7
+        },
+        {
+          "lateral": 90,
+          "placementY": 70.29779345804057,
+          "nearestSurfaceY": 70.29779654546533,
+          "errorM": -0.000003087424758518864
+        },
+        {
+          "lateral": 170,
+          "placementY": 76.27169060417123,
+          "nearestSurfaceY": 76.271692007592,
+          "errorM": -0.0000014034207680424515
+        }
+      ]
+    },
+    {
+      "mp": 13.5,
+      "station": 675,
+      "roadY": 64.65472412109375,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 56.889397305717615,
+          "nearestSurfaceY": 56.889396316035175,
+          "errorM": 9.89682440888373e-7
+        },
+        {
+          "lateral": -90,
+          "placementY": 62.760795045508814,
+          "nearestSurfaceY": 62.76079496684984,
+          "errorM": 7.865897089232021e-8
+        },
+        {
+          "lateral": -40,
+          "placementY": 63.349992633621916,
+          "nearestSurfaceY": 63.34999271854975,
+          "errorM": -8.49278336545467e-8
+        },
+        {
+          "lateral": -18,
+          "placementY": 63.26094718226382,
+          "nearestSurfaceY": 63.26094718226382,
+          "errorM": 0
+        },
+        {
+          "lateral": 18,
+          "placementY": 63.293960898789706,
+          "nearestSurfaceY": 63.293960898789706,
+          "errorM": 0
+        },
+        {
+          "lateral": 40,
+          "placementY": 63.30823425648894,
+          "nearestSurfaceY": 63.30823425648894,
+          "errorM": 0
+        },
+        {
+          "lateral": 90,
+          "placementY": 64.31078570445558,
+          "nearestSurfaceY": 64.31078564966182,
+          "errorM": 5.4793758863525e-8
+        },
+        {
+          "lateral": 170,
+          "placementY": 63.56037136093607,
+          "nearestSurfaceY": 63.5603711025332,
+          "errorM": 2.584028635510549e-7
+        }
+      ]
+    },
+    {
+      "mp": 14.5,
+      "station": 725,
+      "roadY": 47.84824752807617,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 62.991231173885865,
+          "nearestSurfaceY": 62.99123121131643,
+          "errorM": -3.7430567090268596e-8
+        },
+        {
+          "lateral": -90,
+          "placementY": 52.30525949818626,
+          "nearestSurfaceY": 52.3052588550361,
+          "errorM": 6.431501589077016e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 47.024017333984375,
+          "nearestSurfaceY": 47.024017333984375,
+          "errorM": 0
+        },
+        {
+          "lateral": -18,
+          "placementY": 47.024017333984375,
+          "nearestSurfaceY": 47.024017333984375,
+          "errorM": 0
+        },
+        {
+          "lateral": 18,
+          "placementY": 42.88785208442164,
+          "nearestSurfaceY": 42.88785201816598,
+          "errorM": 6.625565873719097e-8
+        },
+        {
+          "lateral": 40,
+          "placementY": 39.18127954910255,
+          "nearestSurfaceY": 39.18127946028423,
+          "errorM": 8.881831803364548e-8
+        },
+        {
+          "lateral": 90,
+          "placementY": 34.39468571210397,
+          "nearestSurfaceY": 34.394685504568756,
+          "errorM": 2.075352156793997e-7
+        },
+        {
+          "lateral": 170,
+          "placementY": 26.019602930242048,
+          "nearestSurfaceY": 26.019602941240702,
+          "errorM": -1.0998654431659816e-8
+        }
+      ]
+    },
+    {
+      "mp": 15.5,
+      "station": 775,
+      "roadY": 78.52468872070312,
+      "overhead": [],
+      "props": [
+        {
+          "lateral": -170,
+          "placementY": 75.10087036928238,
+          "nearestSurfaceY": 75.10087172076888,
+          "errorM": -0.0000013514865031538648
+        },
+        {
+          "lateral": -90,
+          "placementY": 74.05730060116055,
+          "nearestSurfaceY": 74.05730082684775,
+          "errorM": -2.2568720225990546e-7
+        },
+        {
+          "lateral": -40,
+          "placementY": 75.8767229784602,
+          "nearestSurfaceY": 75.8767241099263,
+          "errorM": -0.0000011314661065853215
+        },
+        {
+          "lateral": -18,
+          "placementY": 75.64845361414484,
+          "nearestSurfaceY": 75.6484540769427,
+          "errorM": -4.627978569260449e-7
+        },
+        {
+          "lateral": 18,
+          "placementY": 75.4749412237015,
+          "nearestSurfaceY": 75.47494122370149,
+          "errorM": 1.4210854715202004e-14
+        },
+        {
+          "lateral": 40,
+          "placementY": 75.73544557647377,
+          "nearestSurfaceY": 75.73544557647377,
+          "errorM": 0
+        },
+        {
+          "lateral": 90,
+          "placementY": 79.73210229666323,
+          "nearestSurfaceY": 79.7321007419011,
+          "errorM": 0.000001554762121713793
+        },
+        {
+          "lateral": 170,
+          "placementY": 79.40652900145501,
+          "nearestSurfaceY": 79.40653112992004,
+          "errorM": -0.0000021284650273400985
+        }
+      ]
+    }
+  ]
+}

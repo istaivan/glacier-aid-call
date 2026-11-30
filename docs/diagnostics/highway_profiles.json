@@ -1,0 +1,2329 @@
+{
+  "pass": 30418,
+  "fail": 0,
+  "failures": [],
+  "rows": [
+    {
+      "id": "harborview_i5",
+      "maxGrade": 0.05,
+      "maxOldDrift": 36.483131408691406,
+      "maxLocalAdjustment": 18.271942138671875,
+      "maxGroundChange": 0.0000152587890625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 1.546417236328125
+    },
+    {
+      "id": "peacearch_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 3.4218273162841797,
+      "maxLocalAdjustment": 2.4579010009765625,
+      "maxGroundChange": 0.000003814697265625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "fraser_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 16.00918197631836,
+      "maxLocalAdjustment": 9.452903747558594,
+      "maxGroundChange": 0.000003814697265625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "lynden_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 10.171188354492188,
+      "maxLocalAdjustment": 9.42811393737793,
+      "maxGroundChange": 0.000003814697265625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "point_roberts_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 45.473358154296875,
+      "maxLocalAdjustment": 23.67293357849121,
+      "maxGroundChange": 0.0000019073486328125,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "transcanada_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 0,
+      "maxLocalAdjustment": 4.597164154052734,
+      "maxGroundChange": 0.000003814697265625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "hwy1_northshore",
+      "maxGrade": 0.05,
+      "maxOldDrift": 0,
+      "maxLocalAdjustment": 19.633865356445312,
+      "maxGroundChange": 0.00000762939453125,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "i5_north_peacearch",
+      "maxGrade": 0.05,
+      "maxOldDrift": 3.304403305053711,
+      "maxLocalAdjustment": 2.523731231689453,
+      "maxGroundChange": 0,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0.432830810546875
+    }
+  ],
+  "seams": [
+    {
+      "a": "baker_stjoe",
+      "b": "hannegan_rd",
+      "aM": 16502.891,
+      "bM": 0.386,
+      "heightM": 0.24517500000001746,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "church_mtn_rd",
+      "aM": 28984.74,
+      "bM": 0.061,
+      "heightM": 0.06535000000002356,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kelly_rd",
+      "aM": 79371.979,
+      "bM": 0.074,
+      "heightM": 0.151587500000133,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "noon_rd",
+      "aM": 85297.66,
+      "bM": 3340,
+      "heightM": 0.2207499999999527,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "dewey_rd",
+      "aM": 88021.38,
+      "bM": 0.144,
+      "heightM": 0.009000000000000341,
+      "exact": false
+    },
+    {
+      "a": "smith_rd",
+      "b": "noon_rd",
+      "aM": 6851.177,
+      "bM": 22.883,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "hemmi_rd",
+      "b": "guide_sr539",
+      "aM": 10100,
+      "bM": 8517.667,
+      "heightM": 0.05832500000002483,
+      "exact": false
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_west",
+      "aM": 20305.2,
+      "bM": 0,
+      "heightM": 0.004461135864261223,
+      "exact": false
+    },
+    {
+      "a": "everson_north",
+      "b": "lynden_west",
+      "aM": 15542.733,
+      "bM": 12880,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "lynden_west",
+      "b": "guide_sr539",
+      "aM": 0,
+      "bM": 19895.2,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "harborview_i5",
+      "b": "i5_north_peacearch",
+      "aM": 0,
+      "bM": 0.256,
+      "heightM": 0.006406640625002069,
+      "exact": false
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "chuckanut_sr11",
+      "aM": 7950.267,
+      "bM": 0,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "fraser_vgh",
+      "b": "sumas_abbotsford",
+      "aM": 0,
+      "bM": 25300,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "fraser_vgh",
+      "b": "lynden_vgh",
+      "aM": 26998.084,
+      "bM": 31375.35,
+      "heightM": 0.0934920349121171,
+      "exact": false
+    },
+    {
+      "a": "everson_north",
+      "b": "sumas_north",
+      "aM": 10295.458,
+      "bM": 10295.458,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "i5_north_peacearch",
+      "b": "sunset_i5_sb_exit",
+      "aM": 0.2563633955050545,
+      "bM": 0,
+      "heightM": 0.0003782408909955848,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_sb_exit",
+      "b": "baker_stjoe",
+      "aM": 430.43975237531436,
+      "bM": 91493.6546182165,
+      "heightM": 3.5879656934412196e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "sunset_i5_nb_entry",
+      "aM": 91296.88235791982,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_nb_entry",
+      "b": "i5_north_peacearch",
+      "aM": 526.450519921606,
+      "bM": 112.52790494097069,
+      "heightM": 8.278099556946472e-7,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "sunset_i5_nb_exit",
+      "aM": 687.4234479531333,
+      "bM": 0,
+      "heightM": 0.000001997197422554109,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_nb_exit",
+      "b": "baker_stjoe",
+      "aM": 313.5408801295936,
+      "bM": 91296.88235791982,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "sunset_i5_sb_entry_loop",
+      "aM": 91413.60570639247,
+      "bM": 0,
+      "heightM": 6.817124358349247e-7,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_sb_entry_loop",
+      "b": "harborview_i5",
+      "aM": 235.67008198708376,
+      "bM": 417.3514629517345,
+      "heightM": 4.185342561413563e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "sunset_i5_sb_entry_west",
+      "aM": 91493.6546182165,
+      "bM": 0,
+      "heightM": 3.5879656934412196e-7,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_sb_entry_west",
+      "b": "harborview_i5",
+      "aM": 232.00734315319744,
+      "bM": 417.3514629517345,
+      "heightM": 4.185342561413563e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kendall_542_wb_to_547",
+      "aM": 54519.136384653466,
+      "bM": 0,
+      "heightM": 0.00000722796448826557,
+      "exact": true
+    },
+    {
+      "a": "kendall_542_wb_to_547",
+      "b": "kendall_sr547",
+      "aM": 126.62265385794947,
+      "bM": 0.20714285702589613,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kendall_542_eb_to_547",
+      "aM": 54618.05190973291,
+      "bM": 0,
+      "heightM": 0.0000018990051557921106,
+      "exact": true
+    },
+    {
+      "a": "kendall_542_eb_to_547",
+      "b": "kendall_sr547",
+      "aM": 125.80421087999667,
+      "bM": 0.20714285702589613,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "kendall_547_to_542_wb",
+      "aM": 0.20714285702589613,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "kendall_547_to_542_wb",
+      "b": "baker_stjoe",
+      "aM": 90.04415846000691,
+      "bM": 54618.05190973291,
+      "heightM": 0.0000018990051557921106,
+      "exact": true
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "kendall_547_to_542_eb",
+      "aM": 0.20714285702589613,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "kendall_547_to_542_eb",
+      "b": "baker_stjoe",
+      "aM": 139.16441785752806,
+      "bM": 54519.136384653466,
+      "heightM": 0.00000722796448826557,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kendall_542_wb_through",
+      "aM": 54519.136384653466,
+      "bM": 0,
+      "heightM": 0.00000722796448826557,
+      "exact": true
+    },
+    {
+      "a": "kendall_542_wb_through",
+      "b": "baker_stjoe",
+      "aM": 139.31902131375134,
+      "bM": 54618.05190973291,
+      "heightM": 0.0000018990051557921106,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kendall_542_eb_through",
+      "aM": 54618.05190973291,
+      "bM": 0,
+      "heightM": 0.0000018990051557921106,
+      "exact": true
+    },
+    {
+      "a": "kendall_542_eb_through",
+      "b": "baker_stjoe",
+      "aM": 98.21935334680839,
+      "bM": 54519.136384653466,
+      "heightM": 0.00000722796448826557,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "pole_guide_nb_to_544",
+      "aM": 11755.28268990904,
+      "bM": 0,
+      "heightM": 6.931535949661338e-7,
+      "exact": true
+    },
+    {
+      "a": "pole_guide_nb_to_544",
+      "b": "polerd_west",
+      "aM": 62.13865220028219,
+      "bM": 0.03733515805010219,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "pole_guide_sb_to_544",
+      "aM": 11794.028596449552,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "pole_guide_sb_to_544",
+      "b": "polerd_west",
+      "aM": 161.18671088126237,
+      "bM": 0.03733515805010219,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "polerd_west",
+      "b": "pole_544_to_guide_nb",
+      "aM": 0.03733515805010219,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "pole_544_to_guide_nb",
+      "b": "guide_sr539",
+      "aM": 57.74862169439042,
+      "bM": 11794.028596449552,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "polerd_west",
+      "b": "pole_544_to_guide_sb",
+      "aM": 0.03733515805010219,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "pole_544_to_guide_sb",
+      "b": "guide_sr539",
+      "aM": 157.37468972881538,
+      "bM": 11755.28268990904,
+      "heightM": 6.931535949661338e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "pole_guide_nb_through",
+      "aM": 11755.28268990904,
+      "bM": 0,
+      "heightM": 6.931535949661338e-7,
+      "exact": true
+    },
+    {
+      "a": "pole_guide_nb_through",
+      "b": "guide_sr539",
+      "aM": 39.33301963599205,
+      "bM": 11794.028596449552,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "pole_guide_sb_through",
+      "aM": 11794.028596449552,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "pole_guide_sb_through",
+      "b": "guide_sr539",
+      "aM": 99.82805879286907,
+      "bM": 11755.28268990904,
+      "heightM": 6.931535949661338e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_865165246_forward",
+      "aM": 67942.96296296285,
+      "bM": 0,
+      "heightM": 0.000003673413630167488,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_865165246_forward",
+      "b": "baker_stjoe",
+      "aM": 57.913241613642064,
+      "bM": 67998.12977913469,
+      "heightM": 0.000001295972651860211,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_865165246_reverse",
+      "aM": 68009.50219703163,
+      "bM": 0,
+      "heightM": 0.0000030488329230138334,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_865165246_reverse",
+      "b": "baker_stjoe",
+      "aM": 98.18212422075669,
+      "bM": 67926.66809855656,
+      "heightM": 9.670316103438381e-8,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_685999132_forward",
+      "aM": 75320.20983520197,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_685999132_forward",
+      "b": "baker_stjoe",
+      "aM": 78.6817954002692,
+      "bM": 75387.93339110143,
+      "heightM": 5.186506086829468e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_685999132_reverse",
+      "aM": 75386.1923161049,
+      "bM": 0,
+      "heightM": 7.090545750543242e-8,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_685999132_reverse",
+      "b": "baker_stjoe",
+      "aM": 72.11931504694186,
+      "bM": 75313.86537187923,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_755687139_forward",
+      "aM": 77087.71259884918,
+      "bM": 0,
+      "heightM": 2.604410838102922e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_755687139_forward",
+      "b": "baker_stjoe",
+      "aM": 93.86404554023157,
+      "bM": 77167.30601065281,
+      "heightM": 0.0000012806210634153103,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_755687139_reverse",
+      "aM": 77166.68234548862,
+      "bM": 0,
+      "heightM": 0.000002707279577407462,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_755687139_reverse",
+      "b": "baker_stjoe",
+      "aM": 85.30350524872644,
+      "bM": 77080.54248429865,
+      "heightM": 0.0000031953793495631544,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121294945_forward",
+      "aM": 9297.57261629583,
+      "bM": 0,
+      "heightM": 1.9425132791184296e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121294945_forward",
+      "b": "guide_sr539",
+      "aM": 83.23524298433755,
+      "bM": 9381.154814673213,
+      "heightM": 3.6896203425840213e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121294945_reverse",
+      "aM": 9380.284211137234,
+      "bM": 0,
+      "heightM": 7.512875015436293e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121294945_reverse",
+      "b": "guide_sr539",
+      "aM": 105.4339375338104,
+      "bM": 9289.94047329338,
+      "heightM": 2.1786595993944502e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121297301_forward",
+      "aM": 13445.005764296531,
+      "bM": 0,
+      "heightM": 6.307244291292591e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121297301_forward",
+      "b": "guide_sr539",
+      "aM": 80.87513237657238,
+      "bM": 13526.879949591867,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121297301_reverse",
+      "aM": 13539.999691385668,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121297301_reverse",
+      "b": "guide_sr539",
+      "aM": 106.73084123017141,
+      "bM": 13441.425282221748,
+      "heightM": 3.5992690072816913e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121297328_forward",
+      "aM": 15236.913982981276,
+      "bM": 0,
+      "heightM": 9.133645733072626e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121297328_forward",
+      "b": "guide_sr539",
+      "aM": 82.34801562966852,
+      "bM": 15319.210198609611,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121297328_reverse",
+      "aM": 15320,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121297328_reverse",
+      "b": "guide_sr539",
+      "aM": 97.23682785269183,
+      "bM": 15236.688975049226,
+      "heightM": 2.5390127689206565e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_275087764_forward",
+      "aM": 2382.326032581057,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_275087764_forward",
+      "b": "lynden_west",
+      "aM": 90.90465758598972,
+      "bM": 2462.8002823728552,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_275087764_reverse",
+      "aM": 2463.0279259941144,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_275087764_reverse",
+      "b": "lynden_west",
+      "aM": 73.62706223992399,
+      "bM": 2388.947551362875,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_275087763_forward",
+      "aM": 3200.4260929337875,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_275087763_forward",
+      "b": "lynden_west",
+      "aM": 83.29178379005874,
+      "bM": 3277.0590488322055,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_275087763_reverse",
+      "aM": 3275.613630150128,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_275087763_reverse",
+      "b": "lynden_west",
+      "aM": 80.29997140620002,
+      "bM": 3194.5124217456378,
+      "heightM": 0.0000011580509422515206,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_1340015167_forward",
+      "aM": 5667.852803832486,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_1340015167_forward",
+      "b": "lynden_west",
+      "aM": 64.88671316760176,
+      "bM": 5733.716118801216,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121294945_forward",
+      "aM": 9708.133413407078,
+      "bM": 0,
+      "heightM": 0.000001394677855870441,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121294945_forward",
+      "b": "lynden_vgh",
+      "aM": 83.27835164411243,
+      "bM": 9791.18379308838,
+      "heightM": 0.0000012005064924380804,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121294945_reverse",
+      "aM": 9790.971051557775,
+      "bM": 0,
+      "heightM": 9.094773218976115e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121294945_reverse",
+      "b": "lynden_vgh",
+      "aM": 105.62017886448005,
+      "bM": 9700,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297320_forward",
+      "aM": 12144.208269438574,
+      "bM": 0,
+      "heightM": 4.588266691030185e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297320_forward",
+      "b": "lynden_vgh",
+      "aM": 81.05393679878051,
+      "bM": 12226.24625982844,
+      "heightM": 6.210734255773787e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297320_reverse",
+      "aM": 12227.521583345975,
+      "bM": 0,
+      "heightM": 4.2514488285405605e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297320_reverse",
+      "b": "lynden_vgh",
+      "aM": 99.5657662517894,
+      "bM": 12140.613050421382,
+      "heightM": 2.913480763311327e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297301_forward",
+      "aM": 13855.870390236543,
+      "bM": 0,
+      "heightM": 9.722313869531263e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297301_forward",
+      "b": "lynden_vgh",
+      "aM": 80.88302556143775,
+      "bM": 13937.352152378968,
+      "heightM": 3.0076951418323006e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297301_reverse",
+      "aM": 13940,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297301_reverse",
+      "b": "lynden_vgh",
+      "aM": 98.46540745993686,
+      "bM": 13854.913001442315,
+      "heightM": 0.000001227707009832102,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297328_forward",
+      "aM": 15646.270689841687,
+      "bM": 0,
+      "heightM": 2.0266131883772687e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297328_forward",
+      "b": "lynden_vgh",
+      "aM": 82.4651700130807,
+      "bM": 15729.856209464671,
+      "heightM": 1.168518739547153e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297328_reverse",
+      "aM": 15731.403813584255,
+      "bM": 0,
+      "heightM": 2.671986951696681e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297328_reverse",
+      "b": "lynden_vgh",
+      "aM": 102.96310874389172,
+      "bM": 15638.99705443509,
+      "heightM": 8.924108385599538e-8,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "nooksack_sr9_circle_865165246_forward",
+      "aM": 1089.3580475909644,
+      "bM": 0,
+      "heightM": 0.0000017179339266704119,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9_circle_865165246_forward",
+      "b": "nooksack_sr9",
+      "aM": 53.338613628768364,
+      "bM": 1143.5235464305338,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "nooksack_sr9_circle_865165246_reverse",
+      "aM": 1155.9750936089563,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9_circle_865165246_reverse",
+      "b": "nooksack_sr9",
+      "aM": 120.85486858013395,
+      "bM": 1082.3560852131532,
+      "heightM": 0.0000016022737838738976,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "nooksack_sr9_circle_169465283_forward",
+      "aM": 37961.1712928325,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9_circle_169465283_forward",
+      "b": "nooksack_sr9",
+      "aM": 71.983117901274,
+      "bM": 38033.287461238804,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "nooksack_sr9_circle_169465283_reverse",
+      "aM": 38034.88236658968,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9_circle_169465283_reverse",
+      "b": "nooksack_sr9",
+      "aM": 79.87203253897108,
+      "bM": 37962.31358489147,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "skagit_sr20_circle_590249261_forward",
+      "aM": 28545.601021771326,
+      "bM": 0,
+      "heightM": 0.0000010849794307432603,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20_circle_590249261_forward",
+      "b": "skagit_sr20",
+      "aM": 96.32468040459806,
+      "bM": 28640,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "skagit_sr20_circle_590249261_reverse",
+      "aM": 28638.745279407485,
+      "bM": 0,
+      "heightM": 0.000001546145085740136,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20_circle_590249261_reverse",
+      "b": "skagit_sr20",
+      "aM": 90.39366183253227,
+      "bM": 28547.93791295143,
+      "heightM": 5.360499244488892e-7,
+      "exact": true
+    },
+    {
+      "a": "everson_north",
+      "b": "everson_north_circle_685999132_forward",
+      "aM": 25.788732694651646,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "everson_north_circle_685999132_forward",
+      "b": "everson_north",
+      "aM": 41.95339856092672,
+      "bM": 88.56482430261423,
+      "heightM": 8.250229086570471e-7,
+      "exact": true
+    },
+    {
+      "a": "everson_north",
+      "b": "everson_north_circle_685999132_reverse",
+      "aM": 95.71999905066386,
+      "bM": 0,
+      "heightM": 0.0000011172836877904047,
+      "exact": true
+    },
+    {
+      "a": "everson_north_circle_685999132_reverse",
+      "b": "baker_stjoe",
+      "aM": 106.52837945351258,
+      "bM": 75313.86537187923,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "smith_542_west_to_smith_rd",
+      "aM": 77087.71259884919,
+      "bM": 0,
+      "heightM": 2.6044040168926585e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_542_west_to_smith_rd",
+      "b": "smith_rd",
+      "aM": 156.6165504600083,
+      "bM": 136.62777033242307,
+      "heightM": 4.660595607219875e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_rd",
+      "b": "smith_smith_rd_to_542_west",
+      "aM": 136.62777033242307,
+      "bM": 0,
+      "heightM": 4.660595607219875e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_smith_rd_to_542_west",
+      "b": "baker_stjoe",
+      "aM": 134.46317605012362,
+      "bM": 77167.30601065281,
+      "heightM": 0.0000012806210634153103,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "smith_542_east_to_smith_rd",
+      "aM": 77166.68234548863,
+      "bM": 0,
+      "heightM": 0.0000027072798047811375,
+      "exact": true
+    },
+    {
+      "a": "smith_542_east_to_smith_rd",
+      "b": "smith_rd",
+      "aM": 215.18189593285396,
+      "bM": 136.62777033242307,
+      "heightM": 4.660595607219875e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_rd",
+      "b": "smith_smith_rd_to_542_east",
+      "aM": 136.62777033242307,
+      "bM": 0,
+      "heightM": 4.660595607219875e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_smith_rd_to_542_east",
+      "b": "baker_stjoe",
+      "aM": 197.85943250869465,
+      "bM": 77080.54248429865,
+      "heightM": 0.0000031953793495631544,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "deming_542_west_to_nooksack_sr9",
+      "aM": 67942.96296296285,
+      "bM": 0,
+      "heightM": 0.000003673413630167488,
+      "exact": true
+    },
+    {
+      "a": "deming_542_west_to_nooksack_sr9",
+      "b": "nooksack_sr9",
+      "aM": 84.19211304307449,
+      "bM": 1143.5235464305338,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "deming_nooksack_sr9_to_542_west",
+      "aM": 1155.9750936089565,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "deming_nooksack_sr9_to_542_west",
+      "b": "baker_stjoe",
+      "aM": 100.2592747661869,
+      "bM": 67998.1297791347,
+      "heightM": 0.0000012959724244865356,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "deming_542_east_to_nooksack_sr9",
+      "aM": 68009.50219703163,
+      "bM": 0,
+      "heightM": 0.0000030488329230138334,
+      "exact": true
+    },
+    {
+      "a": "deming_542_east_to_nooksack_sr9",
+      "b": "nooksack_sr9",
+      "aM": 55.50442735461005,
+      "bM": 1143.5235464305338,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "deming_nooksack_sr9_to_542_east",
+      "aM": 1155.9750936089565,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "deming_nooksack_sr9_to_542_east",
+      "b": "baker_stjoe",
+      "aM": 75.17169505180118,
+      "bM": 67926.66809855656,
+      "heightM": 9.670316103438381e-8,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "nugent_542_west_to_everson_north",
+      "aM": 75320.20983520197,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nugent_542_west_to_everson_north",
+      "b": "everson_north",
+      "aM": 41.6298973587551,
+      "bM": 88.56482430261423,
+      "heightM": 8.250229086570471e-7,
+      "exact": true
+    },
+    {
+      "a": "everson_north",
+      "b": "nugent_everson_north_to_542_west",
+      "aM": 95.71999905066386,
+      "bM": 0,
+      "heightM": 0.0000011172836877904047,
+      "exact": true
+    },
+    {
+      "a": "nugent_everson_north_to_542_west",
+      "b": "baker_stjoe",
+      "aM": 58.79814706388264,
+      "bM": 75387.93339110143,
+      "heightM": 5.186506086829468e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "nugent_542_east_to_everson_north",
+      "aM": 75386.1923161049,
+      "bM": 0,
+      "heightM": 7.090545750543242e-8,
+      "exact": true
+    },
+    {
+      "a": "nugent_542_east_to_everson_north",
+      "b": "everson_north",
+      "aM": 81.98566582464412,
+      "bM": 88.56482430261423,
+      "heightM": 8.250229086570471e-7,
+      "exact": true
+    },
+    {
+      "a": "everson_north",
+      "b": "nugent_everson_north_to_542_east",
+      "aM": 95.71999905066386,
+      "bM": 0,
+      "heightM": 0.0000011172836877904047,
+      "exact": true
+    },
+    {
+      "a": "nugent_everson_north_to_542_east",
+      "b": "baker_stjoe",
+      "aM": 106.52837945351258,
+      "bM": 75313.86537187923,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "sr9_to_sr20",
+      "aM": 38458.12300698517,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "sr9_to_sr20",
+      "b": "skagit_sr20",
+      "aM": 89.67247589359536,
+      "bM": 41.459094556146965,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "sr20_to_sr9",
+      "aM": 34.932614676024244,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "sr20_to_sr9",
+      "b": "nooksack_sr9",
+      "aM": 90.13118934930758,
+      "bM": 38447.21635362492,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "i5_north_peacearch",
+      "b": "i5_peacearch_north",
+      "aM": 33430.30368766915,
+      "bM": 0,
+      "heightM": 3.4332267340175804e-7,
+      "exact": true
+    },
+    {
+      "a": "i5_peacearch_north",
+      "b": "peacearch_vgh",
+      "aM": 239.6408627831885,
+      "bM": 35725.895339837094,
+      "heightM": 9.66906767985165e-8,
+      "exact": true
+    },
+    {
+      "a": "peacearch_vgh",
+      "b": "peacearch_i5_south",
+      "aM": 35652.39132213048,
+      "bM": 0,
+      "heightM": 1.9776813076077815e-7,
+      "exact": true
+    },
+    {
+      "a": "peacearch_i5_south",
+      "b": "i5_north_peacearch",
+      "aM": 237.65406355986153,
+      "bM": 33358.09878472713,
+      "heightM": 3.4619809952118885e-7,
+      "exact": true
+    },
+    {
+      "a": "point_roberts_vgh",
+      "b": "point_roberts_bc99_north",
+      "aM": 18482.721200557346,
+      "bM": 0,
+      "heightM": 9.37968023251301e-8,
+      "exact": true
+    },
+    {
+      "a": "point_roberts_bc99_north",
+      "b": "peacearch_vgh",
+      "aM": 331.9228909385787,
+      "bM": 64943.37303861262,
+      "heightM": 1.0054623800215268e-7,
+      "exact": true
+    },
+    {
+      "a": "peacearch_vgh",
+      "b": "bc99_point_roberts_south",
+      "aM": 64942.751829041285,
+      "bM": 0,
+      "heightM": 1.769934154793873e-8,
+      "exact": true
+    },
+    {
+      "a": "bc99_point_roberts_south",
+      "b": "point_roberts_vgh",
+      "aM": 177.5968483198974,
+      "bM": 18638.14591475532,
+      "heightM": 1.861467300301456e-7,
+      "exact": true
+    },
+    {
+      "a": "i5_north_peacearch",
+      "b": "meridian_i5_nb_exit",
+      "aM": 1289.0910780042882,
+      "bM": 0,
+      "heightM": 7.756719426765812e-7,
+      "exact": true
+    },
+    {
+      "a": "meridian_i5_nb_exit",
+      "b": "lynden_vgh",
+      "aM": 612.1765811799976,
+      "bM": 187.8444444445343,
+      "heightM": 5.086372567575381e-8,
+      "exact": true
+    },
+    {
+      "a": "i5_north_peacearch",
+      "b": "meridian_i5_sb_exit",
+      "aM": 2303.233770828427,
+      "bM": 0,
+      "heightM": 0.0000010807295822701235,
+      "exact": true
+    },
+    {
+      "a": "meridian_i5_sb_exit",
+      "b": "lynden_vgh",
+      "aM": 495.2306678968229,
+      "bM": 19.947057826963245,
+      "heightM": 0.0000017913168193217643,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "meridian_i5_nb_entry",
+      "aM": 166.3395782025164,
+      "bM": 0,
+      "heightM": 7.061488744852795e-7,
+      "exact": true
+    },
+    {
+      "a": "meridian_i5_nb_entry",
+      "b": "i5_north_peacearch",
+      "aM": 528.8828943965299,
+      "bM": 2347.7379801980073,
+      "heightM": 0.0000018155841701172903,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "meridian_i5_sb_entry",
+      "aM": 13.528663972335785,
+      "bM": 0,
+      "heightM": 9.128532880708917e-7,
+      "exact": true
+    },
+    {
+      "a": "meridian_i5_sb_entry",
+      "b": "i5_north_peacearch",
+      "aM": 538.0764261042877,
+      "bM": 1287.9348014889022,
+      "heightM": 4.054653715002132e-7,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "burlington_i5_sb_exit_east",
+      "aM": 40230.19056810941,
+      "bM": 0,
+      "heightM": 5.213627751743388e-7,
+      "exact": true
+    },
+    {
+      "a": "burlington_i5_sb_exit_east",
+      "b": "skagit_sr20",
+      "aM": 970.3173196617472,
+      "bM": 9069.495176387454,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "burlington_i5_sb_exit_west",
+      "aM": 40230.19056810941,
+      "bM": 0,
+      "heightM": 5.213627751743388e-7,
+      "exact": true
+    },
+    {
+      "a": "burlington_i5_sb_exit_west",
+      "b": "skagit_sr20",
+      "aM": 970.3173196617472,
+      "bM": 9069.495176387454,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "burlington_i5_nb_exit_east",
+      "aM": 40885.033309197264,
+      "bM": 0,
+      "heightM": 2.592341061813386e-7,
+      "exact": true
+    },
+    {
+      "a": "burlington_i5_nb_exit_east",
+      "b": "skagit_sr20",
+      "aM": 715.1034188064385,
+      "bM": 8760.13675335351,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "burlington_i5_nb_exit_west",
+      "aM": 40885.033309197264,
+      "bM": 0,
+      "heightM": 2.592341061813386e-7,
+      "exact": true
+    },
+    {
+      "a": "burlington_i5_nb_exit_west",
+      "b": "skagit_sr20",
+      "aM": 715.1034188064385,
+      "bM": 8760.13675335351,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "burlington_i5_sb_entry_from_east",
+      "aM": 9069.495176387454,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "burlington_i5_sb_entry_from_east",
+      "b": "harborview_i5",
+      "aM": 980.4931292569147,
+      "bM": 40923.94444444396,
+      "heightM": 4.556467931848829e-7,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "burlington_i5_sb_entry_from_west",
+      "aM": 8760.13675335351,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "burlington_i5_sb_entry_from_west",
+      "b": "harborview_i5",
+      "aM": 1285.6288285204232,
+      "bM": 40923.94444444396,
+      "heightM": 4.556467931848829e-7,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "burlington_i5_nb_entry_from_east",
+      "aM": 8773.747728042523,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "burlington_i5_nb_entry_from_east",
+      "b": "harborview_i5",
+      "aM": 604.8812827946426,
+      "bM": 39951.03673143854,
+      "heightM": 1.6105485478590253e-7,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "burlington_i5_nb_entry_from_west",
+      "aM": 8804.344897467934,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "burlington_i5_nb_entry_from_west",
+      "b": "harborview_i5",
+      "aM": 620.2349398646401,
+      "bM": 39951.03673143854,
+      "heightM": 1.6105485478590253e-7,
+      "exact": true
+    },
+    {
+      "a": "i5_north_peacearch",
+      "b": "pacific_i5_nb_exit",
+      "aM": 31981.694414084093,
+      "bM": 0,
+      "heightM": 7.416845093644042e-7,
+      "exact": true
+    },
+    {
+      "a": "pacific_i5_nb_exit",
+      "b": "pacific_hwy15",
+      "aM": 718.3506508003983,
+      "bM": 151.30000000020775,
+      "heightM": 7.820139948933047e-7,
+      "exact": true
+    },
+    {
+      "a": "pacific_hwy15",
+      "b": "pacific_i5_sb_entry",
+      "aM": 0.5043798958951347,
+      "bM": 0,
+      "heightM": 3.2007422490210047e-7,
+      "exact": true
+    },
+    {
+      "a": "pacific_i5_sb_entry",
+      "b": "i5_north_peacearch",
+      "aM": 1059.7259666333264,
+      "bM": 31569.689228943807,
+      "heightM": 3.352497852660008e-7,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "lakeway_i5_sb_exit_east",
+      "aM": 3069.8830446684806,
+      "bM": 0,
+      "heightM": 3.705046580648741e-7,
+      "exact": true
+    },
+    {
+      "a": "lakeway_i5_sb_exit_east",
+      "b": "chuckanut_sr11",
+      "aM": 325.05070595463326,
+      "bM": 37919.55864293971,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "lakeway_i5_sb_exit_west",
+      "aM": 3069.8830446684806,
+      "bM": 0,
+      "heightM": 3.705046580648741e-7,
+      "exact": true
+    },
+    {
+      "a": "lakeway_i5_sb_exit_west",
+      "b": "chuckanut_sr11",
+      "aM": 305.43769343825875,
+      "bM": 37899.17504276387,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "lakeway_i5_nb_exit_east",
+      "aM": 3300.85572686497,
+      "bM": 0,
+      "heightM": 0.000001535770813632098,
+      "exact": true
+    },
+    {
+      "a": "lakeway_i5_nb_exit_east",
+      "b": "chuckanut_sr11",
+      "aM": 408.5709197484485,
+      "bM": 38118.41737356902,
+      "heightM": 3.7926452023384627e-7,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "lakeway_i5_nb_exit_west",
+      "aM": 3300.85572686497,
+      "bM": 0,
+      "heightM": 0.000001535770813632098,
+      "exact": true
+    },
+    {
+      "a": "lakeway_i5_nb_exit_west",
+      "b": "chuckanut_sr11",
+      "aM": 416.8253606138635,
+      "bM": 38105.02408588884,
+      "heightM": 5.749468527938006e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut_sr11",
+      "b": "lakeway_i5_sb_entry_from_west",
+      "aM": 37826.46913624224,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lakeway_i5_sb_entry_from_west",
+      "b": "harborview_i5",
+      "aM": 481.9258470098769,
+      "bM": 3780.7777777781826,
+      "heightM": 1.695396036893726e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut_sr11",
+      "b": "lakeway_i5_sb_entry_from_east",
+      "aM": 37899.17504276387,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lakeway_i5_sb_entry_from_east",
+      "b": "harborview_i5",
+      "aM": 411.3222566532832,
+      "bM": 3780.7777777781826,
+      "heightM": 1.695396036893726e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut_sr11",
+      "b": "lakeway_i5_nb_entry_from_west",
+      "aM": 38105.02408588884,
+      "bM": 0,
+      "heightM": 5.749468527938006e-7,
+      "exact": true
+    },
+    {
+      "a": "lakeway_i5_nb_entry_from_west",
+      "b": "harborview_i5",
+      "aM": 452.3233109291401,
+      "bM": 2913.2144304652143,
+      "heightM": 6.408449593209298e-8,
+      "exact": true
+    },
+    {
+      "a": "chuckanut_sr11",
+      "b": "lakeway_i5_nb_entry_from_east",
+      "aM": 38118.41737356902,
+      "bM": 0,
+      "heightM": 3.7926452023384627e-7,
+      "exact": true
+    },
+    {
+      "a": "lakeway_i5_nb_entry_from_east",
+      "b": "harborview_i5",
+      "aM": 443.92016578358675,
+      "bM": 2913.2144304652143,
+      "heightM": 6.408449593209298e-8,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "chuckanut231_i5_sb_exit_north",
+      "aM": 38382.77808998888,
+      "bM": 0,
+      "heightM": 1.8668102974572776e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut231_i5_sb_exit_north",
+      "b": "chuckanut_sr11",
+      "aM": 403.72027324258914,
+      "bM": 1240,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "chuckanut231_i5_nb_exit_north",
+      "aM": 38912.712342561674,
+      "bM": 0,
+      "heightM": 2.609495375338611e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut231_i5_nb_exit_north",
+      "b": "chuckanut_sr11",
+      "aM": 545.176679446675,
+      "bM": 1022.5453100525623,
+      "heightM": 2.1377383419007856e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut_sr11",
+      "b": "chuckanut231_i5_sb_entry_from_south",
+      "aM": 1244.336501697314,
+      "bM": 0,
+      "heightM": 1.765643116158344e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut231_i5_sb_entry_from_south",
+      "b": "harborview_i5",
+      "aM": 408.5630787529523,
+      "bM": 38858.20041511512,
+      "heightM": 4.5178603969020514e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut_sr11",
+      "b": "chuckanut231_i5_sb_entry_from_north",
+      "aM": 1327.0645553176842,
+      "bM": 0,
+      "heightM": 2.257916520420622e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut231_i5_sb_entry_from_north",
+      "b": "harborview_i5",
+      "aM": 463.92660828973067,
+      "bM": 38858.20041511512,
+      "heightM": 4.5178603969020514e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut_sr11",
+      "b": "chuckanut231_i5_nb_entry_from_south",
+      "aM": 1244.336501697314,
+      "bM": 0,
+      "heightM": 1.765643116158344e-7,
+      "exact": true
+    },
+    {
+      "a": "chuckanut231_i5_nb_entry_from_south",
+      "b": "harborview_i5",
+      "aM": 1179.4649885102694,
+      "bM": 38057.43333333338,
+      "heightM": 5.722053941781269e-8,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "kincaid_i5_sb_exit_east",
+      "aM": 45953.73266146881,
+      "bM": 0,
+      "heightM": 3.770351355569801e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_i5_sb_exit_east",
+      "b": "kincaid_st",
+      "aM": 335.3720962937198,
+      "bM": 416.1555555553992,
+      "heightM": 9.324620098283276e-8,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "kincaid_i5_sb_exit_west",
+      "aM": 45953.73266146881,
+      "bM": 0,
+      "heightM": 3.770351355569801e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_i5_sb_exit_west",
+      "b": "kincaid_st",
+      "aM": 346.9300699250576,
+      "bM": 374.37777777789927,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "kincaid_i5_nb_exit_west",
+      "aM": 46689.9802809317,
+      "bM": 0,
+      "heightM": 1.4582792573492043e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_i5_nb_exit_west",
+      "b": "kincaid_st",
+      "aM": 404.9731943429497,
+      "bM": 486.1127791335656,
+      "heightM": 2.4412003796214776e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_st",
+      "b": "kincaid_i5_sb_entry_from_west",
+      "aM": 416.1555555553992,
+      "bM": 0,
+      "heightM": 9.324620098283276e-8,
+      "exact": true
+    },
+    {
+      "a": "kincaid_i5_sb_entry_from_west",
+      "b": "harborview_i5",
+      "aM": 569.8537553196643,
+      "bM": 46858.89938071037,
+      "heightM": 4.6383480345468797e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_st",
+      "b": "kincaid_i5_sb_entry_from_east",
+      "aM": 475.0625357900391,
+      "bM": 0,
+      "heightM": 3.155639642926644e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_i5_sb_entry_from_east",
+      "b": "harborview_i5",
+      "aM": 628.4409903681286,
+      "bM": 46858.89938071037,
+      "heightM": 4.6383480345468797e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_st",
+      "b": "kincaid_i5_nb_entry_from_west",
+      "aM": 486.1127791335656,
+      "bM": 0,
+      "heightM": 2.4412003796214776e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_i5_nb_entry_from_west",
+      "b": "harborview_i5",
+      "aM": 537.1013475239021,
+      "bM": 45842.408361965274,
+      "heightM": 2.030579366874008e-7,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "kincaid_i5_nb_exit_east",
+      "aM": 46689.9802809317,
+      "bM": 0,
+      "heightM": 1.4582792573492043e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_i5_nb_exit_east",
+      "b": "kincaid_st",
+      "aM": 404.9731943429497,
+      "bM": 486.1127791335656,
+      "heightM": 2.4412003796214776e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_st",
+      "b": "kincaid_i5_nb_entry_from_east",
+      "aM": 486.1127791335656,
+      "bM": 0,
+      "heightM": 2.4412003796214776e-7,
+      "exact": true
+    },
+    {
+      "a": "kincaid_i5_nb_entry_from_east",
+      "b": "harborview_i5",
+      "aM": 537.1013475239021,
+      "bM": 45842.408361965274,
+      "heightM": 2.030579366874008e-7,
+      "exact": true
+    },
+    {
+      "a": "peacearch_vgh",
+      "b": "exit2a_hwy99_nb_exit_east",
+      "aM": 37607.822222222836,
+      "bM": 0,
+      "heightM": 3.9842412391521975e-7,
+      "exact": true
+    },
+    {
+      "a": "exit2a_hwy99_nb_exit_east",
+      "b": "eighth_ave",
+      "aM": 675.7256188877287,
+      "bM": 316.5348760412734,
+      "heightM": 6.938154228919302e-8,
+      "exact": true
+    },
+    {
+      "a": "peacearch_vgh",
+      "b": "exit2a_hwy99_nb_exit_west",
+      "aM": 37607.822222222836,
+      "bM": 0,
+      "heightM": 3.9842412391521975e-7,
+      "exact": true
+    },
+    {
+      "a": "exit2a_hwy99_nb_exit_west",
+      "b": "eighth_ave",
+      "aM": 824.9295527225603,
+      "bM": 210.3500000006664,
+      "heightM": 4.5775534118774885e-7,
+      "exact": true
+    },
+    {
+      "a": "peacearch_vgh",
+      "b": "exit2a_hwy99_sb_exit_east",
+      "aM": 38708.08233462495,
+      "bM": 0,
+      "heightM": 6.091931936680339e-7,
+      "exact": true
+    },
+    {
+      "a": "exit2a_hwy99_sb_exit_east",
+      "b": "eighth_ave",
+      "aM": 935.8705700770519,
+      "bM": 119.96066678508325,
+      "heightM": 2.464553965353389e-7,
+      "exact": true
+    },
+    {
+      "a": "eighth_ave",
+      "b": "exit2a_hwy99_sb_entry_from_east",
+      "aM": 72.94643315869547,
+      "bM": 0,
+      "heightM": 4.445008841003073e-7,
+      "exact": true
+    },
+    {
+      "a": "exit2a_hwy99_sb_entry_from_east",
+      "b": "peacearch_vgh",
+      "aM": 677.0918767616354,
+      "bM": 37914.676205765776,
+      "heightM": 1.5669833253184606e-7,
+      "exact": true
+    },
+    {
+      "a": "eighth_ave",
+      "b": "exit2a_hwy99_nb_entry_from_east",
+      "aM": 688.8642162593777,
+      "bM": 0,
+      "heightM": 1.583716837672e-7,
+      "exact": true
+    },
+    {
+      "a": "exit2a_hwy99_nb_entry_from_east",
+      "b": "peacearch_vgh",
+      "aM": 888.3972545448313,
+      "bM": 38761.288587550756,
+      "heightM": 9.242628991046331e-7,
+      "exact": true
+    },
+    {
+      "a": "eighth_ave",
+      "b": "exit2a_hwy99_sb_entry_from_west",
+      "aM": 0.02567134970986699,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "exit2a_hwy99_sb_entry_from_west",
+      "b": "peacearch_vgh",
+      "aM": 630.1916786821771,
+      "bM": 37914.676205765776,
+      "heightM": 1.566983343082029e-7,
+      "exact": true
+    },
+    {
+      "a": "eighth_ave",
+      "b": "exit2a_hwy99_nb_entry_from_west",
+      "aM": 316.5348760412734,
+      "bM": 0,
+      "heightM": 6.938154228919302e-8,
+      "exact": true
+    },
+    {
+      "a": "exit2a_hwy99_nb_entry_from_west",
+      "b": "peacearch_vgh",
+      "aM": 542.2150495172897,
+      "bM": 38761.288587550756,
+      "heightM": 9.242628991046331e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "vanwyck_rd",
+      "aM": 85066.73313591792,
+      "bM": 0,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "dewey_rd",
+      "b": "vanwyck_rd",
+      "aM": 2260,
+      "bM": 1818.1142857145092,
+      "heightM": 0.0000025722042380493804,
+      "exact": false
+    },
+    {
+      "a": "everson_north",
+      "b": "polerd_west",
+      "aM": 10295.457692533635,
+      "bM": 14280,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "sumas_north",
+      "aM": 17180,
+      "bM": 21200,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "sumas_north",
+      "b": "sumas_abbotsford",
+      "aM": 21200,
+      "bM": 17222.42200176426,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "sumas_abbotsford",
+      "aM": 17180,
+      "bM": 17222.42200176426,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "guide_sr539",
+      "b": "lynden_vgh",
+      "aM": 0,
+      "bM": 410.8111111111321,
+      "heightM": 0.08722258037973063,
+      "exact": false
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "kline_rd",
+      "aM": 3670.000000000016,
+      "bM": 3400,
+      "heightM": 0.04521179199215197,
+      "exact": false
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "kelly_rd",
+      "aM": 4071.11111111069,
+      "bM": 11660,
+      "heightM": 0.00031958685980271184,
+      "exact": false
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "smith_rd",
+      "aM": 5689.999999999227,
+      "bM": 13260,
+      "heightM": 0.04955673216512224,
+      "exact": false
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "hemmi_rd",
+      "aM": 8930.000000000016,
+      "bM": 10100,
+      "heightM": 0.0031833648677803694,
+      "exact": false
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "axton_west",
+      "aM": 7310.000000000016,
+      "bM": 5565.10881729438,
+      "heightM": 0.4967158222587855,
+      "exact": false
+    },
+    {
+      "a": "smith_rd",
+      "b": "guide_sr539",
+      "aM": 13260,
+      "bM": 5281.6005342181925,
+      "heightM": 9.958356770312093e-7,
+      "exact": false
+    },
+    {
+      "a": "kelly_rd",
+      "b": "guide_sr539",
+      "aM": 11660,
+      "bM": 3659.0777777780186,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "kline_rd",
+      "b": "guide_sr539",
+      "aM": 3400,
+      "bM": 3258.3333333335963,
+      "heightM": 0.0000012715624677639425,
+      "exact": false
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "southpass_rd",
+      "aM": 6235.072560583708,
+      "bM": 0,
+      "heightM": 0.25,
+      "exact": false
+    },
+    {
+      "a": "axton_west",
+      "b": "guide_sr539",
+      "aM": 5565.10881729438,
+      "bM": 6896.033333332802,
+      "heightM": 0.3138602161797479,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "silverlake_approach",
+      "aM": 49816.978738591795,
+      "bM": 0,
+      "heightM": 2.646728489708039e-7,
+      "exact": true
+    },
+    {
+      "a": "silverlake_approach",
+      "b": "silverlake_rd",
+      "aM": 638.7781330369945,
+      "bM": 0.21708416380110257,
+      "heightM": 0.000007537216845321382,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "britton_approach",
+      "aM": 86905.21359976174,
+      "bM": 0,
+      "heightM": 2.9106422516633756e-7,
+      "exact": true
+    },
+    {
+      "a": "britton_approach",
+      "b": "whatcom_lakes",
+      "aM": 573.1900000836582,
+      "bM": 11149.217162190762,
+      "heightM": 0.0000030405681172851473,
+      "exact": true
+    },
+    {
+      "a": "whistler_vgh",
+      "b": "peacearch_vgh",
+      "aM": 124206.4,
+      "bM": 83712,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "fraser_vgh",
+      "b": "transcanada_vgh",
+      "aM": 22114.2,
+      "bM": 0,
+      "heightM": 1.8221211242676105,
+      "exact": false
+    },
+    {
+      "a": "transcanada_vgh",
+      "b": "hwy1_northshore",
+      "aM": 44293.1,
+      "bM": 0,
+      "heightM": 0.7577340507505888,
+      "exact": false
+    },
+    {
+      "a": "hwy1_northshore",
+      "b": "whistler_vgh",
+      "aM": 16259.7,
+      "bM": 112306.8,
+      "heightM": 1.322121276855313,
+      "exact": false
+    },
+    {
+      "a": "eighth_ave",
+      "b": "pacific_hwy15",
+      "aM": 1963.5,
+      "bM": 3121.2,
+      "heightM": 0.17814575195312443,
+      "exact": false
+    },
+    {
+      "a": "pacific_hwy15",
+      "b": "fraser_vgh",
+      "aM": 16808.4,
+      "bM": 46622,
+      "heightM": 0.13343620300294567,
+      "exact": false
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "pacific_hwy15",
+      "aM": 51022.7,
+      "bM": 16808.4,
+      "heightM": 0.14752023696904182,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "hannegan_lynden",
+      "aM": 89888.225,
+      "bM": 0,
+      "heightM": 0.10281250000002728,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "division_st",
+      "aM": 704.867,
+      "bM": 0.105,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "midway_ln",
+      "aM": 1231.7,
+      "bM": 1100,
+      "heightM": 0.457499999999996,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "bakerview_rd",
+      "aM": 1514.577,
+      "bM": 3193.079,
+      "heightM": 0.27791249999999934,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "vanwyck_rd",
+      "aM": 3151.956,
+      "bM": 3440,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "kline_rd",
+      "aM": 4331.078,
+      "bM": 241.444,
+      "heightM": 0.018050000000002342,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "smith_rd",
+      "aM": 6400.474,
+      "bM": 10126.776,
+      "heightM": 0.7381499999999903,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "hemmi_rd",
+      "aM": 9726.778,
+      "bM": 6940.629,
+      "heightM": 0.25,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "kelly_rd",
+      "aM": 4767.078,
+      "bM": 8509.185,
+      "heightM": 0.5,
+      "exact": false
+    },
+    {
+      "a": "hannegan_lynden",
+      "b": "polerd_west",
+      "aM": 12988,
+      "bM": 3079.214,
+      "heightM": 0.009824999999999307,
+      "exact": false
+    },
+    {
+      "a": "bakerview_rd",
+      "b": "guide_sr539",
+      "aM": 0.133,
+      "bM": 427.567,
+      "heightM": 0.06747500000000173,
+      "exact": false
+    },
+    {
+      "a": "bakerview_rd",
+      "b": "irongate_rd",
+      "aM": 2398.489,
+      "bM": 1204.178,
+      "heightM": 0.35444999999999993,
+      "exact": false
+    },
+    {
+      "a": "bakerview_rd",
+      "b": "bakerview_spur",
+      "aM": 2793.311,
+      "bM": 808.389,
+      "heightM": 0.6451375000000041,
+      "exact": false
+    },
+    {
+      "a": "division_st",
+      "b": "irongate_rd",
+      "aM": 795.852,
+      "bM": 400.778,
+      "heightM": 0.05185000000000173,
+      "exact": false
+    },
+    {
+      "a": "division_st",
+      "b": "bakerview_spur",
+      "aM": 401.053,
+      "bM": 0,
+      "heightM": 0.23683750000000003,
+      "exact": false
+    },
+    {
+      "a": "midway_ln",
+      "b": "irongate_rd",
+      "aM": 199.926,
+      "bM": 804.556,
+      "heightM": 0.5,
+      "exact": false
+    },
+    {
+      "a": "midway_ln",
+      "b": "bakerview_spur",
+      "aM": 602.9,
+      "bM": 397.222,
+      "heightM": 0.17902499999999577,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "wellscreek_rd",
+      "aM": 25931.952,
+      "bM": 0,
+      "heightM": 0.0029999999999290594,
+      "exact": false
+    }
+  ]
+}

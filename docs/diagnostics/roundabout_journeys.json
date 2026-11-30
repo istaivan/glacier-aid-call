@@ -1,0 +1,4487 @@
+{
+  "pass": 4824,
+  "fail": 0,
+  "failures": [],
+  "rows": [
+    {
+      "id": "kendall_542_wb_to_547",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_wb_to_547",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_wb_to_547",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_wb_to_547",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_wb_to_547",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_wb_to_547",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_wb_to_547",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_wb_to_547",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_eb_to_547",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_eb_to_547",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_eb_to_547",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_eb_to_547",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_eb_to_547",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_eb_to_547",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_eb_to_547",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_542_eb_to_547",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 16664.6,
+      "time": 860.2427346275829
+    },
+    {
+      "id": "kendall_547_to_542_wb",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 1809.3277708895653
+    },
+    {
+      "id": "kendall_547_to_542_wb",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1950.4216499435827
+    },
+    {
+      "id": "kendall_547_to_542_wb",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 1809.3277708895653
+    },
+    {
+      "id": "kendall_547_to_542_wb",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1950.4216499435827
+    },
+    {
+      "id": "kendall_547_to_542_wb",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 1809.3277708895653
+    },
+    {
+      "id": "kendall_547_to_542_wb",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1950.4216499435827
+    },
+    {
+      "id": "kendall_547_to_542_wb",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 1809.3277708895653
+    },
+    {
+      "id": "kendall_547_to_542_wb",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1950.4216499435827
+    },
+    {
+      "id": "kendall_547_to_542_eb",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 2718.926256021839
+    },
+    {
+      "id": "kendall_547_to_542_eb",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1955.5278282796862
+    },
+    {
+      "id": "kendall_547_to_542_eb",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 2718.926256021839
+    },
+    {
+      "id": "kendall_547_to_542_eb",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1955.5278282796862
+    },
+    {
+      "id": "kendall_547_to_542_eb",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 2718.926256021839
+    },
+    {
+      "id": "kendall_547_to_542_eb",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1955.5278282796862
+    },
+    {
+      "id": "kendall_547_to_542_eb",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 2718.926256021839
+    },
+    {
+      "id": "kendall_547_to_542_eb",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1955.5278282796862
+    },
+    {
+      "id": "kendall_542_wb_through",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_wb_through",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_wb_through",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_wb_through",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_wb_through",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_wb_through",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_wb_through",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_wb_through",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_eb_through",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_eb_through",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_eb_through",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_eb_through",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_eb_through",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_eb_through",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_eb_through",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "kendall_542_eb_through",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_nb_to_544",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_nb_to_544",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_nb_to_544",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_nb_to_544",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_nb_to_544",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_nb_to_544",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_nb_to_544",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_nb_to_544",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_sb_to_544",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_sb_to_544",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_sb_to_544",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_sb_to_544",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_sb_to_544",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_sb_to_544",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_sb_to_544",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_guide_sb_to_544",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 13851.6,
+      "time": 715.0399206150173
+    },
+    {
+      "id": "pole_544_to_guide_nb",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 23390.968,
+      "time": 598.6526452744091
+    },
+    {
+      "id": "pole_544_to_guide_nb",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 23390.968,
+      "time": 598.6526452744091
+    },
+    {
+      "id": "pole_544_to_guide_nb",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 23390.968,
+      "time": 598.6526452744091
+    },
+    {
+      "id": "pole_544_to_guide_nb",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 23390.968,
+      "time": 598.6526452744091
+    },
+    {
+      "id": "pole_544_to_guide_nb",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 23390.968,
+      "time": 598.6526452744091
+    },
+    {
+      "id": "pole_544_to_guide_nb",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 23390.968,
+      "time": 598.6526452744091
+    },
+    {
+      "id": "pole_544_to_guide_nb",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 23390.968,
+      "time": 598.6526452744091
+    },
+    {
+      "id": "pole_544_to_guide_nb",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 23390.968,
+      "time": 598.6526452744091
+    },
+    {
+      "id": "pole_544_to_guide_sb",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 482.288,
+      "time": 581.930098661402
+    },
+    {
+      "id": "pole_544_to_guide_sb",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 482.288,
+      "time": 581.930098661402
+    },
+    {
+      "id": "pole_544_to_guide_sb",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 482.288,
+      "time": 581.930098661402
+    },
+    {
+      "id": "pole_544_to_guide_sb",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 482.288,
+      "time": 581.930098661402
+    },
+    {
+      "id": "pole_544_to_guide_sb",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 482.288,
+      "time": 581.930098661402
+    },
+    {
+      "id": "pole_544_to_guide_sb",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 482.288,
+      "time": 581.930098661402
+    },
+    {
+      "id": "pole_544_to_guide_sb",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 482.288,
+      "time": 581.930098661402
+    },
+    {
+      "id": "pole_544_to_guide_sb",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 482.288,
+      "time": 581.930098661402
+    },
+    {
+      "id": "pole_guide_nb_through",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_nb_through",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_nb_through",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_nb_through",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_nb_through",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_nb_through",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_nb_through",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_nb_through",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_sb_through",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_sb_through",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_sb_through",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_sb_through",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_sb_through",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_sb_through",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_sb_through",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "pole_guide_sb_through",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121294945_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297301_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 24074.4,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "guide_sr539_circle_121297328_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087764_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_275087763_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_1340015167_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_1340015167_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_1340015167_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_1340015167_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_1340015167_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_1340015167_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_1340015167_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_west_circle_1340015167_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 12851,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 118466.3,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 38463.8,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 47966,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 47966,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 47966,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 47966,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 47966,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 47966,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 47966,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 47966,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 40,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_forward",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 21160,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_forward",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 21160,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_forward",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 21160,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_forward",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 21160,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_forward",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 21160,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_forward",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 21160,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_forward",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 21160,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_forward",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 21160,
+      "time": 45
+    },
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "smith_542_west_to_smith_rd",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 12862.199999999999,
+      "time": 791.98
+    },
+    {
+      "id": "smith_542_west_to_smith_rd",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 12862.199999999999,
+      "time": 791.98
+    },
+    {
+      "id": "smith_542_west_to_smith_rd",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 12862.199999999999,
+      "time": 791.98
+    },
+    {
+      "id": "smith_542_west_to_smith_rd",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 12862.199999999999,
+      "time": 791.98
+    },
+    {
+      "id": "smith_542_west_to_smith_rd",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 12862.199999999999,
+      "time": 791.98
+    },
+    {
+      "id": "smith_542_west_to_smith_rd",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 12862.199999999999,
+      "time": 791.98
+    },
+    {
+      "id": "smith_542_west_to_smith_rd",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 12862.199999999999,
+      "time": 791.98
+    },
+    {
+      "id": "smith_542_west_to_smith_rd",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 12862.199999999999,
+      "time": 791.98
+    },
+    {
+      "id": "smith_smith_rd_to_542_west",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 645.2990434179277
+    },
+    {
+      "id": "smith_smith_rd_to_542_west",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 786.392922471945
+    },
+    {
+      "id": "smith_smith_rd_to_542_west",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 645.2990434179277
+    },
+    {
+      "id": "smith_smith_rd_to_542_west",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 786.392922471945
+    },
+    {
+      "id": "smith_smith_rd_to_542_west",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 645.2990434179277
+    },
+    {
+      "id": "smith_smith_rd_to_542_west",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 786.392922471945
+    },
+    {
+      "id": "smith_smith_rd_to_542_west",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 645.2990434179277
+    },
+    {
+      "id": "smith_smith_rd_to_542_west",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 786.392922471945
+    },
+    {
+      "id": "smith_542_east_to_smith_rd",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 12862.199999999999,
+      "time": 656.9144851777629
+    },
+    {
+      "id": "smith_542_east_to_smith_rd",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 12862.199999999999,
+      "time": 656.9144851777629
+    },
+    {
+      "id": "smith_542_east_to_smith_rd",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 12862.199999999999,
+      "time": 656.9144851777629
+    },
+    {
+      "id": "smith_542_east_to_smith_rd",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 12862.199999999999,
+      "time": 656.9144851777629
+    },
+    {
+      "id": "smith_542_east_to_smith_rd",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 12862.199999999999,
+      "time": 656.9144851777629
+    },
+    {
+      "id": "smith_542_east_to_smith_rd",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 12862.199999999999,
+      "time": 656.9144851777629
+    },
+    {
+      "id": "smith_542_east_to_smith_rd",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 12862.199999999999,
+      "time": 656.9144851777629
+    },
+    {
+      "id": "smith_542_east_to_smith_rd",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 12862.199999999999,
+      "time": 656.9144851777629
+    },
+    {
+      "id": "smith_smith_rd_to_542_east",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3883.5822891927755
+    },
+    {
+      "id": "smith_smith_rd_to_542_east",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 790.8717951087503
+    },
+    {
+      "id": "smith_smith_rd_to_542_east",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3883.5822891927755
+    },
+    {
+      "id": "smith_smith_rd_to_542_east",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 790.8717951087503
+    },
+    {
+      "id": "smith_smith_rd_to_542_east",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3883.5822891927755
+    },
+    {
+      "id": "smith_smith_rd_to_542_east",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 790.8717951087503
+    },
+    {
+      "id": "smith_smith_rd_to_542_east",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3883.5822891927755
+    },
+    {
+      "id": "smith_smith_rd_to_542_east",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 790.8717951087503
+    },
+    {
+      "id": "deming_542_west_to_nooksack_sr9",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_west_to_nooksack_sr9",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_west_to_nooksack_sr9",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_west_to_nooksack_sr9",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_west_to_nooksack_sr9",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_west_to_nooksack_sr9",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_west_to_nooksack_sr9",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_west_to_nooksack_sr9",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_west",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 1118.6266529685156
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_west",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1259.7205320225328
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_west",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 1118.6266529685156
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_west",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1259.7205320225328
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_west",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 1118.6266529685156
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_west",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1259.7205320225328
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_west",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 1118.6266529685156
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_west",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1259.7205320225328
+    },
+    {
+      "id": "deming_542_east_to_nooksack_sr9",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_east_to_nooksack_sr9",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_east_to_nooksack_sr9",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_east_to_nooksack_sr9",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_east_to_nooksack_sr9",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_east_to_nooksack_sr9",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_east_to_nooksack_sr9",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_542_east_to_nooksack_sr9",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 37348.686,
+      "time": 1868.9686581257295
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_east",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3411.0445855072285
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_east",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1263.409498794297
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_east",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3411.0445855072285
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_east",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1263.409498794297
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_east",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3411.0445855072285
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_east",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1263.409498794297
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_east",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3411.0445855072285
+    },
+    {
+      "id": "deming_nooksack_sr9_to_542_east",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 1263.409498794297
+    },
+    {
+      "id": "nugent_542_west_to_everson_north",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_west_to_everson_north",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_west_to_everson_north",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_west_to_everson_north",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_west_to_everson_north",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_west_to_everson_north",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_west_to_everson_north",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_west_to_everson_north",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_everson_north_to_542_west",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 737.1531170278295
+    },
+    {
+      "id": "nugent_everson_north_to_542_west",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 878.2469960818468
+    },
+    {
+      "id": "nugent_everson_north_to_542_west",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 737.1531170278295
+    },
+    {
+      "id": "nugent_everson_north_to_542_west",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 878.2469960818468
+    },
+    {
+      "id": "nugent_everson_north_to_542_west",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 737.1531170278295
+    },
+    {
+      "id": "nugent_everson_north_to_542_west",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 878.2469960818468
+    },
+    {
+      "id": "nugent_everson_north_to_542_west",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 89667.867,
+      "time": 737.1531170278295
+    },
+    {
+      "id": "nugent_everson_north_to_542_west",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 878.2469960818468
+    },
+    {
+      "id": "nugent_542_east_to_everson_north",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_east_to_everson_north",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_east_to_everson_north",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_east_to_everson_north",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_east_to_everson_north",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_east_to_everson_north",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_east_to_everson_north",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_542_east_to_everson_north",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 20564,
+      "time": 1056.974862464418
+    },
+    {
+      "id": "nugent_everson_north_to_542_east",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "nugent_everson_north_to_542_east",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 882.0705062421245
+    },
+    {
+      "id": "nugent_everson_north_to_542_east",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "nugent_everson_north_to_542_east",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 882.0705062421245
+    },
+    {
+      "id": "nugent_everson_north_to_542_east",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "nugent_everson_north_to_542_east",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 882.0705062421245
+    },
+    {
+      "id": "nugent_everson_north_to_542_east",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 1848.8220000000001,
+      "time": 3792.383578059401
+    },
+    {
+      "id": "nugent_everson_north_to_542_east",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 92401.1,
+      "time": 882.0705062421245
+    },
+    {
+      "id": "sr9_to_sr20",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 46565.82,
+      "time": 2401.662262477485
+    },
+    {
+      "id": "sr9_to_sr20",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 46565.82,
+      "time": 2401.662262477485
+    },
+    {
+      "id": "sr9_to_sr20",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 46565.82,
+      "time": 2401.662262477485
+    },
+    {
+      "id": "sr9_to_sr20",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 46565.82,
+      "time": 2401.662262477485
+    },
+    {
+      "id": "sr9_to_sr20",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 46565.82,
+      "time": 2401.662262477485
+    },
+    {
+      "id": "sr9_to_sr20",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 46565.82,
+      "time": 2401.662262477485
+    },
+    {
+      "id": "sr9_to_sr20",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 46565.82,
+      "time": 2401.662262477485
+    },
+    {
+      "id": "sr9_to_sr20",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 46565.82,
+      "time": 2401.662262477485
+    },
+    {
+      "id": "sr20_to_sr9",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 770.076,
+      "time": 1944.9545224119465
+    },
+    {
+      "id": "sr20_to_sr9",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 770.076,
+      "time": 1944.9545224119465
+    },
+    {
+      "id": "sr20_to_sr9",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 770.076,
+      "time": 1944.9545224119465
+    },
+    {
+      "id": "sr20_to_sr9",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 770.076,
+      "time": 1944.9545224119465
+    },
+    {
+      "id": "sr20_to_sr9",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 770.076,
+      "time": 1944.9545224119465
+    },
+    {
+      "id": "sr20_to_sr9",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 770.076,
+      "time": 1944.9545224119465
+    },
+    {
+      "id": "sr20_to_sr9",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 770.076,
+      "time": 1944.9545224119465
+    },
+    {
+      "id": "sr20_to_sr9",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 770.076,
+      "time": 1944.9545224119465
+    },
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 38315,
+      "time": 1913.8710698750065
+    },
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 38315,
+      "time": 1913.8710698750065
+    },
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 38315,
+      "time": 1913.8710698750065
+    },
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 38315,
+      "time": 1913.8710698750065
+    },
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 38315,
+      "time": 1913.8710698750065
+    },
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 38315,
+      "time": 1913.8710698750065
+    },
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 38315,
+      "time": 1913.8710698750065
+    },
+    {
+      "id": "chuckanut231_i5_sb_exit_north",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 38315,
+      "time": 1913.8710698750065
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 38315,
+      "time": 1925.0964303631806
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 38315,
+      "time": 1925.0964303631806
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 38315,
+      "time": 1925.0964303631806
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 38315,
+      "time": 1925.0964303631806
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 38315,
+      "time": 1925.0964303631806
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 38315,
+      "time": 1925.0964303631806
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 38315,
+      "time": 1925.0964303631806
+    },
+    {
+      "id": "chuckanut231_i5_nb_exit_north",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 38315,
+      "time": 1925.0964303631806
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 140532.339,
+      "time": 5248.582397628411
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 2897.574,
+      "time": 1815.008431529103
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 2897.574,
+      "time": 1815.008431529103
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 2897.574,
+      "time": 1815.008431529103
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 2897.574,
+      "time": 1815.008431529103
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 2897.574,
+      "time": 1815.008431529103
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 2897.574,
+      "time": 1815.008431529103
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 2897.574,
+      "time": 1815.008431529103
+    },
+    {
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 2897.574,
+      "time": 1815.008431529103
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 1904.595,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 1904.595,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 1904.595,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 1904.595,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 1904.595,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 1904.595,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 1904.595,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 1904.595,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 39.27,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 39.27,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 39.27,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 39.27,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 39.27,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 39.27,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 39.27,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 39.27,
+      "time": 995.98
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 1674.24,
+      "time": 1870.7895458898417
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "era": 0,
+      "away": false,
+      "carrying": false,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "era": 0,
+      "away": false,
+      "carrying": true,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "era": 0,
+      "away": true,
+      "carrying": false,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "era": 0,
+      "away": true,
+      "carrying": true,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "era": 7,
+      "away": false,
+      "carrying": false,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "era": 7,
+      "away": false,
+      "carrying": true,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "era": 7,
+      "away": true,
+      "carrying": false,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "era": 7,
+      "away": true,
+      "carrying": true,
+      "goal": 81200.64,
+      "time": 2190.7875089021068
+    }
+  ]
+}

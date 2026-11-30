@@ -1,0 +1,51 @@
+{
+  "version": "7.32",
+  "milestone": "38% main pathing intermediate delivery",
+  "status": "DELIVERED: all 38% milestone gates passed",
+  "artifacts": [
+    {
+      "file": "glacier-aid-call-v7_32-itch.zip",
+      "bytes": 481890070,
+      "sha256": "2dd73368a6990e6724346d036ba1301c05753c5471e36f96dea21ccaef07df4b"
+    },
+    {
+      "file": "glacier-aid-call-v7_32_FULL.zip",
+      "bytes": 485542533,
+      "sha256": "914ae8af2df9d7d2d1657697849b929b68d597851250d74fcde93e02f04f0396"
+    },
+    {
+      "file": "glacier-aid-call-v7_32_ARCHIVE_FULL.zip",
+      "bytes": 531896067,
+      "sha256": "769f2217e8c36539a1833f121eac9d813e30c460f8937dfe7edf8a2dacb500bf"
+    },
+    {
+      "file": "GlacierAidCall-v7.32.0-win64.exe",
+      "bytes": 574810520,
+      "sha256": "10dc0a90914f2d399edb57d085a38208df4e28f06e7bff8635e87291358ce546"
+    }
+  ],
+  "steamDepot": "dist-desktop/v7_32_0/win-unpacked",
+  "identicalLivePayloads": true,
+  "archivePoleReferences": true,
+  "checks": {
+    "sourceSuites": 25,
+    "sourceSuitesPassed": 25,
+    "sourceReport": "docs/diagnostics/source-v7_32.txt",
+    "sourceResultsReusedForPackaging": true,
+    "zipCRCAndPaths": true,
+    "browserJunctionLoadsPassed": 38,
+    "calibratedPairs": 19,
+    "browserJunctionErrors": 0,
+    "browserKernel": 732,
+    "extractedFullRootLauncher": "PASS: PLAYING, five seconds driving, kernel732, no captured errors or NaN",
+    "unpackedExecutable": "PASS: native exit 0",
+    "portableExecutable": "PASS: native exit 0",
+    "desktopPayloadFilesMatched": 229
+  },
+  "notes": [
+    "Non-fatal Node DEP0180 fs.Stats deprecation warning observed on unpacked executable stderr; no captured game errors.",
+    "Milestone estimate, not all-network certification. No Steam or itch publication performed."
+  ],
+  "remaining": "Unverified road connections and missing connector journeys; SR542 folded terrain/shared prop surface; pole tension/Lynden placement/readable plates; recognizable hospital approaches; complete helicopter weather/turbulence/patient integration.",
+  "fullProbeRoot": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\release-v7_32-full"
+}

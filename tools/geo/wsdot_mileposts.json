@@ -1,0 +1,195 @@
+{
+  "_note": [
+    "AUTHORITATIVE MILEPOSTS for SR-542, from the WSDOT State Highway Log via",
+    "the GROK01 research file. These outrank both my memory (which was wrong by",
+    "up to seven miles) and my own projection of OSM place nodes onto the",
+    "centreline (which was close but not exact).",
+    "",
+    "Order of authority, highest first:",
+    "  1. WSDOT logged milepost      <- this file",
+    "  2. projected OSM road / place  <- tools/geo/probe_mileposts.py",
+    "  3. other governmental survey   <- DoH Group A, WDFW, USFS, county GIS,",
+    "                                   USGS 3DEP, WSDOT RoadwayCharacteristics",
+    "  4. Douglas's recollection     <- offsets from an anchor, never absolute",
+    "  5. water-district membership  <- WHO is served, NEVER the milepost",
+    "  6. my guess                   <- never again",
+    "",
+    "When a water district (GWD, GSPOA, etc.) is the only named source, use it",
+    "for service membership and fall through to #1–#3 for geometry.",
+    "",
+    "WSDOT logs to 0.01 mi. Route length is ~57.24-57.29 mi from I-5 (MP 0.00)",
+    "to the Artist Point area. Seasonal closure is typically the last ~2.7 mi",
+    "above Heather Meadows (~MP 54)."
+  ],
+  "junctions": {
+    "i5_interchange": {
+      "mp": 0.03,
+      "note": "western terminus, partial cloverleaf, Sunset Dr / Mt Baker Hwy begin"
+    },
+    "barkley_james": {
+      "mp": 0.2
+    },
+    "orleans": {
+      "mp": 0.3
+    },
+    "woburn_hannegan": {
+      "mp": 0.93,
+      "note": "Woburn St / Hannegan Rd"
+    },
+    "idell": {
+      "mp": 1.51
+    },
+    "vining": {
+      "mp": 1.65
+    },
+    "mcleod_tricklecreek": {
+      "mp": 1.76
+    },
+    "dewey": {
+      "mp": 2.1
+    },
+    "chance": {
+      "mp": 2.46,
+      "note": "Chance Rd"
+    },
+    "britton": {
+      "mp": 2.79
+    },
+    "city_limit": {
+      "mp": 2.81,
+      "note": "leave City of Bellingham"
+    },
+    "noon": {
+      "mp": 3.8
+    },
+    "van_wyck": {
+      "mp": 3.9,
+      "note": "wye, 3.85 / 3.95"
+    },
+    "everson_goshen": {
+      "mp": 4.8
+    },
+    "mission": {
+      "mp": 5.81
+    },
+    "y_road": {
+      "mp": 6.07
+    },
+    "squalicum_lake": {
+      "mp": 6.42
+    },
+    "sand": {
+      "mp": 7.13
+    },
+    "kelly": {
+      "mp": 7.48
+    },
+    "smith_allison": {
+      "mp": 8.86,
+      "note": "ROUNDABOUT. Smith Rd / Allison Rd"
+    },
+    "sr9_north": {
+      "mp": 9.98,
+      "note": "ROUNDABOUT. Nugents Corner, SR-9 north, west end of the overlap"
+    },
+    "sr9_south": {
+      "mp": 14.57,
+      "note": "Deming, east end of the SR-9 overlap"
+    },
+    "marshall_hill": {
+      "mp": 16.02
+    },
+    "mosquito_lake": {
+      "mp": 16.85
+    },
+    "james_rd": {
+      "mp": 17.24
+    },
+    "bells_creek": {
+      "mp": 17.4
+    },
+    "co_rd_269": {
+      "mp": 17.76
+    },
+    "markel": {
+      "mp": 20.81
+    },
+    "hatchery": {
+      "mp": 21.2,
+      "note": "Hatchery Rd, Kendall Creek Hatchery access (21.04 / 21.36)"
+    },
+    "sr547_kendall": {
+      "mp": 22.89,
+      "note": "ROUNDABOUT. Southern terminus of SR-547. Equations nearby ~22.94B = 22.98"
+    },
+    "casey": {
+      "mp": 23.12
+    },
+    "silver_lake": {
+      "mp": 25.8,
+      "note": "Maple Falls, Silver Lake Rd access"
+    },
+    "usfs_glacier": {
+      "mp": 33.8,
+      "note": "USFS Glacier Public Service Center"
+    },
+    "glacier_creek": {
+      "mp": 34.4,
+      "note": "Glacier Creek Rd / Deadhorse Creek Rd"
+    },
+    "wells_creek": {
+      "mp": 40.7,
+      "note": "Nooksack Falls access. POWERHOUSE HILL -- Douglas independently said MP 40 exactly, and the log agrees"
+    },
+    "twin_lakes": {
+      "mp": 46.25,
+      "note": "Twin Lakes Rd / Hannegan Pass Rd area"
+    },
+    "ski_area": {
+      "mp": 52.0,
+      "note": "White Salmon Lodge"
+    },
+    "heather_meadows": {
+      "mp": 55.0,
+      "note": "Heather Meadows / Picture Lake -- Douglas said ~55 and the log agrees"
+    },
+    "artist_point": {
+      "mp": 57.24,
+      "note": "eastern terminus"
+    }
+  },
+  "settlements": {
+    "bellingham": 0.0,
+    "nugents_corner": 9.98,
+    "deming": 14.57,
+    "kendall": 22.89,
+    "maple_falls": 25.8,
+    "glacier": 33.8,
+    "ski_area": 52.0,
+    "artist_point": 57.24
+  },
+  "creeks": {
+    "squalicum": 3.45,
+    "anderson": 6.53
+  },
+  "_corrections_this_file_forced": [
+    "salmon_hatchery was at MP 16.67 by projection; Hatchery Rd is logged at",
+    "21.04-21.36, so the hatchery moves ~4.5 mi EAST. My projection had latched",
+    "onto the wrong feature entirely.",
+    "",
+    "The MP 9.29 roundabout I had labelled CEDARVILLE is Smith Rd / Allison Rd",
+    "at 8.86. The MP 10.39 one is SR-9 north at Nugents Corner (9.98). So the",
+    "junction naming shifts by one down the whole list.",
+    "",
+    "2026-08 county spur re-survey: track ends re-projected to 542 — Smith",
+    "Δ0.00, Kelly −0.01, Noon −0.01, Van Wyck +0.04, Dewey Δ0.00 after reverse.",
+    "Dewey was built inverted (Van Wyck at start); now 542 MP 2.10 at start.",
+    "East Hemmi does not meet 542 (~4.5 km); access is Guide Meridian only.",
+    "Hemmi east tip is Goshen fringe, not the Smith/Allison roundabout.",
+    "",
+    "Kendall / SR-547 measured 23.29 by projection but logs at 22.89.",
+    "",
+    "Deming logs at 14.57 rather than the 14.04 the place node gave -- the node",
+    "sits at the hamlet centre, the log at the SR-9 junction."
+  ]
+}

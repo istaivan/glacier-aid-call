@@ -1,0 +1,36 @@
+MISSION DUMP  2026-08-07T20:00:18.123Z
+requested: mission=21  stage=harborview_i5  era=5  seed=20260806
+
+-- IDENTITY (the mismatch that hides) --
+  mission.id                     skagit_valley_i5
+  mission.stage DECLARED         harborview_i5
+  track LOADED                   harborview_i5
+  STAGE MATCH                    ok
+
+-- GEOMETRY --
+  dir                            1
+  distance                       4
+  startDistance                  0
+  goal                           62298
+  milepost now                   255.00
+  milepost at goal               216.29
+  track length m                 144879
+
+-- DESTINATION --
+  careDest                       SKAGIT VALLEY HOSPITAL
+  mission.dest                   SKAGIT VALLEY HOSPITAL
+  campus resolves to             46671 (MP 226.00)
+  needReverse                    false
+  next checkpoint                LAKEWAY DR
+
+-- AFTER 5s OF THROTTLE --
+  distance                       13
+  milepost                       254.99
+  distance moved                 9 m
+  milepost moved                 -0.01 (counting down)
+
+-- CONSOLE (0 line(s)) --
+  (clean)
+
+-- NaN --
+  0 NaN geometry report(s)

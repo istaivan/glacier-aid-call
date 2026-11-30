@@ -1,0 +1,2230 @@
+{
+  "note": "Authoring only; no connectors installed. Exact shared-node directed pavement. Conditional/via-way restrictions fail closed; restrictions absent from source extracts remain unverified. Existing corridor geometry is untouched.",
+  "groups": [
+    {
+      "name": "kendall",
+      "caches": [
+        "osm_kendall_roundabout"
+      ],
+      "ways": 30,
+      "nodes": 257,
+      "refused": [],
+      "reviewWays": []
+    },
+    {
+      "name": "pole",
+      "caches": [
+        "osm_sr544",
+        "osm_feat_sr544",
+        "osm_sr539",
+        "osm_cross_sr539"
+      ],
+      "ways": 17,
+      "nodes": 246,
+      "refused": [],
+      "reviewWays": []
+    }
+  ],
+  "paths": [
+    {
+      "nodes": [
+        3813287476,
+        3813287477,
+        11311108609,
+        11311108610,
+        11311108611,
+        11311108612,
+        11311108613,
+        11311108614,
+        11311108615,
+        11311108616,
+        11311108603,
+        3997834354,
+        11311108589,
+        3813287478,
+        11311108604,
+        11311108617,
+        37050359
+      ],
+      "coordinates": [
+        [
+          -122.1369677,
+          48.9172521
+        ],
+        [
+          -122.1371304,
+          48.9172802
+        ],
+        [
+          -122.1372347,
+          48.9172825
+        ],
+        [
+          -122.1373434,
+          48.9172765
+        ],
+        [
+          -122.1374233,
+          48.9172679
+        ],
+        [
+          -122.1375045,
+          48.9172498
+        ],
+        [
+          -122.1375753,
+          48.9172369
+        ],
+        [
+          -122.1376551,
+          48.9172334
+        ],
+        [
+          -122.1377508,
+          48.9172352
+        ],
+        [
+          -122.137816,
+          48.9172376
+        ],
+        [
+          -122.1378384,
+          48.917243
+        ],
+        [
+          -122.13787,
+          48.9172438
+        ],
+        [
+          -122.1379004,
+          48.9172446
+        ],
+        [
+          -122.1379652,
+          48.9172317
+        ],
+        [
+          -122.1382046,
+          48.9171962
+        ],
+        [
+          -122.1384947,
+          48.9171821
+        ],
+        [
+          -122.1386729,
+          48.9171625
+        ]
+      ],
+      "wayIds": [
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        1220666971,
+        1220666971,
+        1220666971,
+        1220666971,
+        377919118,
+        377919118,
+        377919118
+      ],
+      "lengthM": 126.81001142994145,
+      "fabricatedEdges": 0,
+      "id": "kendall_542_wb_to_547",
+      "fromRoad": "baker_stjoe",
+      "fromDir": 1,
+      "toRoad": "kendall_sr547",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.2822567509894228,
+        "metres": 54519.136384653466
+      },
+      "destinationPin": {
+        "gapM": 0.2783000000883362,
+        "metres": 0.20714285702589613
+      },
+      "ways": [
+        {
+          "id": 377919121,
+          "tags": {
+            "highway": "secondary_link",
+            "name": "Mount Baker Highway",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666971,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 377919118,
+          "tags": {
+            "destination": "Sumas",
+            "destination:ref": "SR 547 North",
+            "highway": "secondary_link",
+            "name": "Kendall Road",
+            "oneway": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        3813287475,
+        11311108625,
+        3813287482,
+        11311108626,
+        11311108627,
+        11311108598,
+        3813287484,
+        11311108599,
+        11311108600,
+        11311108601,
+        11311108602,
+        11311108616,
+        11311108603,
+        3997834354,
+        11311108589,
+        3813287478,
+        11311108604,
+        11311108617,
+        37050359
+      ],
+      "coordinates": [
+        [
+          -122.1377668,
+          48.9167273
+        ],
+        [
+          -122.1377731,
+          48.9168255
+        ],
+        [
+          -122.1377765,
+          48.9168882
+        ],
+        [
+          -122.1377612,
+          48.9169641
+        ],
+        [
+          -122.1377337,
+          48.9170295
+        ],
+        [
+          -122.1377066,
+          48.9170513
+        ],
+        [
+          -122.1376843,
+          48.9170894
+        ],
+        [
+          -122.1376812,
+          48.9171301
+        ],
+        [
+          -122.1376975,
+          48.9171694
+        ],
+        [
+          -122.1377316,
+          48.9172035
+        ],
+        [
+          -122.1377802,
+          48.9172289
+        ],
+        [
+          -122.137816,
+          48.9172376
+        ],
+        [
+          -122.1378384,
+          48.917243
+        ],
+        [
+          -122.13787,
+          48.9172438
+        ],
+        [
+          -122.1379004,
+          48.9172446
+        ],
+        [
+          -122.1379652,
+          48.9172317
+        ],
+        [
+          -122.1382046,
+          48.9171962
+        ],
+        [
+          -122.1384947,
+          48.9171821
+        ],
+        [
+          -122.1386729,
+          48.9171625
+        ]
+      ],
+      "wayIds": [
+        377919120,
+        377919120,
+        377919120,
+        377919120,
+        1220666970,
+        1220666970,
+        1220666967,
+        1220666967,
+        1220666967,
+        1220666967,
+        1220666967,
+        1220666971,
+        1220666971,
+        1220666971,
+        1220666971,
+        377919118,
+        377919118,
+        377919118
+      ],
+      "lengthM": 126.31563050341697,
+      "fabricatedEdges": 0,
+      "id": "kendall_542_eb_to_547",
+      "fromRoad": "baker_stjoe",
+      "fromDir": -1,
+      "toRoad": "kendall_sr547",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.35588404541405605,
+        "metres": 54618.05190973291
+      },
+      "destinationPin": {
+        "gapM": 0.2783000000883362,
+        "metres": 0.20714285702589613
+      },
+      "ways": [
+        {
+          "id": 377919120,
+          "tags": {
+            "highway": "secondary_link",
+            "name": "Mount Baker Highway",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666970,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666967,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666971,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 377919118,
+          "tags": {
+            "destination": "Sumas",
+            "destination:ref": "SR 547 North",
+            "highway": "secondary_link",
+            "name": "Kendall Road",
+            "oneway": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        37050359,
+        3813287480,
+        11311108618,
+        11311108619,
+        11311108620,
+        11311108621,
+        11311108595,
+        3813287481,
+        11311108629,
+        11311108628,
+        3813287475
+      ],
+      "coordinates": [
+        [
+          -122.1386729,
+          48.9171625
+        ],
+        [
+          -122.1385092,
+          48.9171458
+        ],
+        [
+          -122.1383846,
+          48.9171431
+        ],
+        [
+          -122.1383126,
+          48.9171388
+        ],
+        [
+          -122.1382249,
+          48.9171198
+        ],
+        [
+          -122.1381397,
+          48.9170914
+        ],
+        [
+          -122.1380361,
+          48.9170404
+        ],
+        [
+          -122.1379875,
+          48.9170094
+        ],
+        [
+          -122.1378869,
+          48.9168914
+        ],
+        [
+          -122.1378289,
+          48.9167977
+        ],
+        [
+          -122.1377668,
+          48.9167273
+        ]
+      ],
+      "wayIds": [
+        377919117,
+        377919117,
+        377919117,
+        377919117,
+        377919117,
+        377919117,
+        1220666969,
+        377919119,
+        377919119,
+        377919119
+      ],
+      "lengthM": 90.07136705371128,
+      "fabricatedEdges": 0,
+      "id": "kendall_547_to_542_wb",
+      "fromRoad": "kendall_sr547",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.2783000000883362,
+        "metres": 0.20714285702589613
+      },
+      "destinationPin": {
+        "gapM": 0.35588404541405605,
+        "metres": 54618.05190973291
+      },
+      "ways": [
+        {
+          "id": 377919117,
+          "tags": {
+            "highway": "secondary_link",
+            "name": "Kendall Road",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666969,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 377919119,
+          "tags": {
+            "destination": "Bellingham",
+            "destination:ref": "SR 542 West",
+            "highway": "secondary_link",
+            "name": "Mount Baker Highway",
+            "oneway": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        37050359,
+        3813287480,
+        11311108618,
+        11311108619,
+        11311108620,
+        11311108621,
+        11311108595,
+        3813287481,
+        11311108596,
+        11311108590,
+        11311108591,
+        11311108597,
+        11311108627,
+        11311108598,
+        3813287484,
+        11311108606,
+        11311108607,
+        11311108608,
+        3813287476
+      ],
+      "coordinates": [
+        [
+          -122.1386729,
+          48.9171625
+        ],
+        [
+          -122.1385092,
+          48.9171458
+        ],
+        [
+          -122.1383846,
+          48.9171431
+        ],
+        [
+          -122.1383126,
+          48.9171388
+        ],
+        [
+          -122.1382249,
+          48.9171198
+        ],
+        [
+          -122.1381397,
+          48.9170914
+        ],
+        [
+          -122.1380361,
+          48.9170404
+        ],
+        [
+          -122.1379875,
+          48.9170094
+        ],
+        [
+          -122.1379257,
+          48.916991
+        ],
+        [
+          -122.1378582,
+          48.9169875
+        ],
+        [
+          -122.1377981,
+          48.9169977
+        ],
+        [
+          -122.1377458,
+          48.9170197
+        ],
+        [
+          -122.1377337,
+          48.9170295
+        ],
+        [
+          -122.1377066,
+          48.9170513
+        ],
+        [
+          -122.1376843,
+          48.9170894
+        ],
+        [
+          -122.1375527,
+          48.9171616
+        ],
+        [
+          -122.1374362,
+          48.9172029
+        ],
+        [
+          -122.1372746,
+          48.9172262
+        ],
+        [
+          -122.1369677,
+          48.9172521
+        ]
+      ],
+      "wayIds": [
+        377919117,
+        377919117,
+        377919117,
+        377919117,
+        377919117,
+        377919117,
+        1220666969,
+        1220666966,
+        1220666966,
+        1220666966,
+        1220666966,
+        1220666966,
+        1220666970,
+        1220666970,
+        377919122,
+        377919122,
+        377919122,
+        377919122
+      ],
+      "lengthM": 139.74080672044278,
+      "fabricatedEdges": 0,
+      "id": "kendall_547_to_542_eb",
+      "fromRoad": "kendall_sr547",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": -1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.2783000000883362,
+        "metres": 0.20714285702589613
+      },
+      "destinationPin": {
+        "gapM": 0.2822567509894228,
+        "metres": 54519.136384653466
+      },
+      "ways": [
+        {
+          "id": 377919117,
+          "tags": {
+            "highway": "secondary_link",
+            "name": "Kendall Road",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666969,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666966,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666970,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 377919122,
+          "tags": {
+            "destination": "Mount Baker",
+            "destination:ref": "SR 542 East",
+            "highway": "secondary_link",
+            "name": "Mount Baker Highway",
+            "oneway": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        3813287476,
+        3813287477,
+        11311108609,
+        11311108610,
+        11311108611,
+        11311108612,
+        11311108613,
+        11311108614,
+        11311108615,
+        11311108616,
+        11311108603,
+        3997834354,
+        11311108589,
+        3813287478,
+        11311108633,
+        11311108592,
+        11311108593,
+        11311108594,
+        11311108595,
+        3813287481,
+        11311108629,
+        11311108628,
+        3813287475
+      ],
+      "coordinates": [
+        [
+          -122.1369677,
+          48.9172521
+        ],
+        [
+          -122.1371304,
+          48.9172802
+        ],
+        [
+          -122.1372347,
+          48.9172825
+        ],
+        [
+          -122.1373434,
+          48.9172765
+        ],
+        [
+          -122.1374233,
+          48.9172679
+        ],
+        [
+          -122.1375045,
+          48.9172498
+        ],
+        [
+          -122.1375753,
+          48.9172369
+        ],
+        [
+          -122.1376551,
+          48.9172334
+        ],
+        [
+          -122.1377508,
+          48.9172352
+        ],
+        [
+          -122.137816,
+          48.9172376
+        ],
+        [
+          -122.1378384,
+          48.917243
+        ],
+        [
+          -122.13787,
+          48.9172438
+        ],
+        [
+          -122.1379004,
+          48.9172446
+        ],
+        [
+          -122.1379652,
+          48.9172317
+        ],
+        [
+          -122.138026,
+          48.9172018
+        ],
+        [
+          -122.138057,
+          48.917168
+        ],
+        [
+          -122.138073,
+          48.9171247
+        ],
+        [
+          -122.1380657,
+          48.9170804
+        ],
+        [
+          -122.1380361,
+          48.9170404
+        ],
+        [
+          -122.1379875,
+          48.9170094
+        ],
+        [
+          -122.1378869,
+          48.9168914
+        ],
+        [
+          -122.1378289,
+          48.9167977
+        ],
+        [
+          -122.1377668,
+          48.9167273
+        ]
+      ],
+      "wayIds": [
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        377919121,
+        1220666971,
+        1220666971,
+        1220666971,
+        1220666971,
+        1220666968,
+        1220666968,
+        1220666968,
+        1220666968,
+        1220666968,
+        1220666969,
+        377919119,
+        377919119,
+        377919119
+      ],
+      "lengthM": 139.5103655561427,
+      "fabricatedEdges": 0,
+      "id": "kendall_542_wb_through",
+      "fromRoad": "baker_stjoe",
+      "fromDir": 1,
+      "toRoad": "baker_stjoe",
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.2822567509894228,
+        "metres": 54519.136384653466
+      },
+      "destinationPin": {
+        "gapM": 0.35588404541405605,
+        "metres": 54618.05190973291
+      },
+      "ways": [
+        {
+          "id": 377919121,
+          "tags": {
+            "highway": "secondary_link",
+            "name": "Mount Baker Highway",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666971,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666968,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666969,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 377919119,
+          "tags": {
+            "destination": "Bellingham",
+            "destination:ref": "SR 542 West",
+            "highway": "secondary_link",
+            "name": "Mount Baker Highway",
+            "oneway": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        3813287475,
+        11311108625,
+        3813287482,
+        11311108626,
+        11311108627,
+        11311108598,
+        3813287484,
+        11311108606,
+        11311108607,
+        11311108608,
+        3813287476
+      ],
+      "coordinates": [
+        [
+          -122.1377668,
+          48.9167273
+        ],
+        [
+          -122.1377731,
+          48.9168255
+        ],
+        [
+          -122.1377765,
+          48.9168882
+        ],
+        [
+          -122.1377612,
+          48.9169641
+        ],
+        [
+          -122.1377337,
+          48.9170295
+        ],
+        [
+          -122.1377066,
+          48.9170513
+        ],
+        [
+          -122.1376843,
+          48.9170894
+        ],
+        [
+          -122.1375527,
+          48.9171616
+        ],
+        [
+          -122.1374362,
+          48.9172029
+        ],
+        [
+          -122.1372746,
+          48.9172262
+        ],
+        [
+          -122.1369677,
+          48.9172521
+        ]
+      ],
+      "wayIds": [
+        377919120,
+        377919120,
+        377919120,
+        377919120,
+        1220666970,
+        1220666970,
+        377919122,
+        377919122,
+        377919122,
+        377919122
+      ],
+      "lengthM": 98.64212424465828,
+      "fabricatedEdges": 0,
+      "id": "kendall_542_eb_through",
+      "fromRoad": "baker_stjoe",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.35588404541405605,
+        "metres": 54618.05190973291
+      },
+      "destinationPin": {
+        "gapM": 0.2822567509894228,
+        "metres": 54519.136384653466
+      },
+      "ways": [
+        {
+          "id": 377919120,
+          "tags": {
+            "highway": "secondary_link",
+            "name": "Mount Baker Highway",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1220666970,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 377919122,
+          "tags": {
+            "destination": "Mount Baker",
+            "destination:ref": "SR 542 East",
+            "highway": "secondary_link",
+            "name": "Mount Baker Highway",
+            "oneway": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335065,
+        1358353678,
+        1358335084,
+        3114077379,
+        1806209792,
+        1806209775,
+        9582322346,
+        1358335190
+      ],
+      "coordinates": [
+        [
+          -122.4853968,
+          48.8913669
+        ],
+        [
+          -122.4853526,
+          48.8913865
+        ],
+        [
+          -122.485186,
+          48.8914297
+        ],
+        [
+          -122.4850544,
+          48.8914614
+        ],
+        [
+          -122.4849131,
+          48.8914899
+        ],
+        [
+          -122.4847852,
+          48.8915087
+        ],
+        [
+          -122.4847274,
+          48.8915182
+        ],
+        [
+          -122.4845797,
+          48.8915424
+        ]
+      ],
+      "wayIds": [
+        755576813,
+        121297302,
+        121297302,
+        121297302,
+        121297302,
+        121297302,
+        121297302
+      ],
+      "lengthM": 63.17948324353144,
+      "fabricatedEdges": 0,
+      "id": "pole_guide_nb_to_544",
+      "fromRoad": "guide_sr539",
+      "fromDir": 1,
+      "toRoad": "polerd_west",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 1.9177282355713878,
+        "metres": 11755.28268990904
+      },
+      "destinationPin": {
+        "gapM": 0.2655101849435272,
+        "metres": 0.03733515805010219
+      },
+      "ways": [
+        {
+          "id": 755576813,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297302,
+          "tags": {
+            "highway": "primary",
+            "name": "East Pole Road",
+            "oneway": "yes",
+            "ref": "WA 544",
+            "reg_name": "State Route 544"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335079,
+        1806209897,
+        1358335047,
+        1806209950,
+        1358335128,
+        1806209843,
+        1358335103,
+        1806209955,
+        1358335114,
+        1806209837,
+        37074176,
+        1806209899,
+        1358335148,
+        1806210013,
+        1358353680,
+        1358335076,
+        1358335056,
+        1806209820,
+        1806209900,
+        1806209891,
+        1358335115,
+        1806209851,
+        1358335065,
+        1358353678,
+        1358335084,
+        3114077379,
+        1806209792,
+        1806209775,
+        9582322346,
+        1358335190
+      ],
+      "coordinates": [
+        [
+          -122.4853186,
+          48.8916718
+        ],
+        [
+          -122.4853833,
+          48.8917074
+        ],
+        [
+          -122.4854401,
+          48.8917255
+        ],
+        [
+          -122.4854905,
+          48.8917343
+        ],
+        [
+          -122.4855596,
+          48.8917368
+        ],
+        [
+          -122.4856199,
+          48.8917304
+        ],
+        [
+          -122.4856825,
+          48.8917142
+        ],
+        [
+          -122.4857161,
+          48.8917006
+        ],
+        [
+          -122.4857578,
+          48.8916769
+        ],
+        [
+          -122.4857937,
+          48.8916472
+        ],
+        [
+          -122.4858136,
+          48.8916237
+        ],
+        [
+          -122.4858293,
+          48.8915968
+        ],
+        [
+          -122.4858389,
+          48.8915688
+        ],
+        [
+          -122.4858414,
+          48.8915255
+        ],
+        [
+          -122.4858335,
+          48.8914928
+        ],
+        [
+          -122.4858086,
+          48.8914491
+        ],
+        [
+          -122.485779,
+          48.8914186
+        ],
+        [
+          -122.4857417,
+          48.8913924
+        ],
+        [
+          -122.485702,
+          48.8913727
+        ],
+        [
+          -122.4856328,
+          48.8913516
+        ],
+        [
+          -122.4855576,
+          48.8913426
+        ],
+        [
+          -122.4854859,
+          48.8913458
+        ],
+        [
+          -122.4853968,
+          48.8913669
+        ],
+        [
+          -122.4853526,
+          48.8913865
+        ],
+        [
+          -122.485186,
+          48.8914297
+        ],
+        [
+          -122.4850544,
+          48.8914614
+        ],
+        [
+          -122.4849131,
+          48.8914899
+        ],
+        [
+          -122.4847852,
+          48.8915087
+        ],
+        [
+          -122.4847274,
+          48.8915182
+        ],
+        [
+          -122.4845797,
+          48.8915424
+        ]
+      ],
+      "wayIds": [
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        567577846,
+        567577846,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        755576811,
+        567577847,
+        567577847,
+        567577847,
+        567577847,
+        567577847,
+        567577847,
+        755576813,
+        121297302,
+        121297302,
+        121297302,
+        121297302,
+        121297302,
+        121297302
+      ],
+      "lengthM": 161.52869445272614,
+      "fabricatedEdges": 0,
+      "id": "pole_guide_sb_to_544",
+      "fromRoad": "guide_sr539",
+      "fromDir": -1,
+      "toRoad": "polerd_west",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.1158810060611294,
+        "metres": 11794.028596449552
+      },
+      "destinationPin": {
+        "gapM": 0.2655101849435272,
+        "metres": 0.03733515805010219
+      },
+      "ways": [
+        {
+          "id": 755576812,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 567577846,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 409892130,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576811,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 567577847,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576813,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297302,
+          "tags": {
+            "highway": "primary",
+            "name": "East Pole Road",
+            "oneway": "yes",
+            "ref": "WA 544",
+            "reg_name": "State Route 544"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335190,
+        3114077381,
+        3114077380,
+        1806209852,
+        1806209832,
+        1358334993,
+        1358335079
+      ],
+      "coordinates": [
+        [
+          -122.4845797,
+          48.8915424
+        ],
+        [
+          -122.4847972,
+          48.8915491
+        ],
+        [
+          -122.484926,
+          48.8915452
+        ],
+        [
+          -122.4850461,
+          48.8915649
+        ],
+        [
+          -122.4851525,
+          48.8915931
+        ],
+        [
+          -122.4853006,
+          48.8916566
+        ],
+        [
+          -122.4853186,
+          48.8916718
+        ]
+      ],
+      "wayIds": [
+        121297299,
+        121297299,
+        121297299,
+        121297299,
+        121297299,
+        1197776239
+      ],
+      "lengthM": 57.91513988771691,
+      "fabricatedEdges": 0,
+      "id": "pole_544_to_guide_nb",
+      "fromRoad": "polerd_west",
+      "fromDir": -1,
+      "toRoad": "guide_sr539",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.2655101849435272,
+        "metres": 0.03733515805010219
+      },
+      "destinationPin": {
+        "gapM": 0.1158810060611294,
+        "metres": 11794.028596449552
+      },
+      "ways": [
+        {
+          "id": 121297299,
+          "tags": {
+            "highway": "primary",
+            "name": "East Pole Road",
+            "oneway": "yes",
+            "ref": "WA 544",
+            "reg_name": "State Route 544"
+          }
+        },
+        {
+          "id": 1197776239,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335190,
+        3114077381,
+        3114077380,
+        1806209852,
+        1806209832,
+        1358334993,
+        1358335079,
+        1806209897,
+        1358335047,
+        1806209950,
+        1358335128,
+        1806209843,
+        1358335103,
+        1806209955,
+        1358335114,
+        1806209837,
+        37074176,
+        1806209899,
+        1358335148,
+        1806210013,
+        1358353680,
+        1358335076,
+        1358335056,
+        1806209820,
+        1806209900,
+        1806209891,
+        1358335115,
+        1806209851,
+        1358335065
+      ],
+      "coordinates": [
+        [
+          -122.4845797,
+          48.8915424
+        ],
+        [
+          -122.4847972,
+          48.8915491
+        ],
+        [
+          -122.484926,
+          48.8915452
+        ],
+        [
+          -122.4850461,
+          48.8915649
+        ],
+        [
+          -122.4851525,
+          48.8915931
+        ],
+        [
+          -122.4853006,
+          48.8916566
+        ],
+        [
+          -122.4853186,
+          48.8916718
+        ],
+        [
+          -122.4853833,
+          48.8917074
+        ],
+        [
+          -122.4854401,
+          48.8917255
+        ],
+        [
+          -122.4854905,
+          48.8917343
+        ],
+        [
+          -122.4855596,
+          48.8917368
+        ],
+        [
+          -122.4856199,
+          48.8917304
+        ],
+        [
+          -122.4856825,
+          48.8917142
+        ],
+        [
+          -122.4857161,
+          48.8917006
+        ],
+        [
+          -122.4857578,
+          48.8916769
+        ],
+        [
+          -122.4857937,
+          48.8916472
+        ],
+        [
+          -122.4858136,
+          48.8916237
+        ],
+        [
+          -122.4858293,
+          48.8915968
+        ],
+        [
+          -122.4858389,
+          48.8915688
+        ],
+        [
+          -122.4858414,
+          48.8915255
+        ],
+        [
+          -122.4858335,
+          48.8914928
+        ],
+        [
+          -122.4858086,
+          48.8914491
+        ],
+        [
+          -122.485779,
+          48.8914186
+        ],
+        [
+          -122.4857417,
+          48.8913924
+        ],
+        [
+          -122.485702,
+          48.8913727
+        ],
+        [
+          -122.4856328,
+          48.8913516
+        ],
+        [
+          -122.4855576,
+          48.8913426
+        ],
+        [
+          -122.4854859,
+          48.8913458
+        ],
+        [
+          -122.4853968,
+          48.8913669
+        ]
+      ],
+      "wayIds": [
+        121297299,
+        121297299,
+        121297299,
+        121297299,
+        121297299,
+        1197776239,
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        567577846,
+        567577846,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        755576811,
+        567577847,
+        567577847,
+        567577847,
+        567577847,
+        567577847,
+        567577847
+      ],
+      "lengthM": 156.2643510969116,
+      "fabricatedEdges": 0,
+      "id": "pole_544_to_guide_sb",
+      "fromRoad": "polerd_west",
+      "fromDir": -1,
+      "toRoad": "guide_sr539",
+      "joinDir": -1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.2655101849435272,
+        "metres": 0.03733515805010219
+      },
+      "destinationPin": {
+        "gapM": 1.9177282355713878,
+        "metres": 11755.28268990904
+      },
+      "ways": [
+        {
+          "id": 121297299,
+          "tags": {
+            "highway": "primary",
+            "name": "East Pole Road",
+            "oneway": "yes",
+            "ref": "WA 544",
+            "reg_name": "State Route 544"
+          }
+        },
+        {
+          "id": 1197776239,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576812,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 567577846,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 409892130,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576811,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 567577847,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335065,
+        1358353678,
+        1806209866,
+        1806209962,
+        1358335003,
+        1806209890,
+        1358334987,
+        1358335010,
+        1806209877,
+        1358353670,
+        1806209797,
+        1358334993,
+        1358335079
+      ],
+      "coordinates": [
+        [
+          -122.4853968,
+          48.8913669
+        ],
+        [
+          -122.4853526,
+          48.8913865
+        ],
+        [
+          -122.4853189,
+          48.8914075
+        ],
+        [
+          -122.4852896,
+          48.8914327
+        ],
+        [
+          -122.4852705,
+          48.8914552
+        ],
+        [
+          -122.4852532,
+          48.8914852
+        ],
+        [
+          -122.4852427,
+          48.8915225
+        ],
+        [
+          -122.4852436,
+          48.8915627
+        ],
+        [
+          -122.4852535,
+          48.8915949
+        ],
+        [
+          -122.4852652,
+          48.8916166
+        ],
+        [
+          -122.4852857,
+          48.8916429
+        ],
+        [
+          -122.4853006,
+          48.8916566
+        ],
+        [
+          -122.4853186,
+          48.8916718
+        ]
+      ],
+      "wayIds": [
+        755576813,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        1197776239
+      ],
+      "lengthM": 39.498908058948615,
+      "fabricatedEdges": 0,
+      "id": "pole_guide_nb_through",
+      "fromRoad": "guide_sr539",
+      "fromDir": 1,
+      "toRoad": "guide_sr539",
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 1.9177282355713878,
+        "metres": 11755.28268990904
+      },
+      "destinationPin": {
+        "gapM": 0.1158810060611294,
+        "metres": 11794.028596449552
+      },
+      "ways": [
+        {
+          "id": 755576813,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297320,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 1197776239,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335079,
+        1806209897,
+        1358335047,
+        1806209950,
+        1358335128,
+        1806209843,
+        1358335103,
+        1806209955,
+        1358335114,
+        1806209837,
+        37074176,
+        1806209899,
+        1358335148,
+        1806210013,
+        1358353680,
+        1358335076,
+        1358335056,
+        1806209820,
+        1806209900,
+        1806209891,
+        1358335115,
+        1806209851,
+        1358335065
+      ],
+      "coordinates": [
+        [
+          -122.4853186,
+          48.8916718
+        ],
+        [
+          -122.4853833,
+          48.8917074
+        ],
+        [
+          -122.4854401,
+          48.8917255
+        ],
+        [
+          -122.4854905,
+          48.8917343
+        ],
+        [
+          -122.4855596,
+          48.8917368
+        ],
+        [
+          -122.4856199,
+          48.8917304
+        ],
+        [
+          -122.4856825,
+          48.8917142
+        ],
+        [
+          -122.4857161,
+          48.8917006
+        ],
+        [
+          -122.4857578,
+          48.8916769
+        ],
+        [
+          -122.4857937,
+          48.8916472
+        ],
+        [
+          -122.4858136,
+          48.8916237
+        ],
+        [
+          -122.4858293,
+          48.8915968
+        ],
+        [
+          -122.4858389,
+          48.8915688
+        ],
+        [
+          -122.4858414,
+          48.8915255
+        ],
+        [
+          -122.4858335,
+          48.8914928
+        ],
+        [
+          -122.4858086,
+          48.8914491
+        ],
+        [
+          -122.485779,
+          48.8914186
+        ],
+        [
+          -122.4857417,
+          48.8913924
+        ],
+        [
+          -122.485702,
+          48.8913727
+        ],
+        [
+          -122.4856328,
+          48.8913516
+        ],
+        [
+          -122.4855576,
+          48.8913426
+        ],
+        [
+          -122.4854859,
+          48.8913458
+        ],
+        [
+          -122.4853968,
+          48.8913669
+        ]
+      ],
+      "wayIds": [
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        755576812,
+        567577846,
+        567577846,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        755576811,
+        567577847,
+        567577847,
+        567577847,
+        567577847,
+        567577847,
+        567577847
+      ],
+      "lengthM": 98.34921120919469,
+      "fabricatedEdges": 0,
+      "id": "pole_guide_sb_through",
+      "fromRoad": "guide_sr539",
+      "fromDir": -1,
+      "toRoad": "guide_sr539",
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.1158810060611294,
+        "metres": 11794.028596449552
+      },
+      "destinationPin": {
+        "gapM": 1.9177282355713878,
+        "metres": 11755.28268990904
+      },
+      "ways": [
+        {
+          "id": 755576812,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 567577846,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 409892130,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576811,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 567577847,
+          "tags": {
+            "NHS": "yes",
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    }
+  ]
+}

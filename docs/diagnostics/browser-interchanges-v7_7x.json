@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "whatcom_lakes_stjoe",
+    "stage": "harborview_i5",
+    "distance": 39946.55351515284
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "routeIntent": [],
+  "checks": {
+    "intent": false,
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": true,
+    "rampSelection": "meridian_i5_nb_exit,meridian_i5_sb_exit,meridian_i5_nb_entry,meridian_i5_sb_entry,burlington_i5_sb_exit_east,burlington_i5_sb_exit_west,burlington_i5_nb_exit_east,burlington_i5_nb_exit_west,burlington_i5_sb_entry_from_east,burlington_i5_sb_entry_from_west,burlington_i5_nb_entry_from_east,burlington_i5_nb_entry_from_west",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 1
+  },
+  "kernelVersion": 772
+}

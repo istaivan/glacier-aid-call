@@ -1,0 +1,27 @@
+{
+  "packaged": true,
+  "appVersion": "7.99.0",
+  "step": "complete",
+  "errors": [],
+  "origin": "gac://game",
+  "kernelVersion": 799,
+  "kernelSource": "wasm",
+  "wasm": {
+    "status": 200,
+    "type": "application/wasm",
+    "valid": true
+  },
+  "scoreRows": 50,
+  "desRows": 6,
+  "fileSave": true,
+  "rendererIsolation": true,
+  "state": {
+    "phase": "PLAYING",
+    "mission": "air_glacier_harborview",
+    "stage": "baker_stjoe",
+    "distance": 20590.709350539935,
+    "speed": 13.974027633666992,
+    "finite": true
+  },
+  "ok": true
+}

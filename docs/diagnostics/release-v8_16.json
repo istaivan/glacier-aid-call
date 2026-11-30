@@ -1,0 +1,62 @@
+{
+  "version": "8.16",
+  "milestone": "HANNEGAN RUN + plates on every line + the Bellingham-north grid (main pathing 100%)",
+  "status": "DELIVERED: all 8.16 release gates passed (HANNEGAN RUN, plates, the grid, the Nooksack Falls site)",
+  "artifacts": [
+    {
+      "file": "glacier-aid-call-v8_16-itch.zip",
+      "bytes": 483183895,
+      "sha256": "ed6e8e6058ceed9e0f8e50d4dac9fcffbdff170129bf4b38c40e44fb3dca05a9"
+    },
+    {
+      "file": "glacier-aid-call-v8_16_FULL.zip",
+      "bytes": 492081383,
+      "sha256": "5ff694b499a59c13cdd3c0dfcb029d3ea77b8a32eddc31ddbe03c52b3ca339d5"
+    },
+    {
+      "file": "glacier-aid-call-v8_16_ARCHIVE_FULL.zip",
+      "bytes": 552149157,
+      "sha256": "9f99c0290ba948912c379dfc613eccc16fc6aeb9f38e4d0074b738989d48b247"
+    },
+    {
+      "file": "GlacierAidCall-v8.16.0-win64.exe",
+      "bytes": 575575363,
+      "sha256": "400a91ba8194dfe0aa8565f830a2a2b763658710cce938b10f94cce3a52b4fc6"
+    }
+  ],
+  "steamDepot": "dist-desktop/v8_16_0/win-unpacked",
+  "identicalLivePayloads": true,
+  "archivePoleReferences": true,
+  "checks": {
+    "sourceSuites": 31,
+    "sourceSuitesPassed": 31,
+    "sourceReport": "docs/diagnostics/source-v8_16.txt",
+    "sourceResultsReusedForPackaging": true,
+    "zipCRCAndPaths": true,
+    "calibratedRoads": 154,
+    "physicalCommandJourneys": 23562,
+    "originalChoicesUnverified": 0,
+    "browserJunctionErrors": 0,
+    "browserKernel": 816,
+    "networkTourBrowser": "docs/diagnostics/browser-network-v8_16.json",
+    "newRampDrivesBrowser": "docs/diagnostics/browser-ramps-88pct-a.json",
+    "logicalRoadChoiceBrowserJourney": true,
+    "scriptedHandoffAndDrivenReturn": true,
+    "splashTally": true,
+    "routeIntent": true,
+    "musicHover": "36/36 visible; 0 movement at three widths",
+    "unpackedExecutable": "PASS: native exit 0",
+    "portableExecutable": "PASS: native exit 0",
+    "desktopPayloadFilesMatched": 594,
+    "extractedFullRootLauncher": "PASS: PLAYING, five seconds driving, kernel816, no captured errors or NaN"
+  },
+  "notes": [
+    "Milestone estimate, not all-network certification. No Steam or itch publication performed.",
+    "Browser choice test drives junctions and uses command fixtures for intervening highway miles.",
+    "Milestone browser on 7.99: the full junction network tour (browser-network-v8_16.json) on the frozen tree, the new exit 253 / 231 / 226 ramps driven with exact pins, the Trans-Canada corridor and the Kincaid street looked at in real Chrome.",
+    "No Steam or itch upload performed. Whole Windows depot is included as a separate local directory.",
+    "Non-fatal Node DEP0180 fs.Stats deprecation warning in packaged executable stderr; native exit0 and game errors[] verified."
+  ],
+  "remaining": "Main pathing complete at 100% (ROADMAP 2026-09-18 THE 100% PUSH states exactly what is asserted and what is not). Not claimed: helicopter/weather/patient integration, pole tension/Lynden 21/plates, west Sunset bridge dressing, the Oak Street navigation crest (MoTI figure), the unreachable first kilometre of peacearch_vgh, Port Kells exit 53 ramps. Next: HANNEGAN RUN road combat.",
+  "fullProbeRoot": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\release-v8_16-full"
+}

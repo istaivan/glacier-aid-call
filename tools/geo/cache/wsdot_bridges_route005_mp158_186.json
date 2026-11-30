@@ -1,0 +1,7 @@
+{
+  "source": "https://data.wsdot.wa.gov/arcgis/rest/services/Shared/BridgeData/MapServer/0/query",
+  "provenance": "Washington State Department of Transportation \u2014 Washington State Bridge Inventory System (WSBIS), State Bridge Structures (On). Public open data.",
+  "where": "(RouteNumber='005' OR RouteNumber='5' OR RouteNumber='I-5' OR RouteNumber='I5') AND RouteMilepost >= 158.0 AND RouteMilepost <= 186.0",
+  "count": 0,
+  "structures": []
+}

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "whatcom_lakes_stjoe",
+    "stage": "baker_stjoe",
+    "distance": 86910.62597578407
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "checks": {
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": true,
+    "rampSelection": "silverlake_approach,britton_approach",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 1
+  },
+  "kernelVersion": 765
+}

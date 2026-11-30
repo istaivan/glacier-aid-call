@@ -1,0 +1,83 @@
+{
+  "note": "Prepared geometry only; runtime registration and driving checks are separate. No existing corridor changed.",
+  "rows": [
+    {
+      "id": "silverlake_approach",
+      "lengthM": 638.7781330369945,
+      "count": 33,
+      "maxGrade": 0.03130206341297567,
+      "minRadiusM": 147.8703422805058,
+      "adaptation": [
+        {
+          "delta": [
+            0.01445687300326881,
+            0.26598458965708005
+          ],
+          "dz": -0.28776576760253647,
+          "host": "baker_stjoe",
+          "metres": 49816.978738591795,
+          "planarM": 0.2663771820409509
+        },
+        {
+          "delta": [
+            0.2854300108157446,
+            -0.1406335268754333
+          ],
+          "dz": 0.008140656142529679,
+          "host": "silverlake_rd",
+          "metres": 0.21708416380110257,
+          "planarM": 0.3181950344610979
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 2.646728489708039e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0.000007537216845321382
+        }
+      ]
+    },
+    {
+      "id": "britton_approach",
+      "lengthM": 573.1900000836582,
+      "count": 30,
+      "maxGrade": 0.08218773060377806,
+      "minRadiusM": 53.00372623357596,
+      "adaptation": [
+        {
+          "delta": [
+            -0.24414931216995228,
+            0.23506348410762712
+          ],
+          "dz": -0.06516999702171233,
+          "host": "baker_stjoe",
+          "metres": 86905.21359976174,
+          "planarM": 0.3389155177826437
+        },
+        {
+          "delta": [
+            0.10538052202815607,
+            0.10147421860011718
+          ],
+          "dz": -0.11521452738452354,
+          "host": "whatcom_lakes",
+          "metres": 11149.217162190762,
+          "planarM": 0.14629446832820117
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 2.9106422516633756e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0.0000030405681172851473
+        }
+      ]
+    }
+  ]
+}

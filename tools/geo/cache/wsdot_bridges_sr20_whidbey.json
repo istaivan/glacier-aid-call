@@ -1,0 +1,1138 @@
+{
+  "source": "https://data.wsdot.wa.gov/arcgis/rest/services/Shared/BridgeData/MapServer/0/query",
+  "provenance": "Washington State Department of Transportation \u2014 Washington State Bridge Inventory System (WSBIS), State Bridge Structures (On). Public open data.",
+  "where": "(RouteNumber='00005' OR RouteNumber='00020' OR RouteNumber='0005' OR RouteNumber='005' OR RouteNumber='20' OR RouteNumber='5') AND RouteMilepost >= 20.0 AND RouteMilepost <= 45.0",
+  "count": 34,
+  "structures": [
+    {
+      "name": "I-5 OVER SR 503",
+      "number": "  5/102E",
+      "location": "0.4 N CLARK CO",
+      "county": "Cowlitz County",
+      "city": "Woodland",
+      "route": "00005",
+      "mp": 21.08,
+      "dir": "NB",
+      "length_ft": 168.0,
+      "max_span_ft": 82.0,
+      "max_height_ft": 20,
+      "min_vert_under_ft": 1602,
+      "feature": "H",
+      "year": 1963,
+      "lat": 45.905556,
+      "lon": -122.742195,
+      "coords": [
+        [
+          -122.74221476369377,
+          45.90557085317357
+        ],
+        [
+          -122.7423883333104,
+          45.9058682766507
+        ],
+        [
+          -122.74245955308433,
+          45.90598884888611
+        ],
+        [
+          -122.74246761953674,
+          45.90600250567815
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 503",
+      "number": "  5/102W",
+      "location": "0.4 N CLARK CO",
+      "county": "Cowlitz County",
+      "city": "Woodland",
+      "route": "00005",
+      "mp": 21.08,
+      "dir": "SB",
+      "length_ft": 168.0,
+      "max_span_ft": 82.0,
+      "max_height_ft": 20,
+      "min_vert_under_ft": 1510,
+      "feature": "H",
+      "year": 1963,
+      "lat": 45.905472,
+      "lon": -122.742386,
+      "coords": [
+        [
+          -122.74239447032396,
+          45.905484627205254
+        ],
+        [
+          -122.74264359135604,
+          45.90590075351275
+        ],
+        [
+          -122.74265209811587,
+          45.90591407752606
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER DIKE ACCESS & RR",
+      "number": "  5/104W",
+      "location": "1.6 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "Woodland",
+      "route": "00005",
+      "mp": 22.69,
+      "dir": "SB",
+      "length_ft": 675.0,
+      "max_span_ft": 277.0,
+      "max_height_ft": 26,
+      "min_vert_under_ft": 2505,
+      "feature": "H",
+      "year": 1972,
+      "lat": 45.926807,
+      "lon": -122.756416,
+      "coords": [
+        [
+          -122.75638735090234,
+          45.926794908516676
+        ],
+        [
+          -122.75769772075941,
+          45.928354793552856
+        ],
+        [
+          -122.75772644871691,
+          45.92838487065824
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER DIKE ACCESS RD",
+      "number": "  5/104E",
+      "location": " 1.6 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "Woodland",
+      "route": "00005",
+      "mp": 22.72,
+      "dir": "NB",
+      "length_ft": 104.0,
+      "max_span_ft": 40.0,
+      "max_height_ft": 19,
+      "min_vert_under_ft": 1609,
+      "feature": "H",
+      "year": 1955,
+      "lat": 45.927406,
+      "lon": -122.75592,
+      "coords": [
+        [
+          -122.75591813772485,
+          45.92741329538893
+        ],
+        [
+          -122.75607657960431,
+          45.92767821683489
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "CATTLE PASS CULV",
+      "number": "  5/104.75",
+      "location": "2.2 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 23.3,
+      "dir": "SB",
+      "length_ft": 16.0,
+      "max_span_ft": 16.0,
+      "max_height_ft": null,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1970,
+      "lat": 45.932537,
+      "lon": -122.762344,
+      "coords": [
+        [
+          -122.76393382764024,
+          45.93387721394083
+        ],
+        [
+          -122.76397418547653,
+          45.93390998005415
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAILROAD",
+      "number": "  5/105W",
+      "location": "4.9 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 26.01,
+      "dir": "SB",
+      "length_ft": 384.0,
+      "max_span_ft": 190.0,
+      "max_height_ft": 39,
+      "min_vert_under_ft": 2402,
+      "feature": "H",
+      "year": 1972,
+      "lat": 45.959446,
+      "lon": -122.805885,
+      "coords": [
+        [
+          -122.80588480479888,
+          45.959432021127476
+        ],
+        [
+          -122.80598349808508,
+          45.9595231342027
+        ],
+        [
+          -122.8062629052084,
+          45.959833549279885
+        ],
+        [
+          -122.80647508169375,
+          45.96009475110407
+        ],
+        [
+          -122.80664055854503,
+          45.96032044267521
+        ],
+        [
+          -122.8066496666872,
+          45.96033340626601
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER TODD RD",
+      "number": "  5/107W",
+      "location": " 6.6 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 27.7,
+      "dir": "SB",
+      "length_ft": 165.0,
+      "max_span_ft": 67.0,
+      "max_height_ft": null,
+      "min_vert_under_ft": 1611,
+      "feature": "H",
+      "year": 1971,
+      "lat": 45.98011,
+      "lon": -122.824913,
+      "coords": [
+        [
+          -122.82494294359782,
+          45.980118495791785
+        ],
+        [
+          -122.82529114961866,
+          45.98048316458788
+        ],
+        [
+          -122.82530258124531,
+          45.98049510876743
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER TODD ROAD",
+      "number": "  5/107E",
+      "location": " 6.6 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 27.7,
+      "dir": "NB",
+      "length_ft": 168.0,
+      "max_span_ft": 67.0,
+      "max_height_ft": null,
+      "min_vert_under_ft": 1710,
+      "feature": "H",
+      "year": 1971,
+      "lat": 45.980251,
+      "lon": -122.824539,
+      "coords": [
+        [
+          -122.82456533935583,
+          45.980288609007886
+        ],
+        [
+          -122.82490685848461,
+          45.98064268004521
+        ],
+        [
+          -122.82492985896786,
+          45.98066639644008
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER ELM ST",
+      "number": "  5/109E",
+      "location": "8.8 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "Kalama",
+      "route": "00005",
+      "mp": 29.84,
+      "dir": "NB",
+      "length_ft": 80.0,
+      "max_span_ft": 76.0,
+      "max_height_ft": 25,
+      "min_vert_under_ft": 1407,
+      "feature": "H",
+      "year": 1968,
+      "lat": 46.007362,
+      "lon": -122.845276,
+      "coords": [
+        [
+          -122.84525980939935,
+          46.00737918302537
+        ],
+        [
+          -122.84534949925728,
+          46.007578563717914
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER ELM ST",
+      "number": "  5/109W",
+      "location": "8.8 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "Kalama",
+      "route": "00005",
+      "mp": 29.84,
+      "dir": "SB",
+      "length_ft": 80.0,
+      "max_span_ft": 76.0,
+      "max_height_ft": 21,
+      "min_vert_under_ft": 1503,
+      "feature": "H",
+      "year": 1968,
+      "lat": 46.007278,
+      "lon": -122.845581,
+      "coords": [
+        [
+          -122.84555463376266,
+          46.00730339369021
+        ],
+        [
+          -122.8456440129517,
+          46.00750812271801
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "KALAMA RIVER",
+      "number": "  5/112W",
+      "location": "10.8 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 31.81,
+      "dir": "SB",
+      "length_ft": 480.0,
+      "max_span_ft": 200.0,
+      "max_height_ft": 29,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1970,
+      "lat": 46.034668,
+      "lon": -122.85717,
+      "coords": [
+        [
+          -122.85712704365655,
+          46.03458039488564
+        ],
+        [
+          -122.85729320038146,
+          46.03511768796682
+        ],
+        [
+          -122.85738192802562,
+          46.03540460284097
+        ],
+        [
+          -122.85752348106121,
+          46.03585928131516
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "KALAMA RIVER",
+      "number": "  5/112E",
+      "location": "10.8 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 31.82,
+      "dir": "NB",
+      "length_ft": 480.0,
+      "max_span_ft": 200.0,
+      "max_height_ft": 28,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1971,
+      "lat": 46.034813,
+      "lon": -122.856659,
+      "coords": [
+        [
+          -122.85667278307156,
+          46.03477519144941
+        ],
+        [
+          -122.85690488856338,
+          46.035461031283795
+        ],
+        [
+          -122.8571032043434,
+          46.0360577597986
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "OWL CREEK",
+      "number": "  5/117E",
+      "location": "14.7 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 35.8,
+      "dir": "NB",
+      "length_ft": 128.0,
+      "max_span_ft": 28.0,
+      "max_height_ft": 20,
+      "min_vert_under_ft": 1107,
+      "feature": "H",
+      "year": 1972,
+      "lat": 46.091017,
+      "lon": -122.870516,
+      "coords": [
+        [
+          -122.87046758982272,
+          46.09102322347065
+        ],
+        [
+          -122.87063147798784,
+          46.09135823511811
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "OWL CREEK",
+      "number": "  5/117W",
+      "location": "14.7 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 35.8,
+      "dir": "SB",
+      "length_ft": 128.0,
+      "max_span_ft": 25.0,
+      "max_height_ft": 13,
+      "min_vert_under_ft": 1105,
+      "feature": "H",
+      "year": 1972,
+      "lat": 46.090948,
+      "lon": -122.87083,
+      "coords": [
+        [
+          -122.87077124382499,
+          46.09095379574753
+        ],
+        [
+          -122.87093373400451,
+          46.0912874635686
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-W RAMP OVER E-S RAMP",
+      "number": "  5/118N-W",
+      "location": "15.8 N JCT SR 503",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 36.24,
+      "dir": "NB",
+      "length_ft": 183.0,
+      "max_span_ft": 72.0,
+      "max_height_ft": 20,
+      "min_vert_under_ft": 1406,
+      "feature": "H",
+      "year": 1959,
+      "lat": 46.10516,
+      "lon": -122.876381,
+      "coords": [
+        [
+          -122.87634700660408,
+          46.105165583512054
+        ],
+        [
+          -122.87629951091859,
+          46.105657773718185
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "S-W RAMP OVER W-W RAMP",
+      "number": "  5/118S-W",
+      "location": "JCT SR 432",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 37.48,
+      "dir": "SB",
+      "length_ft": 126.0,
+      "max_span_ft": 115.8,
+      "max_height_ft": 26,
+      "min_vert_under_ft": 1605,
+      "feature": "H",
+      "year": 2011,
+      "lat": 46.107388,
+      "lon": -122.882301,
+      "coords": [
+        [
+          -122.88244405772839,
+          46.10730261755133
+        ],
+        [
+          -122.88248459572333,
+          46.10728037621766
+        ],
+        [
+          -122.88255751051493,
+          46.10724454949743
+        ],
+        [
+          -122.88269693903501,
+          46.10718361488521
+        ],
+        [
+          -122.88286410161963,
+          46.10712394868644
+        ],
+        [
+          -122.88288210120274,
+          46.107117755612705
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "COWEEMAN RIVER @ STA 135",
+      "number": "  5/118W",
+      "location": "1.4 N JCT SR 432",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 38.34,
+      "dir": "SB",
+      "length_ft": 491.0,
+      "max_span_ft": 146.0,
+      "max_height_ft": 34,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1979,
+      "lat": 46.124413,
+      "lon": -122.891693,
+      "coords": [
+        [
+          -122.89173556401937,
+          46.124458570836765
+        ],
+        [
+          -122.89195292017358,
+          46.124571689265174
+        ],
+        [
+          -122.89231320003363,
+          46.12473892540623
+        ],
+        [
+          -122.89271511378408,
+          46.12491930493278
+        ],
+        [
+          -122.89331256030226,
+          46.12518039988111
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "COWEEMAN RIVER @ STA 135",
+      "number": "  5/118E",
+      "location": " 1.4 N JCT SR 432",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 38.36,
+      "dir": "NB",
+      "length_ft": 464.0,
+      "max_span_ft": 146.0,
+      "max_height_ft": 36,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1979,
+      "lat": 46.124889,
+      "lon": -122.892044,
+      "coords": [
+        [
+          -122.89205331011338,
+          46.12489917283499
+        ],
+        [
+          -122.89229959707232,
+          46.12501658963273
+        ],
+        [
+          -122.8927482768688,
+          46.125202920621255
+        ],
+        [
+          -122.89357718950777,
+          46.12555790187821
+        ],
+        [
+          -122.89359416093632,
+          46.12556517036023
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER DIKE ACCESS TUNNEL",
+      "number": "  5/119.25",
+      "location": "2.0 N JCT SR 432",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 38.88,
+      "dir": "NB",
+      "length_ft": 16.0,
+      "max_span_ft": 16.0,
+      "max_height_ft": null,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1979,
+      "lat": 46.13047,
+      "lon": -122.898918,
+      "coords": [
+        [
+          -122.89875928807585,
+          46.130829580034266
+        ],
+        [
+          -122.8987572192493,
+          46.130872721475725
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "COWEEMAN RIVER @ STA 165",
+      "number": "  5/120E",
+      "location": " 2.0 N JCT SR 432",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 38.99,
+      "dir": "NB",
+      "length_ft": 304.0,
+      "max_span_ft": 117.0,
+      "max_height_ft": 30,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1979,
+      "lat": 46.131593,
+      "lon": -122.89872,
+      "coords": [
+        [
+          -122.89868793958698,
+          46.13159610353831
+        ],
+        [
+          -122.89868569946933,
+          46.131614056976424
+        ],
+        [
+          -122.89862648127327,
+          46.1320421186511
+        ],
+        [
+          -122.89857697708702,
+          46.13245475293041
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "COWEEMAN RIVER @ STA 165",
+      "number": "  5/120W",
+      "location": " 2.0 N JCT SR 432",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 39.0,
+      "dir": "SB",
+      "length_ft": 265.0,
+      "max_span_ft": 110.0,
+      "max_height_ft": 27,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1979,
+      "lat": 46.131897,
+      "lon": -122.899007,
+      "coords": [
+        [
+          -122.89898276178491,
+          46.13190161769466
+        ],
+        [
+          -122.89893981556813,
+          46.13223306948947
+        ],
+        [
+          -122.89888670304505,
+          46.132630209113785
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "COWEEMAN RIVER @ STA 185",
+      "number": "  5/122W",
+      "location": " 2.4 N JCT SR 432",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 39.34,
+      "dir": "SB",
+      "length_ft": 494.0,
+      "max_span_ft": 140.0,
+      "max_height_ft": 35,
+      "min_vert_under_ft": 1009,
+      "feature": "H",
+      "year": 1980,
+      "lat": 46.136749,
+      "lon": -122.898392,
+      "coords": [
+        [
+          -122.89837204676722,
+          46.136761322580156
+        ],
+        [
+          -122.89820352696792,
+          46.13811862407236
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "COWEEMAN RIVER @ STA 185",
+      "number": "  5/122E",
+      "location": " 2.4 N JCT SR 432",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 39.35,
+      "dir": "NB",
+      "length_ft": 495.0,
+      "max_span_ft": 140.0,
+      "max_height_ft": 35,
+      "min_vert_under_ft": 1102,
+      "feature": "H",
+      "year": 1979,
+      "lat": 46.136971,
+      "lon": -122.898003,
+      "coords": [
+        [
+          -122.89804376355241,
+          46.136969437248815
+        ],
+        [
+          -122.89787910820863,
+          46.138313071780225
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER ALLEN ST/SR 4",
+      "number": "  5/123E",
+      "location": "JCT SR 4",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 39.88,
+      "dir": "NB",
+      "length_ft": 132.0,
+      "max_span_ft": 127.0,
+      "max_height_ft": 25,
+      "min_vert_under_ft": 1701,
+      "feature": "H",
+      "year": 1981,
+      "lat": 46.144527,
+      "lon": -122.897415,
+      "coords": [
+        [
+          -122.8974038648923,
+          46.144529635317234
+        ],
+        [
+          -122.89749419854877,
+          46.14488503341674
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER ALLEN ST/SR 4",
+      "number": "  5/123W",
+      "location": "JCT SR 4",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 39.88,
+      "dir": "SB",
+      "length_ft": 132.0,
+      "max_span_ft": 132.0,
+      "max_height_ft": 23,
+      "min_vert_under_ft": 1609,
+      "feature": "H",
+      "year": 1980,
+      "lat": 46.144417,
+      "lon": -122.897751,
+      "coords": [
+        [
+          -122.89772806884889,
+          46.14441826355116
+        ],
+        [
+          -122.89781757151879,
+          46.14477587618687
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER KELSO AVE",
+      "number": "  5/126W",
+      "location": "0.9 N JCT SR 4",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 40.69,
+      "dir": "SB",
+      "length_ft": 125.0,
+      "max_span_ft": 120.0,
+      "max_height_ft": 23,
+      "min_vert_under_ft": 1704,
+      "feature": "H",
+      "year": 1979,
+      "lat": 46.156807,
+      "lon": -122.902359,
+      "coords": [
+        [
+          -122.90236339012311,
+          46.15680031433198
+        ],
+        [
+          -122.90243515927587,
+          46.157137365579615
+        ],
+        [
+          -122.90243806459766,
+          46.15715139903026
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER KELSO AVE",
+      "number": "  5/126E",
+      "location": "0.9 N JCT SR 4",
+      "county": "Cowlitz County",
+      "city": "Kelso",
+      "route": "00005",
+      "mp": 40.7,
+      "dir": "NB",
+      "length_ft": 140.0,
+      "max_span_ft": 140.0,
+      "max_height_ft": 23,
+      "min_vert_under_ft": 1809,
+      "feature": "H",
+      "year": 1980,
+      "lat": 46.156971,
+      "lon": -122.901947,
+      "coords": [
+        [
+          -122.90195874466283,
+          46.156990017093335
+        ],
+        [
+          -122.90202313470712,
+          46.15736967255909
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SR 20 OVER STATE PARK RD",
+      "number": " 20/116",
+      "location": "25.2 E JCT SR 525",
+      "county": "Island County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 41.58,
+      "dir": "EW",
+      "length_ft": 21.0,
+      "max_span_ft": 21.0,
+      "max_height_ft": 12,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1935,
+      "lat": 48.401974,
+      "lon": -122.644638,
+      "coords": [
+        [
+          -122.64466738178054,
+          48.401984397279875
+        ],
+        [
+          -122.64469205165942,
+          48.40203595947705
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DECEPTION PASS",
+      "number": " 20/204",
+      "location": "25.4 E JCT SR 525",
+      "county": "Island County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 41.81,
+      "dir": "EW",
+      "length_ft": 976.0,
+      "max_span_ft": 550.0,
+      "max_height_ft": 180,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1935,
+      "lat": 48.405016,
+      "lon": -122.644573,
+      "coords": [
+        [
+          -122.64456145244418,
+          48.40493339651236
+        ],
+        [
+          -122.64457252373374,
+          48.4055215920743
+        ],
+        [
+          -122.64459773031005,
+          48.40637010687024
+        ],
+        [
+          -122.64461045540499,
+          48.40702400133023
+        ],
+        [
+          -122.64462405278744,
+          48.40759240912821
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RR & N PACIFIC AVE",
+      "number": "  5/127W",
+      "location": "2.2 N JCT SR 4",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 42.02,
+      "dir": "SB",
+      "length_ft": 298.0,
+      "max_span_ft": 91.0,
+      "max_height_ft": 30,
+      "min_vert_under_ft": 2401,
+      "feature": "H",
+      "year": 1976,
+      "lat": 46.175751,
+      "lon": -122.903084,
+      "coords": [
+        [
+          -122.9030957867077,
+          46.17574705856134
+        ],
+        [
+          -122.90308674203193,
+          46.17576018924943
+        ],
+        [
+          -122.90258678151463,
+          46.176478540304814
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RR & N PACIFIC AVE",
+      "number": "  5/127E",
+      "location": "2.2 N JCT SR 4",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 42.03,
+      "dir": "NB",
+      "length_ft": 350.0,
+      "max_span_ft": 106.6,
+      "max_height_ft": 31,
+      "min_vert_under_ft": 2208,
+      "feature": "H",
+      "year": 1976,
+      "lat": 46.175777,
+      "lon": -122.902527,
+      "coords": [
+        [
+          -122.9025521245361,
+          46.17576701931932
+        ],
+        [
+          -122.90253302126888,
+          46.175792326334914
+        ],
+        [
+          -122.90192537939753,
+          46.17662702718847
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "CANOE PASS",
+      "number": " 20/207",
+      "location": " 0.2 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 42.04,
+      "dir": "EW",
+      "length_ft": 511.0,
+      "max_span_ft": 350.0,
+      "max_height_ft": 180,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1935,
+      "lat": 48.408333,
+      "lon": -122.644859,
+      "coords": [
+        [
+          -122.64480528863741,
+          48.408253704471335
+        ],
+        [
+          -122.64481808575854,
+          48.40827218062321
+        ],
+        [
+          -122.64485866446617,
+          48.408330764476325
+        ],
+        [
+          -122.64531984057793,
+          48.4088172458901
+        ],
+        [
+          -122.64592207275282,
+          48.409431600889775
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "OSTRANDER CREEK CULVERT",
+      "number": "  5/130C",
+      "location": " 3.5 N JCT SR 4",
+      "county": "Cowlitz County",
+      "city": "UNINCORPORATED",
+      "route": "00005",
+      "mp": 43.4,
+      "dir": "NB",
+      "length_ft": 21.0,
+      "max_span_ft": 10.0,
+      "max_height_ft": 35,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1965,
+      "lat": 46.194668,
+      "lon": -122.893723,
+      "coords": [
+        [
+          -122.89371631476331,
+          46.19472413422562
+        ],
+        [
+          -122.89369653978433,
+          46.194780603916
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "MEADOW CREEK",
+      "number": " 20/207.3",
+      "location": "2.8 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 44.71,
+      "dir": "EW",
+      "length_ft": 144.0,
+      "max_span_ft": 139.1,
+      "max_height_ft": 36,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 2008,
+      "lat": 48.427911,
+      "lon": -122.609299,
+      "coords": [
+        [
+          -122.60930750494244,
+          48.42791672685194
+        ],
+        [
+          -122.60929521288121,
+          48.42792346412265
+        ],
+        [
+          -122.60889100337135,
+          48.42819561075901
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    }
+  ]
+}

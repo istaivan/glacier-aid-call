@@ -1,0 +1,313 @@
+{
+  "note": "Same source data and runtime conditioning, only corner gathering disabled for the comparison. Preserving total heading does not in itself preserve downstream world position. No runtime source modified.",
+  "summary": {
+    "roads": 11,
+    "corners": 34,
+    "maxEndpointTranslationM": 69.44023573299246
+  },
+  "rows": [
+    {
+      "stage": "baker_stjoe",
+      "corners": 5,
+      "endpointTranslationM": 69.44023573299246,
+      "finalHeadingDifferenceRad": 4.76837158203125e-7,
+      "maxTranslationM": 112.43514031104401,
+      "cornerRows": [
+        {
+          "metres": 2760,
+          "from": "Mount Baker Highway",
+          "to": null,
+          "radiusM": 16.149870859836277
+        },
+        {
+          "metres": 3460,
+          "from": null,
+          "to": "Mount Baker Highway",
+          "radiusM": 41.42502052290232
+        },
+        {
+          "metres": 54580,
+          "from": "Mount Baker Highway",
+          "to": null,
+          "radiusM": 29.64280370661944
+        },
+        {
+          "metres": 92060,
+          "from": "East Sunset Drive",
+          "to": "Ellis Street",
+          "radiusM": 25.393600475852942
+        },
+        {
+          "metres": 92340,
+          "from": "Ellis Street",
+          "to": "Squalicum Parkway",
+          "radiusM": 24.518818172647656
+        }
+      ]
+    },
+    {
+      "stage": "nooksack_sr9",
+      "corners": 3,
+      "endpointTranslationM": 26.451449418331816,
+      "finalHeadingDifferenceRad": 0,
+      "maxTranslationM": 43.08479366623184,
+      "cornerRows": [
+        {
+          "metres": 1120,
+          "from": "Mount Baker Highway",
+          "to": null,
+          "radiusM": 35.86157459041912
+        },
+        {
+          "metres": 36840,
+          "from": "North Township Street",
+          "to": "Moore Street",
+          "radiusM": 25.936973075022646
+        },
+        {
+          "metres": 38140,
+          "from": "West Moore Street",
+          "to": "Bingham Street",
+          "radiusM": 25.24933724320681
+        }
+      ]
+    },
+    {
+      "stage": "skagit_sr20",
+      "corners": 2,
+      "endpointTranslationM": 29.447593562149734,
+      "finalHeadingDifferenceRad": 5.960464477539063e-8,
+      "maxTranslationM": 29.467087639110954,
+      "cornerRows": [
+        {
+          "metres": 7700,
+          "from": "Avon Avenue",
+          "to": "North Burlington Boulevard",
+          "radiusM": 25.536261188672725
+        },
+        {
+          "metres": 8400,
+          "from": "South Burlington Boulevard",
+          "to": "West Rio Vista Avenue",
+          "radiusM": 26.267401793368585
+        }
+      ]
+    },
+    {
+      "stage": "kendall_sr547",
+      "corners": 4,
+      "endpointTranslationM": 41.42369604550557,
+      "finalHeadingDifferenceRad": -1.1466909199953079e-7,
+      "maxTranslationM": 41.42369604550557,
+      "cornerRows": [
+        {
+          "metres": 7900,
+          "from": "Kendall Road",
+          "to": "Reese Hill Road",
+          "radiusM": 39.525691817158595
+        },
+        {
+          "metres": 14080,
+          "from": "Reese Hill Road",
+          "to": "Hillside Road",
+          "radiusM": 31.08969373083859
+        },
+        {
+          "metres": 15160,
+          "from": "Hillside Road",
+          "to": "Sumas Road",
+          "radiusM": 25.61475429192617
+        },
+        {
+          "metres": 15920,
+          "from": "Sumas Road",
+          "to": "Rock Road",
+          "radiusM": 25.316455906723817
+        }
+      ]
+    },
+    {
+      "stage": "polerd_sr544",
+      "corners": 2,
+      "endpointTranslationM": 46.44812417980286,
+      "finalHeadingDifferenceRad": -5.4016709327697754e-8,
+      "maxTranslationM": 47.68852992714221,
+      "cornerRows": [
+        {
+          "metres": 10740,
+          "from": "Everson Goshen Road",
+          "to": "Mead Avenue",
+          "radiusM": 32.45699461623461
+        },
+        {
+          "metres": 11460,
+          "from": "Mead Avenue",
+          "to": "Kale Street",
+          "radiusM": 26.00442065074079
+        }
+      ]
+    },
+    {
+      "stage": "sumas_abbotsford",
+      "corners": 6,
+      "endpointTranslationM": 65.65640154189678,
+      "finalHeadingDifferenceRad": -4.470348358154297e-8,
+      "maxTranslationM": 65.65640154189678,
+      "cornerRows": [
+        {
+          "metres": 7940,
+          "from": "Kendall Road",
+          "to": "Reese Hill Road",
+          "radiusM": 39.300453043532606
+        },
+        {
+          "metres": 14140,
+          "from": "Reese Hill Road",
+          "to": "Hillside Road",
+          "radiusM": 30.902348728600607
+        },
+        {
+          "metres": 15200,
+          "from": "Hillside Road",
+          "to": "Sumas Road",
+          "radiusM": 25.42911619017337
+        },
+        {
+          "metres": 15960,
+          "from": "Sumas Road",
+          "to": "Rock Road",
+          "radiusM": 25.300442778617278
+        },
+        {
+          "metres": 17240,
+          "from": "Front Street",
+          "to": null,
+          "radiusM": 26.329647125309
+        },
+        {
+          "metres": 21820,
+          "from": "Sumas Way",
+          "to": "Trans-Canada Highway",
+          "radiusM": 30.385901602088754
+        }
+      ]
+    },
+    {
+      "stage": "sr9_north",
+      "corners": 2,
+      "endpointTranslationM": 28.79716744070026,
+      "finalHeadingDifferenceRad": 0,
+      "maxTranslationM": 28.79716744070026,
+      "cornerRows": [
+        {
+          "metres": 80,
+          "from": null,
+          "to": "Lawrence Road",
+          "radiusM": 23.24770477523028
+        },
+        {
+          "metres": 15560,
+          "from": "Nooksack Road",
+          "to": "East Badger Road",
+          "radiusM": 25.853154213900066
+        }
+      ]
+    },
+    {
+      "stage": "chuckanut_sr11",
+      "corners": 2,
+      "endpointTranslationM": 15.595036210889196,
+      "finalHeadingDifferenceRad": 0,
+      "maxTranslationM": 15.622309338643424,
+      "cornerRows": [
+        {
+          "metres": 33320,
+          "from": "12th Street",
+          "to": "Harris Avenue",
+          "radiusM": 29.036004627822134
+        },
+        {
+          "metres": 33500,
+          "from": "Harris Avenue",
+          "to": "14th Street",
+          "radiusM": 29.078221059820464
+        }
+      ]
+    },
+    {
+      "stage": "chuckanut_sr11_bow_lakeway",
+      "corners": 2,
+      "endpointTranslationM": 15.591612173074097,
+      "finalHeadingDifferenceRad": 0,
+      "maxTranslationM": 15.61961632867921,
+      "cornerRows": [
+        {
+          "metres": 21400,
+          "from": "12th Street",
+          "to": "Harris Avenue",
+          "radiusM": 29.036004627822134
+        },
+        {
+          "metres": 21580,
+          "from": "Harris Avenue",
+          "to": "14th Street",
+          "radiusM": 29.078221059820464
+        }
+      ]
+    },
+    {
+      "stage": "whatcom_lakes",
+      "corners": 1,
+      "endpointTranslationM": 18.328153826470565,
+      "finalHeadingDifferenceRad": 0,
+      "maxTranslationM": 18.466735265216503,
+      "cornerRows": [
+        {
+          "metres": 8780,
+          "from": "North Shore Drive",
+          "to": "Britton Road",
+          "radiusM": 30.56234721785345
+        }
+      ]
+    },
+    {
+      "stage": "whistler_vgh",
+      "corners": 5,
+      "endpointTranslationM": 42.463892308014934,
+      "finalHeadingDifferenceRad": 0,
+      "maxTranslationM": 42.536660617524724,
+      "cornerRows": [
+        {
+          "metres": 112800,
+          "from": null,
+          "to": "Taylor Way",
+          "radiusM": 29.201343123114533
+        },
+        {
+          "metres": 113900,
+          "from": "Taylor Way",
+          "to": "Marine Drive",
+          "radiusM": 29.775198037056334
+        },
+        {
+          "metres": 120180,
+          "from": "West Georgia Street",
+          "to": "Howe Street",
+          "radiusM": 25.70033396903793
+        },
+        {
+          "metres": 123200,
+          "from": "Granville Street",
+          "to": "West 12th Avenue",
+          "radiusM": 25.448530661586606
+        },
+        {
+          "metres": 124060,
+          "from": "West 12th Avenue",
+          "to": "Oak Street",
+          "radiusM": 26.274303721630275
+        }
+      ]
+    }
+  ]
+}

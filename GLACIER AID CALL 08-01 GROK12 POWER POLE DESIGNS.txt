@@ -1,0 +1,38 @@
+as to the North-line 55kV overhead poles can you give some reference images from the 1950's to the 2020's with a text description so that Claude does this right? this is again for Glacier Aid Call my racing game we talked about earlier today, we want to get correct 3D modeling i want the poles that resemble "4's" and how that changed to the ones that look like "]-" insulator design that came later for reduced raptor electrocution chances, that Puget Sound Energy / Puget Power used over those decades. get the most accurate reference photos you can
+
+Thought for 50s
+
+PSE/Puget Power (and predecessors) 55 kV (and similar subtransmission) overhead wood-pole construction evolved from classic braced-crossarm “4”-looking pin-insulator designs to more compact horizontal line-post (armless or near-armless) configurations that improve clearances and reduce raptor electrocution risk. The Electron-area / Electron Heights–Enumclaw corridor is a real historical 55 kV system that PSE has been converting toward 115 kV standards. 
+
+pse.com
+
+Early / classic “4”-style poles (roughly early 1900s through mid-20th century, still visible or representative into later decades)These are single wood poles (typically cedar/fir, 40–55+ ft class, often with 9–11 in tops in heavier construction) carrying pin-type multi-piece porcelain insulators.Configuration: Usually a main wooden (or later metal) crossarm bolted to the pole, often with wood/metal braces. From the side the pole + arm + diagonal brace commonly reads as a “4”. Phases are typically arranged in a flat or equilateral/flat-triangular layout (commonly ~6 ft spacing in early practice). One phase often on a short top arm or pole-top pin; the other two on the main arm. Pins were galvanized malleable iron (pipe-style or similar); insulators were multi-skirt porcelain (e.g., early Locke/Thomas multipart types rated for ~60 kV class on the original Electron lines).
+Historical context: The original Puget Sound Power Co. Electron lines (built ~1903, operated at 55 kV) used this style of wooden-pole construction with triangular spacing and pin insulators. Contemporary descriptions and photos show poles set on ~125 ft spans (longer later), with the arm/brace geometry that produces the “4” silhouette. Similar construction persisted regionally for decades on subtransmission. 
+
+reference.insulators.info
+
+Visual cues for modeling: Weathered/treated round wood pole; horizontal crossarm with visible through-bolts and angled braces; chunky multi-petticoat porcelain pins; often underbuild or communication attachments lower down on later examples; guys common on angles/dead-ends. Early photos (e.g., 1903–1906 Electron/Sumner/Pacific WA area lines parallel to interurban) show this exact family of structures.
+
+Reference starting points: University of Washington digital collections (Puget Power / Electron plant construction photos, e.g., “Transmission line poles east of Sumner, August 10, 1903”); insulator collector sites documenting Electron–Seattle 55 kV poles with Locke/Thomas M-series multipart insulators.Transition and later “]-” / horizontal post (HPA/HPD-style) designs (later 20th century into 2000s–2020s)Utilities shifted toward armless or reduced-arm construction using horizontal line-post insulators mounted directly to the pole. These stick out sideways like brackets or a “]” (or series of them), producing a cleaner vertical profile with the conductors held away from the pole on the posts.Configuration (PSE terminology for similar 115 kV practice, applied as 55 kV lines were rebuilt/upgraded):HPA (horizontal post alternating): Posts alternate sides of the pole.
+HPD (horizontal post directional): Posts oriented more consistently (often one side dominant).
+Single wood (or later glu-lam rectangular laminated, fiberglass, or steel) poles are common along roads; H-frames appear in rights-of-way. Polymer or porcelain line-post insulators (longer units for the voltage class) clamp or support the conductors. This is compact, reduces visual bulk, and supports better phase-to-phase / phase-to-ground separation.
+
+Raptor / avian protection driver: Traditional crossarm pin construction creates convenient perches where a large bird’s wingspan or body can bridge energized parts or energized-to-grounded hardware. Horizontal posts, increased separation, bird guards/covers, perch deterrents, and avian-safe standards reduce that risk. PSE’s avian program explicitly uses covers, guards, safe spacing, and avian-safe new construction in habitat areas; industry practice (including for subtransmission) favors isolation + insulation and designs that limit bridging opportunities. Newer poles on upgraded corridors follow these standards. 
+
+pse.com
+
+Visual cues for modeling (2020s examples on rebuilt/ upgraded lines): Cleaner pole shaft; long horizontal posts protruding (often polymer with sheds, clamp-top); conductors attached at the outer ends; possible distribution underbuild lower on the pole; modern hardware, possible fiber, and fewer classic wooden crossarms. Glu-lam or non-wood poles appear in recent reliability/wildfire work. Spans and clearances meet current NESC practice for the rebuilt voltage.
+
+PSE’s own structures glossary illustrates typical 115 kV single-pole HPA/HPD (with/without underbuild), glu-lam, steel, and H-frame examples—the designs used when converting the old 55 kV Electron Heights–Enumclaw corridor. 
+
+pse.com
+
+Practical guidance for accurate 3D modeling in Glacier Aid Call1950s–1970s-ish look: Emphasize the braced crossarm “4” silhouette, multi-piece porcelain pin insulators, wood texture/weathering, and triangular/flat phase arrangement. Keep spans and heights consistent with early Northwest practice (shorter spans, substantial tops).
+Later / raptor-mitigated look: Switch to horizontal line-post brackets (“]-” profile), alternating or directional mounting, longer polymer/porcelain posts, and cleaner poles. Add avian covers/guards or increased separation where appropriate for modern accuracy.
+Continuity: Many corridors mixed eras for decades (old poles beside newer ones, double poles during transfers). The Electron Heights–Enumclaw work explicitly replaced/rebuilt large stretches of the old 55 kV plant to higher-voltage standards using modern structures.
+Materials/details: Early = wood poles + porcelain multipart + iron pins + wood/metal braces. Later = wood/glu-lam/steel + horizontal posts + modern clamps + avian hardware. Always include realistic guy wires, hardware weathering, and possible underbuild or communication attachments for Pacific Northwest rural/roadside authenticity.
+
+Public historical photos (UW collections, early insulator documentation of the Electron lines) and PSE’s current structure glossary / avian materials give the most direct visual references. Search terms that work well: “Electron transmission poles Puget,” “Puget Sound Power 55 kV,” “PSE HPA HPD transmission,” “horizontal line post insulator wood pole,” and “avian safe utility pole construction.” These will yield the braced “4” silhouettes versus the side-mounted post “]-” family used by PSE over the decades.
+
+4 web pages
+

@@ -1,0 +1,1668 @@
+{
+  "note": "Selected exit 231 (Chuckanut Drive / North Burlington Boulevard) movements from chuckanut231_interchange_candidates.json: the three movements whose only mapped path U-turns through unnamed side streets (NB exit to SR-11 south, SB exit to SR-11 south, SB-on-SR-11 to I-5 north) are NOT selected; the legacy frac rows keep those choices. 2026-09-18. Seam datum declared per end (seamDatum) where the host is on its own structure approach.",
+  "interchange": "chuckanut231",
+  "paths": [
+    {
+      "nodes": [
+        323169491,
+        2322218682,
+        323169494,
+        323169495,
+        323169496,
+        2322218804,
+        36868726,
+        36868727,
+        2322218699,
+        243588184,
+        2322218544,
+        243588185,
+        2322218575,
+        36868732,
+        2322218704,
+        36868733,
+        2322218626,
+        243588188,
+        36868735,
+        36868737,
+        243588191,
+        2017700395,
+        243588192,
+        2017700396,
+        3962866021,
+        2017700369,
+        3962866022,
+        3962866023,
+        3962866024,
+        2017700384
+      ],
+      "coordinates": [
+        [
+          -122.3363493,
+          48.4862652
+        ],
+        [
+          -122.3366281,
+          48.4859489
+        ],
+        [
+          -122.3369579,
+          48.4854959
+        ],
+        [
+          -122.3372268,
+          48.4852109
+        ],
+        [
+          -122.3375774,
+          48.4849062
+        ],
+        [
+          -122.3376903,
+          48.4848277
+        ],
+        [
+          -122.3378345,
+          48.4847735
+        ],
+        [
+          -122.3379365,
+          48.4847341
+        ],
+        [
+          -122.3380354,
+          48.484709
+        ],
+        [
+          -122.3381681,
+          48.4846881
+        ],
+        [
+          -122.3382788,
+          48.4846886
+        ],
+        [
+          -122.3383912,
+          48.4846995
+        ],
+        [
+          -122.338487,
+          48.4847171
+        ],
+        [
+          -122.3385629,
+          48.484745
+        ],
+        [
+          -122.3386614,
+          48.4847866
+        ],
+        [
+          -122.3387095,
+          48.4848136
+        ],
+        [
+          -122.3387979,
+          48.4848788
+        ],
+        [
+          -122.3388498,
+          48.4849428
+        ],
+        [
+          -122.338893,
+          48.4850775
+        ],
+        [
+          -122.3388939,
+          48.4852265
+        ],
+        [
+          -122.3388774,
+          48.4853693
+        ],
+        [
+          -122.3388066,
+          48.4855163
+        ],
+        [
+          -122.3387745,
+          48.4855581
+        ],
+        [
+          -122.3386316,
+          48.4856844
+        ],
+        [
+          -122.3385923,
+          48.4856917
+        ],
+        [
+          -122.3385556,
+          48.4857036
+        ],
+        [
+          -122.3385005,
+          48.4857344
+        ],
+        [
+          -122.3384627,
+          48.4857751
+        ],
+        [
+          -122.3384459,
+          48.4858216
+        ],
+        [
+          -122.3384517,
+          48.4858692
+        ]
+      ],
+      "wayIds": [
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        29380486,
+        1427558236,
+        1427558236,
+        1427558235,
+        1427558235,
+        1427558235,
+        1427558235
+      ],
+      "lengthM": 404.28189918402114,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": 1,
+      "toRoad": "chuckanut_sr11",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.36352846940769307,
+        "metres": 38382.77808998888
+      },
+      "destinationPin": {
+        "gapM": 0.15383144230778756,
+        "metres": 1240.0
+      },
+      "kind": "exit",
+      "id": "chuckanut231_i5_sb_exit_north",
+      "automatic": false,
+      "label": "EXIT 231  CHUCKANUT DR  SR-11 / BOW-EDISON",
+      "ways": [
+        {
+          "id": 29380486,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Chuckanut Drive;Burlington",
+            "destination:ref": "SR 11 North",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1427558236,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 1427558235,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "lane_markings": "yes",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.0,
+        "reason": "chuckanut_sr11 km 1.24-1.33 is the structure approach descending from the SR-11 overpass of I-5 (deck 14.3-16 m; bare DEM 12 m); the host ease holds the seam sample 2.6-2.75 m above the bare-earth ramp end. Measured 2026-09-18; ramp end blends up to the host."
+      }
+    },
+    {
+      "nodes": [
+        323169497,
+        2322218586,
+        2028914068,
+        2322218573,
+        2322218775,
+        323169498,
+        2322218768,
+        323169499,
+        323169500,
+        323169501,
+        323169502,
+        2028914071,
+        7125240950,
+        7125240949,
+        7125240948,
+        7125240947,
+        3327453213,
+        2028914098,
+        2028914077,
+        3327453214,
+        3327453215,
+        3327453216,
+        3327449160,
+        3327453204,
+        2936285831,
+        3327453205,
+        3327453206,
+        3327453207,
+        2028914070,
+        2028914087,
+        2028958038,
+        6269327730,
+        2040485917,
+        2716382794,
+        2716382799,
+        2716382801
+      ],
+      "coordinates": [
+        [
+          -122.3402257,
+          48.4823028
+        ],
+        [
+          -122.3395467,
+          48.4826792
+        ],
+        [
+          -122.3393287,
+          48.4827903
+        ],
+        [
+          -122.3391155,
+          48.4828823
+        ],
+        [
+          -122.3388489,
+          48.4829796
+        ],
+        [
+          -122.3385399,
+          48.483067
+        ],
+        [
+          -122.3381874,
+          48.483147
+        ],
+        [
+          -122.3378402,
+          48.4831965
+        ],
+        [
+          -122.3375023,
+          48.4832345
+        ],
+        [
+          -122.3371251,
+          48.4832647
+        ],
+        [
+          -122.3367871,
+          48.4833078
+        ],
+        [
+          -122.3364382,
+          48.4833401
+        ],
+        [
+          -122.3361835,
+          48.48341
+        ],
+        [
+          -122.3360467,
+          48.483466
+        ],
+        [
+          -122.3359501,
+          48.4834856
+        ],
+        [
+          -122.335867,
+          48.4834891
+        ],
+        [
+          -122.3357978,
+          48.4834809
+        ],
+        [
+          -122.3357414,
+          48.4834445
+        ],
+        [
+          -122.335667,
+          48.48342
+        ],
+        [
+          -122.3355847,
+          48.483412
+        ],
+        [
+          -122.3355028,
+          48.4834215
+        ],
+        [
+          -122.3354294,
+          48.4834475
+        ],
+        [
+          -122.3353719,
+          48.4834873
+        ],
+        [
+          -122.3353369,
+          48.4835353
+        ],
+        [
+          -122.3353254,
+          48.4835881
+        ],
+        [
+          -122.3353386,
+          48.4836408
+        ],
+        [
+          -122.3353753,
+          48.4836884
+        ],
+        [
+          -122.3354319,
+          48.4837264
+        ],
+        [
+          -122.3355033,
+          48.4837512
+        ],
+        [
+          -122.3355548,
+          48.4837592
+        ],
+        [
+          -122.3356537,
+          48.4838031
+        ],
+        [
+          -122.3356913,
+          48.4838345
+        ],
+        [
+          -122.3357949,
+          48.4839365
+        ],
+        [
+          -122.3359123,
+          48.4840646
+        ],
+        [
+          -122.3361212,
+          48.4842336
+        ],
+        [
+          -122.3364592,
+          48.4844488
+        ]
+      ],
+      "wayIds": [
+        29380489,
+        29380489,
+        29380489,
+        29380489,
+        29380489,
+        29380489,
+        29380489,
+        29380489,
+        29380489,
+        29380489,
+        29380489,
+        762571752,
+        762571752,
+        762571752,
+        762571752,
+        762571752,
+        1427558229,
+        1427558229,
+        1427558228,
+        1427558228,
+        1427558228,
+        1427558228,
+        1427558227,
+        1427558227,
+        1427558226,
+        1427558226,
+        1427558226,
+        1427558226,
+        1427558225,
+        22709235,
+        22709235,
+        22709235,
+        22709235,
+        22709235,
+        22709235
+      ],
+      "lengthM": 539.5982653379401,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": -1,
+      "toRoad": "chuckanut_sr11",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 17.7122965882116,
+        "metres": 38912.712342561674
+      },
+      "destinationPin": {
+        "gapM": 0.37133284647984754,
+        "metres": 1022.5453100525623
+      },
+      "kind": "exit",
+      "id": "chuckanut231_i5_nb_exit_north",
+      "automatic": false,
+      "label": "EXIT 231  CHUCKANUT DR  SR-11 / BOW-EDISON",
+      "ways": [
+        {
+          "id": 29380489,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Chuckanut Drive Bow; Edison; Burlington",
+            "destination:ref": "SR 11 North",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 762571752,
+          "tags": {
+            "destination": "Chuckanut Drive Bow; Edison; Burlington",
+            "destination:ref": "SR 11 North",
+            "highway": "motorway_link",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1427558229,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1427558228,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1427558227,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate"
+          }
+        },
+        {
+          "id": 1427558226,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1427558225,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate"
+          }
+        },
+        {
+          "id": 22709235,
+          "tags": {
+            "alt_name": "Chuckanut Drive",
+            "highway": "secondary",
+            "lanes": "1",
+            "layer": "1",
+            "name": "State Highway 11",
+            "old_ref": "US 99 ALT;PSH 1-CD (Old US 99;PSH 1)",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "State Highway 11",
+            "tiger:name_base_1": "Chuckanut"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 17.7122965882116,
+        "destinationGapM": 0.37133284647984754,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        2017700370,
+        3962866025,
+        3962866026,
+        3962866027,
+        2017700385,
+        3962866013,
+        2017700380,
+        3962866014,
+        3962866015,
+        3962866016,
+        2017700403,
+        3962866017,
+        2017700389,
+        362468278,
+        323169478,
+        323169479,
+        323169480,
+        323169481,
+        323169482,
+        2322218674,
+        323169483,
+        2322218568,
+        2322218602,
+        2322218619,
+        323169484,
+        2322218607,
+        323169485,
+        2322218790,
+        323169489
+      ],
+      "coordinates": [
+        [
+          -122.3384728,
+          48.4859054
+        ],
+        [
+          -122.3385129,
+          48.4859408
+        ],
+        [
+          -122.3385667,
+          48.4859671
+        ],
+        [
+          -122.3386296,
+          48.4859819
+        ],
+        [
+          -122.3386962,
+          48.485984
+        ],
+        [
+          -122.338746,
+          48.4859769
+        ],
+        [
+          -122.3387921,
+          48.4859628
+        ],
+        [
+          -122.3388466,
+          48.4859323
+        ],
+        [
+          -122.3388843,
+          48.4858921
+        ],
+        [
+          -122.3389014,
+          48.4858462
+        ],
+        [
+          -122.3388963,
+          48.485799
+        ],
+        [
+          -122.3388834,
+          48.485773
+        ],
+        [
+          -122.3388637,
+          48.485749
+        ],
+        [
+          -122.3389071,
+          48.4856103
+        ],
+        [
+          -122.3389562,
+          48.4854431
+        ],
+        [
+          -122.3389919,
+          48.4853098
+        ],
+        [
+          -122.3390017,
+          48.4851487
+        ],
+        [
+          -122.3389602,
+          48.4849383
+        ],
+        [
+          -122.3388705,
+          48.4845686
+        ],
+        [
+          -122.3388557,
+          48.4844283
+        ],
+        [
+          -122.3388459,
+          48.4843007
+        ],
+        [
+          -122.338862,
+          48.4841989
+        ],
+        [
+          -122.3388996,
+          48.484036
+        ],
+        [
+          -122.3389375,
+          48.4839109
+        ],
+        [
+          -122.3390118,
+          48.4837752
+        ],
+        [
+          -122.3391226,
+          48.4836123
+        ],
+        [
+          -122.3392457,
+          48.4834838
+        ],
+        [
+          -122.3396323,
+          48.483158
+        ],
+        [
+          -122.339982,
+          48.4827906
+        ]
+      ],
+      "wayIds": [
+        1427558233,
+        1427558233,
+        1427558233,
+        1427558233,
+        1427558232,
+        1427558232,
+        393080329,
+        393080329,
+        393080329,
+        393080329,
+        1427558238,
+        1427558238,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484
+      ],
+      "lengthM": 408.6451428778183,
+      "fabricatedEdges": 0,
+      "fromRoad": "chuckanut_sr11",
+      "fromDir": 1,
+      "toRoad": "harborview_i5",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 1.0549369602316923,
+        "metres": 1244.336501697314
+      },
+      "destinationPin": {
+        "gapM": 0.1806516170117647,
+        "metres": 38858.20041511512
+      },
+      "kind": "entry",
+      "id": "chuckanut231_i5_sb_entry_from_south",
+      "automatic": false,
+      "label": "I-5 SOUTH / MOUNT VERNON / SEATTLE",
+      "ways": [
+        {
+          "id": 1427558233,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 1427558232,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 393080329,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 1427558238,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 29380484,
+          "tags": {
+            "bicycle": "yes",
+            "FIXME": "Is construction done?",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 3.0,
+        "reason": "chuckanut_sr11 km 1.24-1.33 is the structure approach descending from the SR-11 overpass of I-5 (deck 14.3-16 m; bare DEM 12 m); the host ease holds the seam sample 2.6-2.75 m above the bare-earth ramp end. Measured 2026-09-18; ramp end blends up to the host."
+      }
+    },
+    {
+      "nodes": [
+        243598645,
+        2017700390,
+        2017700387,
+        2017700393,
+        2017700367,
+        12793485153,
+        2017700399,
+        2017700385,
+        3962866013,
+        2017700380,
+        3962866014,
+        3962866015,
+        3962866016,
+        2017700403,
+        3962866017,
+        2017700389,
+        362468278,
+        323169478,
+        323169479,
+        323169480,
+        323169481,
+        323169482,
+        2322218674,
+        323169483,
+        2322218568,
+        2322218602,
+        2322218619,
+        323169484,
+        2322218607,
+        323169485,
+        2322218790,
+        323169489
+      ],
+      "coordinates": [
+        [
+          -122.3385881,
+          48.4866387
+        ],
+        [
+          -122.3386358,
+          48.4864879
+        ],
+        [
+          -122.3386448,
+          48.486385
+        ],
+        [
+          -122.338629,
+          48.4862565
+        ],
+        [
+          -122.3385918,
+          48.4861429
+        ],
+        [
+          -122.338619,
+          48.486073
+        ],
+        [
+          -122.3386618,
+          48.4860297
+        ],
+        [
+          -122.3386962,
+          48.485984
+        ],
+        [
+          -122.338746,
+          48.4859769
+        ],
+        [
+          -122.3387921,
+          48.4859628
+        ],
+        [
+          -122.3388466,
+          48.4859323
+        ],
+        [
+          -122.3388843,
+          48.4858921
+        ],
+        [
+          -122.3389014,
+          48.4858462
+        ],
+        [
+          -122.3388963,
+          48.485799
+        ],
+        [
+          -122.3388834,
+          48.485773
+        ],
+        [
+          -122.3388637,
+          48.485749
+        ],
+        [
+          -122.3389071,
+          48.4856103
+        ],
+        [
+          -122.3389562,
+          48.4854431
+        ],
+        [
+          -122.3389919,
+          48.4853098
+        ],
+        [
+          -122.3390017,
+          48.4851487
+        ],
+        [
+          -122.3389602,
+          48.4849383
+        ],
+        [
+          -122.3388705,
+          48.4845686
+        ],
+        [
+          -122.3388557,
+          48.4844283
+        ],
+        [
+          -122.3388459,
+          48.4843007
+        ],
+        [
+          -122.338862,
+          48.4841989
+        ],
+        [
+          -122.3388996,
+          48.484036
+        ],
+        [
+          -122.3389375,
+          48.4839109
+        ],
+        [
+          -122.3390118,
+          48.4837752
+        ],
+        [
+          -122.3391226,
+          48.4836123
+        ],
+        [
+          -122.3392457,
+          48.4834838
+        ],
+        [
+          -122.3396323,
+          48.483158
+        ],
+        [
+          -122.339982,
+          48.4827906
+        ]
+      ],
+      "wayIds": [
+        191173535,
+        191173535,
+        191173535,
+        191173535,
+        191173535,
+        191173535,
+        191173535,
+        1427558232,
+        1427558232,
+        393080329,
+        393080329,
+        393080329,
+        393080329,
+        1427558238,
+        1427558238,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484,
+        29380484
+      ],
+      "lengthM": 464.34290019995836,
+      "fabricatedEdges": 0,
+      "fromRoad": "chuckanut_sr11",
+      "fromDir": -1,
+      "toRoad": "harborview_i5",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.7846824488147646,
+        "metres": 1327.0645553176842
+      },
+      "destinationPin": {
+        "gapM": 0.1806516170117647,
+        "metres": 38858.20041511512
+      },
+      "kind": "entry",
+      "id": "chuckanut231_i5_sb_entry_from_north",
+      "automatic": false,
+      "label": "I-5 SOUTH / MOUNT VERNON / SEATTLE",
+      "ways": [
+        {
+          "id": 191173535,
+          "tags": {
+            "highway": "secondary",
+            "old_ref": "US 99 ALT;PSH 1-CD (Old US 99;PSH 1)",
+            "oneway": "yes",
+            "ref": "SR 11",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1427558232,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 393080329,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 1427558238,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 29380484,
+          "tags": {
+            "bicycle": "yes",
+            "FIXME": "Is construction done?",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        2017700370,
+        3962866025,
+        3962866026,
+        3962866027,
+        2017700385,
+        3962866013,
+        2017700380,
+        3962866014,
+        3962866015,
+        3962866016,
+        2017700403,
+        3962866017,
+        2017700389,
+        3962866018,
+        3962866019,
+        3962866020,
+        2017700396,
+        3962866021,
+        2017700369,
+        2017700400,
+        2017700401,
+        2017700368,
+        2716382805,
+        2017700371,
+        323073709,
+        2040485928,
+        2716382801,
+        2716382796,
+        2716382792,
+        2716382789,
+        2716382786,
+        6269327581,
+        2716382780,
+        2716382778,
+        3327452017,
+        2716382775,
+        6403200339,
+        6403200341,
+        6403200340,
+        2716382772,
+        2716382773,
+        2716382774,
+        2716382777,
+        2716382781,
+        2716382788,
+        2716382795,
+        2716382798,
+        2716382804,
+        2716382806,
+        2716382810,
+        2716382811,
+        2716382813,
+        2716382815,
+        2716382816,
+        2716382817,
+        2716382818
+      ],
+      "coordinates": [
+        [
+          -122.3384728,
+          48.4859054
+        ],
+        [
+          -122.3385129,
+          48.4859408
+        ],
+        [
+          -122.3385667,
+          48.4859671
+        ],
+        [
+          -122.3386296,
+          48.4859819
+        ],
+        [
+          -122.3386962,
+          48.485984
+        ],
+        [
+          -122.338746,
+          48.4859769
+        ],
+        [
+          -122.3387921,
+          48.4859628
+        ],
+        [
+          -122.3388466,
+          48.4859323
+        ],
+        [
+          -122.3388843,
+          48.4858921
+        ],
+        [
+          -122.3389014,
+          48.4858462
+        ],
+        [
+          -122.3388963,
+          48.485799
+        ],
+        [
+          -122.3388834,
+          48.485773
+        ],
+        [
+          -122.3388637,
+          48.485749
+        ],
+        [
+          -122.3388191,
+          48.4857164
+        ],
+        [
+          -122.3387623,
+          48.4856936
+        ],
+        [
+          -122.338698,
+          48.4856826
+        ],
+        [
+          -122.3386316,
+          48.4856844
+        ],
+        [
+          -122.3385923,
+          48.4856917
+        ],
+        [
+          -122.3385556,
+          48.4857036
+        ],
+        [
+          -122.3383672,
+          48.4857086
+        ],
+        [
+          -122.3382187,
+          48.4856618
+        ],
+        [
+          -122.3380737,
+          48.4855855
+        ],
+        [
+          -122.3379859,
+          48.4854857
+        ],
+        [
+          -122.3378009,
+          48.485375
+        ],
+        [
+          -122.3375735,
+          48.4852058
+        ],
+        [
+          -122.3367316,
+          48.4846421
+        ],
+        [
+          -122.3364592,
+          48.4844488
+        ],
+        [
+          -122.3360753,
+          48.4841269
+        ],
+        [
+          -122.3359353,
+          48.483994
+        ],
+        [
+          -122.3358831,
+          48.4839317
+        ],
+        [
+          -122.3358225,
+          48.4838431
+        ],
+        [
+          -122.3358102,
+          48.4837889
+        ],
+        [
+          -122.3358016,
+          48.4837406
+        ],
+        [
+          -122.3358121,
+          48.4836779
+        ],
+        [
+          -122.335843,
+          48.4836299
+        ],
+        [
+          -122.3358511,
+          48.4835779
+        ],
+        [
+          -122.3359783,
+          48.4835167
+        ],
+        [
+          -122.33615,
+          48.4834589
+        ],
+        [
+          -122.3362868,
+          48.4834287
+        ],
+        [
+          -122.3364482,
+          48.4834116
+        ],
+        [
+          -122.3367072,
+          48.4834116
+        ],
+        [
+          -122.3370415,
+          48.4834586
+        ],
+        [
+          -122.3372755,
+          48.4835666
+        ],
+        [
+          -122.3374719,
+          48.4837411
+        ],
+        [
+          -122.3375345,
+          48.4839184
+        ],
+        [
+          -122.3375178,
+          48.4840762
+        ],
+        [
+          -122.3374551,
+          48.4841953
+        ],
+        [
+          -122.3363825,
+          48.485389
+        ],
+        [
+          -122.3360714,
+          48.4858322
+        ],
+        [
+          -122.3358374,
+          48.486303
+        ],
+        [
+          -122.3356118,
+          48.4869787
+        ],
+        [
+          -122.3354718,
+          48.487552
+        ],
+        [
+          -122.3354133,
+          48.4880338
+        ],
+        [
+          -122.3354018,
+          48.4884059
+        ],
+        [
+          -122.3353998,
+          48.488734
+        ],
+        [
+          -122.3354546,
+          48.4891331
+        ]
+      ],
+      "wayIds": [
+        1427558233,
+        1427558233,
+        1427558233,
+        1427558233,
+        1427558232,
+        1427558232,
+        393080329,
+        393080329,
+        393080329,
+        393080329,
+        1427558238,
+        1427558238,
+        1427558237,
+        1427558237,
+        1427558237,
+        1427558237,
+        1427558236,
+        1427558236,
+        191173539,
+        191173539,
+        191173539,
+        191173539,
+        191173539,
+        191173534,
+        193532916,
+        216252937,
+        266063000,
+        266063000,
+        266063000,
+        266063000,
+        266063000,
+        266063000,
+        266063000,
+        1427558231,
+        1427558231,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998,
+        266062998
+      ],
+      "lengthM": 1178.914550564478,
+      "fabricatedEdges": 0,
+      "fromRoad": "chuckanut_sr11",
+      "fromDir": 1,
+      "toRoad": "harborview_i5",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 1.0549369602316923,
+        "metres": 1244.336501697314
+      },
+      "destinationPin": {
+        "gapM": 19.580860442851186,
+        "metres": 38057.43333333338
+      },
+      "kind": "entry",
+      "id": "chuckanut231_i5_nb_entry_from_south",
+      "automatic": false,
+      "label": "I-5 NORTH / BELLINGHAM",
+      "ways": [
+        {
+          "id": 1427558233,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 1427558232,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 393080329,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 1427558238,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 1427558237,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 1427558236,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes",
+            "surface": "concrete"
+          }
+        },
+        {
+          "id": 191173539,
+          "tags": {
+            "highway": "secondary",
+            "lanes": "1",
+            "old_ref": "US 99 ALT;PSH 1-CD (Old US 99;PSH 1)",
+            "oneway": "yes",
+            "ref": "SR 11",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 191173534,
+          "tags": {
+            "alt_name": "Chuckanut Drive",
+            "highway": "secondary",
+            "lanes": "2",
+            "layer": "1",
+            "name": "State Highway 11",
+            "old_ref": "US 99 ALT;PSH 1-CD (Old US 99;PSH 1)",
+            "ref": "SR 11",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "State Highway 11",
+            "tiger:name_base_1": "Chuckanut"
+          }
+        },
+        {
+          "id": 193532916,
+          "tags": {
+            "alt_name": "Chuckanut Drive",
+            "bridge": "yes",
+            "highway": "secondary",
+            "lanes": "2",
+            "layer": "1",
+            "name": "State Highway 11",
+            "old_ref": "US 99 ALT;PSH 1-CD (Old US 99;PSH 1)",
+            "ref": "SR 11",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "State Highway 11",
+            "tiger:name_base_1": "Chuckanut"
+          }
+        },
+        {
+          "id": 216252937,
+          "tags": {
+            "alt_name": "Chuckanut Drive",
+            "highway": "secondary",
+            "lanes": "2",
+            "layer": "1",
+            "name": "State Highway 11",
+            "old_ref": "US 99 ALT;PSH 1-CD (Old US 99;PSH 1)",
+            "ref": "SR 11",
+            "surface": "concrete",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "State Highway 11",
+            "tiger:name_base_1": "Chuckanut"
+          }
+        },
+        {
+          "id": 266063000,
+          "tags": {
+            "alt_name": "Chuckanut Drive",
+            "highway": "secondary",
+            "lanes": "1",
+            "layer": "1",
+            "name": "State Highway 11",
+            "old_ref": "US 99 ALT;PSH 1-CD (Old US 99;PSH 1)",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "State Highway 11",
+            "tiger:name_base_1": "Chuckanut"
+          }
+        },
+        {
+          "id": 1427558231,
+          "tags": {
+            "highway": "secondary",
+            "junction": "roundabout",
+            "name": "WA 11",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 266062998,
+          "tags": {
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 1.0549369602316923,
+        "destinationGapM": 19.580860442851186,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 3.0,
+        "reason": "chuckanut_sr11 km 1.24-1.33 is the structure approach descending from the SR-11 overpass of I-5 (deck 14.3-16 m; bare DEM 12 m); the host ease holds the seam sample 2.6-2.75 m above the bare-earth ramp end. Measured 2026-09-18; ramp end blends up to the host."
+      }
+    }
+  ]
+}

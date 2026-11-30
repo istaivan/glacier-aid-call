@@ -1,0 +1,44 @@
+{
+  "note": "Prepared geometry only; runtime registration and driving checks are separate. No existing corridor changed.",
+  "rows": [
+    {
+      "id": "everson_north_circle_685999132_reverse",
+      "lengthM": 106.52837945351258,
+      "count": 23,
+      "maxGrade": 0.01865309881877005,
+      "minRadiusM": 14.904327535351555,
+      "adaptation": [
+        {
+          "delta": [
+            0.6901262972623528,
+            0.07569664918207764
+          ],
+          "dz": -0.19649998813329717,
+          "host": "everson_north",
+          "metres": 95.71999905066386,
+          "planarM": 0.6942652870988437
+        },
+        {
+          "delta": [
+            0.018327579881038503,
+            -0.06272099432834466
+          ],
+          "dz": 0.25,
+          "host": "baker_stjoe",
+          "metres": 75313.86537187923,
+          "planarM": 0.06534388505309499
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0.0000011172836877904047
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ]
+    }
+  ]
+}

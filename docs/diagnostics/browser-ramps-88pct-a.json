@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "whatcom_lakes_stjoe",
+    "stage": "harborview_i5",
+    "distance": 45837.492655712216
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "routeIntent": [],
+  "checks": {
+    "intent": false,
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": true,
+    "rampSelection": "kincaid_i5_sb_exit_east,kincaid_i5_nb_exit_east,kincaid_i5_nb_entry_from_east,lakeway_i5_sb_exit_east,lakeway_i5_nb_exit_west,chuckanut231_i5_nb_exit_north,chuckanut231_i5_nb_entry_from_south",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 1
+  },
+  "skytrain": null,
+  "kernelVersion": 791
+}

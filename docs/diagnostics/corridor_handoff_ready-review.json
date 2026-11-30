@@ -1,0 +1,186 @@
+{
+  "review": [
+    {
+      "id": "point_roberts_bc99_north",
+      "end": 0,
+      "planarM": 16.167110298313624,
+      "heightM": 42.104191358169395,
+      "reason": "Unreviewed seam"
+    },
+    {
+      "id": "point_roberts_bc99_north",
+      "maxGrade": 0.4971421563937022,
+      "minRadiusM": 223.75623990400453
+    },
+    {
+      "id": "bc99_point_roberts_south",
+      "end": 1,
+      "planarM": 0.44404529359384176,
+      "heightM": 42.473908033723944,
+      "reason": "Unreviewed seam"
+    },
+    {
+      "id": "bc99_point_roberts_south",
+      "maxGrade": 0.7901843621850829,
+      "minRadiusM": 97.31287988743082
+    }
+  ],
+  "rows": [
+    {
+      "id": "i5_peacearch_north",
+      "lengthM": 239.6408627831885,
+      "count": 13,
+      "maxGrade": 0.018612920495951965,
+      "minRadiusM": 164.32000143230906,
+      "adaptation": [
+        {
+          "delta": [
+            -11.554094623376436,
+            -13.266880931870446
+          ],
+          "dz": -0.36694752776557493,
+          "host": "i5_north_peacearch",
+          "metres": 33430.30368766915,
+          "planarM": 17.592817631816793
+        },
+        {
+          "delta": [
+            0.17173602020233147,
+            0.22535276849822594
+          ],
+          "dz": -0.056805894331567686,
+          "host": "peacearch_vgh",
+          "metres": 35725.895339837094,
+          "planarM": 0.28333219179039754
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.5369330930734577e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 2.8367482940439004e-7
+        }
+      ]
+    },
+    {
+      "id": "peacearch_i5_south",
+      "lengthM": 237.65406355986153,
+      "count": 13,
+      "maxGrade": 0.01849074032600344,
+      "minRadiusM": 142.03105560282512,
+      "adaptation": [
+        {
+          "delta": [
+            11.372099359746983,
+            14.922698886922205
+          ],
+          "dz": -0.01858856458736291,
+          "host": "peacearch_vgh",
+          "metres": 35652.39132213048,
+          "planarM": 18.761971802497385
+        },
+        {
+          "delta": [
+            0.06292782550021059,
+            0.06034665233357828
+          ],
+          "dz": 0.06666410480476515,
+          "host": "i5_north_peacearch",
+          "metres": 33358.09878472713,
+          "planarM": 0.0871873251685973
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 4.551880277148257e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 3.6273933545771797e-7
+        }
+      ]
+    },
+    {
+      "id": "point_roberts_bc99_north",
+      "lengthM": 331.9228909385787,
+      "count": 18,
+      "maxGrade": 0.4971421563937022,
+      "minRadiusM": 223.75623990400453,
+      "adaptation": [
+        {
+          "delta": [
+            -9.220746227308268,
+            -13.279807770047682
+          ],
+          "dz": 42.104191358169395,
+          "host": "point_roberts_vgh",
+          "metres": 18482.721200557346,
+          "planarM": 16.167110298313624
+        },
+        {
+          "delta": [
+            0.22663644964501373,
+            0.3412172917646217
+          ],
+          "dz": 1.2328872970766467,
+          "host": "peacearch_vgh",
+          "metres": 64943.37303861262,
+          "planarM": 0.4096258298824426
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 5.317533791071583e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 2.9010240432114642e-8
+        }
+      ]
+    },
+    {
+      "id": "bc99_point_roberts_south",
+      "lengthM": 177.5968483198974,
+      "count": 10,
+      "maxGrade": 0.7901843621850829,
+      "minRadiusM": 97.31287988743082,
+      "adaptation": [
+        {
+          "delta": [
+            11.597829551492893,
+            17.46156004444572
+          ],
+          "dz": 1.732456628915366,
+          "host": "peacearch_vgh",
+          "metres": 64942.751829041285,
+          "planarM": 20.96224533515589
+        },
+        {
+          "delta": [
+            0.19500960532235467,
+            0.3989329224253879
+          ],
+          "dz": 42.473908033723944,
+          "host": "point_roberts_vgh",
+          "metres": 18638.14591475532,
+          "planarM": 0.44404529359384176
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 5.519718282442909e-8
+        },
+        {
+          "planarM": 0,
+          "heightM": 5.630208192997088e-7
+        }
+      ]
+    }
+  ]
+}

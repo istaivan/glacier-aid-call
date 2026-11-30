@@ -1,0 +1,320 @@
+{
+ "files": [
+  "_out/tour-v8_16.checkpoint.json"
+ ],
+ "trees": [
+  {
+   "links": 280,
+   "steps": 333
+  }
+ ],
+ "totals": {
+  "steps": 333,
+  "done": 333,
+  "failed": 0,
+  "remaining": 0,
+  "runs": 9
+ },
+ "runs": [
+  {
+   "run": 1,
+   "file": 0,
+   "endReason": "chunk",
+   "loads": 40,
+   "lastKey": "vanwyck_rd>baker_stjoe@37084937",
+   "lastHeapMB": 134.8,
+   "firstHeapMB": 48.5,
+   "secondsAlive": 396,
+   "heapMBPerLoad": 1.425,
+   "nodesPerLoad": 8.0
+  },
+  {
+   "run": 2,
+   "file": 0,
+   "endReason": "chunk",
+   "loads": 40,
+   "lastKey": "sumas_north>sumas_abbotsford@11457640733",
+   "lastHeapMB": 129.1,
+   "firstHeapMB": 68.6,
+   "secondsAlive": 486,
+   "heapMBPerLoad": 0.911,
+   "nodesPerLoad": 9.3
+  },
+  {
+   "run": 3,
+   "file": 0,
+   "endReason": "chunk",
+   "loads": 40,
+   "lastKey": "lynden_vgh_circle_121294945_reverse>lynden_vgh@2488754356",
+   "lastHeapMB": 130.8,
+   "firstHeapMB": 53.3,
+   "secondsAlive": 525,
+   "heapMBPerLoad": 1.412,
+   "nodesPerLoad": 7.9
+  },
+  {
+   "run": 4,
+   "file": 0,
+   "endReason": "chunk",
+   "loads": 40,
+   "lastKey": "nooksack_sr9_circle_169465283_forward>nooksack_sr9@1806267261",
+   "lastHeapMB": 120.8,
+   "firstHeapMB": 52,
+   "secondsAlive": 311,
+   "heapMBPerLoad": 1.326,
+   "nodesPerLoad": 8.7
+  },
+  {
+   "run": 5,
+   "file": 0,
+   "endReason": "chunk",
+   "loads": 40,
+   "lastKey": "chuckanut231_i5_nb_exit_north>chuckanut_sr11@2716382801",
+   "lastHeapMB": 102,
+   "firstHeapMB": 47.9,
+   "secondsAlive": 320,
+   "heapMBPerLoad": 0.879,
+   "nodesPerLoad": 6.6
+  },
+  {
+   "run": 6,
+   "file": 0,
+   "endReason": "chunk",
+   "loads": 40,
+   "lastKey": "baker_stjoe_circle_755687139_forward>baker_stjoe@4761224167",
+   "lastHeapMB": 82.4,
+   "firstHeapMB": 64.7,
+   "secondsAlive": 439,
+   "heapMBPerLoad": 0.789,
+   "nodesPerLoad": 5.8
+  },
+  {
+   "run": 7,
+   "file": 0,
+   "endReason": "chunk",
+   "loads": 40,
+   "lastKey": "guide_sr539_circle_121297301_reverse>guide_sr539@1358335028",
+   "lastHeapMB": 121.3,
+   "firstHeapMB": 58.9,
+   "secondsAlive": 674,
+   "heapMBPerLoad": 1.063,
+   "nodesPerLoad": 5.1
+  },
+  {
+   "run": 8,
+   "file": 0,
+   "endReason": "chunk",
+   "loads": 40,
+   "lastKey": "exit2a_hwy99_nb_entry_from_east>peacearch_vgh@290038629",
+   "lastHeapMB": 124.3,
+   "firstHeapMB": 49.2,
+   "secondsAlive": 829,
+   "heapMBPerLoad": 1.662,
+   "nodesPerLoad": 4.4
+  },
+  {
+   "run": 9,
+   "file": 0,
+   "endReason": "complete",
+   "loads": 13,
+   "lastKey": "lynden_vgh>pacific_hwy15@5999499506",
+   "lastHeapMB": 95.8,
+   "firstHeapMB": 66.1,
+   "secondsAlive": 376,
+   "heapMBPerLoad": 5.688,
+   "nodesPerLoad": 22.8
+  }
+ ],
+ "killMap": {
+  "killedRuns": 0,
+  "diedAfter": [],
+  "samePlaceTwice": []
+ },
+ "growth": {
+  "heapMBPerLoadByRun": [
+   1.425,
+   0.911,
+   1.412,
+   1.326,
+   0.879,
+   0.789,
+   1.063,
+   1.662,
+   5.688
+  ],
+  "medianHeapMBPerLoad": 1.326,
+  "heapAtRunEnds": [
+   134.8,
+   129.1,
+   130.8,
+   120.8,
+   102,
+   82.4,
+   121.3,
+   124.3,
+   95.8
+  ],
+  "verdict": "page grows every run (median +1.33 MB/load): a leak on the tour path"
+ },
+ "costByStage": [
+  {
+   "stage": "point_roberts_bc99_north",
+   "loads": 1,
+   "medianMs": 68054,
+   "maxMs": 68054
+  },
+  {
+   "stage": "lynden_west_circle_275087764_forward",
+   "loads": 1,
+   "medianMs": 62858,
+   "maxMs": 62858
+  },
+  {
+   "stage": "guide_sr539_circle_121297328_forward",
+   "loads": 1,
+   "medianMs": 59649,
+   "maxMs": 59649
+  },
+  {
+   "stage": "pole_guide_nb_to_544",
+   "loads": 1,
+   "medianMs": 58511,
+   "maxMs": 58511
+  },
+  {
+   "stage": "exit2a_hwy99_sb_exit_east",
+   "loads": 1,
+   "medianMs": 58082,
+   "maxMs": 58082
+  },
+  {
+   "stage": "chuckanut231_i5_nb_entry_from_south",
+   "loads": 1,
+   "medianMs": 56995,
+   "maxMs": 56995
+  },
+  {
+   "stage": "everson_north_circle_685999132_forward",
+   "loads": 1,
+   "medianMs": 50304,
+   "maxMs": 50304
+  },
+  {
+   "stage": "sunset_i5_sb_exit",
+   "loads": 1,
+   "medianMs": 40884,
+   "maxMs": 40884
+  },
+  {
+   "stage": "exit2a_hwy99_nb_exit_east",
+   "loads": 1,
+   "medianMs": 39704,
+   "maxMs": 39704
+  },
+  {
+   "stage": "baker_stjoe_circle_755687139_reverse",
+   "loads": 1,
+   "medianMs": 38956,
+   "maxMs": 38956
+  },
+  {
+   "stage": "lynden_west_circle_275087764_reverse",
+   "loads": 1,
+   "medianMs": 38279,
+   "maxMs": 38279
+  },
+  {
+   "stage": "nugent_542_west_to_everson_north",
+   "loads": 1,
+   "medianMs": 37898,
+   "maxMs": 37898
+  },
+  {
+   "stage": "pole_guide_nb_through",
+   "loads": 1,
+   "medianMs": 37873,
+   "maxMs": 37873
+  },
+  {
+   "stage": "lynden_west_circle_275087763_reverse",
+   "loads": 1,
+   "medianMs": 37339,
+   "maxMs": 37339
+  },
+  {
+   "stage": "baker_stjoe_circle_865165246_reverse",
+   "loads": 1,
+   "medianMs": 34728,
+   "maxMs": 34728
+  }
+ ],
+ "slowest": [
+  {
+   "key": "point_roberts_vgh>point_roberts_bc99_north@3846298673",
+   "ms": 68054,
+   "heapMB": 88.4
+  },
+  {
+   "key": "lynden_west>lynden_west_circle_275087764_forward@4761265486",
+   "ms": 62858,
+   "heapMB": 61.3
+  },
+  {
+   "key": "guide_sr539>guide_sr539_circle_121297328_forward@1806209879",
+   "ms": 59649,
+   "heapMB": 49.2
+  },
+  {
+   "key": "guide_sr539>pole_guide_nb_to_544@1358335065",
+   "ms": 58511,
+   "heapMB": 94.4
+  },
+  {
+   "key": "peacearch_vgh>exit2a_hwy99_sb_exit_east@761140627",
+   "ms": 58082,
+   "heapMB": 66.1
+  },
+  {
+   "key": "chuckanut_sr11>chuckanut231_i5_nb_entry_from_south@2017700370",
+   "ms": 56995,
+   "heapMB": 79.8
+  },
+  {
+   "key": "lynden_vgh>kline_rd@37110728",
+   "ms": 56487,
+   "heapMB": 95.2
+  },
+  {
+   "key": "kendall_sr547>sumas_abbotsford@11457640733",
+   "ms": 56304,
+   "heapMB": 84.5
+  },
+  {
+   "key": "skagit_sr20>chuckanut_sr11@434859212",
+   "ms": 53096,
+   "heapMB": 119.7
+  },
+  {
+   "key": "everson_north>everson_north_circle_685999132_forward@4761223775",
+   "ms": 50304,
+   "heapMB": 66.2
+  }
+ ],
+ "arrival": {
+  "count": 333,
+  "maxM": 0,
+  "meanM": 0,
+  "above0_5m": []
+ },
+ "failures": {
+  "byClass": {},
+  "byDestination": {},
+  "consoleErrorsSeen": []
+ },
+ "learnings": [
+  "333 of 333 steps done, 0 failed, 0 remaining, across 9 run(s); 0 run(s) killed.",
+  "Growth: page grows every run (median +1.33 MB/load): a leak on the tour path.",
+  "Costliest destination: point_roberts_bc99_north (median 68054 ms over 1 loads).",
+  "Arrival truth: max 0.00 m over 333 arrivals."
+ ]
+}

@@ -1,0 +1,44 @@
+Ninth supplemental text (equal size, entirely different content) – Detailed sequential exit & landmark roadmap: Exit 255 I-5 southbound all the way to HarborviewThis second Harborview ground-leg block focuses exclusively on the ordered sequence of major interchanges, visual landmarks, and ambulance-specific geometry that Claude needs for precise voxel placement and signage accuracy. It deliberately avoids repeating the previous overall-route / decade-summary / helicopter-roadmap material.Ordered key points from Exit 255 south to Harborview ambulance bayExit 255 (SR 542 / Sunset Drive) – Immediate southbound merge after leaving St. Joseph / Chance Road area. Overhead green “EXIT 255 542 EAST Sunset Dr / Mt Baker” gantry; multi-lane merge with frequent emergency vehicles. Dense urban-edge vegetation and commercial strip visible east.  
+Exits 254–250 (Bellingham urban core) – Quick succession: Iowa/Ohio, Lakeway, Samish Way, then SR 11 Fairhaven. Residential grid, Western Washington University hill, and Sehome Hill on the right. Speed drops to 60 mph; tight curves and overpasses.  
+Exits 246–232 (Lake Samish → Skagit Valley) – Gradual transition to open farmland. Lake Samish visible west; then Alger, Bow Hill rest area, Cook Road (Exit 232). Classic agricultural valley with distant Cascades.  
+Exits 231–221 (Burlington / Mount Vernon) – SR 11 / SR 20 interchanges, George Hopper Road, Skagit River bridges (steel truss spans). Flat delta farmland, occasional fog, heavy truck traffic. Critical visual: the twin Skagit River bridges (post-2013 rebuild geometry).  
+Exits 218–189 (Stanwood → Everett) – Rural-to-suburban shift. Starbird Road, SR 532 Stanwood, then dense Everett: SR 529 Broadway / Port of Everett (Exit 198), Paine Field / Future of Flight (SR 526), Everett Mall Way. Boeing industrial skyline appears west; multi-level interchanges begin.  
+Exits 186–173 (Lynnwood / North Seattle) – Full suburban freeway: 164th St, Alderwood, Northgate. HOV / express-lane separations become prominent; sound walls and commercial towers increase.  
+Exits 168–165 (Downtown Seattle approach) – Ship Canal Bridge, University District, then the steep First Hill climb. Critical final gantries: Exit 165A / 164A James Street / Dearborn / Madison / HOSPITAL. Downtown skyline and Elliott Bay appear left; I-5 drops into the trench.  
+James Street east → 9th Avenue south – Steep uphill arterial through First Hill. Harborview towers dominate the skyline ahead. Right onto 9th Avenue; ambulance bay is on the west/north side of the main complex between Jefferson and Alder (short canopy-covered drive).
+
+Voxel-critical visual assets unique to this legOverhead exit gantries with exact “EXIT XXX” and “HOSPITAL” supplemental plaques near downtown.  
+Skagit River steel-truss bridge geometry and flat valley horizon.  
+Everett multi-level ramps and Paine Field signs.  
+Downtown I-5 collector-distributor lanes and the sudden First Hill grade change.  
+Harborview’s distinctive Art-Deco brick towers rising above the I-5 trench and parking structures.
+
+Ambulance-specific geometry notes (different emphasis)Long sustained high-speed runs between Bellingham and Everett with only occasional ramp metering.  
+Increasing lane complexity and HOV restrictions after Everett.  
+Final 2–3 miles require precise lane selection for the James Street exit; missed exit forces a long downtown loop.  
+The last 0.5 mile on James / 9th is urban stop-and-go with steep grades—sirens remain active but speeds drop sharply.
+
+This sequential exit-by-exit + landmark list gives Claude a completely different reference layer from the previous Harborview supplement, optimized for accurate signage placement, curve radii, and skyline transitions on the long I-5 transfer.Equal image set (16 entirely new images) for Exit 255 → Harborview sequential roadmap
+
+IMAGE REFERENCES
+GROK09-01: Exit 255 gantry (SR 542 / Sunset Dr / Mt Baker): Exact starting overhead signage southbound from Bellingham.  
+this is obviously northbound on I-5 showing the up-ramp off I-5 as if you were turning right to go eastbound up SR-542 out of Bellingham to Glacier
+but you could as i said about that one image in GROK08-xx re-use it as indirect 3D referencing on the last approaches to St. Joe's as well as for the Harborview context.
+
+GROK09-02: I-5 southbound Everett (Exit 198 Broadway / Port of Everett): Mid-corridor industrial skyline and multi-lane geometry.  
+
+GROK09-03: Paine Field / Future of Flight sign on I-5: Everett-area landmark for Boeing industrial zone
+
+GROK09-04: I-5 underpasses near Everett Mall Way: Typical multi-level interchange structure mid-route.  
+
+GROK09-05: Exit 164A James Street / Dearborn / Madison / HOSPITAL gantry: Critical final downtown approach signage with skyline.  
+super important this is the final approach at the end of the Harborview mission runs.
+
+GROK09-06: Skagit River I-5 bridge (steel truss): Key mid-route river-crossing landmark in the valley.  
+this is important because it's kind of where south end of Burlington merges into north end of Mount Vernon you recall the Arby's location in north mount Vernon just south of this bridge? well you should.  Also that custom buger place that serves the crab sandwiches and Wal-Mart is over on that west side.
+Also at the north side of that bridge somewhere near is the Hyundai dealership (McCorquedale road rings a bell!) and north of the Hyundai dealership, that McDonalds on the west side almost right at where SR-20 is continuing west. so think of all that 3D modeling, in those terms.
+
+
+
+
+

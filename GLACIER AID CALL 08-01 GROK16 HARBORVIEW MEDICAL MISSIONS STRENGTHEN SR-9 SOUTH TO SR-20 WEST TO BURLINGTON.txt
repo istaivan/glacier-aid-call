@@ -1,0 +1,45 @@
+Fifth dedicated text extract for Claude / 3D modeling pipeline – Glacier Aid Call
+(Same overall size and density as the previous Harborview I-5 package: long continuous text + 22 entirely new images. Focused exclusively on the “Mud Cut” alternative corridor: SR 542 / SR 9 junction east of Deming south on SR 9 to SR 20 in Sedro-Woolley, then west on SR 20 through Sedro-Woolley into Burlington and onto I-5 near the McDonald’s / Hyundai dealership cluster at Exit 230.)This route gives Glacier-origin Aid Calls an inland, lower-elevation alternative that avoids the Bellingham urban freeway segment and instead follows the historic two-lane SR 9 corridor through the Nooksack and Skagit valleys before rejoining I-5 at Burlington.Section 1 – The Mud Cut / SR 542 & SR 9 eastern junction east of DemingThe starting point is the modern roundabout at the eastern junction of SR 542 (Mount Baker Highway) and SR 9, located east of Deming and north of Van Zandt (often locally referenced in connection with the historic “mud cut” / mudslide-prone zone on SR 542 immediately east of Deming). The roundabout sits in a rural valley setting with the Nooksack River nearby, open fields, scattered farms, and the forested slopes of the Cascade foothills rising to the east and south. SR 542 arrives from the east (Glacier / Mount Baker direction) and from the west (Deming / Bellingham direction); SR 9 continues south. The junction itself features standard Washington State roundabout geometry, concrete curbing, overhead lighting, and clear advance signage. Utility poles are classic wood construction with distribution underbuilds typical of rural Whatcom County.Section 2 – Southbound SR 9 from the Deming junction through the historic corridor to Sedro-WoolleyLeaving the roundabout southbound, SR 9 is a two-lane rural highway with narrow or minimal shoulders, occasional curves, and long straight sections through agricultural land. The road first passes through the community of Deming (Mount Baker Senior High School, small commercial cluster, Nooksack River proximity). South of Deming it continues through Van Zandt, Clipper, Acme, and Wickersham — a sequence of small unincorporated communities marked by older farmhouses, barns, general stores, and periodic widenings.  The corridor is characterized by:  Open cultivated fields and pasture land with historic-era houses and barns.  
+Occasional parallel or crossing BNSF rail lines (original 1891 alignment).  
+Restricted sight distances on curves, some approaching 90 degrees.  
+Views of the North Cascades peaks to the east on clear days.  
+Wood utility poles, soft shoulders, and classic rural Pacific Northwest two-lane character.
+
+The highway remains relatively narrow and “historic” in feel for most of its length between Deming and Sedro-Woolley (approximately 21 miles of continuous rural integrity). It crosses the South Fork Nooksack River on a notable bridge and gradually transitions from Whatcom County into Skagit County. As it approaches Sedro-Woolley the landscape stays agricultural but density increases slightly with more driveways and local traffic.Section 3 – SR 9 into Sedro-Woolley and the junction with SR 20Entering Sedro-Woolley from the north, SR 9 becomes Township Street / Moore Street and joins SR 20 in a concurrency through the eastern side of town. Sedro-Woolley itself is a compact small city with older downtown commercial buildings, residential neighborhoods, schools, and light industrial edges. The SR 9 / SR 20 junction area features signalized or controlled intersections, local traffic, and the transition from pure rural two-lane to a more urban arterial feel. SR 20 (North Cascades Highway) arrives from the east (Concrete / Cascade direction) and continues west toward Burlington.Section 4 – Westbound SR 20 through Sedro-Woolley to Burlington and the I-5 on-rampWestbound on SR 20 the highway leaves the Sedro-Woolley concurrency and becomes a multi-lane arterial / expressway character as it heads toward Burlington (roughly 5–6 miles). The corridor passes agricultural edges, occasional commercial nodes, and planned or existing roundabout improvements at intersections such as Gardner Road, District Line Road, and Collins Road. The landscape is open Skagit Valley farmland with the river nearby and distant Cascade foothills.  Entering Burlington, SR 20 transitions into city streets (Avon Avenue / Burlington Boulevard area) before reaching the major interchange with I-5 at Exit 230. The specific on-ramp zone referenced is the commercial cluster on the east side of I-5 near Nevitt Road / South Burlington Boulevard: the McDonald’s at approximately 876 Nevitt Road sits just north of the Jack Carroll’s Skagit Hyundai dealership (1313 S Goldenrod Road area). This is a dense big-box and auto-oriented commercial strip with large parking lots, modern lighting, fast-food and retail frontage, and direct access to the I-5 ramps. Once on I-5 the player is fully on the interstate corridor southbound toward Mount Vernon, Everett, and ultimately Seattle / Harborview if continuing that far.Overall modeling character for this alternative corridor
+Rural two-lane historic highway (narrow shoulders, curves, farms, rail crossings) → small-town Sedro-Woolley → multi-lane valley arterial on SR 20 → dense commercial on-ramp cluster at Burlington Exit 230. Utility poles remain predominantly wood throughout the SR 9 and early SR 20 segments; lighting and pavement become more urban only in the final Burlington commercial zone. This route provides a distinctly different visual and geometric experience from the direct I-5 Bellingham path while still delivering the player onto the same interstate for the final run south.New supplemental reference JPEGs
+(22 entirely new assets matching the size of the previous package, sequenced along the exact corridor)1. SR 542 / SR 9 eastern roundabout (“Mud Cut” junction) east of Deming  
+
+GROK17-01:SR 542 / SR 9 eastern roundabout (“Mud Cut” junction) east of Deming  
+
+GROK17-02:Looking south from the Deming SR 9 / SR 542 roundabout onto SR 9  
+
+
+GROK17-05: SR 9 at Van Zandt / Clipper rural stretch  
+can you borrow that pole design in the left of this photo and use its poles all down SR 9 to SR20 please
+
+GROK17-06:SR 9 through Acme  
+
+GROK17-07: SR 9 Wickersham area with rail parallel
+
+GROK17-08: South Fork Nooksack River bridge on SR 9  
+
+GROK17-09: Approaching Sedro-Woolley on SR 9 from the north  
+
+GROK17-10:SR 9 / SR 20 concurrency in Sedro-Woolley  
+
+GROK17-11: Sedro-Woolley downtown edge on SR 20  
+
+GROK17-12:Westbound SR 20 leaving Sedro-Woolley toward Burlington  
+
+GROK17-13: SR 20 mid-corridor between Sedro-Woolley and Burlington  
+
+GROK17-14:SR 20 approaching Burlington commercial edge  
+
+GROK17-15:SR 20 into Burlington near Avon Avenue / Burlington Boulevard  
+
+GROK17-16:I-5 Exit 230 interchange from the SR 20 side  
+
+
+
+
+

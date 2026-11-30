@@ -1,0 +1,63 @@
+{
+  "version": "8.07",
+  "milestone": "100% main pathing delivery",
+  "status": "DELIVERED",
+  "artifacts": [
+    {
+      "file": "glacier-aid-call-v8_07-itch.zip",
+      "bytes": 482974488,
+      "sha256": "e8f9c4b68bfe5c4c6cc5beb0283ed0b91585d6ad88ca1e8e058297cfc7e771a6"
+    },
+    {
+      "file": "glacier-aid-call-v8_07_FULL.zip",
+      "bytes": 491701892,
+      "sha256": "974d9241dd97117841b1f006c8e2cbebb99413813d0fd27e568358e7d6536548"
+    },
+    {
+      "file": "glacier-aid-call-v8_07_ARCHIVE_FULL.zip",
+      "bytes": 549522311,
+      "sha256": "262eebce84c3026343f7546426ee76d18a6340094873b3b501702d63f042576f"
+    },
+    {
+      "file": "GlacierAidCall-v8.7.0-win64.exe",
+      "bytes": 575495973,
+      "sha256": "d62597b304abfda1097151f2737cff0be367a97bb0f3a0f68a7e8a2b759b7db6"
+    }
+  ],
+  "steamDepot": "dist-desktop/v8_07_0/win-unpacked",
+  "identicalLivePayloads": true,
+  "archivePoleReferences": true,
+  "checks": {
+    "sourceSuites": 31,
+    "sourceSuitesPassed": 31,
+    "sourceReport": "docs/diagnostics/source-v8_07.txt",
+    "sourceResultsReusedForPackaging": true,
+    "zipCRCAndPaths": true,
+    "calibratedRoads": 148,
+    "physicalCommandJourneys": 21756,
+    "originalChoicesUnverified": 0,
+    "browserJunctionErrors": 0,
+    "browserKernel": 807,
+    "networkTourBrowser": "docs/diagnostics/browser-network-v8_07.json",
+    "newRampDrivesBrowser": "docs/diagnostics/browser-ramps-88pct-a.json",
+    "logicalRoadChoiceBrowserJourney": true,
+    "scriptedHandoffAndDrivenReturn": true,
+    "splashTally": true,
+    "routeIntent": true,
+    "musicHover": "36/36 visible; 0 movement at three widths",
+    "unpackedExecutable": "PASS: native exit 0",
+    "portableExecutable": "PASS: native exit 0",
+    "desktopPayloadFilesMatched": 538,
+    "extractedFullRootLauncher": "PASS: PLAYING, five seconds driving, kernel807, no captured errors or NaN",
+    "networkTour": "PASS: 299 real loads across 263 calibrated pairs, every arrival 0.00 m, kernel 807 (browser-network-v8_07.json; the first run was stopped at 172 by the host memory guard and re-run in full)",
+    "desktopPayloadAfterPackaging": "PASS: 538/538 files match after package_zips (depot rebuilt once so its source_tally.js equals the zips; the undelivered first build is kept as dist-desktop/v8_07_0.pre-tally-undelivered)"
+  },
+  "notes": [
+    "Milestone estimate, not all-network certification. No Steam or itch publication performed.",
+    "Browser choice test drives junctions and uses command fixtures for intervening highway miles.",
+    "Milestone browser on 7.99: the full junction network tour (browser-network-v8_07.json) on the frozen tree, the new exit 253 / 231 / 226 ramps driven with exact pins, the Trans-Canada corridor and the Kincaid street looked at in real Chrome.",
+    "Portable filename carries the semver form v8.7.0 (electron-builder normalises 8.07.0); the app, zips and ROADMAP say 8.07.0."
+  ],
+  "remaining": "Main pathing complete at 100% (ROADMAP 2026-09-18 THE 100% PUSH states exactly what is asserted and what is not). Not claimed: helicopter/weather/patient integration, pole tension/Lynden 21/plates, west Sunset bridge dressing, the Oak Street navigation crest (MoTI figure), the unreachable first kilometre of peacearch_vgh, Port Kells exit 53 ramps. Next: HANNEGAN RUN road combat.",
+  "fullProbeRoot": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\release-v8_07-full"
+}

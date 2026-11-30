@@ -1,0 +1,62 @@
+{
+  "version": "7.99",
+  "milestone": "88% main pathing intermediate delivery",
+  "status": "DELIVERED",
+  "artifacts": [
+    {
+      "file": "glacier-aid-call-v7_99-itch.zip",
+      "bytes": 482805084,
+      "sha256": "609cab18b720e6a3205291e05da9c25117b95b756bf129bc94d1b367edc6eb9b"
+    },
+    {
+      "file": "glacier-aid-call-v7_99_FULL.zip",
+      "bytes": 491334687,
+      "sha256": "ff1d7d8152f128993cf84afe04a546bd00bd4b81772a524b9e5061167f2b27ec"
+    },
+    {
+      "file": "glacier-aid-call-v7_99_ARCHIVE_FULL.zip",
+      "bytes": 548697225,
+      "sha256": "63cad6dc431802a37acdf1d35c02e7f52d27fed08b774f72cf751e0f2239e9f6"
+    },
+    {
+      "file": "GlacierAidCall-v7.99.0-win64.exe",
+      "bytes": 575321858,
+      "sha256": "758f725cc0e46a4e965641409089a3ddfe477aa7b3686600c1f1ca60ce328243"
+    }
+  ],
+  "steamDepot": "dist-desktop/v7_99_0/win-unpacked",
+  "identicalLivePayloads": true,
+  "archivePoleReferences": true,
+  "checks": {
+    "sourceSuites": 31,
+    "sourceSuitesPassed": 31,
+    "sourceReport": "docs/diagnostics/source-v7_99.txt",
+    "sourceResultsReusedForPackaging": true,
+    "zipCRCAndPaths": true,
+    "calibratedRoads": 139,
+    "physicalCommandJourneys": 19182,
+    "originalChoicesUnverified": 0,
+    "browserJunctionErrors": 0,
+    "browserKernel": 799,
+    "networkTourBrowser": "docs/diagnostics/browser-network-v7_99.json",
+    "newRampDrivesBrowser": "docs/diagnostics/browser-ramps-88pct-a.json",
+    "logicalRoadChoiceBrowserJourney": true,
+    "scriptedHandoffAndDrivenReturn": true,
+    "splashTally": true,
+    "routeIntent": true,
+    "musicHover": "36/36 visible; 0 movement at three widths",
+    "unpackedExecutable": "PASS: native exit 0",
+    "portableExecutable": "PASS: native exit 0",
+    "desktopPayloadFilesMatched": 519,
+    "extractedFullRootLauncher": "PASS: PLAYING, five seconds driving, kernel799, no captured errors or NaN",
+    "networkTour": "PASS: 279 real loads across 246 calibrated pairs, every arrival 0.00 m, kernel 799 (browser-network-v7_99.json)",
+    "desktopPayloadAfterPackaging": "PASS: 519/519 files match after package_zips"
+  },
+  "notes": [
+    "Milestone estimate, not all-network certification. No Steam or itch publication performed.",
+    "Browser choice test drives junctions and uses command fixtures for intervening highway miles.",
+    "Milestone browser on 7.99: the full junction network tour (browser-network-v7_99.json) on the frozen tree, the new exit 253 / 231 / 226 ramps driven with exact pins, the Trans-Canada corridor and the Kincaid street looked at in real Chrome."
+  ],
+  "remaining": "Remaining routing quality to 100%: Hwy 99 exit 2A / 8 Avenue (needs a finer DEM), the folded-terrain shared world surface (Astra candidate _out/world_surface_candidate.js), Oak Street Bridge deck/water on fraser/lynden/peacearch and the peacearch span position, west Sunset over I-5, the 32 remaining logical (frac) fork arms on the county roads, helicopter/weather/patient integration, pole tension/Lynden 21/plates. Trans-Canada, exits 253/231/226 and Kincaid Street are BUILT and graph-connected on 7.99.",
+  "fullProbeRoot": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\release-v7_99-full"
+}

@@ -1,0 +1,1332 @@
+{
+  "pass": 26815,
+  "fail": 20,
+  "failures": [
+    "sunset_i5_nb_entry / i5_north_peacearch vertical seam",
+    "harborview_i5 / sunset_i5_nb_exit vertical seam",
+    "sunset_i5_sb_entry_loop / harborview_i5 vertical seam",
+    "sunset_i5_sb_entry_west / harborview_i5 vertical seam",
+    "lynden_vgh / lynden_vgh_circle_121294945_forward vertical seam",
+    "lynden_vgh_circle_121294945_forward / lynden_vgh vertical seam",
+    "lynden_vgh / lynden_vgh_circle_121294945_reverse vertical seam",
+    "lynden_vgh_circle_121294945_reverse / lynden_vgh vertical seam",
+    "lynden_vgh / lynden_vgh_circle_121297320_forward vertical seam",
+    "lynden_vgh_circle_121297320_forward / lynden_vgh vertical seam",
+    "lynden_vgh / lynden_vgh_circle_121297320_reverse vertical seam",
+    "lynden_vgh_circle_121297320_reverse / lynden_vgh vertical seam",
+    "lynden_vgh / lynden_vgh_circle_121297301_forward vertical seam",
+    "lynden_vgh_circle_121297301_forward / lynden_vgh vertical seam",
+    "lynden_vgh / lynden_vgh_circle_121297301_reverse vertical seam",
+    "lynden_vgh_circle_121297301_reverse / lynden_vgh vertical seam",
+    "lynden_vgh / lynden_vgh_circle_121297328_forward vertical seam",
+    "lynden_vgh_circle_121297328_forward / lynden_vgh vertical seam",
+    "lynden_vgh / lynden_vgh_circle_121297328_reverse vertical seam",
+    "lynden_vgh_circle_121297328_reverse / lynden_vgh vertical seam"
+  ],
+  "rows": [
+    {
+      "id": "harborview_i5",
+      "maxGrade": 0.05,
+      "maxOldDrift": 36.483131408691406,
+      "maxLocalAdjustment": 18.271942138671875,
+      "maxGroundChange": 0.0000152587890625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 1.546417236328125
+    },
+    {
+      "id": "peacearch_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 3.4218273162841797,
+      "maxLocalAdjustment": 2.4579010009765625,
+      "maxGroundChange": 0.000003814697265625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "fraser_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 16.00918197631836,
+      "maxLocalAdjustment": 9.452903747558594,
+      "maxGroundChange": 0.000003814697265625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "lynden_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 10.171188354492188,
+      "maxLocalAdjustment": 9.42811393737793,
+      "maxGroundChange": 0.000003814697265625,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "point_roberts_vgh",
+      "maxGrade": 0.05,
+      "maxOldDrift": 45.473358154296875,
+      "maxLocalAdjustment": 23.67293357849121,
+      "maxGroundChange": 0.0000019073486328125,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0
+    },
+    {
+      "id": "i5_north_peacearch",
+      "maxGrade": 0.05,
+      "maxOldDrift": 3.304403305053711,
+      "maxLocalAdjustment": 2.523731231689453,
+      "maxGroundChange": 0,
+      "maxPhysicsError": 1.4901161207725444e-9,
+      "finalAdjustmentM": 0.432830810546875
+    }
+  ],
+  "seams": [
+    {
+      "a": "baker_stjoe",
+      "b": "hannegan_rd",
+      "aM": 16502.891,
+      "bM": 0.386,
+      "heightM": 0.24517500000001746,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "church_mtn_rd",
+      "aM": 28984.74,
+      "bM": 0.061,
+      "heightM": 0.06535000000002356,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kelly_rd",
+      "aM": 79371.979,
+      "bM": 0.074,
+      "heightM": 0.151587500000133,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "noon_rd",
+      "aM": 85297.66,
+      "bM": 3340,
+      "heightM": 0.2207499999999527,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "dewey_rd",
+      "aM": 88021.38,
+      "bM": 0.144,
+      "heightM": 0.009000000000000341,
+      "exact": false
+    },
+    {
+      "a": "smith_rd",
+      "b": "noon_rd",
+      "aM": 6851.177,
+      "bM": 22.883,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "hemmi_rd",
+      "b": "guide_sr539",
+      "aM": 10100,
+      "bM": 8517.667,
+      "heightM": 0.05832500000002483,
+      "exact": false
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_west",
+      "aM": 20305.2,
+      "bM": 0,
+      "heightM": 0.004461135864261223,
+      "exact": false
+    },
+    {
+      "a": "everson_north",
+      "b": "lynden_west",
+      "aM": 15542.733,
+      "bM": 12880,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "lynden_west",
+      "b": "guide_sr539",
+      "aM": 0,
+      "bM": 19895.2,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "harborview_i5",
+      "b": "i5_north_peacearch",
+      "aM": 0,
+      "bM": 0.256,
+      "heightM": 0.006406640625002069,
+      "exact": false
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "chuckanut_sr11",
+      "aM": 7950.267,
+      "bM": 0,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "fraser_vgh",
+      "b": "sumas_abbotsford",
+      "aM": 0,
+      "bM": 25300,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "fraser_vgh",
+      "b": "lynden_vgh",
+      "aM": 26998.084,
+      "bM": 31375.35,
+      "heightM": 0.0934920349121171,
+      "exact": false
+    },
+    {
+      "a": "everson_north",
+      "b": "sumas_north",
+      "aM": 10295.458,
+      "bM": 10295.458,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "i5_north_peacearch",
+      "b": "sunset_i5_sb_exit",
+      "aM": 0.2563633955050545,
+      "bM": 0,
+      "heightM": 0.0003782408909955848,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_sb_exit",
+      "b": "baker_stjoe",
+      "aM": 430.43975237531436,
+      "bM": 91493.6546182165,
+      "heightM": 3.5879656934412196e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "sunset_i5_nb_entry",
+      "aM": 91296.88235791982,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_nb_entry",
+      "b": "i5_north_peacearch",
+      "aM": 526.450519921606,
+      "bM": 112.52790494097069,
+      "heightM": 0.0939034157005807,
+      "exact": true
+    },
+    {
+      "a": "harborview_i5",
+      "b": "sunset_i5_nb_exit",
+      "aM": 687.4234479531333,
+      "bM": 0,
+      "heightM": 0.4677334730275007,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_nb_exit",
+      "b": "baker_stjoe",
+      "aM": 313.5408801295936,
+      "bM": 91296.88235791982,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "sunset_i5_sb_entry_loop",
+      "aM": 91413.60570639247,
+      "bM": 0,
+      "heightM": 6.817124358349247e-7,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_sb_entry_loop",
+      "b": "harborview_i5",
+      "aM": 235.67008198708376,
+      "bM": 417.3514629517345,
+      "heightM": 0.2663044346475374,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "sunset_i5_sb_entry_west",
+      "aM": 91493.6546182165,
+      "bM": 0,
+      "heightM": 3.5879656934412196e-7,
+      "exact": true
+    },
+    {
+      "a": "sunset_i5_sb_entry_west",
+      "b": "harborview_i5",
+      "aM": 232.00734315319744,
+      "bM": 417.3514629517345,
+      "heightM": 0.2663044346475374,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kendall_542_wb_to_547",
+      "aM": 54519.136384653466,
+      "bM": 0,
+      "heightM": 0.00000722796448826557,
+      "exact": true
+    },
+    {
+      "a": "kendall_542_wb_to_547",
+      "b": "kendall_sr547",
+      "aM": 126.62265385794947,
+      "bM": 0.20714285702589613,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kendall_542_eb_to_547",
+      "aM": 54618.05190973291,
+      "bM": 0,
+      "heightM": 0.0000018990051557921106,
+      "exact": true
+    },
+    {
+      "a": "kendall_542_eb_to_547",
+      "b": "kendall_sr547",
+      "aM": 125.80421087999667,
+      "bM": 0.20714285702589613,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "kendall_547_to_542_wb",
+      "aM": 0.20714285702589613,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "kendall_547_to_542_wb",
+      "b": "baker_stjoe",
+      "aM": 90.04415846000691,
+      "bM": 54618.05190973291,
+      "heightM": 0.0000018990051557921106,
+      "exact": true
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "kendall_547_to_542_eb",
+      "aM": 0.20714285702589613,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "kendall_547_to_542_eb",
+      "b": "baker_stjoe",
+      "aM": 139.16441785752806,
+      "bM": 54519.136384653466,
+      "heightM": 0.00000722796448826557,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kendall_542_wb_through",
+      "aM": 54519.136384653466,
+      "bM": 0,
+      "heightM": 0.00000722796448826557,
+      "exact": true
+    },
+    {
+      "a": "kendall_542_wb_through",
+      "b": "baker_stjoe",
+      "aM": 139.31902131375134,
+      "bM": 54618.05190973291,
+      "heightM": 0.0000018990051557921106,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "kendall_542_eb_through",
+      "aM": 54618.05190973291,
+      "bM": 0,
+      "heightM": 0.0000018990051557921106,
+      "exact": true
+    },
+    {
+      "a": "kendall_542_eb_through",
+      "b": "baker_stjoe",
+      "aM": 98.21935334680839,
+      "bM": 54519.136384653466,
+      "heightM": 0.00000722796448826557,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "pole_guide_nb_to_544",
+      "aM": 11755.28268990904,
+      "bM": 0,
+      "heightM": 6.931535949661338e-7,
+      "exact": true
+    },
+    {
+      "a": "pole_guide_nb_to_544",
+      "b": "polerd_west",
+      "aM": 62.13865220028219,
+      "bM": 0.03733515805010219,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "pole_guide_sb_to_544",
+      "aM": 11794.028596449552,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "pole_guide_sb_to_544",
+      "b": "polerd_west",
+      "aM": 161.18671088126237,
+      "bM": 0.03733515805010219,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "polerd_west",
+      "b": "pole_544_to_guide_nb",
+      "aM": 0.03733515805010219,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "pole_544_to_guide_nb",
+      "b": "guide_sr539",
+      "aM": 57.74862169439042,
+      "bM": 11794.028596449552,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "polerd_west",
+      "b": "pole_544_to_guide_sb",
+      "aM": 0.03733515805010219,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "pole_544_to_guide_sb",
+      "b": "guide_sr539",
+      "aM": 157.37468972881538,
+      "bM": 11755.28268990904,
+      "heightM": 6.931535949661338e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "pole_guide_nb_through",
+      "aM": 11755.28268990904,
+      "bM": 0,
+      "heightM": 6.931535949661338e-7,
+      "exact": true
+    },
+    {
+      "a": "pole_guide_nb_through",
+      "b": "guide_sr539",
+      "aM": 39.33301963599205,
+      "bM": 11794.028596449552,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "pole_guide_sb_through",
+      "aM": 11794.028596449552,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "pole_guide_sb_through",
+      "b": "guide_sr539",
+      "aM": 99.82805879286907,
+      "bM": 11755.28268990904,
+      "heightM": 6.931535949661338e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_865165246_forward",
+      "aM": 67942.96296296285,
+      "bM": 0,
+      "heightM": 0.000003673413630167488,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_865165246_forward",
+      "b": "baker_stjoe",
+      "aM": 57.913241613642064,
+      "bM": 67998.12977913469,
+      "heightM": 0.000001295972651860211,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_865165246_reverse",
+      "aM": 68009.50219703163,
+      "bM": 0,
+      "heightM": 0.0000030488329230138334,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_865165246_reverse",
+      "b": "baker_stjoe",
+      "aM": 98.18212422075669,
+      "bM": 67926.66809855656,
+      "heightM": 9.670316103438381e-8,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_685999132_forward",
+      "aM": 75320.20983520197,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_685999132_forward",
+      "b": "baker_stjoe",
+      "aM": 78.6817954002692,
+      "bM": 75387.93339110143,
+      "heightM": 5.186506086829468e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_685999132_reverse",
+      "aM": 75386.1923161049,
+      "bM": 0,
+      "heightM": 7.090545750543242e-8,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_685999132_reverse",
+      "b": "baker_stjoe",
+      "aM": 72.11931504694186,
+      "bM": 75313.86537187923,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_755687139_forward",
+      "aM": 77087.71259884918,
+      "bM": 0,
+      "heightM": 2.604410838102922e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_755687139_forward",
+      "b": "baker_stjoe",
+      "aM": 93.86404554023157,
+      "bM": 77167.30601065281,
+      "heightM": 0.0000012806210634153103,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "baker_stjoe_circle_755687139_reverse",
+      "aM": 77166.68234548862,
+      "bM": 0,
+      "heightM": 0.000002707279577407462,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe_circle_755687139_reverse",
+      "b": "baker_stjoe",
+      "aM": 85.30350524872644,
+      "bM": 77080.54248429865,
+      "heightM": 0.0000031953793495631544,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121294945_forward",
+      "aM": 9297.57261629583,
+      "bM": 0,
+      "heightM": 1.9425132791184296e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121294945_forward",
+      "b": "guide_sr539",
+      "aM": 83.23524298433755,
+      "bM": 9381.154814673213,
+      "heightM": 3.6896203425840213e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121294945_reverse",
+      "aM": 9380.284211137234,
+      "bM": 0,
+      "heightM": 7.512875015436293e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121294945_reverse",
+      "b": "guide_sr539",
+      "aM": 105.4339375338104,
+      "bM": 9289.94047329338,
+      "heightM": 2.1786595993944502e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121297301_forward",
+      "aM": 13445.005764296531,
+      "bM": 0,
+      "heightM": 6.307244291292591e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121297301_forward",
+      "b": "guide_sr539",
+      "aM": 80.87513237657238,
+      "bM": 13526.879949591867,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121297301_reverse",
+      "aM": 13539.999691385668,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121297301_reverse",
+      "b": "guide_sr539",
+      "aM": 106.73084123017141,
+      "bM": 13441.425282221748,
+      "heightM": 3.5992690072816913e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121297328_forward",
+      "aM": 15236.913982981276,
+      "bM": 0,
+      "heightM": 9.133645733072626e-7,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121297328_forward",
+      "b": "guide_sr539",
+      "aM": 82.34801562966852,
+      "bM": 15319.210198609611,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539",
+      "b": "guide_sr539_circle_121297328_reverse",
+      "aM": 15320,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "guide_sr539_circle_121297328_reverse",
+      "b": "guide_sr539",
+      "aM": 97.23682785269183,
+      "bM": 15236.688975049226,
+      "heightM": 2.5390127689206565e-7,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_275087764_forward",
+      "aM": 2382.326032581057,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_275087764_forward",
+      "b": "lynden_west",
+      "aM": 90.90465758598972,
+      "bM": 2462.8002823728552,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_275087764_reverse",
+      "aM": 2463.0279259941144,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_275087764_reverse",
+      "b": "lynden_west",
+      "aM": 73.62706223992399,
+      "bM": 2388.947551362875,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_275087763_forward",
+      "aM": 3200.4260929337875,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_275087763_forward",
+      "b": "lynden_west",
+      "aM": 83.29178379005874,
+      "bM": 3277.0590488322055,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_275087763_reverse",
+      "aM": 3275.613630150128,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_275087763_reverse",
+      "b": "lynden_west",
+      "aM": 80.29997140620002,
+      "bM": 3194.5124217456378,
+      "heightM": 0.0000011580509422515206,
+      "exact": true
+    },
+    {
+      "a": "lynden_west",
+      "b": "lynden_west_circle_1340015167_forward",
+      "aM": 5667.852803832486,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_west_circle_1340015167_forward",
+      "b": "lynden_west",
+      "aM": 64.88671316760176,
+      "bM": 5733.716118801216,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121294945_forward",
+      "aM": 9708.133413407078,
+      "bM": 0,
+      "heightM": 0.14289525754382382,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121294945_forward",
+      "b": "lynden_vgh",
+      "aM": 83.27835164411243,
+      "bM": 9791.18379308838,
+      "heightM": 0.16355825311879713,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121294945_reverse",
+      "aM": 9790.971051557775,
+      "bM": 0,
+      "heightM": 0.16345877996072034,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121294945_reverse",
+      "b": "lynden_vgh",
+      "aM": 105.62017886448005,
+      "bM": 9700,
+      "heightM": 0.1422290802001953,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297320_forward",
+      "aM": 12144.208269438574,
+      "bM": 0,
+      "heightM": 0.16609718216454183,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297320_forward",
+      "b": "lynden_vgh",
+      "aM": 81.05393679878051,
+      "bM": 12226.24625982844,
+      "heightM": 0.13515410304766817,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297320_reverse",
+      "aM": 12227.521583345975,
+      "bM": 0,
+      "heightM": 0.13500552578285152,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297320_reverse",
+      "b": "lynden_vgh",
+      "aM": 99.5657662517894,
+      "bM": 12140.613050421382,
+      "heightM": 0.16668862771930648,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297301_forward",
+      "aM": 13855.870390236543,
+      "bM": 0,
+      "heightM": 0.39642049737787133,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297301_forward",
+      "b": "lynden_vgh",
+      "aM": 80.88302556143775,
+      "bM": 13937.352152378968,
+      "heightM": 0.38931625806837644,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297301_reverse",
+      "aM": 13940,
+      "bM": 0,
+      "heightM": 0.38367652893066406,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297301_reverse",
+      "b": "lynden_vgh",
+      "aM": 98.46540745993686,
+      "bM": 13854.913001442315,
+      "heightM": 0.3948523642119355,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297328_forward",
+      "aM": 15646.270689841687,
+      "bM": 0,
+      "heightM": 0.013488566869931162,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297328_forward",
+      "b": "lynden_vgh",
+      "aM": 82.4651700130807,
+      "bM": 15729.856209464671,
+      "heightM": 0.10277068850701276,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh",
+      "b": "lynden_vgh_circle_121297328_reverse",
+      "aM": 15731.403813584255,
+      "bM": 0,
+      "heightM": 0.10385253923238658,
+      "exact": true
+    },
+    {
+      "a": "lynden_vgh_circle_121297328_reverse",
+      "b": "lynden_vgh",
+      "aM": 102.96310874389172,
+      "bM": 15638.99705443509,
+      "heightM": 0.0065823493729197935,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "nooksack_sr9_circle_865165246_forward",
+      "aM": 1089.3580475909644,
+      "bM": 0,
+      "heightM": 0.0000017179339266704119,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9_circle_865165246_forward",
+      "b": "nooksack_sr9",
+      "aM": 53.338613628768364,
+      "bM": 1143.5235464305338,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "nooksack_sr9_circle_865165246_reverse",
+      "aM": 1155.9750936089563,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9_circle_865165246_reverse",
+      "b": "nooksack_sr9",
+      "aM": 120.85486858013395,
+      "bM": 1082.3560852131532,
+      "heightM": 0.0000016022737838738976,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "nooksack_sr9_circle_169465283_forward",
+      "aM": 37961.1712928325,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9_circle_169465283_forward",
+      "b": "nooksack_sr9",
+      "aM": 71.983117901274,
+      "bM": 38033.287461238804,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "nooksack_sr9_circle_169465283_reverse",
+      "aM": 38034.88236658968,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9_circle_169465283_reverse",
+      "b": "nooksack_sr9",
+      "aM": 79.87203253897108,
+      "bM": 37962.31358489147,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "skagit_sr20_circle_590249261_forward",
+      "aM": 28545.601021771326,
+      "bM": 0,
+      "heightM": 0.0000010849794307432603,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20_circle_590249261_forward",
+      "b": "skagit_sr20",
+      "aM": 96.32468040459806,
+      "bM": 28640,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "skagit_sr20_circle_590249261_reverse",
+      "aM": 28638.745279407485,
+      "bM": 0,
+      "heightM": 0.000001546145085740136,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20_circle_590249261_reverse",
+      "b": "skagit_sr20",
+      "aM": 90.39366183253227,
+      "bM": 28547.93791295143,
+      "heightM": 5.360499244488892e-7,
+      "exact": true
+    },
+    {
+      "a": "everson_north",
+      "b": "everson_north_circle_685999132_forward",
+      "aM": 25.788732694651646,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "everson_north_circle_685999132_forward",
+      "b": "everson_north",
+      "aM": 41.95339856092672,
+      "bM": 88.56482430261423,
+      "heightM": 8.250229086570471e-7,
+      "exact": true
+    },
+    {
+      "a": "everson_north",
+      "b": "everson_north_circle_685999132_reverse",
+      "aM": 95.71999905066386,
+      "bM": 0,
+      "heightM": 0.0000011172836877904047,
+      "exact": true
+    },
+    {
+      "a": "everson_north_circle_685999132_reverse",
+      "b": "baker_stjoe",
+      "aM": 106.52837945351258,
+      "bM": 75313.86537187923,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "smith_542_west_to_smith_rd",
+      "aM": 77087.71259884919,
+      "bM": 0,
+      "heightM": 2.6044040168926585e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_542_west_to_smith_rd",
+      "b": "smith_rd",
+      "aM": 156.6165504600083,
+      "bM": 136.62777033242307,
+      "heightM": 4.660595607219875e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_rd",
+      "b": "smith_smith_rd_to_542_west",
+      "aM": 136.62777033242307,
+      "bM": 0,
+      "heightM": 4.660595607219875e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_smith_rd_to_542_west",
+      "b": "baker_stjoe",
+      "aM": 134.46317605012362,
+      "bM": 77167.30601065281,
+      "heightM": 0.0000012806210634153103,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "smith_542_east_to_smith_rd",
+      "aM": 77166.68234548863,
+      "bM": 0,
+      "heightM": 0.0000027072798047811375,
+      "exact": true
+    },
+    {
+      "a": "smith_542_east_to_smith_rd",
+      "b": "smith_rd",
+      "aM": 215.18189593285396,
+      "bM": 136.62777033242307,
+      "heightM": 4.660595607219875e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_rd",
+      "b": "smith_smith_rd_to_542_east",
+      "aM": 136.62777033242307,
+      "bM": 0,
+      "heightM": 4.660595607219875e-7,
+      "exact": true
+    },
+    {
+      "a": "smith_smith_rd_to_542_east",
+      "b": "baker_stjoe",
+      "aM": 197.85943250869465,
+      "bM": 77080.54248429865,
+      "heightM": 0.0000031953793495631544,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "deming_542_west_to_nooksack_sr9",
+      "aM": 67942.96296296285,
+      "bM": 0,
+      "heightM": 0.000003673413630167488,
+      "exact": true
+    },
+    {
+      "a": "deming_542_west_to_nooksack_sr9",
+      "b": "nooksack_sr9",
+      "aM": 84.19211304307449,
+      "bM": 1143.5235464305338,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "deming_nooksack_sr9_to_542_west",
+      "aM": 1155.9750936089565,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "deming_nooksack_sr9_to_542_west",
+      "b": "baker_stjoe",
+      "aM": 100.2592747661869,
+      "bM": 67998.1297791347,
+      "heightM": 0.0000012959724244865356,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "deming_542_east_to_nooksack_sr9",
+      "aM": 68009.50219703163,
+      "bM": 0,
+      "heightM": 0.0000030488329230138334,
+      "exact": true
+    },
+    {
+      "a": "deming_542_east_to_nooksack_sr9",
+      "b": "nooksack_sr9",
+      "aM": 55.50442735461005,
+      "bM": 1143.5235464305338,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "deming_nooksack_sr9_to_542_east",
+      "aM": 1155.9750936089565,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "deming_nooksack_sr9_to_542_east",
+      "b": "baker_stjoe",
+      "aM": 75.17169505180118,
+      "bM": 67926.66809855656,
+      "heightM": 9.670316103438381e-8,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "nugent_542_west_to_everson_north",
+      "aM": 75320.20983520197,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nugent_542_west_to_everson_north",
+      "b": "everson_north",
+      "aM": 41.6298973587551,
+      "bM": 88.56482430261423,
+      "heightM": 8.250229086570471e-7,
+      "exact": true
+    },
+    {
+      "a": "everson_north",
+      "b": "nugent_everson_north_to_542_west",
+      "aM": 95.71999905066386,
+      "bM": 0,
+      "heightM": 0.0000011172836877904047,
+      "exact": true
+    },
+    {
+      "a": "nugent_everson_north_to_542_west",
+      "b": "baker_stjoe",
+      "aM": 58.79814706388264,
+      "bM": 75387.93339110143,
+      "heightM": 5.186506086829468e-7,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "nugent_542_east_to_everson_north",
+      "aM": 75386.1923161049,
+      "bM": 0,
+      "heightM": 7.090545750543242e-8,
+      "exact": true
+    },
+    {
+      "a": "nugent_542_east_to_everson_north",
+      "b": "everson_north",
+      "aM": 81.98566582464412,
+      "bM": 88.56482430261423,
+      "heightM": 8.250229086570471e-7,
+      "exact": true
+    },
+    {
+      "a": "everson_north",
+      "b": "nugent_everson_north_to_542_east",
+      "aM": 95.71999905066386,
+      "bM": 0,
+      "heightM": 0.0000011172836877904047,
+      "exact": true
+    },
+    {
+      "a": "nugent_everson_north_to_542_east",
+      "b": "baker_stjoe",
+      "aM": 106.52837945351258,
+      "bM": 75313.86537187923,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "nooksack_sr9",
+      "b": "sr9_to_sr20",
+      "aM": 38458.12300698517,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "sr9_to_sr20",
+      "b": "skagit_sr20",
+      "aM": 89.67247589359536,
+      "bM": 41.459094556146965,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "skagit_sr20",
+      "b": "sr20_to_sr9",
+      "aM": 34.932614676024244,
+      "bM": 0,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "sr20_to_sr9",
+      "b": "nooksack_sr9",
+      "aM": 90.13118934930758,
+      "bM": 38447.21635362492,
+      "heightM": 0,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "vanwyck_rd",
+      "aM": 85066.73313591792,
+      "bM": 0,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "dewey_rd",
+      "b": "vanwyck_rd",
+      "aM": 2260,
+      "bM": 1818.1142857145092,
+      "heightM": 0.0000025722042380493804,
+      "exact": false
+    },
+    {
+      "a": "everson_north",
+      "b": "polerd_west",
+      "aM": 10295.457692533635,
+      "bM": 14280,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "sumas_north",
+      "aM": 17180,
+      "bM": 21200,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "smith_rd",
+      "b": "guide_sr539",
+      "aM": 13260,
+      "bM": 5281.6005342181925,
+      "heightM": 9.958356770312093e-7,
+      "exact": false
+    },
+    {
+      "a": "kelly_rd",
+      "b": "guide_sr539",
+      "aM": 11660,
+      "bM": 3659.0777777780186,
+      "heightM": 0,
+      "exact": false
+    },
+    {
+      "a": "kline_rd",
+      "b": "guide_sr539",
+      "aM": 3400,
+      "bM": 3258.3333333335963,
+      "heightM": 0.0000012715624677639425,
+      "exact": false
+    },
+    {
+      "a": "kendall_sr547",
+      "b": "southpass_rd",
+      "aM": 6235.072560583708,
+      "bM": 0,
+      "heightM": 0.25,
+      "exact": false
+    },
+    {
+      "a": "axton_west",
+      "b": "guide_sr539",
+      "aM": 5565.10881729438,
+      "bM": 6896.033333332802,
+      "heightM": 0.3138602161797479,
+      "exact": false
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "silverlake_approach",
+      "aM": 49816.978738591795,
+      "bM": 0,
+      "heightM": 2.646728489708039e-7,
+      "exact": true
+    },
+    {
+      "a": "silverlake_approach",
+      "b": "silverlake_rd",
+      "aM": 638.7781330369945,
+      "bM": 0.21708416380110257,
+      "heightM": 0.000007537216845321382,
+      "exact": true
+    },
+    {
+      "a": "baker_stjoe",
+      "b": "britton_approach",
+      "aM": 86905.21359976174,
+      "bM": 0,
+      "heightM": 2.9106422516633756e-7,
+      "exact": true
+    },
+    {
+      "a": "britton_approach",
+      "b": "whatcom_lakes",
+      "aM": 573.1900000836582,
+      "bM": 11149.217162190762,
+      "heightM": 0.0000030405681172851473,
+      "exact": true
+    }
+  ]
+}

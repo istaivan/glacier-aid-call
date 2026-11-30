@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "transport_stjoe",
+    "stage": "smith_rd",
+    "distance": 13258.108428430558
+  },
+  "checks": {
+    "choices": true,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 3
+  },
+  "kernelVersion": 747
+}

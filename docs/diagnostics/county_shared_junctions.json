@@ -1,0 +1,39 @@
+{
+  "note": "Shared public road nodes projected into both existing track station systems. These are real intermediate intersections; old distant destinations remain selectable through the physical planner.",
+  "junctions": [
+    {
+      "node": 11458210161,
+      "point": [
+        -122.1629979,
+        48.9673281
+      ],
+      "a": {
+        "gapM": 0.26132032112866105,
+        "metres": 0.0
+      },
+      "b": {
+        "gapM": 0.005684825611651418,
+        "metres": 6235.072560583708
+      },
+      "fromRoad": "southpass_rd",
+      "toRoad": "kendall_sr547"
+    },
+    {
+      "node": 37067088,
+      "point": [
+        -122.4860087,
+        48.8478443
+      ],
+      "a": {
+        "gapM": 0.35072139870664787,
+        "metres": 5565.10881729438
+      },
+      "b": {
+        "gapM": 0.09523194561425831,
+        "metres": 6896.033333332802
+      },
+      "fromRoad": "axton_west",
+      "toRoad": "guide_sr539"
+    }
+  ]
+}

@@ -1,0 +1,6706 @@
+{
+  "note": "Candidate directed through movements only. No game payload installed. Partial road ends need explicit connecting approaches; nearby circles do not grant crossings.",
+  "paths": [
+    {
+      "nodes": [
+        8063974189,
+        8587086784,
+        8063970570,
+        8587086783,
+        8063970569,
+        8063970579,
+        8063970578,
+        8063970577,
+        8063970576,
+        8063974197
+      ],
+      "coordinates": [
+        [
+          -122.20235,
+          48.8161358
+        ],
+        [
+          -122.2024426,
+          48.8161265
+        ],
+        [
+          -122.202544,
+          48.8161384
+        ],
+        [
+          -122.2025756,
+          48.8161604
+        ],
+        [
+          -122.2026195,
+          48.8161785
+        ],
+        [
+          -122.202686,
+          48.8161914
+        ],
+        [
+          -122.2027552,
+          48.816189
+        ],
+        [
+          -122.2028192,
+          48.8161715
+        ],
+        [
+          -122.2028706,
+          48.8161409
+        ],
+        [
+          -122.2030937,
+          48.8161087
+        ]
+      ],
+      "wayIds": [
+        865165248,
+        865165248,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165251
+      ],
+      "lengthM": 58.64582187800023,
+      "fabricatedEdges": 0,
+      "id": "baker_stjoe_circle_865165246_forward",
+      "fromRoad": "baker_stjoe",
+      "toRoad": "baker_stjoe",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.4675439999269315,
+        "metres": 67942.96296296285
+      },
+      "destinationPin": {
+        "gapM": 0.46346596402410306,
+        "metres": 67998.12977913469
+      },
+      "circle": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "since": 2012,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.4675439999269315,
+        "destinationGapM": 0.46346596402410306,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 865165248,
+          "tags": {
+            "alt_name": "State Highway 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "secondary",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 865165246,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165251,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "destination": "Sumas;Bellingham",
+            "destination:ref": "SR 9 North;SR 542 West",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary_link",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "railway": "abandoned",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        8063970582,
+        8063970583,
+        8063970566,
+        8063970565,
+        8063970564,
+        8063970563,
+        8063970562,
+        8063970580,
+        8063974185,
+        8063970575,
+        8063970574,
+        8587086785,
+        37101983
+      ],
+      "coordinates": [
+        [
+          -122.2032544,
+          48.8160431
+        ],
+        [
+          -122.2030675,
+          48.8160283
+        ],
+        [
+          -122.202902,
+          48.8160109
+        ],
+        [
+          -122.2028674,
+          48.8159714
+        ],
+        [
+          -122.2028147,
+          48.8159417
+        ],
+        [
+          -122.2027501,
+          48.8159253
+        ],
+        [
+          -122.2026808,
+          48.815924
+        ],
+        [
+          -122.2026189,
+          48.8159367
+        ],
+        [
+          -122.2025874,
+          48.8159515
+        ],
+        [
+          -122.2025661,
+          48.8159615
+        ],
+        [
+          -122.2025278,
+          48.8159958
+        ],
+        [
+          -122.2024228,
+          48.8160259
+        ],
+        [
+          -122.2020923,
+          48.8160966
+        ]
+      ],
+      "wayIds": [
+        865165247,
+        865165247,
+        924969879,
+        924969879,
+        924969882,
+        924969882,
+        924969882,
+        924969882,
+        924969881,
+        924969881,
+        865165249,
+        865165249
+      ],
+      "lengthM": 94.51469411207674,
+      "fabricatedEdges": 0,
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "fromRoad": "baker_stjoe",
+      "toRoad": "baker_stjoe",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 7.9888072913640045,
+        "metres": 68009.50219703163
+      },
+      "destinationPin": {
+        "gapM": 9.837215218458327,
+        "metres": 67926.66809855656
+      },
+      "circle": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "since": 2012,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 7.9888072913640045,
+        "destinationGapM": 9.837215218458327,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 865165247,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "railway": "abandoned",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969879,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 924969882,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 924969881,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165249,
+          "tags": {
+            "alt_name": "State Highway 542",
+            "destination": "Glacier;Mount Baker",
+            "destination:ref": "SR 542 East",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "secondary_link",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761223775,
+        4761223776,
+        4761223777,
+        1358352570,
+        4065630932,
+        4065630933,
+        4065630929,
+        4065630934,
+        1358352563,
+        1358352572,
+        1358352560,
+        1358352555,
+        4761223785,
+        4761223784
+      ],
+      "coordinates": [
+        [
+          -122.2884665,
+          48.8434462
+        ],
+        [
+          -122.2885416,
+          48.8434435
+        ],
+        [
+          -122.2886126,
+          48.8434559
+        ],
+        [
+          -122.2886993,
+          48.8434782
+        ],
+        [
+          -122.2887206,
+          48.8435002
+        ],
+        [
+          -122.2887478,
+          48.8435191
+        ],
+        [
+          -122.2888012,
+          48.8435412
+        ],
+        [
+          -122.2888623,
+          48.8435518
+        ],
+        [
+          -122.2889253,
+          48.8435497
+        ],
+        [
+          -122.2889845,
+          48.8435352
+        ],
+        [
+          -122.2890325,
+          48.8435108
+        ],
+        [
+          -122.2890677,
+          48.8434783
+        ],
+        [
+          -122.2892148,
+          48.8434171
+        ],
+        [
+          -122.2893301,
+          48.8433809
+        ]
+      ],
+      "wayIds": [
+        121298039,
+        121298039,
+        121298039,
+        924969877,
+        924969877,
+        924969876,
+        924969876,
+        924969876,
+        924969876,
+        924969873,
+        924969873,
+        121298041,
+        121298041
+      ],
+      "lengthM": 73.00805233241712,
+      "fabricatedEdges": 0,
+      "id": "baker_stjoe_circle_685999132_forward",
+      "fromRoad": "baker_stjoe",
+      "toRoad": "baker_stjoe",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 4.468190582917416,
+        "metres": 75320.20983520197
+      },
+      "destinationPin": {
+        "gapM": 7.043578163797844,
+        "metres": 75387.93339110143
+      },
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 4.468190582917416,
+        "destinationGapM": 7.043578163797844,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298039,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969877,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969876,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969873,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 121298041,
+          "tags": {
+            "alt_name": "State Highway 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761223780,
+        4761223779,
+        4761223778,
+        37074789,
+        1358352556,
+        1358352574,
+        1358352573,
+        1358352552,
+        4065630930,
+        4761223772,
+        4761223771
+      ],
+      "coordinates": [
+        [
+          -122.2892832,
+          48.8433306
+        ],
+        [
+          -122.2891947,
+          48.8433376
+        ],
+        [
+          -122.2891196,
+          48.8433367
+        ],
+        [
+          -122.2890343,
+          48.8433232
+        ],
+        [
+          -122.2889806,
+          48.8432962
+        ],
+        [
+          -122.2889166,
+          48.843282
+        ],
+        [
+          -122.2888491,
+          48.8432822
+        ],
+        [
+          -122.2887852,
+          48.8432967
+        ],
+        [
+          -122.2887318,
+          48.8433239
+        ],
+        [
+          -122.2885469,
+          48.8433782
+        ],
+        [
+          -122.2883605,
+          48.8434259
+        ]
+      ],
+      "wayIds": [
+        121298034,
+        121298034,
+        121298034,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        121298035,
+        121298035
+      ],
+      "lengthM": 72.68944424835732,
+      "fabricatedEdges": 0,
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "fromRoad": "baker_stjoe",
+      "toRoad": "baker_stjoe",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.7052209051046762,
+        "metres": 75386.1923161049
+      },
+      "destinationPin": {
+        "gapM": 0.06534388513916092,
+        "metres": 75313.86537187923
+      },
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.7052209051046762,
+        "destinationGapM": 0.06534388513916092,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298034,
+          "tags": {
+            "alt_name": "State Highway 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969875,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 121298035,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761224151,
+        1446663597,
+        4065627517,
+        4065627518,
+        4761224157,
+        1446663602,
+        1446663594,
+        3876202947,
+        1446663604,
+        1446663607,
+        1446663577,
+        4065627519,
+        4761224168,
+        4761224167
+      ],
+      "coordinates": [
+        [
+          -122.3050804,
+          48.8325036
+        ],
+        [
+          -122.3051756,
+          48.8324691
+        ],
+        [
+          -122.3052936,
+          48.8324451
+        ],
+        [
+          -122.3053763,
+          48.832452
+        ],
+        [
+          -122.3054434,
+          48.8324456
+        ],
+        [
+          -122.3055063,
+          48.832429
+        ],
+        [
+          -122.3055615,
+          48.832403
+        ],
+        [
+          -122.3056058,
+          48.8323691
+        ],
+        [
+          -122.3056396,
+          48.8323236
+        ],
+        [
+          -122.3056536,
+          48.8322737
+        ],
+        [
+          -122.3056468,
+          48.8322231
+        ],
+        [
+          -122.3056244,
+          48.8321819
+        ],
+        [
+          -122.3056638,
+          48.8321298
+        ],
+        [
+          -122.3057242,
+          48.8320512
+        ]
+      ],
+      "wayIds": [
+        131450142,
+        131450142,
+        924969867,
+        924969866,
+        924969866,
+        924969866,
+        924969866,
+        924969865,
+        924969865,
+        924969865,
+        924969872,
+        131450143,
+        131450143
+      ],
+      "lengthM": 81.10502677870491,
+      "fabricatedEdges": 0,
+      "id": "baker_stjoe_circle_755687139_forward",
+      "fromRoad": "baker_stjoe",
+      "toRoad": "baker_stjoe",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 8.332290506641975,
+        "metres": 77087.71259884918
+      },
+      "destinationPin": {
+        "gapM": 10.033228234218646,
+        "metres": 77167.30601065281
+      },
+      "circle": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "since": 2015,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 8.332290506641975,
+        "destinationGapM": 10.033228234218646,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 131450142,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969867,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969866,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969865,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969872,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 131450143,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761224178,
+        1446663570,
+        1446663576,
+        37102784,
+        1446663589,
+        3962678590,
+        4065627520,
+        1446663587,
+        1446663574,
+        1887837233,
+        4761224145
+      ],
+      "coordinates": [
+        [
+          -122.3056363,
+          48.8319987
+        ],
+        [
+          -122.3055196,
+          48.832049
+        ],
+        [
+          -122.3053868,
+          48.8320782
+        ],
+        [
+          -122.3052907,
+          48.8320853
+        ],
+        [
+          -122.3052038,
+          48.8321131
+        ],
+        [
+          -122.3051362,
+          48.8321584
+        ],
+        [
+          -122.3050955,
+          48.8322161
+        ],
+        [
+          -122.3050865,
+          48.8322794
+        ],
+        [
+          -122.3050984,
+          48.8323205
+        ],
+        [
+          -122.3050311,
+          48.8324128
+        ],
+        [
+          -122.3049379,
+          48.8325272
+        ]
+      ],
+      "wayIds": [
+        131450141,
+        131450141,
+        924969871,
+        924969870,
+        924969870,
+        924969870,
+        924969870,
+        924969869,
+        131450140,
+        131450140
+      ],
+      "lengthM": 86.38125100395483,
+      "fabricatedEdges": 0,
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "fromRoad": "baker_stjoe",
+      "toRoad": "baker_stjoe",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 1.3566764525729842,
+        "metres": 77166.68234548862
+      },
+      "destinationPin": {
+        "gapM": 0.36346736682420544,
+        "metres": 77080.54248429865
+      },
+      "circle": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "since": 2015,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 1.3566764525729842,
+        "destinationGapM": 0.36346736682420544,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 131450141,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969871,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969870,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969869,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 131450140,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        2488754381,
+        1358299967,
+        2488754372,
+        1358353659,
+        2488754365,
+        37068998,
+        1358353662,
+        2488754394,
+        1358299977,
+        2488754370,
+        1358299963,
+        1358334972
+      ],
+      "coordinates": [
+        [
+          -122.4858447,
+          48.8694005
+        ],
+        [
+          -122.4857663,
+          48.8695284
+        ],
+        [
+          -122.4856898,
+          48.8695722
+        ],
+        [
+          -122.4856405,
+          48.8696193
+        ],
+        [
+          -122.485612,
+          48.8696636
+        ],
+        [
+          -122.4855972,
+          48.8697171
+        ],
+        [
+          -122.4856111,
+          48.8697806
+        ],
+        [
+          -122.4856397,
+          48.8698197
+        ],
+        [
+          -122.4856916,
+          48.8698596
+        ],
+        [
+          -122.4857223,
+          48.8699217
+        ],
+        [
+          -122.4857548,
+          48.8699989
+        ],
+        [
+          -122.4857703,
+          48.8700804
+        ]
+      ],
+      "wayIds": [
+        121294939,
+        241177087,
+        241177087,
+        241177087,
+        241177087,
+        241177087,
+        241177087,
+        241177087,
+        121294944,
+        121294944,
+        121294944
+      ],
+      "lengthM": 83.6993655284536,
+      "fabricatedEdges": 0,
+      "id": "guide_sr539_circle_121294945_forward",
+      "fromRoad": "guide_sr539",
+      "toRoad": "guide_sr539",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.5576083897563348,
+        "metres": 9297.57261629583
+      },
+      "destinationPin": {
+        "gapM": 0.020326102155208137,
+        "metres": 9381.154814673213
+      },
+      "circle": "circle_121294945",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.5576083897563348,
+        "destinationGapM": 0.020326102155208137,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121294939,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 241177087,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121294944,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358334976,
+        2488754375,
+        2488754373,
+        1358299961,
+        1358353664,
+        1358299981,
+        1358353693,
+        1358299959,
+        1358353694,
+        1358299982,
+        2488754380,
+        2488754356
+      ],
+      "coordinates": [
+        [
+          -122.4858932,
+          48.8700696
+        ],
+        [
+          -122.4859168,
+          48.8700006
+        ],
+        [
+          -122.4859548,
+          48.8699466
+        ],
+        [
+          -122.4860216,
+          48.8699112
+        ],
+        [
+          -122.4860906,
+          48.8698833
+        ],
+        [
+          -122.4861598,
+          48.8698353
+        ],
+        [
+          -122.4862095,
+          48.8697686
+        ],
+        [
+          -122.4862182,
+          48.8696915
+        ],
+        [
+          -122.4861847,
+          48.8696184
+        ],
+        [
+          -122.4861223,
+          48.869565
+        ],
+        [
+          -122.4860424,
+          48.8694232
+        ],
+        [
+          -122.48602,
+          48.8693589
+        ]
+      ],
+      "wayIds": [
+        121297315,
+        121297315,
+        121297315,
+        241177092,
+        241177092,
+        241177092,
+        241177092,
+        241177092,
+        241177092,
+        121294937,
+        121294937
+      ],
+      "lengthM": 91.12285441307324,
+      "fabricatedEdges": 0,
+      "id": "guide_sr539_circle_121294945_reverse",
+      "fromRoad": "guide_sr539",
+      "toRoad": "guide_sr539",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 9.016660741821712,
+        "metres": 9380.284211137234
+      },
+      "destinationPin": {
+        "gapM": 12.0139738322872,
+        "metres": 9289.94047329338
+      },
+      "circle": "circle_121294945",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 9.016660741821712,
+        "destinationGapM": 12.0139738322872,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121297315,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 241177092,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121294937,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1806209855,
+        1358335139,
+        1358335171,
+        1358353692,
+        1358335039,
+        1358335170,
+        1358353671,
+        1358334994,
+        1358353657,
+        1358335188,
+        1358335093
+      ],
+      "coordinates": [
+        [
+          -122.485554,
+          48.9064854
+        ],
+        [
+          -122.4855341,
+          48.9065331
+        ],
+        [
+          -122.485465,
+          48.9066244
+        ],
+        [
+          -122.4854096,
+          48.9066475
+        ],
+        [
+          -122.485363,
+          48.9066784
+        ],
+        [
+          -122.4853106,
+          48.9067369
+        ],
+        [
+          -122.4852899,
+          48.9067991
+        ],
+        [
+          -122.4853033,
+          48.9068894
+        ],
+        [
+          -122.4853424,
+          48.9069441
+        ],
+        [
+          -122.4853919,
+          48.9069847
+        ],
+        [
+          -122.4854679,
+          48.9071378
+        ]
+      ],
+      "wayIds": [
+        121297327,
+        121297327,
+        755576810,
+        755576810,
+        122316918,
+        122316918,
+        122316918,
+        755576809,
+        755576809,
+        121297304
+      ],
+      "lengthM": 81.69310620855745,
+      "fabricatedEdges": 0,
+      "id": "guide_sr539_circle_121297301_forward",
+      "fromRoad": "guide_sr539",
+      "toRoad": "guide_sr539",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 1.0740232026851348,
+        "metres": 13445.005764296531
+      },
+      "destinationPin": {
+        "gapM": 0.28957305987521803,
+        "metres": 13526.879949591867
+      },
+      "circle": "circle_121297301",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 1.0740232026851348,
+        "destinationGapM": 0.28957305987521803,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121297327,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576810,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 122316918,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576809,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297304,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1806209881,
+        1358335026,
+        1358334968,
+        1358335044,
+        1358353666,
+        1358335145,
+        1358353673,
+        37127623,
+        1358353661,
+        1358334966,
+        1358335097,
+        1358335028
+      ],
+      "coordinates": [
+        [
+          -122.4856241,
+          48.9072297
+        ],
+        [
+          -122.4856452,
+          48.9071361
+        ],
+        [
+          -122.4856744,
+          48.9070757
+        ],
+        [
+          -122.4857399,
+          48.9070027
+        ],
+        [
+          -122.4858168,
+          48.9069589
+        ],
+        [
+          -122.4858584,
+          48.906915
+        ],
+        [
+          -122.4858898,
+          48.9068666
+        ],
+        [
+          -122.4859012,
+          48.906814
+        ],
+        [
+          -122.4858919,
+          48.9067583
+        ],
+        [
+          -122.4858632,
+          48.9067044
+        ],
+        [
+          -122.4857892,
+          48.9066508
+        ],
+        [
+          -122.485719,
+          48.9064856
+        ]
+      ],
+      "wayIds": [
+        169459992,
+        169459992,
+        169459992,
+        755576808,
+        121297301,
+        121297301,
+        121297301,
+        121297301,
+        121297301,
+        755576807,
+        121297297
+      ],
+      "lengthM": 91.74310129688678,
+      "fabricatedEdges": 0,
+      "id": "guide_sr539_circle_121297301_reverse",
+      "fromRoad": "guide_sr539",
+      "toRoad": "guide_sr539",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 8.648954980282687,
+        "metres": 13539.999691385668
+      },
+      "destinationPin": {
+        "gapM": 12.614427152302467,
+        "metres": 13441.425282221748
+      },
+      "circle": "circle_121297301",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 8.648954980282687,
+        "destinationGapM": 12.614427152302467,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 169459992,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576808,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297301,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576807,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297297,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1806209879,
+        1806209872,
+        1358335060,
+        1806209887,
+        1806209801,
+        1806209772,
+        1358353690,
+        1358335059,
+        1358335057,
+        37136602,
+        1806209868
+      ],
+      "coordinates": [
+        [
+          -122.4856421,
+          48.9224851
+        ],
+        [
+          -122.4856096,
+          48.9225385
+        ],
+        [
+          -122.4855381,
+          48.9226077
+        ],
+        [
+          -122.4854569,
+          48.9226527
+        ],
+        [
+          -122.4854027,
+          48.9227073
+        ],
+        [
+          -122.4853649,
+          48.9227625
+        ],
+        [
+          -122.4853627,
+          48.9228292
+        ],
+        [
+          -122.4853866,
+          48.9228968
+        ],
+        [
+          -122.48545,
+          48.9229644
+        ],
+        [
+          -122.4854972,
+          48.9230516
+        ],
+        [
+          -122.4855254,
+          48.9231532
+        ]
+      ],
+      "wayIds": [
+        43710264,
+        43710264,
+        122316915,
+        122316915,
+        122316915,
+        122316915,
+        122316915,
+        122316915,
+        121297319,
+        121297319
+      ],
+      "lengthM": 83.26927677896447,
+      "fabricatedEdges": 0,
+      "id": "guide_sr539_circle_121297328_forward",
+      "fromRoad": "guide_sr539",
+      "toRoad": "guide_sr539",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 1.2864960166803383,
+        "metres": 15236.913982981276
+      },
+      "destinationPin": {
+        "gapM": 0.13858640930008329,
+        "metres": 15319.210198609611
+      },
+      "circle": "circle_121297328",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 1.2864960166803383,
+        "destinationGapM": 0.13858640930008329,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 43710264,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 122316915,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297319,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335104,
+        1358335042,
+        1358335050,
+        1358353688,
+        1358335016,
+        1358353676,
+        1358334982,
+        1358353650,
+        1358335102,
+        1806209980,
+        1806209826,
+        1358335078,
+        1806209957,
+        1806209773
+      ],
+      "coordinates": [
+        [
+          -122.4856698,
+          48.923152
+        ],
+        [
+          -122.4856895,
+          48.9231103
+        ],
+        [
+          -122.4857663,
+          48.9230119
+        ],
+        [
+          -122.4858417,
+          48.9229735
+        ],
+        [
+          -122.4858817,
+          48.9229421
+        ],
+        [
+          -122.4859351,
+          48.9228803
+        ],
+        [
+          -122.4859538,
+          48.9228329
+        ],
+        [
+          -122.4859566,
+          48.92279
+        ],
+        [
+          -122.485943,
+          48.9227388
+        ],
+        [
+          -122.4859162,
+          48.9226908
+        ],
+        [
+          -122.4858749,
+          48.9226519
+        ],
+        [
+          -122.4858401,
+          48.9226261
+        ],
+        [
+          -122.4858082,
+          48.9225447
+        ],
+        [
+          -122.4857896,
+          48.9224944
+        ]
+      ],
+      "wayIds": [
+        169459985,
+        169459985,
+        755576806,
+        755576806,
+        122316917,
+        122316917,
+        122316917,
+        122316917,
+        755576805,
+        755576805,
+        755576805,
+        121297298,
+        121297298
+      ],
+      "lengthM": 82.5635139641284,
+      "fabricatedEdges": 0,
+      "id": "guide_sr539_circle_121297328_reverse",
+      "fromRoad": "guide_sr539",
+      "toRoad": "guide_sr539",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 10.264392714137276,
+        "metres": 15320.0
+      },
+      "destinationPin": {
+        "gapM": 12.122978840500297,
+        "metres": 15236.688975049226
+      },
+      "circle": "circle_121297328",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 10.264392714137276,
+        "destinationGapM": 12.122978840500297,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 169459985,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576806,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 122316917,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576805,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297298,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761265486,
+        2797487330,
+        2797487331,
+        2797487332,
+        2797487292,
+        2797487285,
+        2797487286,
+        2797487293,
+        2797487294,
+        2797487295,
+        2797487296,
+        2797487297,
+        2797487314,
+        2797487315,
+        2797487316
+      ],
+      "coordinates": [
+        [
+          -122.4526572,
+          48.964746
+        ],
+        [
+          -122.4525208,
+          48.9647409
+        ],
+        [
+          -122.4524537,
+          48.9647308
+        ],
+        [
+          -122.4523967,
+          48.9647163
+        ],
+        [
+          -122.4523459,
+          48.9646945
+        ],
+        [
+          -122.4523045,
+          48.9646573
+        ],
+        [
+          -122.4522487,
+          48.9646294
+        ],
+        [
+          -122.4521677,
+          48.9646114
+        ],
+        [
+          -122.4520823,
+          48.964613
+        ],
+        [
+          -122.452003,
+          48.964634
+        ],
+        [
+          -122.4519542,
+          48.9646605
+        ],
+        [
+          -122.4519176,
+          48.9646944
+        ],
+        [
+          -122.4518086,
+          48.9647242
+        ],
+        [
+          -122.4517355,
+          48.964737
+        ],
+        [
+          -122.4516457,
+          48.9647458
+        ]
+      ],
+      "wayIds": [
+        275087778,
+        275087778,
+        275087778,
+        275087778,
+        275087764,
+        275087764,
+        275087764,
+        275087764,
+        275087764,
+        666222604,
+        666222604,
+        275087773,
+        275087773,
+        275087773
+      ],
+      "lengthM": 82.9650912619545,
+      "fabricatedEdges": 0,
+      "id": "lynden_west_circle_275087764_forward",
+      "fromRoad": "lynden_west",
+      "toRoad": "lynden_west",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 7.43026116734524,
+        "metres": 2382.326032581057
+      },
+      "destinationPin": {
+        "gapM": 8.429188850091514,
+        "metres": 2462.8002823728552
+      },
+      "circle": "circle_275087764",
+      "name": "SR 546",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 7.43026116734524,
+        "destinationGapM": 8.429188850091514,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 275087778,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "1",
+            "name": "East Badger Road",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 275087764,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "1",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 666222604,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "1",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 275087773,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "1",
+            "name": "East Badger Road",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        2797487311,
+        2797487312,
+        2797487313,
+        2797487300,
+        2797487283,
+        2797487284,
+        2797487287,
+        2797487288,
+        2797487359,
+        2797487289,
+        2797487333,
+        2797487334
+      ],
+      "coordinates": [
+        [
+          -122.4516484,
+          48.9648131
+        ],
+        [
+          -122.4517872,
+          48.9648193
+        ],
+        [
+          -122.4518529,
+          48.9648365
+        ],
+        [
+          -122.4519404,
+          48.9648659
+        ],
+        [
+          -122.4519807,
+          48.9648928
+        ],
+        [
+          -122.4520296,
+          48.9649127
+        ],
+        [
+          -122.4521098,
+          48.9649268
+        ],
+        [
+          -122.4521927,
+          48.9649224
+        ],
+        [
+          -122.4522683,
+          48.9648998
+        ],
+        [
+          -122.4523278,
+          48.9648617
+        ],
+        [
+          -122.452454,
+          48.9648213
+        ],
+        [
+          -122.4525781,
+          48.9648125
+        ]
+      ],
+      "wayIds": [
+        275087772,
+        275087772,
+        275087772,
+        666222603,
+        666222603,
+        666222603,
+        666222603,
+        666222603,
+        666222605,
+        275087779,
+        275087779
+      ],
+      "lengthM": 74.60078125004652,
+      "fabricatedEdges": 0,
+      "id": "lynden_west_circle_275087764_reverse",
+      "fromRoad": "lynden_west",
+      "toRoad": "lynden_west",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.938131626358442,
+        "metres": 2463.0279259941144
+      },
+      "destinationPin": {
+        "gapM": 0.7222954464116047,
+        "metres": 2388.947551362875
+      },
+      "circle": "circle_275087764",
+      "name": "SR 546",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.938131626358442,
+        "destinationGapM": 0.7222954464116047,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 275087772,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "1",
+            "name": "East Badger Road",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 666222603,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "1",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 666222605,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "1",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 275087779,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "1",
+            "name": "East Badger Road",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761265472,
+        4761265471,
+        2797487341,
+        2797487342,
+        2797487275,
+        2797486266,
+        2797486267,
+        2797487276,
+        2797487277,
+        2797487278,
+        2797487279,
+        2797487280,
+        2797487356,
+        2797487357,
+        2797487358
+      ],
+      "coordinates": [
+        [
+          -122.4415596,
+          48.9643912
+        ],
+        [
+          -122.4414965,
+          48.9643784
+        ],
+        [
+          -122.4414281,
+          48.9643555
+        ],
+        [
+          -122.4413805,
+          48.9643397
+        ],
+        [
+          -122.4413413,
+          48.9643225
+        ],
+        [
+          -122.4413048,
+          48.964295
+        ],
+        [
+          -122.4412596,
+          48.964274
+        ],
+        [
+          -122.4411886,
+          48.9642577
+        ],
+        [
+          -122.4411133,
+          48.964257
+        ],
+        [
+          -122.4410417,
+          48.9642719
+        ],
+        [
+          -122.4409969,
+          48.9642913
+        ],
+        [
+          -122.4409601,
+          48.9643169
+        ],
+        [
+          -122.4408454,
+          48.9643375
+        ],
+        [
+          -122.4407623,
+          48.9643502
+        ],
+        [
+          -122.440653,
+          48.9643581
+        ]
+      ],
+      "wayIds": [
+        275087783,
+        275087783,
+        275087783,
+        275087783,
+        755576787,
+        755576787,
+        755576793,
+        755576793,
+        755576793,
+        755576792,
+        755576792,
+        275087789,
+        275087789,
+        275087789
+      ],
+      "lengthM": 73.18389998488632,
+      "fabricatedEdges": 0,
+      "id": "lynden_west_circle_275087763_forward",
+      "fromRoad": "lynden_west",
+      "toRoad": "lynden_west",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 7.963721310611368,
+        "metres": 3200.4260929337875
+      },
+      "destinationPin": {
+        "gapM": 7.735202865348565,
+        "metres": 3277.0590488322055
+      },
+      "circle": "circle_275087763",
+      "name": "SR 546",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 7.963721310611368,
+        "destinationGapM": 7.735202865348565,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 275087783,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "name": "East Badger Road",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576787,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576793,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576792,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 275087789,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "name": "East Badger Road",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        2797487353,
+        2797487354,
+        2797487355,
+        2797486264,
+        2797486265,
+        2797486268,
+        2797487269,
+        2797487270,
+        2797487271,
+        2797487272,
+        2797487344,
+        2797487345,
+        2797487346
+      ],
+      "coordinates": [
+        [
+          -122.4406523,
+          48.9644198
+        ],
+        [
+          -122.4407998,
+          48.9644453
+        ],
+        [
+          -122.4408863,
+          48.9644726
+        ],
+        [
+          -122.4409663,
+          48.9645069
+        ],
+        [
+          -122.4410201,
+          48.9645384
+        ],
+        [
+          -122.44109,
+          48.9645585
+        ],
+        [
+          -122.441166,
+          48.9645627
+        ],
+        [
+          -122.44124,
+          48.9645507
+        ],
+        [
+          -122.4412945,
+          48.9645292
+        ],
+        [
+          -122.4413382,
+          48.9644989
+        ],
+        [
+          -122.4414221,
+          48.9644832
+        ],
+        [
+          -122.4415274,
+          48.9644625
+        ],
+        [
+          -122.4416662,
+          48.9644497
+        ]
+      ],
+      "wayIds": [
+        275087788,
+        275087788,
+        275087788,
+        755576790,
+        755576789,
+        755576789,
+        755576789,
+        755576788,
+        755576788,
+        275087784,
+        275087784,
+        275087784
+      ],
+      "lengthM": 81.08046838143251,
+      "fabricatedEdges": 0,
+      "id": "lynden_west_circle_275087763_reverse",
+      "fromRoad": "lynden_west",
+      "toRoad": "lynden_west",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 1.0239601369496556,
+        "metres": 3275.613630150128
+      },
+      "destinationPin": {
+        "gapM": 0.8424010630875036,
+        "metres": 3194.5124217456378
+      },
+      "circle": "circle_275087763",
+      "name": "SR 546",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 1.0239601369496556,
+        "destinationGapM": 0.8424010630875036,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 275087788,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "name": "East Badger Road",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576790,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576789,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576788,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 275087784,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "name": "East Badger Road",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        12395472333,
+        12395472332,
+        12395472328,
+        12395472346,
+        12395472345,
+        12395472344,
+        12395472343,
+        12395472342,
+        12395472360,
+        12395472359,
+        13662717207,
+        13662717206,
+        12395472326
+      ],
+      "coordinates": [
+        [
+          -122.4079336,
+          48.9640544
+        ],
+        [
+          -122.4078146,
+          48.9640453
+        ],
+        [
+          -122.407712,
+          48.9640323
+        ],
+        [
+          -122.4076398,
+          48.9640146
+        ],
+        [
+          -122.4076037,
+          48.9639957
+        ],
+        [
+          -122.4075604,
+          48.963985
+        ],
+        [
+          -122.4075142,
+          48.9639836
+        ],
+        [
+          -122.4074696,
+          48.9639917
+        ],
+        [
+          -122.407431,
+          48.9640084
+        ],
+        [
+          -122.4074022,
+          48.9640322
+        ],
+        [
+          -122.407336,
+          48.9640504
+        ],
+        [
+          -122.4072645,
+          48.9640622
+        ],
+        [
+          -122.4070953,
+          48.9640723
+        ]
+      ],
+      "wayIds": [
+        1340015170,
+        1340015170,
+        1340015170,
+        1340015169,
+        1490705533,
+        1490705533,
+        1490705533,
+        1490705538,
+        1490705538,
+        1340015174,
+        1340015174,
+        1340015174
+      ],
+      "lengthM": 65.35632102586163,
+      "fabricatedEdges": 0,
+      "id": "lynden_west_circle_1340015167_forward",
+      "fromRoad": "lynden_west",
+      "toRoad": "lynden_west",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.2523732726535924,
+        "metres": 5667.852803832486
+      },
+      "destinationPin": {
+        "gapM": 0.6067600177957423,
+        "metres": 5733.716118801216
+      },
+      "circle": "circle_1340015167",
+      "name": "SR 546",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.2523732726535924,
+        "destinationGapM": 0.6067600177957423,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 1340015170,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "1",
+            "lit": "no",
+            "maxspeed": "45 mph",
+            "name": "East Badger Road",
+            "name_1": "Lynden-Sumas Highway",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "reg_name": "State Route 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1340015169,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "1",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1490705533,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "1",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1490705538,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "1",
+            "ref": "SR 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1340015174,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "1",
+            "lit": "no",
+            "maxspeed": "45 mph",
+            "name": "East Badger Road",
+            "name_1": "Lynden-Sumas Highway",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 546",
+            "reg_name": "State Route 546",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        2488754381,
+        1358299967,
+        2488754372,
+        1358353659,
+        2488754365,
+        37068998,
+        1358353662,
+        2488754394,
+        1358299977,
+        2488754370,
+        1358299963,
+        1358334972
+      ],
+      "coordinates": [
+        [
+          -122.4858447,
+          48.8694005
+        ],
+        [
+          -122.4857663,
+          48.8695284
+        ],
+        [
+          -122.4856898,
+          48.8695722
+        ],
+        [
+          -122.4856405,
+          48.8696193
+        ],
+        [
+          -122.485612,
+          48.8696636
+        ],
+        [
+          -122.4855972,
+          48.8697171
+        ],
+        [
+          -122.4856111,
+          48.8697806
+        ],
+        [
+          -122.4856397,
+          48.8698197
+        ],
+        [
+          -122.4856916,
+          48.8698596
+        ],
+        [
+          -122.4857223,
+          48.8699217
+        ],
+        [
+          -122.4857548,
+          48.8699989
+        ],
+        [
+          -122.4857703,
+          48.8700804
+        ]
+      ],
+      "wayIds": [
+        121294939,
+        241177087,
+        241177087,
+        241177087,
+        241177087,
+        241177087,
+        241177087,
+        241177087,
+        121294944,
+        121294944,
+        121294944
+      ],
+      "lengthM": 83.6993655284536,
+      "fabricatedEdges": 0,
+      "id": "lynden_vgh_circle_121294945_forward",
+      "fromRoad": "lynden_vgh",
+      "toRoad": "lynden_vgh",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.4213898517828846,
+        "metres": 9708.133413407078
+      },
+      "destinationPin": {
+        "gapM": 0.2596059923498839,
+        "metres": 9791.18379308838
+      },
+      "circle": "circle_121294945",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.4213898517828846,
+        "destinationGapM": 0.2596059923498839,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121294939,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 241177087,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121294944,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358334976,
+        2488754375,
+        2488754373,
+        1358299961,
+        1358353664,
+        1358299981,
+        1358353693,
+        1358299959,
+        1358353694,
+        1358299982,
+        2488754380,
+        2488754356
+      ],
+      "coordinates": [
+        [
+          -122.4858932,
+          48.8700696
+        ],
+        [
+          -122.4859168,
+          48.8700006
+        ],
+        [
+          -122.4859548,
+          48.8699466
+        ],
+        [
+          -122.4860216,
+          48.8699112
+        ],
+        [
+          -122.4860906,
+          48.8698833
+        ],
+        [
+          -122.4861598,
+          48.8698353
+        ],
+        [
+          -122.4862095,
+          48.8697686
+        ],
+        [
+          -122.4862182,
+          48.8696915
+        ],
+        [
+          -122.4861847,
+          48.8696184
+        ],
+        [
+          -122.4861223,
+          48.869565
+        ],
+        [
+          -122.4860424,
+          48.8694232
+        ],
+        [
+          -122.48602,
+          48.8693589
+        ]
+      ],
+      "wayIds": [
+        121297315,
+        121297315,
+        121297315,
+        241177092,
+        241177092,
+        241177092,
+        241177092,
+        241177092,
+        241177092,
+        121294937,
+        121294937
+      ],
+      "lengthM": 91.12285441307324,
+      "fabricatedEdges": 0,
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "fromRoad": "lynden_vgh",
+      "toRoad": "lynden_vgh",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 9.336112812888915,
+        "metres": 9790.971051557775
+      },
+      "destinationPin": {
+        "gapM": 10.744302269352232,
+        "metres": 9700.0
+      },
+      "circle": "circle_121294945",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 9.336112812888915,
+        "destinationGapM": 10.744302269352232,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121297315,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 241177092,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121294937,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        3114077374,
+        1358335174,
+        1358335065,
+        1358353678,
+        1806209866,
+        1806209962,
+        1358335003,
+        1806209890,
+        1358334987,
+        1358335010,
+        1806209877,
+        1358353670,
+        1806209797,
+        1358334993,
+        1358335079,
+        1806209876,
+        1358335038,
+        3114077384
+      ],
+      "coordinates": [
+        [
+          -122.4855193,
+          48.8911984
+        ],
+        [
+          -122.485481,
+          48.8912682
+        ],
+        [
+          -122.4853968,
+          48.8913669
+        ],
+        [
+          -122.4853526,
+          48.8913865
+        ],
+        [
+          -122.4853189,
+          48.8914075
+        ],
+        [
+          -122.4852896,
+          48.8914327
+        ],
+        [
+          -122.4852705,
+          48.8914552
+        ],
+        [
+          -122.4852532,
+          48.8914852
+        ],
+        [
+          -122.4852427,
+          48.8915225
+        ],
+        [
+          -122.4852436,
+          48.8915627
+        ],
+        [
+          -122.4852535,
+          48.8915949
+        ],
+        [
+          -122.4852652,
+          48.8916166
+        ],
+        [
+          -122.4852857,
+          48.8916429
+        ],
+        [
+          -122.4853006,
+          48.8916566
+        ],
+        [
+          -122.4853186,
+          48.8916718
+        ],
+        [
+          -122.4853553,
+          48.8917371
+        ],
+        [
+          -122.4853787,
+          48.8917842
+        ],
+        [
+          -122.4854007,
+          48.8918554
+        ]
+      ],
+      "wayIds": [
+        121294944,
+        121294944,
+        755576813,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        121297320,
+        1197776239,
+        121297322,
+        121297322,
+        121297322
+      ],
+      "lengthM": 81.71016184260186,
+      "fabricatedEdges": 0,
+      "id": "lynden_vgh_circle_121297320_forward",
+      "fromRoad": "lynden_vgh",
+      "toRoad": "lynden_vgh",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.8115406244751051,
+        "metres": 12144.208269438574
+      },
+      "destinationPin": {
+        "gapM": 0.8342621612190394,
+        "metres": 12226.24625982844
+      },
+      "circle": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.8115406244751051,
+        "destinationGapM": 0.8342621612190394,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121294944,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576813,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297320,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 1197776239,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297322,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335131,
+        1358335123,
+        1358335103,
+        1806209955,
+        1358335114,
+        1806209837,
+        37074176,
+        1806209899,
+        1358335148,
+        1806210013,
+        1358353680,
+        1358335076,
+        1358335056,
+        1806209814,
+        1358335014,
+        3114077372
+      ],
+      "coordinates": [
+        [
+          -122.4855647,
+          48.8918552
+        ],
+        [
+          -122.4856127,
+          48.8918004
+        ],
+        [
+          -122.4856825,
+          48.8917142
+        ],
+        [
+          -122.4857161,
+          48.8917006
+        ],
+        [
+          -122.4857578,
+          48.8916769
+        ],
+        [
+          -122.4857937,
+          48.8916472
+        ],
+        [
+          -122.4858136,
+          48.8916237
+        ],
+        [
+          -122.4858293,
+          48.8915968
+        ],
+        [
+          -122.4858389,
+          48.8915688
+        ],
+        [
+          -122.4858414,
+          48.8915255
+        ],
+        [
+          -122.4858335,
+          48.8914928
+        ],
+        [
+          -122.4858086,
+          48.8914491
+        ],
+        [
+          -122.485779,
+          48.8914186
+        ],
+        [
+          -122.4857122,
+          48.8912966
+        ],
+        [
+          -122.4856827,
+          48.8912211
+        ],
+        [
+          -122.4856779,
+          48.8912036
+        ]
+      ],
+      "wayIds": [
+        121294940,
+        121294940,
+        567577846,
+        567577846,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        409892130,
+        755576811,
+        121297315,
+        121297315,
+        121297315
+      ],
+      "lengthM": 81.27597145713739,
+      "fabricatedEdges": 0,
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "fromRoad": "lynden_vgh",
+      "toRoad": "lynden_vgh",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 12.768576448159385,
+        "metres": 12227.521583345975
+      },
+      "destinationPin": {
+        "gapM": 11.847046440593992,
+        "metres": 12140.613050421382
+      },
+      "circle": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 12.768576448159385,
+        "destinationGapM": 11.847046440593992,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121294940,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 567577846,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 409892130,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576811,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297315,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1806209855,
+        1358335139,
+        1358335171,
+        1358353692,
+        1358335039,
+        1358335170,
+        1358353671,
+        1358334994,
+        1358353657,
+        1358335188,
+        1358335093
+      ],
+      "coordinates": [
+        [
+          -122.485554,
+          48.9064854
+        ],
+        [
+          -122.4855341,
+          48.9065331
+        ],
+        [
+          -122.485465,
+          48.9066244
+        ],
+        [
+          -122.4854096,
+          48.9066475
+        ],
+        [
+          -122.485363,
+          48.9066784
+        ],
+        [
+          -122.4853106,
+          48.9067369
+        ],
+        [
+          -122.4852899,
+          48.9067991
+        ],
+        [
+          -122.4853033,
+          48.9068894
+        ],
+        [
+          -122.4853424,
+          48.9069441
+        ],
+        [
+          -122.4853919,
+          48.9069847
+        ],
+        [
+          -122.4854679,
+          48.9071378
+        ]
+      ],
+      "wayIds": [
+        121297327,
+        121297327,
+        755576810,
+        755576810,
+        122316918,
+        122316918,
+        122316918,
+        755576809,
+        755576809,
+        121297304
+      ],
+      "lengthM": 81.69310620855745,
+      "fabricatedEdges": 0,
+      "id": "lynden_vgh_circle_121297301_forward",
+      "fromRoad": "lynden_vgh",
+      "toRoad": "lynden_vgh",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.7243677515579127,
+        "metres": 13855.870390236543
+      },
+      "destinationPin": {
+        "gapM": 0.1155424667915554,
+        "metres": 13937.352152378968
+      },
+      "circle": "circle_121297301",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.7243677515579127,
+        "destinationGapM": 0.1155424667915554,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121297327,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576810,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 122316918,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576809,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297304,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335026,
+        1358334968,
+        1358335044,
+        1358353666,
+        1358335145,
+        1358353673,
+        37127623,
+        1358353661,
+        1358334966,
+        1358335097,
+        1358335028
+      ],
+      "coordinates": [
+        [
+          -122.4856452,
+          48.9071361
+        ],
+        [
+          -122.4856744,
+          48.9070757
+        ],
+        [
+          -122.4857399,
+          48.9070027
+        ],
+        [
+          -122.4858168,
+          48.9069589
+        ],
+        [
+          -122.4858584,
+          48.906915
+        ],
+        [
+          -122.4858898,
+          48.9068666
+        ],
+        [
+          -122.4859012,
+          48.906814
+        ],
+        [
+          -122.4858919,
+          48.9067583
+        ],
+        [
+          -122.4858632,
+          48.9067044
+        ],
+        [
+          -122.4857892,
+          48.9066508
+        ],
+        [
+          -122.485719,
+          48.9064856
+        ]
+      ],
+      "wayIds": [
+        169459992,
+        169459992,
+        755576808,
+        121297301,
+        121297301,
+        121297301,
+        121297301,
+        121297301,
+        755576807,
+        121297297
+      ],
+      "lengthM": 81.20979446021076,
+      "fabricatedEdges": 0,
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "fromRoad": "lynden_vgh",
+      "toRoad": "lynden_vgh",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 12.376788133195483,
+        "metres": 13940.0
+      },
+      "destinationPin": {
+        "gapM": 12.763119437234591,
+        "metres": 13854.913001442315
+      },
+      "circle": "circle_121297301",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 12.376788133195483,
+        "destinationGapM": 12.763119437234591,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 169459992,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576808,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297301,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576807,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297297,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1806209879,
+        1806209872,
+        1358335060,
+        1806209887,
+        1806209801,
+        1806209772,
+        1358353690,
+        1358335059,
+        1358335057,
+        37136602,
+        1806209868
+      ],
+      "coordinates": [
+        [
+          -122.4856421,
+          48.9224851
+        ],
+        [
+          -122.4856096,
+          48.9225385
+        ],
+        [
+          -122.4855381,
+          48.9226077
+        ],
+        [
+          -122.4854569,
+          48.9226527
+        ],
+        [
+          -122.4854027,
+          48.9227073
+        ],
+        [
+          -122.4853649,
+          48.9227625
+        ],
+        [
+          -122.4853627,
+          48.9228292
+        ],
+        [
+          -122.4853866,
+          48.9228968
+        ],
+        [
+          -122.48545,
+          48.9229644
+        ],
+        [
+          -122.4854972,
+          48.9230516
+        ],
+        [
+          -122.4855254,
+          48.9231532
+        ]
+      ],
+      "wayIds": [
+        43710264,
+        43710264,
+        122316915,
+        122316915,
+        122316915,
+        122316915,
+        122316915,
+        122316915,
+        121297319,
+        121297319
+      ],
+      "lengthM": 83.26927677896447,
+      "fabricatedEdges": 0,
+      "id": "lynden_vgh_circle_121297328_forward",
+      "fromRoad": "lynden_vgh",
+      "toRoad": "lynden_vgh",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 1.5844550272207687,
+        "metres": 15646.270689841687
+      },
+      "destinationPin": {
+        "gapM": 0.42096134754767695,
+        "metres": 15729.856209464671
+      },
+      "circle": "circle_121297328",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 1.5844550272207687,
+        "destinationGapM": 0.42096134754767695,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 43710264,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 122316915,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297319,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358335104,
+        1358335042,
+        1358335050,
+        1358353688,
+        1358335016,
+        1358353676,
+        1358334982,
+        1358353650,
+        1358335102,
+        1806209980,
+        1806209826,
+        1358335078,
+        1806209957,
+        1806209773,
+        1806209825
+      ],
+      "coordinates": [
+        [
+          -122.4856698,
+          48.923152
+        ],
+        [
+          -122.4856895,
+          48.9231103
+        ],
+        [
+          -122.4857663,
+          48.9230119
+        ],
+        [
+          -122.4858417,
+          48.9229735
+        ],
+        [
+          -122.4858817,
+          48.9229421
+        ],
+        [
+          -122.4859351,
+          48.9228803
+        ],
+        [
+          -122.4859538,
+          48.9228329
+        ],
+        [
+          -122.4859566,
+          48.92279
+        ],
+        [
+          -122.485943,
+          48.9227388
+        ],
+        [
+          -122.4859162,
+          48.9226908
+        ],
+        [
+          -122.4858749,
+          48.9226519
+        ],
+        [
+          -122.4858401,
+          48.9226261
+        ],
+        [
+          -122.4858082,
+          48.9225447
+        ],
+        [
+          -122.4857896,
+          48.9224944
+        ],
+        [
+          -122.4857756,
+          48.9224149
+        ]
+      ],
+      "wayIds": [
+        169459985,
+        169459985,
+        755576806,
+        755576806,
+        122316917,
+        122316917,
+        122316917,
+        122316917,
+        755576805,
+        755576805,
+        755576805,
+        121297298,
+        121297298,
+        121297298
+      ],
+      "lengthM": 91.472504247489,
+      "fabricatedEdges": 0,
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "fromRoad": "lynden_vgh",
+      "toRoad": "lynden_vgh",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 10.87951241738604,
+        "metres": 15731.403813584255
+      },
+      "destinationPin": {
+        "gapM": 9.285170902035878,
+        "metres": 15638.99705443509
+      },
+      "circle": "circle_121297328",
+      "name": "SR 539",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 10.87951241738604,
+        "destinationGapM": 9.285170902035878,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 169459985,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576806,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 122316917,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 755576805,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "junction": "roundabout",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "NHS": "yes",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 121297298,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "50 mph",
+            "name": "Guide Meridian",
+            "NHS": "yes",
+            "official_name": "Guide Meridian Road",
+            "old_ref": "US 99A",
+            "oneway": "yes",
+            "ref": "SR 539",
+            "reg_name": "State Route 539",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        8063970582,
+        8063970583,
+        8063970566,
+        8063970565,
+        8063970564,
+        8063974190,
+        8063974191
+      ],
+      "coordinates": [
+        [
+          -122.2032544,
+          48.8160431
+        ],
+        [
+          -122.2030675,
+          48.8160283
+        ],
+        [
+          -122.202902,
+          48.8160109
+        ],
+        [
+          -122.2028674,
+          48.8159714
+        ],
+        [
+          -122.2028147,
+          48.8159417
+        ],
+        [
+          -122.2027709,
+          48.8158746
+        ],
+        [
+          -122.2027315,
+          48.8157878
+        ]
+      ],
+      "wayIds": [
+        865165247,
+        865165247,
+        924969879,
+        924969879,
+        865165250,
+        865165250
+      ],
+      "lengthM": 54.460096871826366,
+      "fabricatedEdges": 0,
+      "id": "nooksack_sr9_circle_865165246_forward",
+      "fromRoad": "nooksack_sr9",
+      "toRoad": "nooksack_sr9",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.32320653948824934,
+        "metres": 1089.3580475909644
+      },
+      "destinationPin": {
+        "gapM": 1.4862266120095942,
+        "metres": 1143.5235464305338
+      },
+      "circle": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "since": 2012,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.32320653948824934,
+        "destinationGapM": 1.4862266120095942,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 865165247,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "railway": "abandoned",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969879,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165250,
+          "tags": {
+            "alt_name": "State Route 9",
+            "destination": "Acme;Sedro-Woolley",
+            "destination:ref": "SR 9 South",
+            "highway": "primary_link",
+            "maxspeed": "50 mph",
+            "name": "Valley Highway",
+            "oneway": "yes",
+            "ref": "SR 9",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Valley",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_type": "Hwy",
+            "tiger:reviewed": "no"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        8063970561,
+        8063970584,
+        8063974185,
+        8063970575,
+        8063970574,
+        8063970573,
+        8063970572,
+        8063970571,
+        8063970570,
+        8587086783,
+        8063970569,
+        8063970579,
+        8063970578,
+        8063970577,
+        8063970576,
+        8063974197,
+        8063974196
+      ],
+      "coordinates": [
+        [
+          -122.2026449,
+          48.8156735
+        ],
+        [
+          -122.202614,
+          48.8158856
+        ],
+        [
+          -122.2025874,
+          48.8159515
+        ],
+        [
+          -122.2025661,
+          48.8159615
+        ],
+        [
+          -122.2025278,
+          48.8159958
+        ],
+        [
+          -122.2025076,
+          48.8160364
+        ],
+        [
+          -122.2025077,
+          48.8160791
+        ],
+        [
+          -122.2025281,
+          48.8161196
+        ],
+        [
+          -122.202544,
+          48.8161384
+        ],
+        [
+          -122.2025756,
+          48.8161604
+        ],
+        [
+          -122.2026195,
+          48.8161785
+        ],
+        [
+          -122.202686,
+          48.8161914
+        ],
+        [
+          -122.2027552,
+          48.816189
+        ],
+        [
+          -122.2028192,
+          48.8161715
+        ],
+        [
+          -122.2028706,
+          48.8161409
+        ],
+        [
+          -122.2030937,
+          48.8161087
+        ],
+        [
+          -122.2033345,
+          48.8161099
+        ]
+      ],
+      "wayIds": [
+        865165245,
+        865165245,
+        924969881,
+        924969881,
+        924969878,
+        924969878,
+        924969878,
+        924969878,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165251,
+        865165251
+      ],
+      "lengthM": 116.50292652498082,
+      "fabricatedEdges": 0,
+      "id": "nooksack_sr9_circle_865165246_reverse",
+      "fromRoad": "nooksack_sr9",
+      "toRoad": "nooksack_sr9",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 8.29513308239611,
+        "metres": 1155.9750936089563
+      },
+      "destinationPin": {
+        "gapM": 6.032375417076152,
+        "metres": 1082.3560852131532
+      },
+      "circle": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "since": 2012,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 8.29513308239611,
+        "destinationGapM": 6.032375417076152,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 865165245,
+          "tags": {
+            "alt_name": "State Route 9",
+            "highway": "primary_link",
+            "maxspeed": "50 mph",
+            "name": "Valley Highway",
+            "oneway": "yes",
+            "ref": "SR 9",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Valley",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_type": "Hwy",
+            "tiger:reviewed": "no"
+          }
+        },
+        {
+          "id": 924969881,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 924969878,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165246,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165251,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "destination": "Sumas;Bellingham",
+            "destination:ref": "SR 9 North;SR 542 West",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary_link",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "railway": "abandoned",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1806267390,
+        1806267315,
+        7015841912,
+        1806267303,
+        1806267156,
+        1806267216,
+        1806267381,
+        1806267358,
+        1806267207,
+        1806267259,
+        4065660579,
+        1806267242,
+        1806267175,
+        7912557607,
+        1806267261
+      ],
+      "coordinates": [
+        [
+          -122.2410749,
+          48.510503
+        ],
+        [
+          -122.2412012,
+          48.5105063
+        ],
+        [
+          -122.2412197,
+          48.5105098
+        ],
+        [
+          -122.241279,
+          48.5105187
+        ],
+        [
+          -122.2413768,
+          48.5105511
+        ],
+        [
+          -122.2413987,
+          48.5105767
+        ],
+        [
+          -122.2414491,
+          48.5106103
+        ],
+        [
+          -122.2415133,
+          48.5106312
+        ],
+        [
+          -122.2415843,
+          48.5106371
+        ],
+        [
+          -122.2416543,
+          48.5106275
+        ],
+        [
+          -122.2416972,
+          48.5106125
+        ],
+        [
+          -122.241734,
+          48.5105916
+        ],
+        [
+          -122.241847,
+          48.5105709
+        ],
+        [
+          -122.2419209,
+          48.5105617
+        ],
+        [
+          -122.2419683,
+          48.5105558
+        ]
+      ],
+      "wayIds": [
+        169465266,
+        169465266,
+        169465266,
+        169465266,
+        169465283,
+        169465283,
+        169465283,
+        169465283,
+        169465283,
+        169465283,
+        169465283,
+        169465265,
+        169465265,
+        169465265
+      ],
+      "lengthM": 72.5618401011433,
+      "fabricatedEdges": 0,
+      "id": "nooksack_sr9_circle_169465283_forward",
+      "fromRoad": "nooksack_sr9",
+      "toRoad": "nooksack_sr9",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.14046069643243692,
+        "metres": 37961.1712928325
+      },
+      "destinationPin": {
+        "gapM": 0.4818410634930221,
+        "metres": 38033.287461238804
+      },
+      "circle": "circle_169465283",
+      "name": "SR 9;SR 20",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.14046069643243692,
+        "destinationGapM": 0.4818410634930221,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 169465266,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "name": "West Moore Street",
+            "oneway": "yes",
+            "parking:both": "no",
+            "postal_code": "98284",
+            "ref": "SR 9;SR 20",
+            "reg_name_1": "State Route 9",
+            "reg_name_2": "State Route 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 169465283,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes",
+            "ref": "SR 9;SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source": "Bing",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 169465265,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "name": "West Moore Street",
+            "oneway": "yes",
+            "parking:both": "no",
+            "postal_code": "98284",
+            "ref": "SR 9;SR 20",
+            "reg_name_1": "State Route 9",
+            "reg_name_2": "State Route 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1806267220,
+        7912557606,
+        1806267352,
+        1806267196,
+        1806267356,
+        1806267380,
+        1806267247,
+        1806267350,
+        1806267385,
+        1806267240,
+        1806267342,
+        1806267280,
+        7015841908,
+        1806267386,
+        1806267313
+      ],
+      "coordinates": [
+        [
+          -122.2419755,
+          48.5104968
+        ],
+        [
+          -122.2419406,
+          48.5104873
+        ],
+        [
+          -122.2418866,
+          48.5104725
+        ],
+        [
+          -122.2417743,
+          48.5104363
+        ],
+        [
+          -122.2417439,
+          48.5104031
+        ],
+        [
+          -122.2417011,
+          48.5103765
+        ],
+        [
+          -122.2416481,
+          48.5103582
+        ],
+        [
+          -122.2415895,
+          48.5103503
+        ],
+        [
+          -122.2415298,
+          48.5103532
+        ],
+        [
+          -122.2414736,
+          48.5103668
+        ],
+        [
+          -122.2414252,
+          48.5103901
+        ],
+        [
+          -122.2413956,
+          48.5104135
+        ],
+        [
+          -122.2412273,
+          48.5104416
+        ],
+        [
+          -122.2412015,
+          48.5104445
+        ],
+        [
+          -122.2411014,
+          48.5104604
+        ]
+      ],
+      "wayIds": [
+        169465281,
+        169465281,
+        169465281,
+        487540325,
+        487540325,
+        487540325,
+        487540325,
+        487540325,
+        487540325,
+        487540325,
+        487540325,
+        169465271,
+        169465271,
+        169465271
+      ],
+      "lengthM": 72.73001383400921,
+      "fabricatedEdges": 0,
+      "id": "nooksack_sr9_circle_169465283_reverse",
+      "fromRoad": "nooksack_sr9",
+      "toRoad": "nooksack_sr9",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 6.871419741930018,
+        "metres": 38034.88236658968
+      },
+      "destinationPin": {
+        "gapM": 4.866773440443236,
+        "metres": 37962.31358489147
+      },
+      "circle": "circle_169465283",
+      "name": "SR 9;SR 20",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 6.871419741930018,
+        "destinationGapM": 4.866773440443236,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 169465281,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "name": "West Moore Street",
+            "oneway": "yes",
+            "parking:both": "no",
+            "ref": "SR 9;SR 20",
+            "reg_name_1": "State Route 9",
+            "reg_name_2": "State Route 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source": "Bing",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 487540325,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes",
+            "ref": "SR 9;SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source": "Bing",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 169465271,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "name": "West Moore Street",
+            "oneway": "yes",
+            "parking:both": "no",
+            "ref": "SR 9;SR 20",
+            "reg_name_1": "State Route 9",
+            "reg_name_2": "State Route 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source": "Bing",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        5635774936,
+        5694061880,
+        5694061879,
+        5635774907,
+        9363905051,
+        5694061892,
+        5694061882,
+        5694061893,
+        5694061883,
+        5635774911,
+        5635774908,
+        13099016103,
+        5635774922
+      ],
+      "coordinates": [
+        [
+          -122.5824002,
+          48.4547231
+        ],
+        [
+          -122.5824901,
+          48.4546528
+        ],
+        [
+          -122.582592,
+          48.4546039
+        ],
+        [
+          -122.582725,
+          48.4545686
+        ],
+        [
+          -122.5827588,
+          48.4545629
+        ],
+        [
+          -122.5828009,
+          48.4545559
+        ],
+        [
+          -122.5828689,
+          48.4545302
+        ],
+        [
+          -122.5829238,
+          48.4544931
+        ],
+        [
+          -122.5829617,
+          48.4544477
+        ],
+        [
+          -122.5829796,
+          48.4543971
+        ],
+        [
+          -122.5829787,
+          48.4543563
+        ],
+        [
+          -122.5830777,
+          48.454219
+        ],
+        [
+          -122.5830849,
+          48.454209
+        ]
+      ],
+      "wayIds": [
+        590249254,
+        590249254,
+        590249254,
+        590249261,
+        590249261,
+        590249261,
+        590249261,
+        590249261,
+        590249261,
+        590249265,
+        590249257,
+        590249257
+      ],
+      "lengthM": 81.74842243496515,
+      "fabricatedEdges": 0,
+      "id": "skagit_sr20_circle_590249261_forward",
+      "fromRoad": "skagit_sr20",
+      "toRoad": "skagit_sr20",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 10.114732969505406,
+        "metres": 28545.601021771326
+      },
+      "destinationPin": {
+        "gapM": 11.244075750495714,
+        "metres": 28640.0
+      },
+      "circle": "circle_590249261",
+      "name": "State Route 20",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 10.114732969505406,
+        "destinationGapM": 11.244075750495714,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 590249254,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "2",
+            "maxspeed": "45 mph",
+            "name": "State Route 20",
+            "oneway": "yes",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 590249261,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "2",
+            "name": "State Route 20",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 590249265,
+          "tags": {
+            "cycleway": "shared_lane",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "2",
+            "name": "State Route 20",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 590249257,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "2",
+            "maxspeed": "45 mph",
+            "name": "State Route 20",
+            "oneway": "yes",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        5635774939,
+        13099016102,
+        5635774909,
+        5635774924,
+        5635774919,
+        5635774925,
+        5635774912,
+        5635774910,
+        5635774920,
+        5635774917,
+        5635774918,
+        5694061874
+      ],
+      "coordinates": [
+        [
+          -122.5829769,
+          48.4541385
+        ],
+        [
+          -122.5829554,
+          48.4541442
+        ],
+        [
+          -122.5827645,
+          48.4541948
+        ],
+        [
+          -122.5826235,
+          48.4541947
+        ],
+        [
+          -122.5825394,
+          48.4542187
+        ],
+        [
+          -122.5824753,
+          48.4542557
+        ],
+        [
+          -122.5824304,
+          48.4543034
+        ],
+        [
+          -122.5824084,
+          48.4543578
+        ],
+        [
+          -122.5824069,
+          48.454388
+        ],
+        [
+          -122.5824126,
+          48.454418
+        ],
+        [
+          -122.5823345,
+          48.4545217
+        ],
+        [
+          -122.5822775,
+          48.4546831
+        ]
+      ],
+      "wayIds": [
+        590249258,
+        590249258,
+        590527304,
+        590249263,
+        590249263,
+        590249263,
+        590249263,
+        1134093434,
+        1134093434,
+        590249255,
+        590249255
+      ],
+      "lengthM": 90.94711437742299,
+      "fabricatedEdges": 0,
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "fromRoad": "skagit_sr20",
+      "toRoad": "skagit_sr20",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.5606501094005164,
+        "metres": 28638.745279407485
+      },
+      "destinationPin": {
+        "gapM": 0.2795085070860537,
+        "metres": 28547.93791295143
+      },
+      "circle": "circle_590249261",
+      "name": "State Route 20",
+      "since": 2020,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.5606501094005164,
+        "destinationGapM": 0.2795085070860537,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 590249258,
+          "tags": {
+            "NHS": "STRAHNET (connector)",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "maxspeed": "45 mph",
+            "name": "State Route 20",
+            "oneway": "yes",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source": "Yahoo,TIGER",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 590527304,
+          "tags": {
+            "cycleway": "shared_lane",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "name": "State Route 20",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 590249263,
+          "tags": {
+            "cycleway": "shared_lane",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "name": "State Route 20",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1134093434,
+          "tags": {
+            "cycleway": "shared_lane",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "name": "State Route 20",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 590249255,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "maxspeed": "45 mph",
+            "name": "State Route 20",
+            "oneway": "yes",
+            "ref": "WA 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761223775,
+        4761223776,
+        4761223777,
+        1358352570,
+        4065630932,
+        4065630933,
+        4761223770,
+        4761223769
+      ],
+      "coordinates": [
+        [
+          -122.2884665,
+          48.8434462
+        ],
+        [
+          -122.2885416,
+          48.8434435
+        ],
+        [
+          -122.2886126,
+          48.8434559
+        ],
+        [
+          -122.2886993,
+          48.8434782
+        ],
+        [
+          -122.2887206,
+          48.8435002
+        ],
+        [
+          -122.2887478,
+          48.8435191
+        ],
+        [
+          -122.2887762,
+          48.8435936
+        ],
+        [
+          -122.2887937,
+          48.8436563
+        ]
+      ],
+      "wayIds": [
+        121298039,
+        121298039,
+        121298039,
+        924969877,
+        924969877,
+        404289208,
+        404289208
+      ],
+      "lengthM": 39.16012778305965,
+      "fabricatedEdges": 0,
+      "id": "everson_north_circle_685999132_forward",
+      "fromRoad": "everson_north",
+      "toRoad": "everson_north",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 5.162209242670549,
+        "metres": 25.788732694651646
+      },
+      "destinationPin": {
+        "gapM": 0.7998579751983752,
+        "metres": 88.56482430261423
+      },
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 5.162209242670549,
+        "destinationGapM": 0.7998579751983752,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298039,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969877,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 404289208,
+          "tags": {
+            "destination": "Nooksack;Sumas",
+            "destination:ref": "SR 9 North",
+            "highway": "secondary",
+            "name": "Lawrence Road",
+            "oneway": "yes",
+            "postal_code": "98247",
+            "ref": "SR 9",
+            "reg_name": "State Route 9"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358352567,
+        4761223767,
+        4761223768,
+        1358352572,
+        1358352560,
+        1358352555,
+        4065630935,
+        1358352553,
+        1358352554,
+        37074789,
+        1358352556,
+        1358352574,
+        1358352573,
+        1358352552,
+        4065630930,
+        4761223772,
+        4761223771
+      ],
+      "coordinates": [
+        [
+          -122.288803,
+          48.8437208
+        ],
+        [
+          -122.2888581,
+          48.8436404
+        ],
+        [
+          -122.2889184,
+          48.8435865
+        ],
+        [
+          -122.2889845,
+          48.8435352
+        ],
+        [
+          -122.2890325,
+          48.8435108
+        ],
+        [
+          -122.2890677,
+          48.8434783
+        ],
+        [
+          -122.2890875,
+          48.8434388
+        ],
+        [
+          -122.2890883,
+          48.8433973
+        ],
+        [
+          -122.28907,
+          48.8433575
+        ],
+        [
+          -122.2890343,
+          48.8433232
+        ],
+        [
+          -122.2889806,
+          48.8432962
+        ],
+        [
+          -122.2889166,
+          48.843282
+        ],
+        [
+          -122.2888491,
+          48.8432822
+        ],
+        [
+          -122.2887852,
+          48.8432967
+        ],
+        [
+          -122.2887318,
+          48.8433239
+        ],
+        [
+          -122.2885469,
+          48.8433782
+        ],
+        [
+          -122.2883605,
+          48.8434259
+        ]
+      ],
+      "wayIds": [
+        121298033,
+        121298033,
+        121298033,
+        924969873,
+        924969873,
+        685999132,
+        685999132,
+        685999132,
+        685999132,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        121298035,
+        121298035
+      ],
+      "lengthM": 106.37950051872524,
+      "fabricatedEdges": 0,
+      "id": "everson_north_circle_685999132_reverse",
+      "fromRoad": "everson_north",
+      "toRoad": "baker_stjoe",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.6942612741721872,
+        "metres": 95.71999905066386
+      },
+      "destinationPin": {
+        "gapM": 0.06534388513916092,
+        "metres": 75313.86537187923
+      },
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.6942612741721872,
+        "destinationGapM": 0.06534388513916092,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298033,
+          "tags": {
+            "highway": "secondary",
+            "name": "Lawrence Road",
+            "oneway": "yes",
+            "postal_code": "98247",
+            "ref": "SR 9",
+            "reg_name": "State Route 9"
+          }
+        },
+        {
+          "id": 924969873,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 685999132,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969875,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 121298035,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ],
+      "label": "CONTINUE SR-542 EAST / GLACIER"
+    }
+  ],
+  "observations": [
+    {
+      "road": "baker_stjoe",
+      "circle": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "baker_stjoe_circle_865165246_forward",
+          "length": 58.64582187800023,
+          "from": {
+            "gapM": 0.4675439999269315,
+            "metres": 67942.96296296285
+          },
+          "to": {
+            "gapM": 0.46346596402410306,
+            "metres": 67998.12977913469
+          }
+        },
+        {
+          "id": "baker_stjoe_circle_865165246_reverse",
+          "length": 94.51469411207674,
+          "from": {
+            "gapM": 7.9888072913640045,
+            "metres": 68009.50219703163
+          },
+          "to": {
+            "gapM": 9.837215218458327,
+            "metres": 67926.66809855656
+          }
+        }
+      ]
+    },
+    {
+      "road": "baker_stjoe",
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "baker_stjoe_circle_685999132_forward",
+          "length": 73.00805233241712,
+          "from": {
+            "gapM": 4.468190582917416,
+            "metres": 75320.20983520197
+          },
+          "to": {
+            "gapM": 7.043578163797844,
+            "metres": 75387.93339110143
+          }
+        },
+        {
+          "id": "baker_stjoe_circle_685999132_reverse",
+          "length": 72.68944424835732,
+          "from": {
+            "gapM": 0.7052209051046762,
+            "metres": 75386.1923161049
+          },
+          "to": {
+            "gapM": 0.06534388513916092,
+            "metres": 75313.86537187923
+          }
+        }
+      ]
+    },
+    {
+      "road": "baker_stjoe",
+      "circle": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "baker_stjoe_circle_755687139_forward",
+          "length": 81.10502677870491,
+          "from": {
+            "gapM": 8.332290506641975,
+            "metres": 77087.71259884918
+          },
+          "to": {
+            "gapM": 10.033228234218646,
+            "metres": 77167.30601065281
+          }
+        },
+        {
+          "id": "baker_stjoe_circle_755687139_reverse",
+          "length": 86.38125100395483,
+          "from": {
+            "gapM": 1.3566764525729842,
+            "metres": 77166.68234548862
+          },
+          "to": {
+            "gapM": 0.36346736682420544,
+            "metres": 77080.54248429865
+          }
+        }
+      ]
+    },
+    {
+      "road": "guide_sr539",
+      "circle": "circle_121294945",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "guide_sr539_circle_121294945_forward",
+          "length": 83.6993655284536,
+          "from": {
+            "gapM": 0.5576083897563348,
+            "metres": 9297.57261629583
+          },
+          "to": {
+            "gapM": 0.020326102155208137,
+            "metres": 9381.154814673213
+          }
+        },
+        {
+          "id": "guide_sr539_circle_121294945_reverse",
+          "length": 91.12285441307324,
+          "from": {
+            "gapM": 9.016660741821712,
+            "metres": 9380.284211137234
+          },
+          "to": {
+            "gapM": 12.0139738322872,
+            "metres": 9289.94047329338
+          }
+        }
+      ]
+    },
+    {
+      "road": "guide_sr539",
+      "circle": "circle_121297301",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "guide_sr539_circle_121297301_forward",
+          "length": 81.69310620855745,
+          "from": {
+            "gapM": 1.0740232026851348,
+            "metres": 13445.005764296531
+          },
+          "to": {
+            "gapM": 0.28957305987521803,
+            "metres": 13526.879949591867
+          }
+        },
+        {
+          "id": "guide_sr539_circle_121297301_reverse",
+          "length": 91.74310129688678,
+          "from": {
+            "gapM": 8.648954980282687,
+            "metres": 13539.999691385668
+          },
+          "to": {
+            "gapM": 12.614427152302467,
+            "metres": 13441.425282221748
+          }
+        }
+      ]
+    },
+    {
+      "road": "guide_sr539",
+      "circle": "circle_121297328",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "guide_sr539_circle_121297328_forward",
+          "length": 83.26927677896447,
+          "from": {
+            "gapM": 1.2864960166803383,
+            "metres": 15236.913982981276
+          },
+          "to": {
+            "gapM": 0.13858640930008329,
+            "metres": 15319.210198609611
+          }
+        },
+        {
+          "id": "guide_sr539_circle_121297328_reverse",
+          "length": 82.5635139641284,
+          "from": {
+            "gapM": 10.264392714137276,
+            "metres": 15320.0
+          },
+          "to": {
+            "gapM": 12.122978840500297,
+            "metres": 15236.688975049226
+          }
+        }
+      ]
+    },
+    {
+      "road": "i5_north_peacearch",
+      "circle": "circle_111559165",
+      "name": "ROUNDABOUT",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "i5_north_peacearch",
+      "circle": "circle_31059239",
+      "name": "Mitchell Way",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "i5_north_peacearch",
+      "circle": "circle_673653968",
+      "name": "ROUNDABOUT",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "kendall_sr547",
+      "circle": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_1532813649",
+      "name": "SR-546 / BENSON ROAD",
+      "status": "future opening beyond current playable 2025 year; geometry retained for later-era authoring"
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_275087764",
+      "name": "SR 546",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_west_circle_275087764_forward",
+          "length": 82.9650912619545,
+          "from": {
+            "gapM": 7.43026116734524,
+            "metres": 2382.326032581057
+          },
+          "to": {
+            "gapM": 8.429188850091514,
+            "metres": 2462.8002823728552
+          }
+        },
+        {
+          "id": "lynden_west_circle_275087764_reverse",
+          "length": 74.60078125004652,
+          "from": {
+            "gapM": 0.938131626358442,
+            "metres": 2463.0279259941144
+          },
+          "to": {
+            "gapM": 0.7222954464116047,
+            "metres": 2388.947551362875
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_275087763",
+      "name": "SR 546",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_west_circle_275087763_forward",
+          "length": 73.18389998488632,
+          "from": {
+            "gapM": 7.963721310611368,
+            "metres": 3200.4260929337875
+          },
+          "to": {
+            "gapM": 7.735202865348565,
+            "metres": 3277.0590488322055
+          }
+        },
+        {
+          "id": "lynden_west_circle_275087763_reverse",
+          "length": 81.08046838143251,
+          "from": {
+            "gapM": 1.0239601369496556,
+            "metres": 3275.613630150128
+          },
+          "to": {
+            "gapM": 0.8424010630875036,
+            "metres": 3194.5124217456378
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_1340015167",
+      "name": "SR 546",
+      "status": "no directed circle path at surveyed host pins",
+      "direction": -1
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_1340015167",
+      "name": "SR 546",
+      "status": "needs author review",
+      "paths": [
+        {
+          "id": "lynden_west_circle_1340015167_forward",
+          "length": 65.35632102586163,
+          "from": {
+            "gapM": 0.2523732726535924,
+            "metres": 5667.852803832486
+          },
+          "to": {
+            "gapM": 0.6067600177957423,
+            "metres": 5733.716118801216
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_vgh",
+      "circle": "circle_121294945",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_vgh_circle_121294945_forward",
+          "length": 83.6993655284536,
+          "from": {
+            "gapM": 0.4213898517828846,
+            "metres": 9708.133413407078
+          },
+          "to": {
+            "gapM": 0.2596059923498839,
+            "metres": 9791.18379308838
+          }
+        },
+        {
+          "id": "lynden_vgh_circle_121294945_reverse",
+          "length": 91.12285441307324,
+          "from": {
+            "gapM": 9.336112812888915,
+            "metres": 9790.971051557775
+          },
+          "to": {
+            "gapM": 10.744302269352232,
+            "metres": 9700.0
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_vgh",
+      "circle": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_vgh_circle_121297320_forward",
+          "length": 81.71016184260186,
+          "from": {
+            "gapM": 0.8115406244751051,
+            "metres": 12144.208269438574
+          },
+          "to": {
+            "gapM": 0.8342621612190394,
+            "metres": 12226.24625982844
+          }
+        },
+        {
+          "id": "lynden_vgh_circle_121297320_reverse",
+          "length": 81.27597145713739,
+          "from": {
+            "gapM": 12.768576448159385,
+            "metres": 12227.521583345975
+          },
+          "to": {
+            "gapM": 11.847046440593992,
+            "metres": 12140.613050421382
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_vgh",
+      "circle": "circle_121297301",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_vgh_circle_121297301_forward",
+          "length": 81.69310620855745,
+          "from": {
+            "gapM": 0.7243677515579127,
+            "metres": 13855.870390236543
+          },
+          "to": {
+            "gapM": 0.1155424667915554,
+            "metres": 13937.352152378968
+          }
+        },
+        {
+          "id": "lynden_vgh_circle_121297301_reverse",
+          "length": 81.20979446021076,
+          "from": {
+            "gapM": 12.376788133195483,
+            "metres": 13940.0
+          },
+          "to": {
+            "gapM": 12.763119437234591,
+            "metres": 13854.913001442315
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_vgh",
+      "circle": "circle_121297328",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_vgh_circle_121297328_forward",
+          "length": 83.26927677896447,
+          "from": {
+            "gapM": 1.5844550272207687,
+            "metres": 15646.270689841687
+          },
+          "to": {
+            "gapM": 0.42096134754767695,
+            "metres": 15729.856209464671
+          }
+        },
+        {
+          "id": "lynden_vgh_circle_121297328_reverse",
+          "length": 91.472504247489,
+          "from": {
+            "gapM": 10.87951241738604,
+            "metres": 15731.403813584255
+          },
+          "to": {
+            "gapM": 9.285170902035878,
+            "metres": 15638.99705443509
+          }
+        }
+      ]
+    },
+    {
+      "road": "nooksack_sr9",
+      "circle": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "nooksack_sr9_circle_865165246_forward",
+          "length": 54.460096871826366,
+          "from": {
+            "gapM": 0.32320653948824934,
+            "metres": 1089.3580475909644
+          },
+          "to": {
+            "gapM": 1.4862266120095942,
+            "metres": 1143.5235464305338
+          }
+        },
+        {
+          "id": "nooksack_sr9_circle_865165246_reverse",
+          "length": 116.50292652498082,
+          "from": {
+            "gapM": 8.29513308239611,
+            "metres": 1155.9750936089563
+          },
+          "to": {
+            "gapM": 6.032375417076152,
+            "metres": 1082.3560852131532
+          }
+        }
+      ]
+    },
+    {
+      "road": "nooksack_sr9",
+      "circle": "circle_169465283",
+      "name": "SR 9;SR 20",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "nooksack_sr9_circle_169465283_forward",
+          "length": 72.5618401011433,
+          "from": {
+            "gapM": 0.14046069643243692,
+            "metres": 37961.1712928325
+          },
+          "to": {
+            "gapM": 0.4818410634930221,
+            "metres": 38033.287461238804
+          }
+        },
+        {
+          "id": "nooksack_sr9_circle_169465283_reverse",
+          "length": 72.73001383400921,
+          "from": {
+            "gapM": 6.871419741930018,
+            "metres": 38034.88236658968
+          },
+          "to": {
+            "gapM": 4.866773440443236,
+            "metres": 37962.31358489147
+          }
+        }
+      ]
+    },
+    {
+      "road": "nooksack_sr9",
+      "circle": "circle_364942646",
+      "name": "SR 9;SR 20",
+      "status": "partial host: explicit approach connection required",
+      "anchors": {
+        "-1": [
+          [
+            44.90092882716079,
+            3689622492,
+            {
+              "gapM": 0.27958330179933616,
+              "metres": 38447.21635362492
+            }
+          ],
+          [
+            56.98285614492829,
+            3689622502,
+            {
+              "gapM": 0.6364155237584328,
+              "metres": 38436.91858741695
+            }
+          ],
+          [
+            65.11260579262337,
+            3689622504,
+            {
+              "gapM": 0.9704312527116297,
+              "metres": 38430.45891641402
+            }
+          ]
+        ],
+        "1": []
+      }
+    },
+    {
+      "road": "peacearch_vgh",
+      "circle": "circle_111559165",
+      "name": "ROUNDABOUT",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "peacearch_vgh",
+      "circle": "circle_673653968",
+      "name": "ROUNDABOUT",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "polerd_west",
+      "circle": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "skagit_sr20",
+      "circle": "circle_364942646",
+      "name": "SR 9;SR 20",
+      "status": "partial host: explicit approach connection required",
+      "anchors": {
+        "-1": [],
+        "1": [
+          [
+            35.04980635321755,
+            3689607678,
+            {
+              "gapM": 1.1112328032260121,
+              "metres": 34.932614676024244
+            }
+          ],
+          [
+            46.07163065466987,
+            1806299694,
+            {
+              "gapM": 0.07941613820748568,
+              "metres": 51.113522302569194
+            }
+          ],
+          [
+            54.945565325162775,
+            3689607676,
+            {
+              "gapM": 3.785088621590514,
+              "metres": 41.459094556146965
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "road": "skagit_sr20",
+      "circle": "circle_597921669",
+      "name": "Sharpes Corner",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "skagit_sr20",
+      "circle": "circle_590249261",
+      "name": "State Route 20",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "skagit_sr20_circle_590249261_forward",
+          "length": 81.74842243496515,
+          "from": {
+            "gapM": 10.114732969505406,
+            "metres": 28545.601021771326
+          },
+          "to": {
+            "gapM": 11.244075750495714,
+            "metres": 28640.0
+          }
+        },
+        {
+          "id": "skagit_sr20_circle_590249261_reverse",
+          "length": 90.94711437742299,
+          "from": {
+            "gapM": 0.5606501094005164,
+            "metres": 28638.745279407485
+          },
+          "to": {
+            "gapM": 0.2795085070860537,
+            "metres": 28547.93791295143
+          }
+        }
+      ]
+    },
+    {
+      "road": "smith_rd",
+      "circle": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "status": "partial host: explicit approach connection required",
+      "anchors": {
+        "-1": [],
+        "1": [
+          [
+            39.311575923990766,
+            4761224173,
+            {
+              "gapM": 1.5230873798861269,
+              "metres": 46.279082528711804
+            }
+          ],
+          [
+            45.278369654572174,
+            4761224172,
+            {
+              "gapM": 1.602946555494533,
+              "metres": 51.84658038125118
+            }
+          ],
+          [
+            55.57525956505574,
+            1446663596,
+            {
+              "gapM": 0.5474881664176834,
+              "metres": 67.42076223711899
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "road": "everson_north",
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "everson_north_circle_685999132_forward",
+          "length": 39.16012778305965,
+          "from": {
+            "gapM": 5.162209242670549,
+            "metres": 25.788732694651646
+          },
+          "to": {
+            "gapM": 0.7998579751983752,
+            "metres": 88.56482430261423
+          }
+        },
+        {
+          "id": "everson_north_circle_685999132_reverse",
+          "length": 106.37950051872524,
+          "from": {
+            "gapM": 0.6942612741721872,
+            "metres": 95.71999905066386
+          },
+          "to": {
+            "gapM": 0.3894894202828754,
+            "metres": 19.133909224301934
+          }
+        }
+      ]
+    },
+    {
+      "road": "sumas_abbotsford",
+      "circle": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "status": "partial host: explicit approach connection required",
+      "anchors": {
+        "-1": [],
+        "1": [
+          [
+            39.761436188473034,
+            11311108617,
+            {
+              "gapM": 0.1726887302719012,
+              "metres": 38.89799253711353
+            }
+          ],
+          [
+            53.00056177362474,
+            11311108619,
+            {
+              "gapM": 5.3632752914264294,
+              "metres": 26.184185316492595
+            }
+          ],
+          [
+            54.2839459057619,
+            11311108618,
+            {
+              "gapM": 4.599475019301462,
+              "metres": 31.286570809254588
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

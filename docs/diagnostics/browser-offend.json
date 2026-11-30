@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "peacearch_return",
+    "stage": "peacearch_vgh",
+    "distance": 165714.15824733727
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "routeIntent": [],
+  "checks": {
+    "intent": false,
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 4
+  },
+  "skytrain": null,
+  "kernelVersion": 799
+}

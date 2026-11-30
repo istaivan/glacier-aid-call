@@ -1,0 +1,18 @@
+[
+  {
+    "source": "live/js/track.js",
+    "sha256": "b05ee7bcf606775954c117a28467ca9e2d67790e3b921f52cf06cb4011c6295a"
+  },
+  {
+    "source": "live/js/ui.js",
+    "sha256": "3fde4b88557c6acc75e0a74f6aa2f9ec6c4a5544c202e26863f6ee8b685fbf0c"
+  },
+  {
+    "source": "live/js/game.js",
+    "sha256": "f81e6a287e14decfc876d3af0b319ce0f160833fa2ba40f2fdc397ef43eb21c0"
+  },
+  {
+    "source": "live/js/main.js",
+    "sha256": "bd48c04ed2f8f7046c18fd9c107a1cb3b9a35301b380ce2a90e5a0ef54843b72"
+  }
+]

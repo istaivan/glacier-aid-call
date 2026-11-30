@@ -1,0 +1,113 @@
+{
+  "version_at_count": "8.17",
+  "core_total": 1960608,
+  "vendor_total": 59329,
+  "research_html_total": 33102,
+  "grand_total": 2053039,
+  "core": [
+    {
+      "lang": "JSON",
+      "files": 652,
+      "lines": 1825965
+    },
+    {
+      "lang": "JavaScript",
+      "files": 97,
+      "lines": 89710
+    },
+    {
+      "lang": "Markdown",
+      "files": 28,
+      "lines": 24889
+    },
+    {
+      "lang": "Python",
+      "files": 74,
+      "lines": 12212
+    },
+    {
+      "lang": "C",
+      "files": 3,
+      "lines": 4115
+    },
+    {
+      "lang": "Text",
+      "files": 82,
+      "lines": 2012
+    },
+    {
+      "lang": "CSS",
+      "files": 1,
+      "lines": 392
+    },
+    {
+      "lang": "C/C++ headers",
+      "files": 3,
+      "lines": 379
+    },
+    {
+      "lang": "C++",
+      "files": 2,
+      "lines": 281
+    },
+    {
+      "lang": "PowerShell",
+      "files": 4,
+      "lines": 247
+    },
+    {
+      "lang": "HTML",
+      "files": 3,
+      "lines": 213
+    },
+    {
+      "lang": "INI",
+      "files": 4,
+      "lines": 107
+    },
+    {
+      "lang": "C#",
+      "files": 3,
+      "lines": 60
+    },
+    {
+      "lang": "UE project",
+      "files": 1,
+      "lines": 26
+    }
+  ],
+  "vendor": [
+    {
+      "lang": "C/C++ headers",
+      "files": 9,
+      "lines": 59322
+    },
+    {
+      "lang": "JavaScript",
+      "files": 1,
+      "lines": 7
+    }
+  ],
+  "binary": [
+    {
+      "kind": "Audio",
+      "files": 80,
+      "mb": 485.4
+    },
+    {
+      "kind": "Images",
+      "files": 145,
+      "mb": 16.48
+    },
+    {
+      "kind": "WebAssembly",
+      "files": 2,
+      "mb": 0.49
+    },
+    {
+      "kind": "Fonts",
+      "files": 13,
+      "mb": 0.29
+    }
+  ]
+}

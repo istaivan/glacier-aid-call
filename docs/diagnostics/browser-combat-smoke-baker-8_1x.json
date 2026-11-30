@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "transport_stjoe",
+    "stage": "baker_stjoe",
+    "distance": 10190.949527008317
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "routeIntent": [],
+  "checks": {
+    "intent": false,
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 100
+  },
+  "skytrain": null,
+  "combatSmoke": {
+    "anyLive": true,
+    "maxSeen": 5,
+    "maxSlots": 1,
+    "used": 1,
+    "destroyed": 4,
+    "rams": 2,
+    "pool": {
+      "pool": 7,
+      "visible": 7
+    },
+    "last": {
+      "live": true,
+      "s": 100,
+      "bandits": 1,
+      "seen": 5,
+      "destroyed": 4,
+      "rams": 2,
+      "used": 1,
+      "slots": [],
+      "active": 0,
+      "pickups": 2,
+      "tracers": 0,
+      "fx": 0,
+      "debris": 3,
+      "patient": 1,
+      "spd": 63,
+      "msg": "NO REAR PICKUP"
+    }
+  },
+  "kernelVersion": 807
+}

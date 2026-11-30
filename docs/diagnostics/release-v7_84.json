@@ -1,0 +1,64 @@
+{
+  "version": "7.84",
+  "milestone": "75% main pathing intermediate delivery",
+  "status": "DELIVERED: all 75% milestone gates passed",
+  "artifacts": [
+    {
+      "file": "glacier-aid-call-v7_84-itch.zip",
+      "bytes": 482547679,
+      "sha256": "51e4d65aa2d72c4a6769b9abce37c25d7102631b47fb462d9dceaf4d5516caae"
+    },
+    {
+      "file": "glacier-aid-call-v7_84_FULL.zip",
+      "bytes": 490334796,
+      "sha256": "26f545d09831a85bb1d57c16c296dedde7614be5f25d1b151a6e5ba99c0245eb"
+    },
+    {
+      "file": "glacier-aid-call-v7_84_ARCHIVE_FULL.zip",
+      "bytes": 543756254,
+      "sha256": "cc819664e0b9329fa28c3a5272c389a0dad11f241add10ffbc42b40090c02cae"
+    },
+    {
+      "file": "GlacierAidCall-v7.84.0-win64.exe",
+      "bytes": 575164465,
+      "sha256": "c5e55a1aa5790f85a94dab6a9006522ff19e9270dba37cf919e5045c2b6a03bf"
+    }
+  ],
+  "steamDepot": "dist-desktop/v7_84_0/win-unpacked",
+  "identicalLivePayloads": true,
+  "archivePoleReferences": true,
+  "checks": {
+    "sourceSuites": 31,
+    "sourceSuitesPassed": 31,
+    "sourceReport": "docs/diagnostics/source-v7_84.txt",
+    "sourceResultsReusedForPackaging": true,
+    "zipCRCAndPaths": true,
+    "calibratedRoads": 113,
+    "physicalCommandJourneys": 12656,
+    "originalChoicesUnverified": 0,
+    "browserJunctionErrors": 0,
+    "browserKernel": 784,
+    "previousGeometryBrowser": "docs/diagnostics/browser-network-v7_78.json",
+    "fullConnectorDrivesOn778": "all ramps/circles driven, exact pins",
+    "logicalRoadChoiceBrowserJourney": true,
+    "scriptedHandoffAndDrivenReturn": true,
+    "splashTally": true,
+    "routeIntent": true,
+    "musicHover": "36/36 visible; 0 movement at three widths",
+    "unpackedExecutable": "PASS: native exit 0",
+    "portableExecutable": "PASS: native exit 0",
+    "desktopPayloadFilesMatched": 467,
+    "extractedFullRootLauncher": "PASS: PLAYING, five seconds driving, kernel784, no captured errors or NaN",
+    "networkTourBrowser": "docs/diagnostics/browser-network-v7_84.json: 228 loads / 197 pairs, all 0.00 m",
+    "whistlerCorridorBrowser": "browser-whistler-{start,howe,arrival}-v7_84.json PLAYING, errors [], NaN 0"
+  },
+  "notes": [
+    "Milestone estimate, not all-network certification. No Steam or itch publication performed.",
+    "Browser choice test drives junctions and uses command fixtures for intervening highway miles.",
+    "Milestone browser covers the junction network tour on 7.84 and the Whistler corridor drive; the full ramp/circle drives were checked on 7.78 (browser-network-v7_78.json) before the 7.84 changes and are not claimed as 7.84 drives.",
+    "No Steam or itch upload performed. Whole Windows depot is included as a separate local directory.",
+    "Non-fatal Node DEP0180 fs.Stats deprecation warning in packaged executable stderr; native exit0 and game errors[] verified."
+  ],
+  "remaining": "Remaining routing quality: BC-internal Hwy 99 <-> Hwy 1 connection (evidence needed), further I-5 interchanges, SR542 folded terrain/shared prop surface, pole tension/Lynden/plates, Oak Street Bridge / west Sunset bridge experiences and hospital approaches, full helicopter/weather/patient integration, roadmap reconciliation. Whistler->VGH is now BUILT and graph-connected.",
+  "fullProbeRoot": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\release-v7_84-full"
+}

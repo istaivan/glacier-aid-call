@@ -1,0 +1,65 @@
+{
+  "note": "Shared-node evidence only; terminal seams and gameplay registration remain pending.",
+  "rows": [
+    {
+      "id": "smith_rd",
+      "node": 37132995,
+      "coordinate": {
+        "lat": 48.8333444,
+        "lon": -122.485991
+      },
+      "guide": {
+        "gapM": 0.014645520739315264,
+        "metres": 5281.6005342181925
+      },
+      "county": {
+        "gapM": 16.20152393994999,
+        "metres": 13240
+      },
+      "count": 663,
+      "step": 20,
+      "length": 13256.4,
+      "lastSample": 13240
+    },
+    {
+      "id": "kelly_rd",
+      "node": 37065746,
+      "coordinate": {
+        "lat": 48.8187717,
+        "lon": -122.4860281
+      },
+      "guide": {
+        "gapM": 0.13926594362347072,
+        "metres": 3659.0777777780186
+      },
+      "county": {
+        "gapM": 10.124204011988693,
+        "metres": 11640
+      },
+      "count": 583,
+      "step": 20,
+      "length": 11650.1,
+      "lastSample": 11640
+    },
+    {
+      "id": "kline_rd",
+      "node": 37110728,
+      "coordinate": {
+        "lat": 48.815165,
+        "lon": -122.486016
+      },
+      "guide": {
+        "gapM": 0.29321255491712533,
+        "metres": 3258.3333333335963
+      },
+      "county": {
+        "gapM": 8.52136159999368,
+        "metres": 3380
+      },
+      "count": 170,
+      "step": 20,
+      "length": 3388.4,
+      "lastSample": 3380
+    }
+  ]
+}

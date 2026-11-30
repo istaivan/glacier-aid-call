@@ -1,0 +1,1393 @@
+{
+  "note": "Selected exit 253 (Lakeway Drive) diamond movements from lakeway_interchange_candidates.json: shortest clean path per (kind, fromDir, joinDir) with the cross-road pin inside 2 m; declared carriageway adaptation where the I-5 pin sits on the far carriageway of the divided highway. 2026-09-18. Terminal signal turns declared per end (terminalTurns), never a global change to the 25 m gore guard.",
+  "interchange": "lakeway",
+  "paths": [
+    {
+      "nodes": [
+        37006214,
+        37006210,
+        37006208,
+        37006194,
+        11074313808,
+        5756984068,
+        37006191,
+        11074313805
+      ],
+      "coordinates": [
+        [
+          -122.4650134,
+          48.7474618
+        ],
+        [
+          -122.4654168,
+          48.7468053
+        ],
+        [
+          -122.465993,
+          48.745929
+        ],
+        [
+          -122.4666605,
+          48.7452601
+        ],
+        [
+          -122.4667643,
+          48.7451159
+        ],
+        [
+          -122.466777,
+          48.7450984
+        ],
+        [
+          -122.4668223,
+          48.7449953
+        ],
+        [
+          -122.466536,
+          48.7449924
+        ]
+      ],
+      "wayIds": [
+        5249915,
+        5249915,
+        5249915,
+        5249915,
+        5249915,
+        5249915,
+        1193046416
+      ],
+      "lengthM": 327.2095536381639,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": 1,
+      "toRoad": "chuckanut_sr11",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.29584636467670605,
+        "metres": 3069.8830446684806
+      },
+      "destinationPin": {
+        "gapM": 0.24295762997022052,
+        "metres": 37919.55864293971
+      },
+      "kind": "exit",
+      "id": "lakeway_i5_sb_exit_east",
+      "automatic": false,
+      "label": "EXIT 253  LAKEWAY DR / CHUCKANUT  SR-11",
+      "ways": [
+        {
+          "id": 5249915,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Lakeway Drive",
+            "foot": "no",
+            "highway": "motorway_link",
+            "junction:ref": "253",
+            "lanes": "2",
+            "lit": "no",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "turn:lanes": "left;through|right"
+          }
+        },
+        {
+          "id": 1193046416,
+          "tags": {
+            "cycleway:both": "no",
+            "highway": "secondary",
+            "lanes": "5",
+            "lanes:backward": "2",
+            "lanes:both_ways": "1",
+            "lanes:forward": "2",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "name": "Lakeway Drive",
+            "parking:both": "no",
+            "shoulder": "no",
+            "sidewalk:both": "separate",
+            "surface": "asphalt",
+            "turn:lanes:both_ways": "left"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "terminalTurns": [
+        {
+          "end": 1,
+          "minRadiusM": 10,
+          "withinM": 40,
+          "reason": "SB off-ramp terminal: signalised right/left turn onto Lakeway Drive (secondary); surveyed vertex R 9.0 m, 21 m from the end. Freeway gore guard (25 m) does not describe a signal turn onto an arterial."
+        }
+      ]
+    },
+    {
+      "nodes": [
+        37006214,
+        37006210,
+        37006208,
+        37006194,
+        11074313808,
+        5756984068,
+        37006191
+      ],
+      "coordinates": [
+        [
+          -122.4650134,
+          48.7474618
+        ],
+        [
+          -122.4654168,
+          48.7468053
+        ],
+        [
+          -122.465993,
+          48.745929
+        ],
+        [
+          -122.4666605,
+          48.7452601
+        ],
+        [
+          -122.4667643,
+          48.7451159
+        ],
+        [
+          -122.466777,
+          48.7450984
+        ],
+        [
+          -122.4668223,
+          48.7449953
+        ]
+      ],
+      "wayIds": [
+        5249915,
+        5249915,
+        5249915,
+        5249915,
+        5249915,
+        5249915
+      ],
+      "lengthM": 306.19102565700655,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": 1,
+      "toRoad": "chuckanut_sr11",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.29584636467670605,
+        "metres": 3069.8830446684806
+      },
+      "destinationPin": {
+        "gapM": 0.6709977731584186,
+        "metres": 37899.17504276387
+      },
+      "kind": "exit",
+      "id": "lakeway_i5_sb_exit_west",
+      "automatic": false,
+      "label": "EXIT 253  LAKEWAY DR / CHUCKANUT  SR-11",
+      "ways": [
+        {
+          "id": 5249915,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Lakeway Drive",
+            "foot": "no",
+            "highway": "motorway_link",
+            "junction:ref": "253",
+            "lanes": "2",
+            "lit": "no",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "turn:lanes": "left;through|right"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        37030058,
+        37030060,
+        37030062,
+        37030064,
+        37030066,
+        37030068,
+        37030070,
+        37030074,
+        37030076,
+        37030078,
+        37030081,
+        13409538057,
+        10826983180,
+        10826983179,
+        10826983178,
+        10826983177,
+        10826983176,
+        10826983175,
+        10826983174,
+        10826983173,
+        10826983172,
+        10826983171,
+        11074604523,
+        10591055888,
+        37077525
+      ],
+      "coordinates": [
+        [
+          -122.465782,
+          48.7454382
+        ],
+        [
+          -122.4654978,
+          48.7457681
+        ],
+        [
+          -122.4651228,
+          48.7462182
+        ],
+        [
+          -122.464977,
+          48.746405
+        ],
+        [
+          -122.464839,
+          48.746546
+        ],
+        [
+          -122.464677,
+          48.746627
+        ],
+        [
+          -122.464483,
+          48.746676
+        ],
+        [
+          -122.464376,
+          48.746687
+        ],
+        [
+          -122.464234,
+          48.746687
+        ],
+        [
+          -122.4640151,
+          48.7466626
+        ],
+        [
+          -122.4638173,
+          48.7466522
+        ],
+        [
+          -122.4638181,
+          48.7465598
+        ],
+        [
+          -122.4638204,
+          48.7463039
+        ],
+        [
+          -122.4638218,
+          48.7461473
+        ],
+        [
+          -122.4638229,
+          48.7460232
+        ],
+        [
+          -122.4638232,
+          48.7459853
+        ],
+        [
+          -122.4638247,
+          48.74582
+        ],
+        [
+          -122.4638257,
+          48.7457073
+        ],
+        [
+          -122.4638266,
+          48.7456061
+        ],
+        [
+          -122.4638277,
+          48.7454812
+        ],
+        [
+          -122.4638287,
+          48.7453743
+        ],
+        [
+          -122.4638288,
+          48.7453596
+        ],
+        [
+          -122.4638307,
+          48.7450926
+        ],
+        [
+          -122.463831,
+          48.7450641
+        ],
+        [
+          -122.463832,
+          48.7449627
+        ]
+      ],
+      "wayIds": [
+        5251810,
+        5251810,
+        5251810,
+        910694214,
+        910694214,
+        910694214,
+        910694214,
+        910694214,
+        910694214,
+        910694214,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146
+      ],
+      "lengthM": 408.9570252223027,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": -1,
+      "toRoad": "chuckanut_sr11",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 19.862834525525873,
+        "metres": 3300.85572686497
+      },
+      "destinationPin": {
+        "gapM": 0.2127864210792122,
+        "metres": 38118.41737356902
+      },
+      "kind": "exit",
+      "id": "lakeway_i5_nb_exit_east",
+      "automatic": false,
+      "label": "EXIT 253  LAKEWAY DR / CHUCKANUT  SR-11",
+      "ways": [
+        {
+          "id": 5251810,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Lakeway Drive",
+            "highway": "motorway_link",
+            "junction:ref": "253",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:county": "Whatcom, WA"
+          }
+        },
+        {
+          "id": 910694214,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Lakeway Drive",
+            "highway": "motorway_link",
+            "junction:ref": "253",
+            "lanes": "1",
+            "maxspeed:advisory": "20 mph",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 5263146,
+          "tags": {
+            "cycleway:both": "no",
+            "highway": "secondary",
+            "lanes": "2",
+            "lit": "yes",
+            "name": "King Street",
+            "parking:left": "no",
+            "parking:right": "street_side",
+            "parking:right:orientation": "parallel",
+            "sidewalk:both": "separate",
+            "sidewalk:both:surface": "concrete",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 19.862834525525873,
+        "destinationGapM": 0.2127864210792122,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        37030058,
+        37030060,
+        37030062,
+        37030064,
+        37030066,
+        37030068,
+        37030070,
+        37030074,
+        37030076,
+        37030078,
+        37030081,
+        13409538057,
+        10826983180,
+        10826983179,
+        10826983178,
+        10826983177,
+        10826983176,
+        10826983175,
+        10826983174,
+        10826983173,
+        10826983172,
+        10826983171,
+        11074604523,
+        10591055888,
+        37077525,
+        11074604525
+      ],
+      "coordinates": [
+        [
+          -122.465782,
+          48.7454382
+        ],
+        [
+          -122.4654978,
+          48.7457681
+        ],
+        [
+          -122.4651228,
+          48.7462182
+        ],
+        [
+          -122.464977,
+          48.746405
+        ],
+        [
+          -122.464839,
+          48.746546
+        ],
+        [
+          -122.464677,
+          48.746627
+        ],
+        [
+          -122.464483,
+          48.746676
+        ],
+        [
+          -122.464376,
+          48.746687
+        ],
+        [
+          -122.464234,
+          48.746687
+        ],
+        [
+          -122.4640151,
+          48.7466626
+        ],
+        [
+          -122.4638173,
+          48.7466522
+        ],
+        [
+          -122.4638181,
+          48.7465598
+        ],
+        [
+          -122.4638204,
+          48.7463039
+        ],
+        [
+          -122.4638218,
+          48.7461473
+        ],
+        [
+          -122.4638229,
+          48.7460232
+        ],
+        [
+          -122.4638232,
+          48.7459853
+        ],
+        [
+          -122.4638247,
+          48.74582
+        ],
+        [
+          -122.4638257,
+          48.7457073
+        ],
+        [
+          -122.4638266,
+          48.7456061
+        ],
+        [
+          -122.4638277,
+          48.7454812
+        ],
+        [
+          -122.4638287,
+          48.7453743
+        ],
+        [
+          -122.4638288,
+          48.7453596
+        ],
+        [
+          -122.4638307,
+          48.7450926
+        ],
+        [
+          -122.463831,
+          48.7450641
+        ],
+        [
+          -122.463832,
+          48.7449627
+        ],
+        [
+          -122.4640199,
+          48.7449646
+        ]
+      ],
+      "wayIds": [
+        5251810,
+        5251810,
+        5251810,
+        910694214,
+        910694214,
+        910694214,
+        910694214,
+        910694214,
+        910694214,
+        910694214,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        1164147722
+      ],
+      "lengthM": 422.7515839878781,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": -1,
+      "toRoad": "chuckanut_sr11",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 19.862834525525873,
+        "metres": 3300.85572686497
+      },
+      "destinationPin": {
+        "gapM": 0.3219585586155555,
+        "metres": 38105.02408588884
+      },
+      "kind": "exit",
+      "id": "lakeway_i5_nb_exit_west",
+      "automatic": false,
+      "label": "EXIT 253  LAKEWAY DR / CHUCKANUT  SR-11",
+      "ways": [
+        {
+          "id": 5251810,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Lakeway Drive",
+            "highway": "motorway_link",
+            "junction:ref": "253",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:county": "Whatcom, WA"
+          }
+        },
+        {
+          "id": 910694214,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Lakeway Drive",
+            "highway": "motorway_link",
+            "junction:ref": "253",
+            "lanes": "1",
+            "maxspeed:advisory": "20 mph",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 5263146,
+          "tags": {
+            "cycleway:both": "no",
+            "highway": "secondary",
+            "lanes": "2",
+            "lit": "yes",
+            "name": "King Street",
+            "parking:left": "no",
+            "parking:right": "street_side",
+            "parking:right:orientation": "parallel",
+            "sidewalk:both": "separate",
+            "sidewalk:both:surface": "concrete",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1164147722,
+          "tags": {
+            "cycleway:both": "no",
+            "highway": "secondary",
+            "lanes": "5",
+            "lanes:backward": "2",
+            "lanes:both_ways": "1",
+            "lanes:forward": "2",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "name": "Lakeway Drive",
+            "parking:both": "no",
+            "shoulder": "no",
+            "sidewalk:both": "separate",
+            "surface": "asphalt",
+            "turn:lanes:both_ways": "left"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 19.862834525525873,
+        "destinationGapM": 0.3219585586155555,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "terminalTurns": [
+        {
+          "end": 1,
+          "minRadiusM": 20,
+          "withinM": 40,
+          "reason": "King Street -> Lakeway Drive signal turn at the ramp terminal; surveyed vertex R 7.9 m, 14 m from the end (smoothed 21.4 m)."
+        }
+      ]
+    },
+    {
+      "nodes": [
+        10026158865,
+        37107280,
+        11074313806,
+        5772223429,
+        37006191,
+        37006189,
+        37006187,
+        37006182,
+        37006181,
+        37006172,
+        37006171
+      ],
+      "coordinates": [
+        [
+          -122.4677928,
+          48.7450352
+        ],
+        [
+          -122.4677941,
+          48.7449557
+        ],
+        [
+          -122.4670414,
+          48.7449514
+        ],
+        [
+          -122.466983,
+          48.7449511
+        ],
+        [
+          -122.4668223,
+          48.7449953
+        ],
+        [
+          -122.4668723,
+          48.7448693
+        ],
+        [
+          -122.4670293,
+          48.7444737
+        ],
+        [
+          -122.467476,
+          48.743522
+        ],
+        [
+          -122.4676218,
+          48.743149
+        ],
+        [
+          -122.4677077,
+          48.7424188
+        ],
+        [
+          -122.4676562,
+          48.741383
+        ]
+      ],
+      "wayIds": [
+        1193907279,
+        5262830,
+        5262830,
+        5262830,
+        297682882,
+        297682882,
+        297682882,
+        297682882,
+        297682882,
+        297682882
+      ],
+      "lengthM": 491.871929944967,
+      "fabricatedEdges": 0,
+      "fromRoad": "chuckanut_sr11",
+      "fromDir": 1,
+      "toRoad": "harborview_i5",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.17453853746145018,
+        "metres": 37826.46913624224
+      },
+      "destinationPin": {
+        "gapM": 0.2789616579691268,
+        "metres": 3780.7777777781826
+      },
+      "kind": "entry",
+      "id": "lakeway_i5_sb_entry_from_west",
+      "automatic": false,
+      "label": "I-5 SOUTH / SEATTLE",
+      "ways": [
+        {
+          "id": 1193907279,
+          "tags": {
+            "cycleway:both": "shared_lane",
+            "cycleway:both:lane": "pictogram",
+            "highway": "residential",
+            "lane_markings": "no",
+            "lit": "no",
+            "name": "Humboldt Street",
+            "parking:both": "no",
+            "sidewalk": "no",
+            "sidewalk:both:surface": "concrete",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 5262830,
+          "tags": {
+            "cycleway:both": "no",
+            "highway": "secondary",
+            "lanes": "2",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "name": "Lakeway Drive",
+            "oneway": "yes",
+            "parking:both": "no",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "sidewalk:right:surface": "concrete",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 297682882,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Seattle",
+            "destination:ref": "I 5 South",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "lit": "no",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        37006191,
+        37006189,
+        37006187,
+        37006182,
+        37006181,
+        37006172,
+        37006171
+      ],
+      "coordinates": [
+        [
+          -122.4668223,
+          48.7449953
+        ],
+        [
+          -122.4668723,
+          48.7448693
+        ],
+        [
+          -122.4670293,
+          48.7444737
+        ],
+        [
+          -122.467476,
+          48.743522
+        ],
+        [
+          -122.4676218,
+          48.743149
+        ],
+        [
+          -122.4677077,
+          48.7424188
+        ],
+        [
+          -122.4676562,
+          48.741383
+        ]
+      ],
+      "wayIds": [
+        297682882,
+        297682882,
+        297682882,
+        297682882,
+        297682882,
+        297682882
+      ],
+      "lengthM": 410.6985376916644,
+      "fabricatedEdges": 0,
+      "fromRoad": "chuckanut_sr11",
+      "fromDir": -1,
+      "toRoad": "harborview_i5",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.6709977731584186,
+        "metres": 37899.17504276387
+      },
+      "destinationPin": {
+        "gapM": 0.2789616579691268,
+        "metres": 3780.7777777781826
+      },
+      "kind": "entry",
+      "id": "lakeway_i5_sb_entry_from_east",
+      "automatic": false,
+      "label": "I-5 SOUTH / SEATTLE",
+      "ways": [
+        {
+          "id": 297682882,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Seattle",
+            "destination:ref": "I 5 South",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "lit": "no",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        11074604525,
+        37077525,
+        10591055888,
+        11074604523,
+        10826983171,
+        10826983172,
+        10826983173,
+        10826983174,
+        10826983175,
+        10826983176,
+        10826983177,
+        10826983178,
+        10826983179,
+        10826983180,
+        13409538057,
+        37030081,
+        37044598,
+        37044599,
+        37044602,
+        37044604,
+        37044605,
+        37044607,
+        37044609,
+        37044611,
+        37044613
+      ],
+      "coordinates": [
+        [
+          -122.4640199,
+          48.7449646
+        ],
+        [
+          -122.463832,
+          48.7449627
+        ],
+        [
+          -122.463831,
+          48.7450641
+        ],
+        [
+          -122.4638307,
+          48.7450926
+        ],
+        [
+          -122.4638288,
+          48.7453596
+        ],
+        [
+          -122.4638287,
+          48.7453743
+        ],
+        [
+          -122.4638277,
+          48.7454812
+        ],
+        [
+          -122.4638266,
+          48.7456061
+        ],
+        [
+          -122.4638257,
+          48.7457073
+        ],
+        [
+          -122.4638247,
+          48.74582
+        ],
+        [
+          -122.4638232,
+          48.7459853
+        ],
+        [
+          -122.4638229,
+          48.7460232
+        ],
+        [
+          -122.4638218,
+          48.7461473
+        ],
+        [
+          -122.4638204,
+          48.7463039
+        ],
+        [
+          -122.4638181,
+          48.7465598
+        ],
+        [
+          -122.4638173,
+          48.7466522
+        ],
+        [
+          -122.4640396,
+          48.7467637
+        ],
+        [
+          -122.4642221,
+          48.7469223
+        ],
+        [
+          -122.4643286,
+          48.747042
+        ],
+        [
+          -122.464425,
+          48.7472133
+        ],
+        [
+          -122.4644816,
+          48.7474079
+        ],
+        [
+          -122.4644865,
+          48.7475343
+        ],
+        [
+          -122.4644666,
+          48.7476923
+        ],
+        [
+          -122.464414,
+          48.747868
+        ],
+        [
+          -122.4641543,
+          48.7487634
+        ]
+      ],
+      "wayIds": [
+        1164147722,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092
+      ],
+      "lengthM": 455.52626013368143,
+      "fabricatedEdges": 0,
+      "fromRoad": "chuckanut_sr11",
+      "fromDir": 1,
+      "toRoad": "harborview_i5",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.3219585586155555,
+        "metres": 38105.02408588884
+      },
+      "destinationPin": {
+        "gapM": 21.36474866695608,
+        "metres": 2913.2144304652143
+      },
+      "kind": "entry",
+      "id": "lakeway_i5_nb_entry_from_west",
+      "automatic": false,
+      "label": "I-5 NORTH / SUNSET / PEACE ARCH",
+      "ways": [
+        {
+          "id": 1164147722,
+          "tags": {
+            "cycleway:both": "no",
+            "highway": "secondary",
+            "lanes": "5",
+            "lanes:backward": "2",
+            "lanes:both_ways": "1",
+            "lanes:forward": "2",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "name": "Lakeway Drive",
+            "parking:both": "no",
+            "shoulder": "no",
+            "sidewalk:both": "separate",
+            "surface": "asphalt",
+            "turn:lanes:both_ways": "left"
+          }
+        },
+        {
+          "id": 5263146,
+          "tags": {
+            "cycleway:both": "no",
+            "highway": "secondary",
+            "lanes": "2",
+            "lit": "yes",
+            "name": "King Street",
+            "parking:left": "no",
+            "parking:right": "street_side",
+            "parking:right:orientation": "parallel",
+            "sidewalk:both": "separate",
+            "sidewalk:both:surface": "concrete",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 5253092,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Vancouver BC",
+            "destination:ref": "I 5 North",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 0.3219585586155555,
+        "destinationGapM": 21.36474866695608,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "terminalTurns": [
+        {
+          "end": 0,
+          "minRadiusM": 20,
+          "withinM": 40,
+          "reason": "Lakeway Drive -> King Street signal turn at the ramp origin; surveyed vertex R 7.9 m, 14 m from the start (smoothed 21.4 m)."
+        }
+      ]
+    },
+    {
+      "nodes": [
+        37077525,
+        10591055888,
+        11074604523,
+        10826983171,
+        10826983172,
+        10826983173,
+        10826983174,
+        10826983175,
+        10826983176,
+        10826983177,
+        10826983178,
+        10826983179,
+        10826983180,
+        13409538057,
+        37030081,
+        37044598,
+        37044599,
+        37044602,
+        37044604,
+        37044605,
+        37044607,
+        37044609,
+        37044611,
+        37044613
+      ],
+      "coordinates": [
+        [
+          -122.463832,
+          48.7449627
+        ],
+        [
+          -122.463831,
+          48.7450641
+        ],
+        [
+          -122.4638307,
+          48.7450926
+        ],
+        [
+          -122.4638288,
+          48.7453596
+        ],
+        [
+          -122.4638287,
+          48.7453743
+        ],
+        [
+          -122.4638277,
+          48.7454812
+        ],
+        [
+          -122.4638266,
+          48.7456061
+        ],
+        [
+          -122.4638257,
+          48.7457073
+        ],
+        [
+          -122.4638247,
+          48.74582
+        ],
+        [
+          -122.4638232,
+          48.7459853
+        ],
+        [
+          -122.4638229,
+          48.7460232
+        ],
+        [
+          -122.4638218,
+          48.7461473
+        ],
+        [
+          -122.4638204,
+          48.7463039
+        ],
+        [
+          -122.4638181,
+          48.7465598
+        ],
+        [
+          -122.4638173,
+          48.7466522
+        ],
+        [
+          -122.4640396,
+          48.7467637
+        ],
+        [
+          -122.4642221,
+          48.7469223
+        ],
+        [
+          -122.4643286,
+          48.747042
+        ],
+        [
+          -122.464425,
+          48.7472133
+        ],
+        [
+          -122.4644816,
+          48.7474079
+        ],
+        [
+          -122.4644865,
+          48.7475343
+        ],
+        [
+          -122.4644666,
+          48.7476923
+        ],
+        [
+          -122.464414,
+          48.747868
+        ],
+        [
+          -122.4641543,
+          48.7487634
+        ]
+      ],
+      "wayIds": [
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5263146,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092,
+        5253092
+      ],
+      "lengthM": 441.7317013681061,
+      "fabricatedEdges": 0,
+      "fromRoad": "chuckanut_sr11",
+      "fromDir": -1,
+      "toRoad": "harborview_i5",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.2127864210792122,
+        "metres": 38118.41737356902
+      },
+      "destinationPin": {
+        "gapM": 21.36474866695608,
+        "metres": 2913.2144304652143
+      },
+      "kind": "entry",
+      "id": "lakeway_i5_nb_entry_from_east",
+      "automatic": false,
+      "label": "I-5 NORTH / SUNSET / PEACE ARCH",
+      "ways": [
+        {
+          "id": 5263146,
+          "tags": {
+            "cycleway:both": "no",
+            "highway": "secondary",
+            "lanes": "2",
+            "lit": "yes",
+            "name": "King Street",
+            "parking:left": "no",
+            "parking:right": "street_side",
+            "parking:right:orientation": "parallel",
+            "sidewalk:both": "separate",
+            "sidewalk:both:surface": "concrete",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 5253092,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Vancouver BC",
+            "destination:ref": "I 5 North",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 0.2127864210792122,
+        "destinationGapM": 21.36474866695608,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    }
+  ]
+}

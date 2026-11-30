@@ -1,0 +1,1137 @@
+{
+  "version": "7.19.0",
+  "files": 226,
+  "appAsarSha256": "91ca2ff7a6903ce895ef48d2bdec8543b6775c180f69dccb02b6ffce64e4e3ae",
+  "records": [
+    {
+      "file": "live/data/track_baker_stjoe.json",
+      "bytes": 434965,
+      "sha256": "6ba1fc6cdea532d62384dbd5ab76dde601c0348d531add5708292d036c07dd82"
+    },
+    {
+      "file": "live/data/poles_baker_stjoe.json",
+      "bytes": 53328,
+      "sha256": "1d346a57065542263cea2b9fe82e08b51543bd4628a4fafde59ebfb103ba3f96"
+    },
+    {
+      "file": "live/data/track_nooksack_sr9.json",
+      "bytes": 171273,
+      "sha256": "6823650ed9e3023a9279ebf9060328d9ed42ed340ebd30fb84abd4d0b0f77e34"
+    },
+    {
+      "file": "live/data/track_skagit_sr20.json",
+      "bytes": 210675,
+      "sha256": "7562dd23ef71212b32809052e64c350b2025f70f575de3998b0cce30ac2e2499"
+    },
+    {
+      "file": "live/data/poles_nooksack_sr9.json",
+      "bytes": 21739,
+      "sha256": "c35d55aa6d6ef1a691bfedaba946c34453399110aa2e6ec88bfdf694ee465b8c"
+    },
+    {
+      "file": "live/data/poles_skagit_sr20.json",
+      "bytes": 4479,
+      "sha256": "5eb43b8d65560038f9a4467863a84231b034be87a22fe2ff42bc491023449488"
+    },
+    {
+      "file": "live/data/furniture_baker_stjoe.json",
+      "bytes": 37266,
+      "sha256": "a7911193555a6db927abc5d3f434622390ec975e2314b92441c0afa015810270"
+    },
+    {
+      "file": "live/data/furniture_nooksack_sr9.json",
+      "bytes": 12721,
+      "sha256": "f836f227f956cf3e53efe889766b8013be7a5df096b90c06999aaf199321db6b"
+    },
+    {
+      "file": "live/data/furniture_skagit_sr20.json",
+      "bytes": 15918,
+      "sha256": "e418081ead656c105d4ac3dff3b67984a1a8d0902406344ff655ff27d4c5411c"
+    },
+    {
+      "file": "live/data/track_peacearch_vgh.json",
+      "bytes": 344557,
+      "sha256": "e18fe6de1b0ab8c77392526973ebf24493a5cb977706ee612daa115a13590d03"
+    },
+    {
+      "file": "live/data/junctions_baker_stjoe.json",
+      "bytes": 1011,
+      "sha256": "ccaf00778c4fbd709d53254413504a7fe388b6e2a15c002a4c954ea65b223136"
+    },
+    {
+      "file": "live/data/river_baker_stjoe.json",
+      "bytes": 15268,
+      "sha256": "2eaa7327f33533db8221b56f4e336cc5128824047039a8dc26f8886818f67a98"
+    },
+    {
+      "file": "live/data/track_harborview_i5.json",
+      "bytes": 654397,
+      "sha256": "015551ffe4a816ebca2d170c8e03512a1ec36712543518bbd353f206bb3450d7"
+    },
+    {
+      "file": "live/data/poles_harborview_i5.json",
+      "bytes": 78462,
+      "sha256": "9b107568e7631dc4ea16fd4dea7a531e778d49620e1d58183a4d16cf51a434fa"
+    },
+    {
+      "file": "live/data/furniture_harborview_i5.json",
+      "bytes": 30952,
+      "sha256": "7442a291da5cbd1a2c073273c0842c5cab493717651cdb8701b147290ec6b0c1"
+    },
+    {
+      "file": "live/data/poles_peacearch_vgh.json",
+      "bytes": 193808,
+      "sha256": "77d77a3fc419bb767635589a53d93b27d904809f1c4e0b4eb8c60185fee99e53"
+    },
+    {
+      "file": "live/data/furniture_peacearch_vgh.json",
+      "bytes": 6279,
+      "sha256": "895f5a62493a5485475c3311d4b35912cd2a516201ad315add9a1a07e69f9162"
+    },
+    {
+      "file": "live/data/track_fraser_vgh.json",
+      "bytes": 470812,
+      "sha256": "b82ed0194158e828f8918fad6e87f7cc94032e112cab6c8d0dc555fd45214320"
+    },
+    {
+      "file": "live/data/poles_fraser_vgh.json",
+      "bytes": 60153,
+      "sha256": "51bba61842abe7e5803ba65466780b3587f9145c8292a46cfa4576f0bea407fc"
+    },
+    {
+      "file": "live/data/furniture_fraser_vgh.json",
+      "bytes": 1531,
+      "sha256": "266215c1fb975022e8b7b33dfb19e6f6e97ad90d428767f15e417e9eb48045db"
+    },
+    {
+      "file": "live/data/track_lynden_vgh.json",
+      "bytes": 489990,
+      "sha256": "58a29598a305958ea3bf19f8c98a6b9052cfbca5e5886d1ca39de6c57bf9755c"
+    },
+    {
+      "file": "live/data/poles_lynden_vgh.json",
+      "bytes": 64855,
+      "sha256": "aa21391dc7d95948ff7aa8971be6b3472f4c98224d20cfa3ff7947ffd65ae3d8"
+    },
+    {
+      "file": "live/data/furniture_lynden_vgh.json",
+      "bytes": 2515,
+      "sha256": "a5852b6b2f76cb2e8662af1a2557120789037a489a1c3f471f9d32503ad9ca3f"
+    },
+    {
+      "file": "live/data/crossings_baker_stjoe.json",
+      "bytes": 4679,
+      "sha256": "8d4ea6e1e238e9b58dbb3860ab322857383e91a0c43c259a85c6bb8fd3db9b7d"
+    },
+    {
+      "file": "live/data/crossings_nooksack_sr9.json",
+      "bytes": 2663,
+      "sha256": "101d958c9fbfb04222d5b3ddc7bbfc43e4f3d2786dff566328f7086fe03858c6"
+    },
+    {
+      "file": "live/data/crossings_skagit_sr20.json",
+      "bytes": 4361,
+      "sha256": "14178d09701d6180adf90196d7b8ed7bf155bacbd9bf2d55c28d1135e6547350"
+    },
+    {
+      "file": "live/data/crossings_peacearch_vgh.json",
+      "bytes": 1069,
+      "sha256": "f311c986b2262cfdc748f6e5f297769b5a06eb32b522a27dc6c571ffc636bf1e"
+    },
+    {
+      "file": "live/data/crossings_fraser_vgh.json",
+      "bytes": 1221,
+      "sha256": "46c868b6ed03486e06465a8c1f05f7b1f07c7ac26c3c59ff2fbd8688f82284e0"
+    },
+    {
+      "file": "live/data/crossings_lynden_vgh.json",
+      "bytes": 1220,
+      "sha256": "7ec6b076ae33aa83693a172daf0283862d9428a68dab28644b303d7d459bea11"
+    },
+    {
+      "file": "live/data/track_kendall_sr547.json",
+      "bytes": 73350,
+      "sha256": "f7eda99786d32eb3e419185866e20d2dfc5b617c2ac1bf04f0041efd3f697576"
+    },
+    {
+      "file": "live/data/track_southpass_rd.json",
+      "bytes": 57969,
+      "sha256": "ca45d4419647b9eaece5fc01a860b71a77143c7c9df46a037b46b86d3ad3e41e"
+    },
+    {
+      "file": "live/data/track_silverlake_rd.json",
+      "bytes": 34445,
+      "sha256": "b104e1b6342eaa611266b8c5685ea7581af259151fb9d0d62d0b1d7dd64b2b95"
+    },
+    {
+      "file": "live/data/furniture_kendall_sr547.json",
+      "bytes": 3968,
+      "sha256": "92c3cf32d08cce10f34f6ce54121a52667fe3a09fc538480dce11cb91eaee310"
+    },
+    {
+      "file": "live/data/furniture_southpass_rd.json",
+      "bytes": 1256,
+      "sha256": "73a31b8d4853f594a58fcf476e43b0a61c7cb7d3304e84e7a44e0cf78d8ebf4e"
+    },
+    {
+      "file": "live/data/furniture_silverlake_rd.json",
+      "bytes": 876,
+      "sha256": "ff14e76131c40c00fc46dbabf0e53b76e50b734e087707cbd771f182ffcc2a6a"
+    },
+    {
+      "file": "live/data/track_polerd_sr544.json",
+      "bytes": 58789,
+      "sha256": "debd8d1176bc4c3f145911e77ffcc3e4b8592c4e04ac12a21507425da421632d"
+    },
+    {
+      "file": "live/data/track_lynden_sr546.json",
+      "bytes": 51976,
+      "sha256": "0fa4d9fca6fc4bcaad5134b5993316daefb7bead0f12bfb504b10481395909b0"
+    },
+    {
+      "file": "live/data/furniture_polerd_sr544.json",
+      "bytes": 4390,
+      "sha256": "fe6d253b636427758ae31d901f217625c5b4391c811c01b8dc75583ea620d9c9"
+    },
+    {
+      "file": "live/data/furniture_lynden_sr546.json",
+      "bytes": 2009,
+      "sha256": "3c071bf107ddba87d5a29b5cf00465fb384e5fbfe331c48ed9866262fa94f90f"
+    },
+    {
+      "file": "live/data/track_axton_rd.json",
+      "bytes": 46406,
+      "sha256": "0a997919de2496cc097872eba102fe2854b8b70a5d612f19854eae2b508664d6"
+    },
+    {
+      "file": "live/data/furniture_axton_rd.json",
+      "bytes": 3016,
+      "sha256": "608ab85f4fa601823bc1c8f2b691426cb97e18117615df31817a0c32a3a4d5d6"
+    },
+    {
+      "file": "live/data/track_sumas_abbotsford.json",
+      "bytes": 106131,
+      "sha256": "5911d20034d7e04d7dd6b177dd591bd30a9f964ed312d888f8e2d139bcfd09bb"
+    },
+    {
+      "file": "live/data/furniture_sumas_abbotsford.json",
+      "bytes": 3041,
+      "sha256": "8704c26b8b98d908bf2b0557ced731d4e5c429911d433e4b3b3fe8c30d2e9ea8"
+    },
+    {
+      "file": "live/data/track_guide_sr539.json",
+      "bytes": 100163,
+      "sha256": "7b5c809661a07c234a28f1d967b0613cb5ed8310b3a3fd6e23eb5896a049054e"
+    },
+    {
+      "file": "live/data/furniture_guide_sr539.json",
+      "bytes": 5388,
+      "sha256": "d46e87ba869114240d5bc785785c2ac5ae90005d8d974429eca58f5781ced1ee"
+    },
+    {
+      "file": "live/data/river_nooksack_sr9.json",
+      "bytes": 6066,
+      "sha256": "c6eeb6f4f7ed7944f5566b79d01a491dda3206d4e8d753aaa47a9f2e12c01079"
+    },
+    {
+      "file": "live/data/track_i5_north_peacearch.json",
+      "bytes": 145396,
+      "sha256": "4f917645ed839ce07103ae49581c5963d93bc98d55693a13ac5d01df8f2205e0"
+    },
+    {
+      "file": "live/data/track_sr9_north.json",
+      "bytes": 85613,
+      "sha256": "f907dfb002c60be815a6e739ba59835ea6aa4763660495c2e54bb717e70d98de"
+    },
+    {
+      "file": "live/data/furniture_sr9_north.json",
+      "bytes": 4376,
+      "sha256": "af1b06171e9897e088f7723fc0f066c7f45f0ca2decf257dbb70d8c32a80ba7b"
+    },
+    {
+      "file": "live/data/track_point_roberts_vgh.json",
+      "bytes": 159382,
+      "sha256": "e71f034ab14d5f721d9816ae25aa5976701ff329ea4e3696818d48bf331fe8c3"
+    },
+    {
+      "file": "live/data/furniture_point_roberts_vgh.json",
+      "bytes": 5829,
+      "sha256": "91f13dc7bddc3441f7454a8051c52db1186506bcabdfb4f97a279c6abd6152ff"
+    },
+    {
+      "file": "live/data/poles_point_roberts_vgh.json",
+      "bytes": 19742,
+      "sha256": "17e331dd0b2b8671ca2ed7197cc6a83a7c847407a864f11ee5ee2b7746140184"
+    },
+    {
+      "file": "live/data/track_smith_rd.json",
+      "bytes": 57251,
+      "sha256": "f78b6e4bba58cc044e9d948be2863d3bee1cef410746879d8e64241c48bf98e2"
+    },
+    {
+      "file": "live/data/track_noon_rd.json",
+      "bytes": 14576,
+      "sha256": "c35bc4c67306536ec699bc2998f5967ee785d1854e193c74620a5b8356d54cbe"
+    },
+    {
+      "file": "live/data/track_kelly_rd.json",
+      "bytes": 48836,
+      "sha256": "b4a024c570b35b28cb318353b4aaffdad43165d3f172aae03554a148c0a0e059"
+    },
+    {
+      "file": "live/data/track_kline_rd.json",
+      "bytes": 14474,
+      "sha256": "5668b590f84be752db96f7c5063e382ddfa9d325069278311e2c2043e055a752"
+    },
+    {
+      "file": "live/data/track_vanwyck_rd.json",
+      "bytes": 15721,
+      "sha256": "07660359c5a3f5551335f2c95e616d081170abe93c57bfff6a24e2a5c303e646"
+    },
+    {
+      "file": "live/data/track_dewey_rd.json",
+      "bytes": 10366,
+      "sha256": "93b754e72d6783c55b0ba7a194c00f491ca4b1d70b695e4f5301ad1bc5fd5221"
+    },
+    {
+      "file": "live/data/furniture_smith_rd.json",
+      "bytes": 1926,
+      "sha256": "197c54ba3a93eadc4d17b4b737a736fccd7571311b78816237af711e1d6acb0a"
+    },
+    {
+      "file": "live/data/furniture_noon_rd.json",
+      "bytes": 1338,
+      "sha256": "45e5ea97f297fc2e902d7ff2267c6d02ba96a2f764e2f36cac4408a9ff448892"
+    },
+    {
+      "file": "live/data/furniture_kelly_rd.json",
+      "bytes": 1554,
+      "sha256": "f610788507d1313e7d2fe196c6c99f3fda5ce765ec4856ae540a7e1b2f265195"
+    },
+    {
+      "file": "live/data/furniture_kline_rd.json",
+      "bytes": 1122,
+      "sha256": "2224bc653da518cc91f1cc36d1f3dc1a98e5bc4c6be73d5209939f014dcd4d0b"
+    },
+    {
+      "file": "live/data/furniture_vanwyck_rd.json",
+      "bytes": 1129,
+      "sha256": "f2d840c9bbf48119d7f0c1936bd2cc5c714ca85e5437c8e3b9dc552f3b175145"
+    },
+    {
+      "file": "live/data/furniture_dewey_rd.json",
+      "bytes": 1294,
+      "sha256": "78424535fc1b6bd744471f8f01a528a5d715279eb621a46983515996f92688c6"
+    },
+    {
+      "file": "live/data/track_hannegan_rd.json",
+      "bytes": 42888,
+      "sha256": "e644ce9591798c6193ea5df60e791b2f35c78fe76277a87cf91bfb12fb691e02"
+    },
+    {
+      "file": "live/data/track_church_mtn_rd.json",
+      "bytes": 7104,
+      "sha256": "9a071a3d60d77e4420e72e67f66d99aafb309096376d6ee3dbbc5af1e94d781f"
+    },
+    {
+      "file": "live/data/furniture_hannegan_rd.json",
+      "bytes": 3212,
+      "sha256": "134fcf6cb4fda1d0c50b583f4cd2dd46f476aa5ca4b6f1f3b7580219db9f213e"
+    },
+    {
+      "file": "live/data/furniture_church_mtn_rd.json",
+      "bytes": 908,
+      "sha256": "f770d1cd7f0441a7e2c89b6810bb07e483177d3ab02d01ef8beff84a57e15a8d"
+    },
+    {
+      "file": "live/data/track_hemmi_rd.json",
+      "bytes": 43001,
+      "sha256": "febfaf287a8f91b5b8dffb36ea7d9055f23e995dcf679bc0d5337e39c6fd186c"
+    },
+    {
+      "file": "live/data/furniture_hemmi_rd.json",
+      "bytes": 2064,
+      "sha256": "7ee7c4200120ad89d439369f8f177750fa33d98432a07ba8f722628435fdb556"
+    },
+    {
+      "file": "live/data/track_chuckanut_sr11.json",
+      "bytes": 181671,
+      "sha256": "39ab01df2336b75cc593d5b546444a79805577471587c38d5556a2f3936f4c8a"
+    },
+    {
+      "file": "live/data/furniture_chuckanut_sr11.json",
+      "bytes": 6713,
+      "sha256": "842447f7ef7f4ab4e274906775405b764a4411380cc1f4f2ea3580380d046269"
+    },
+    {
+      "file": "live/data/track_chuckanut_sr11_bow_lakeway.json",
+      "bytes": 167665,
+      "sha256": "10ff849f835716da8fb50c8cbe5bc0e0ffe6df513891e78d163fbc01b5e63a5d"
+    },
+    {
+      "file": "live/data/track_chuckanut_south_stub.json",
+      "bytes": 47785,
+      "sha256": "6e85388b845109f080bf33f914a76dd5a405acd75b501706b4f8ad78094d25b0"
+    },
+    {
+      "file": "live/data/track_whatcom_lakes.json",
+      "bytes": 50792,
+      "sha256": "17cf3a851250dbdaa0cf49bad40a6d77975c662702ad77143790adc92d594586"
+    },
+    {
+      "file": "live/data/furniture_whatcom_lakes.json",
+      "bytes": 7898,
+      "sha256": "4c9c71df9e23920756f426150c071faf9fac7ec5df728a08c09f79da83a74911"
+    },
+    {
+      "file": "live/vendor/three.min.js",
+      "bytes": 669884,
+      "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+    },
+    {
+      "file": "live/js/striping.js",
+      "bytes": 8477,
+      "sha256": "fd618994dca0a1e631ee9b7f2bc6f76103c243db967f6be4a21c61426c6428a5"
+    },
+    {
+      "file": "live/js/copyright.js",
+      "bytes": 3694,
+      "sha256": "8cd5ef079a792e74317c51d090e67e8ce46c1e3faaa66b0ddb237fae8c9570b9"
+    },
+    {
+      "file": "live/js/sfx.js",
+      "bytes": 46184,
+      "sha256": "7e3d31b40c5c925ab97217c76006e3d8a8cda651783de170c1a866b0320490c0"
+    },
+    {
+      "file": "live/js/era.js",
+      "bytes": 24337,
+      "sha256": "55911ef4a60f258de151c3b0ac1ef732b7d5cf8f2423e59781094458f5bb7c02"
+    },
+    {
+      "file": "live/js/scores.js",
+      "bytes": 6885,
+      "sha256": "0baf224e60635578b7bb5603788adf877e2e5f5dea7cb25dc766db127d0f5b87"
+    },
+    {
+      "file": "live/js/geo.js",
+      "bytes": 10955,
+      "sha256": "d81e76b9a7adcb007b8032cd97e06a9d23b0862226ed84e006116710788487c3"
+    },
+    {
+      "file": "live/js/livestock.js",
+      "bytes": 13338,
+      "sha256": "52ee4f870ebec31ca6812eaf5165ae0faf4e9f2e63253073834747cf54daf2a8"
+    },
+    {
+      "file": "live/js/signs.js",
+      "bytes": 75152,
+      "sha256": "157e24760248dae9e0f2398c7b25913c625a58b77ed25842ea25e584154901f7"
+    },
+    {
+      "file": "live/js/track.js",
+      "bytes": 64275,
+      "sha256": "a1019d84441b7012ee35f87052a934d8bfdece5b7bbd30664c809179a1bcbe79"
+    },
+    {
+      "file": "live/js/tex.js",
+      "bytes": 17167,
+      "sha256": "ae76c9d501c6cefb9014cc3f56c6b2c14b90f9d7f4b42163630c8dd550460203"
+    },
+    {
+      "file": "live/js/daylight.js",
+      "bytes": 18819,
+      "sha256": "f706a00f2168606bda5960ca0a5aa9fc9ed35e238f84f0de29c18314e5bbd218"
+    },
+    {
+      "file": "live/js/flares.js",
+      "bytes": 58718,
+      "sha256": "edc613c10dc893ac7aa0643f6d3250ceca28e8d71042f79b903c3199c0cf00de"
+    },
+    {
+      "file": "live/js/aircraft.js",
+      "bytes": 24156,
+      "sha256": "5543dc4d63b3417a513bdce5d12367b3a4ce44cba557b9ffb26c7586fc30a1bf"
+    },
+    {
+      "file": "live/js/city_metro.js",
+      "bytes": 43059,
+      "sha256": "5f481d3493475c6ed7731fe120f6f9ddd67435bc3b8ad2131a8a56789b0a0672"
+    },
+    {
+      "file": "live/js/choppers.js",
+      "bytes": 10003,
+      "sha256": "9b46ae1ca8eb40a83ad0c55c2d8fba2c33a2e0997f342307288897f7a1be0d16"
+    },
+    {
+      "file": "live/js/hazmat.js",
+      "bytes": 36192,
+      "sha256": "2fec22c238f8bdb9f97aae428ba63b3833ffa3e77edfcf568f82aef18bbb2c8e"
+    },
+    {
+      "file": "live/js/weather.js",
+      "bytes": 26799,
+      "sha256": "1eda7c68b4898f7b81a1f0b2f80bb344a7b4681fd46dad43b43dc09126e56ca2"
+    },
+    {
+      "file": "live/js/deer.js",
+      "bytes": 44558,
+      "sha256": "ddc69d8db7404caea20b8f81944b64c7b0a5342b17525720dd0a143f7de7eb76"
+    },
+    {
+      "file": "live/js/cars.js",
+      "bytes": 114764,
+      "sha256": "5f73254ca4c341c308b99dca1054fe7880f31515ef5696f9b45f10be7624294f"
+    },
+    {
+      "file": "live/js/bridges.js",
+      "bytes": 57473,
+      "sha256": "078b0cc438f0162ed993681578e4765ad715ac987138e355731111efea8a1409"
+    },
+    {
+      "file": "live/js/trees.js",
+      "bytes": 54916,
+      "sha256": "009c0bb5e4d8e52a607e1c5f8260a6ebadd90c785e55b28bcde46a2035faaec8"
+    },
+    {
+      "file": "live/js/flora.js",
+      "bytes": 53256,
+      "sha256": "83cf6e867ac3486cefc47c56bd94d9a2080e53e499d13348c8ae6fcfe1df8d92"
+    },
+    {
+      "file": "live/js/input.js",
+      "bytes": 12500,
+      "sha256": "653a0d9160b03ec91db3eb6165a6aa2d58b1ef906106d342fdd727fffc6281ab"
+    },
+    {
+      "file": "live/js/city.js",
+      "bytes": 276339,
+      "sha256": "2dd5243be8f05ae94f1e908dbf49cefbbacb1ca2b7d6230fcf13bba4481b7472"
+    },
+    {
+      "file": "live/js/cutscene.js",
+      "bytes": 38923,
+      "sha256": "cb4f174710588bf01648f25e9bc86d7cb09b259bff30c6fa4c848f5e6ac08b3a"
+    },
+    {
+      "file": "live/js/game.js",
+      "bytes": 423368,
+      "sha256": "9dcffc4d7ee7cbf7707393543e07817eddb57596e55b33e5a83e2f9df6dfae30"
+    },
+    {
+      "file": "live/js/MusicManager.js",
+      "bytes": 47755,
+      "sha256": "f1e3cfbc5cf07ef9ad09503fc66b3ed5dad0b8de6d90ec9753fbd515c7f18915"
+    },
+    {
+      "file": "live/js/ui.js",
+      "bytes": 168636,
+      "sha256": "2687d68da4bbdee8ff7bfa85bd6c400abacd449caad4a53007bfbb7a307928cc"
+    },
+    {
+      "file": "live/js/furniture.js",
+      "bytes": 257843,
+      "sha256": "ad018bac50920f03f72d22e6d3b33dc185a3810e12a0a51bf46a9634a4d5ef3b"
+    },
+    {
+      "file": "live/js/poles.js",
+      "bytes": 91599,
+      "sha256": "26ad425657d8e8d7be926df2b31368a4d7b69f09e2d32d3b6c347ab828b5dc7d"
+    },
+    {
+      "file": "live/js/render3d.js",
+      "bytes": 329197,
+      "sha256": "ded62a95701a0487961b486d4c7ffcfce2ef1184e841315d7507cb5ec59ed412"
+    },
+    {
+      "file": "live/js/main.js",
+      "bytes": 50343,
+      "sha256": "879c8d7b9b26279eaab672c6364fecab25cbe3b66c0c2c4103e19202d0be55d4"
+    },
+    {
+      "file": "live/js/kernel.js",
+      "bytes": 44332,
+      "sha256": "c4a21fad904e100c106529a08c70c43a0ec162c823e8e2db37bed71a11f75ccc"
+    },
+    {
+      "file": "live/css/style.css",
+      "bytes": 14512,
+      "sha256": "016f0a0c491b1840acc49831cbf1bf5ec811422715c4555edf3bf7b09c3c6969"
+    },
+    {
+      "file": "live/assets/music/old10.mp3",
+      "bytes": 412524,
+      "sha256": "6f2f30a21564bf1d3c36a9b7561008554cb235d4fe543d48e71d6857fbcabfa4"
+    },
+    {
+      "file": "live/assets/music/old26.mp3",
+      "bytes": 5153884,
+      "sha256": "60d05289e85723b2b1ec5eb12eb68cefed3e33962b5c4f68006e76fc41128e70"
+    },
+    {
+      "file": "live/assets/music/old27.mp3",
+      "bytes": 5454800,
+      "sha256": "088820989855599df1c80172c29e718b14092b513040ee7882967ec0a2f5f637"
+    },
+    {
+      "file": "live/assets/music/old28.mp3",
+      "bytes": 5554864,
+      "sha256": "035a4e1f2a7a3ec28bbe4fd42c3e6cde64a3d1cbb138ff93d1eb055749eb8899"
+    },
+    {
+      "file": "live/assets/music/old29.mp3",
+      "bytes": 5656431,
+      "sha256": "93622614a2e46967298e6c7420b856a1f03e8def78332ebc29fe7a2543f79cf7"
+    },
+    {
+      "file": "live/assets/music/old30.mp3",
+      "bytes": 5870310,
+      "sha256": "2e70d5dcaa38f34afe44e086714ce3e3ccc3aba5d3dab6f4ffb1714363ef2448"
+    },
+    {
+      "file": "live/assets/music/old31.mp3",
+      "bytes": 5974619,
+      "sha256": "62df13d37e2fdb6890fe7d401d51c90dc9c1a68a10f60dc056a458c8186de934"
+    },
+    {
+      "file": "live/assets/music/old32.mp3",
+      "bytes": 6118150,
+      "sha256": "ca61d406ddbeff35134824a5cbdbf45f777026627e3bed8aa95f49f9a387c96a"
+    },
+    {
+      "file": "live/assets/music/old33.mp3",
+      "bytes": 6571781,
+      "sha256": "c61e89b1d21b5e270367164fd8b8a0cced0a24af11d03833726d2acac7b26bff"
+    },
+    {
+      "file": "live/assets/music/old34.mp3",
+      "bytes": 6706056,
+      "sha256": "6f8bb81ac3e78354cd0e4a7674356f5cd35a645f8d552d076f5abda1f8b5a0d2"
+    },
+    {
+      "file": "live/assets/music/old35.mp3",
+      "bytes": 6720799,
+      "sha256": "ec1cdee793db4cc0e7dff610eb6606df7710b0da54b169ba806b0425f5d630f9"
+    },
+    {
+      "file": "live/assets/music/old37.mp3",
+      "bytes": 6833779,
+      "sha256": "3610d5cc09b5336e673baf4de1acd37598270edbb8dfaa92dfd3375869c0cbb5"
+    },
+    {
+      "file": "live/assets/music/old39.mp3",
+      "bytes": 7403216,
+      "sha256": "130d2676b7cf5500bdb010b22c39d1f57ec93f262585945155c7c3a72ef144bc"
+    },
+    {
+      "file": "live/assets/music/old40.mp3",
+      "bytes": 7679021,
+      "sha256": "500bc9096b6756bb86512f38973ad9b81968cf3c44f1ed81fb7110adea59ea72"
+    },
+    {
+      "file": "live/assets/music/old41.mp3",
+      "bytes": 7750907,
+      "sha256": "84ef0b077ec46ed9d83a01983f649fb57e33aef26ee1173c5ee2d4d182bbfe51"
+    },
+    {
+      "file": "live/assets/music/old_catalogue.json",
+      "bytes": 20312,
+      "sha256": "24daafd81d4ef5d9059c7e4f494ed7b39f81ded3ca14065a8d4eac8fd836486d"
+    },
+    {
+      "file": "live/assets/music/old43.mp3",
+      "bytes": 3364841,
+      "sha256": "6534ea1c52c095632104ad417ef7ca3779426b2c9e0973668204471c51819ce0"
+    },
+    {
+      "file": "live/assets/music/OLD_CATALOGUE_README.md",
+      "bytes": 2581,
+      "sha256": "2953b4c1192e84c82c8cfd8afc9d1de21d29947c960d2f68945f4311d37a1958"
+    },
+    {
+      "file": "live/assets/music/old_hearthis_map.json",
+      "bytes": 12359,
+      "sha256": "9d5564182e20cc3edcee15a21c7d192f4f477ad70ddfc72973ceeeab1d584e0a"
+    },
+    {
+      "file": "live/assets/music/old_release_map.json",
+      "bytes": 11141,
+      "sha256": "4de4a502405497ed74c54b3152f491c4917c9b7897e6665b19aea463a1f63e85"
+    },
+    {
+      "file": "live/assets/music/lyrics.json",
+      "bytes": 21643,
+      "sha256": "28145df0deb50c3e9483c61e2e61eff75148b1cb955cbe6ab1dde06783f71e37"
+    },
+    {
+      "file": "live/assets/music/bgm01.mp3",
+      "bytes": 1897479,
+      "sha256": "176633d12a96c84dbe05695b955fdef630d31316794ff81e67432914e95a2e53"
+    },
+    {
+      "file": "live/assets/music/bgm02.mp3",
+      "bytes": 8243537,
+      "sha256": "bc9b53a7372cb2c838131c25a88e81c800cd008042d57e669f2ff4c36564c20c"
+    },
+    {
+      "file": "live/assets/music/bgm04.mp3",
+      "bytes": 3049690,
+      "sha256": "631c28624e963d94c4c080ff1b5c05331d81acb60b507b69726438ee6674a635"
+    },
+    {
+      "file": "live/assets/music/bgm05.mp3",
+      "bytes": 4096077,
+      "sha256": "322052fd22b0e9c404925712d28e98c8c9907efc389a82a5b193adb51dc27cee"
+    },
+    {
+      "file": "live/assets/music/bgm08.mp3",
+      "bytes": 2820483,
+      "sha256": "845794dd7260f6850677127c8f39a4aebd804cabe5722dfab1c586f7748466c7"
+    },
+    {
+      "file": "live/assets/music/bgm09.mp3",
+      "bytes": 18523316,
+      "sha256": "330c2eb676d0d879b02dd0a23029e330a753773bc883755dc06437079ee834ea"
+    },
+    {
+      "file": "live/assets/music/bgm10.mp3",
+      "bytes": 4603116,
+      "sha256": "4291bea6c8069fa45f752a5d6187cae7532a330dc3197562cde17add1f0c8054"
+    },
+    {
+      "file": "live/assets/music/bgm11.mp3",
+      "bytes": 5082705,
+      "sha256": "56c31d86b1dcab2edbfe5e149e03e56a54d220f5273c570903620fec3e0ad46e"
+    },
+    {
+      "file": "live/assets/music/bgm12.mp3",
+      "bytes": 1617354,
+      "sha256": "ec16dc29adfa2812bfe7c57be3b1ee19f70137e55256f69065d077b48060146c"
+    },
+    {
+      "file": "live/assets/music/bgm13.mp3",
+      "bytes": 6400289,
+      "sha256": "db3eab75e36b64357b460063305d11837b6e8217ed6bcb073ee77401ccb25fe8"
+    },
+    {
+      "file": "live/assets/music/bgm14.mp3",
+      "bytes": 2833473,
+      "sha256": "d466051c95b330fa44ece65d204b691f690b20f3613e2c2e5dbc2f3ad0ce11a8"
+    },
+    {
+      "file": "live/assets/music/bgm15.mp3",
+      "bytes": 7322981,
+      "sha256": "0d97cd742ca5eecb5c28ee42090dd191df16abeeb12445122755aaae5c71a912"
+    },
+    {
+      "file": "live/assets/music/bgm18.mp3",
+      "bytes": 7884080,
+      "sha256": "3f8697e852ffd2bf87ff749fff74fd329c4cf9b7dbebc4045ba2fd5135945070"
+    },
+    {
+      "file": "live/assets/music/bgm22.mp3",
+      "bytes": 9188062,
+      "sha256": "ae4ebb4e16809059199e7031aba6268db4ca5a3645267865436595d24d1aaa07"
+    },
+    {
+      "file": "live/assets/music/bgm23.mp3",
+      "bytes": 7513482,
+      "sha256": "2046deebe8da04445c4fbb177358c0c00125a1ad7e2cba503bf326f11e81f65c"
+    },
+    {
+      "file": "live/assets/music/bgm25.mp3",
+      "bytes": 16053007,
+      "sha256": "a8e13e2ded8658bc5d9adbc4d32e6ed70df281cb0dc1281ccf9dc37aff41f6f3"
+    },
+    {
+      "file": "live/assets/music/bgm26.mp3",
+      "bytes": 8210025,
+      "sha256": "fb9c8bdbd652e27cd66d6936299068963b04f20320be6537dd86a473282721df"
+    },
+    {
+      "file": "live/assets/music/bgm27.mp3",
+      "bytes": 8221929,
+      "sha256": "748c3cbfede642f579dec673f254979a903a12e23819d8af9d246c02abf6be14"
+    },
+    {
+      "file": "live/assets/music/bgm28.mp3",
+      "bytes": 9032562,
+      "sha256": "b54fe705fd565602995077ff0222431534ceb3e8e823bbaa64cdc5c7efbe45c1"
+    },
+    {
+      "file": "live/assets/music/bgm29.mp3",
+      "bytes": 8252642,
+      "sha256": "646d80a4d11ecd039e373ea35a388b7e420ae8ea62a21310288c437f17b3a7cf"
+    },
+    {
+      "file": "live/assets/music/bgm30.mp3",
+      "bytes": 12955965,
+      "sha256": "770e615ff956910a66fb2f7d9d64227daeede4a7d45d4d56538be725ce5c7574"
+    },
+    {
+      "file": "live/assets/music/bgm31.mp3",
+      "bytes": 4760782,
+      "sha256": "fea8a8b7c0b10b20e0316172a2e38f78fa7f92b95a4acf7fad2a4fddcf22b916"
+    },
+    {
+      "file": "live/assets/music/bgm32.mp3",
+      "bytes": 8672102,
+      "sha256": "5b0a788c8646031cb130216af47333b3a0e2885d6397acee6e9be1af2e870331"
+    },
+    {
+      "file": "live/assets/music/bgm33.mp3",
+      "bytes": 8889739,
+      "sha256": "9b8a044aa8c2f0d70ef8d4bc7ee29dfad4174c39e546d341bb32a1cc29fe0512"
+    },
+    {
+      "file": "live/assets/music/bgm34.mp3",
+      "bytes": 4919212,
+      "sha256": "bf546f3cf7a9e318f47c41d730e202960aab579f0bb52636aaf9fc77da23110b"
+    },
+    {
+      "file": "live/assets/music/bgm35.mp3",
+      "bytes": 27025492,
+      "sha256": "413b2389b0dcb93470ae5c000c4c0a1648bdfc50f26aafb640e5157d7c55ac26"
+    },
+    {
+      "file": "live/assets/music/bgm36.mp3",
+      "bytes": 13415745,
+      "sha256": "ff84d2857c00d2c340e1fd8e176d476ed6f2e6ece76a6559e81d39a932ae9cea"
+    },
+    {
+      "file": "live/assets/music/bgm37.mp3",
+      "bytes": 5248811,
+      "sha256": "dec994bed70102ccf51e532f1176f2a169c2388a28537d2fd44bcb25d751d8b5"
+    },
+    {
+      "file": "live/assets/music/bgm38.mp3",
+      "bytes": 11661331,
+      "sha256": "de7c073cec19fe98d61a5ecb0c6025422fd3531f70bf822f0f6f1599be355881"
+    },
+    {
+      "file": "live/assets/music/bgm39.mp3",
+      "bytes": 9470202,
+      "sha256": "cd67dc0b9ab670456fe62e5507659ab7345a65f1dc8d21859a06a0a91a19daf8"
+    },
+    {
+      "file": "live/assets/music/bgm40.mp3",
+      "bytes": 2233409,
+      "sha256": "0b206f6f3219975011fc99f770661fecf273a774d8809b6dc74fc6855918dc2c"
+    },
+    {
+      "file": "live/assets/music/bgm41.mp3",
+      "bytes": 1542515,
+      "sha256": "fbb71de915d5a37f961e7bf8db62c52f4a6cd667db275f74957044dcadc7b498"
+    },
+    {
+      "file": "live/assets/music/bgm42.mp3",
+      "bytes": 7681496,
+      "sha256": "3912f64927c95535b2b0e616d7f8a7c43fbdbcd36f42ba5340470b65fe6f8771"
+    },
+    {
+      "file": "live/assets/music/bgm43.mp3",
+      "bytes": 4297982,
+      "sha256": "5ae54cf0cb3eddf26cf925bb8e3661178a6bac07a10655cec2dc42881a597bca"
+    },
+    {
+      "file": "live/assets/music/bgm44.mp3",
+      "bytes": 21597365,
+      "sha256": "8e2b67bcf531652fbcc1263d361fc1c97b861942a65b191b85dbe58d923b8ac5"
+    },
+    {
+      "file": "live/assets/music/hiscore.mp3",
+      "bytes": 9587408,
+      "sha256": "8a1999f4c81b11487945f6de4a4daa644ba64fe6fb1a8defe298ef63eda7d4ec"
+    },
+    {
+      "file": "live/assets/music/old01.mp3",
+      "bytes": 888543,
+      "sha256": "5ffd666a1e89bb0b82e40e992245f825e80f2664207515d88956a81cf174d18a"
+    },
+    {
+      "file": "live/assets/music/old02.mp3",
+      "bytes": 1891639,
+      "sha256": "a8afd62eceefa46aaaf9ce62f2109c9a218550c7608f02d8288a80cbd1232925"
+    },
+    {
+      "file": "live/assets/music/old03.mp3",
+      "bytes": 2509810,
+      "sha256": "b925d8e1ea5750137616e41b86c4c3f16ebefbfc28c94879782f4543ff66c187"
+    },
+    {
+      "file": "live/assets/music/old04.mp3",
+      "bytes": 2530495,
+      "sha256": "6c81e6599703dc08e47437b81918bf74eb0d5c90e13bde49819881251be6bf4e"
+    },
+    {
+      "file": "live/assets/music/old05.mp3",
+      "bytes": 2971863,
+      "sha256": "a6553a534b68a5d83f7cd8188d9e17f8f9de8bc1aea7a65cd5a49b675962f7e6"
+    },
+    {
+      "file": "live/assets/music/old06.mp3",
+      "bytes": 3129227,
+      "sha256": "5728fa7a7f4f3cf8f1974e8cfa034616b10110c80af3f793b848233480e91d83"
+    },
+    {
+      "file": "live/assets/music/old07.mp3",
+      "bytes": 3179381,
+      "sha256": "9a87d8ac027c29e9062b095728aa200b704ef102bbddfac2d98f8d7a7ae1a9c6"
+    },
+    {
+      "file": "live/assets/music/old08.mp3",
+      "bytes": 5282765,
+      "sha256": "30ae653b8aa1dd50b6cc76d4fc6d439d7c92d6029acd675fa395fe53e0bf31b3"
+    },
+    {
+      "file": "live/assets/music/old09.mp3",
+      "bytes": 6068942,
+      "sha256": "bfc9562c7ab3ecabf3dfb93395697d21f7747329af7431d7c0ef9fe33e7c3367"
+    },
+    {
+      "file": "live/assets/music/old11.mp3",
+      "bytes": 991443,
+      "sha256": "34fb61abf0cdad8dff28ff38219bff56da8818742168ce06ff7cb3a16ffce675"
+    },
+    {
+      "file": "live/assets/music/old12.mp3",
+      "bytes": 1055809,
+      "sha256": "e15079672066b79b686e69a2e997ea9559802ef44cf273cfb43ef6c2c3cbd3fc"
+    },
+    {
+      "file": "live/assets/music/old13.mp3",
+      "bytes": 1327390,
+      "sha256": "f5249258607ff9456d2cc7f11a678aa71eff1ab9733515d74a7a5a81d04e5e36"
+    },
+    {
+      "file": "live/assets/music/old14.mp3",
+      "bytes": 1504697,
+      "sha256": "34258499bfc4e27ac124af09abd63415a6fca68221e3204ca0f74dfec0b6f63f"
+    },
+    {
+      "file": "live/assets/music/old15.mp3",
+      "bytes": 1696122,
+      "sha256": "e831a7727273125a3f834674e233f8fc3c0cb8a85e565c6fcdc471943ed1a084"
+    },
+    {
+      "file": "live/assets/music/old16.mp3",
+      "bytes": 1720365,
+      "sha256": "b287ccb8cff23e28328300727fab72b59a5424ba0c54d0199ad77df780f08e64"
+    },
+    {
+      "file": "live/assets/music/old17.mp3",
+      "bytes": 2272070,
+      "sha256": "100a49ba5d2d702bf4e47dfa19bdd01cf3b880cd28595899f3bb522f547d88af"
+    },
+    {
+      "file": "live/assets/music/old18.mp3",
+      "bytes": 2760045,
+      "sha256": "3bbaec3f0642b4f6fc99c59cc26c8fdee41caaf68c3a6b6f83a1852d1bd0b527"
+    },
+    {
+      "file": "live/assets/music/old19.mp3",
+      "bytes": 2816253,
+      "sha256": "a9b96c959029483603036d65b27bba058ca99a3cc18c501ac54cffab52214f13"
+    },
+    {
+      "file": "live/assets/music/old20.mp3",
+      "bytes": 3319725,
+      "sha256": "6a7704b0a7eae3419493f444f05678e4afc9224aa4592ebbdb67107fc95f6a53"
+    },
+    {
+      "file": "live/assets/music/old21.mp3",
+      "bytes": 3400750,
+      "sha256": "917f8a3623f5a7d02c92ddae0637ebad8c27e4af91d3a512d1720c90aa54b1fb"
+    },
+    {
+      "file": "live/assets/music/old22.mp3",
+      "bytes": 3744122,
+      "sha256": "0d1f56ed124436b1033e60be22e2995a3909e46ffb113c22694d6e14aecce8bf"
+    },
+    {
+      "file": "live/assets/music/old23.mp3",
+      "bytes": 4247676,
+      "sha256": "017f4910a863dd5c85619a4d9f356fcfd26e49725d9a939078e8ccd818d1ff35"
+    },
+    {
+      "file": "live/assets/music/old24.mp3",
+      "bytes": 4873352,
+      "sha256": "ce046845ea5ddecbe9a2cab386e1a45d2e88eaa7e05489a60524155adb922568"
+    },
+    {
+      "file": "live/assets/music/old25.mp3",
+      "bytes": 5151809,
+      "sha256": "f5eafd1b716ca04aeb32f005993dd8426977fd1a41dd4469aeee60592d4c2e35"
+    },
+    {
+      "file": "live/assets/music/old36.mp3",
+      "bytes": 6721576,
+      "sha256": "2ba6f299166c81a812d74a4c5dee95d4799715e59d7f1a022978f08d2f10b00a"
+    },
+    {
+      "file": "live/assets/music/old38.mp3",
+      "bytes": 6948525,
+      "sha256": "8ec9810702c31b0dbd7ce5403d2cc8ae8288f8990b8cd665dd20abbda5a1dd0e"
+    },
+    {
+      "file": "live/assets/music/old42.mp3",
+      "bytes": 7967930,
+      "sha256": "9ae10ae9c2daef352df88e38ac877e9ec7430d79958aaf32da4ccc78a9e7dc83"
+    },
+    {
+      "file": "live/assets/music/titlebgm.mp3",
+      "bytes": 6400344,
+      "sha256": "701ebbb043cef8f95c972a9c2800f0a2821512c7fdd9dbd849b6cc2577925210"
+    },
+    {
+      "file": "live/assets/fonts/PressStart2P-latin.woff2",
+      "bytes": 12512,
+      "sha256": "afec86997fdaf54af1f59358fa2c1e2a0f1d04146edad18e5cd141d0384a7548"
+    },
+    {
+      "file": "live/assets/fonts/PressStart2P-latin-ext.woff2",
+      "bytes": 9856,
+      "sha256": "3c7df3a15e173b8fa04ec9191171e72c314ddbac1b395e2b2e2092bb4f47cc8c"
+    },
+    {
+      "file": "live/assets/fonts/OFL.txt",
+      "bytes": 4413,
+      "sha256": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/RG2014B.ttf",
+      "bytes": 14796,
+      "sha256": "a9166bf3ec268eca551de8e97d439f25c7ae2115e48836077a417ecd745f701f"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/RG2014C.ttf",
+      "bytes": 14860,
+      "sha256": "63636995109d3456f54cf3871cb77fd5cada7533925f71870577ec33a400d01e"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/RG2014D.ttf",
+      "bytes": 15168,
+      "sha256": "7bcef1f46d35a9c640d5d7547d48f0e908ea122d982faf7c31f68686fedcfa98"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/RG2014EEM.ttf",
+      "bytes": 15064,
+      "sha256": "89b76f47cc25077fa4d2b8a744bc45c0563f2733896011307b5bbb2a55874de8"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/RG2014EM.ttf",
+      "bytes": 14688,
+      "sha256": "dd0896a980bd6ce4e95a77cc0d968fb7c8f68e0bff38af3ea18a53acce12ba2e"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/RG2014E.ttf",
+      "bytes": 14996,
+      "sha256": "8d8496cae28d18c1d72c32b5f29ad7ef28da844d87dbfce008ab6f61a4a6208c"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/RG2014F.ttf",
+      "bytes": 15500,
+      "sha256": "24e2c9e1d0bbd159f5fe4c0b548ba166ea5a5f911b1e2801f314f5a4d5eb7234"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/LICENSE-Roadgeek2014-MIT.txt",
+      "bytes": 1059,
+      "sha256": "080b7df73bbc27e102dd0bddc5aa7242b84adf677b3dd47d6d94a6e0e24a70de"
+    },
+    {
+      "file": "live/assets/fonts/fhwa/README.md",
+      "bytes": 1850,
+      "sha256": "c1d5179d8da9da100b5b92908a14044e43a4cd46e49497ebe23645e3ca940759"
+    },
+    {
+      "file": "live/assets/fonts/dot/LeagueGothic-Regular.ttf",
+      "bytes": 44576,
+      "sha256": "4c1e8b736c5baef057523627f8b5a4dbb19dbf9017f7d3b4cfd12dab6e8be59a"
+    },
+    {
+      "file": "live/assets/fonts/dot/OFL.md",
+      "bytes": 4546,
+      "sha256": "6fa7527b6f9894e0dd8d5ae0050b51d37de15bcf7e6269d8dd690eb9df59aa40"
+    },
+    {
+      "file": "live/assets/fonts/dot/LeagueGothic-Condensed.ttf",
+      "bytes": 37200,
+      "sha256": "23c836efbd4239452360f9dd0d03f9bb51889509ecd1b90937a8f1230b8eef25"
+    },
+    {
+      "file": "live/assets/fonts/dot/README.md",
+      "bytes": 1786,
+      "sha256": "9d845c7aa7788d12856ab52555a05f25307e1f834652c4d4cafa779259d3b04a"
+    },
+    {
+      "file": "live/assets/fonts/typewriter/SpecialElite-0.woff2",
+      "bytes": 25196,
+      "sha256": "5ab1c7e4d8574a18090d98e945ebf7489d7120303eab111e0506470e1f82f2df"
+    },
+    {
+      "file": "live/assets/fonts/typewriter/SpecialElite-1.woff2",
+      "bytes": 53296,
+      "sha256": "770493d84cbb753cd0573d0f014550583138f40469d137e310d239593a1949d8"
+    },
+    {
+      "file": "live/assets/fonts/typewriter/README.md",
+      "bytes": 913,
+      "sha256": "59e36b142d5420a75e163f0c6f64a8f79149e46dd0982c2d471a1dcc65e85889"
+    },
+    {
+      "file": "live/native/aidgl.wasm",
+      "bytes": 480058,
+      "sha256": "a8cfd092041ab5a9fe91063024b5d9966666360ff04cb4c9de3e02180f0aadd4"
+    },
+    {
+      "file": "live/native/aidgl.js",
+      "bytes": 129898,
+      "sha256": "69ae3f1558cb00302136c8c1224d6b3f69b2838894ee7aa8ef0762028671c3ea"
+    },
+    {
+      "file": "live/native/aidgl.html",
+      "bytes": 1264,
+      "sha256": "56868031ad1ed1d5552c2c75be36de043cf7cfd4a3fb534ca272a0fb251f4848"
+    },
+    {
+      "file": "live/index.html",
+      "bytes": 7537,
+      "sha256": "2ef597cba875db9f194af8b81234a7db6240176b918d7ad8d0c1ab97302834af"
+    },
+    {
+      "file": "live/aid_kernel.wasm",
+      "bytes": 13539,
+      "sha256": "42f04cacf3d8187716a30009441677ef018a18fe588020d5509667a900c7a6f1"
+    },
+    {
+      "file": "desktop/storage.cjs",
+      "bytes": 2171,
+      "sha256": "26eda916703fc41299324c9d3f5ec110cfafdd372e384a746ec26381ce5a7595"
+    },
+    {
+      "file": "desktop/preload.cjs",
+      "bytes": 374,
+      "sha256": "5e069ebf52f53250808c49e76ae64fcbf88c97d72f5847b677382109b4f7bc66"
+    },
+    {
+      "file": "desktop/main.cjs",
+      "bytes": 6079,
+      "sha256": "353272999f481bcd94632f6b2fed587faadc27760b0b2db041c01610fef79892"
+    },
+    {
+      "file": "desktop/probe.cjs",
+      "bytes": 5521,
+      "sha256": "378efdb9e94d836d11e117f1e77838a1a5fe64f1ed564a7002938aa3953d9f9c"
+    },
+    {
+      "file": "desktop/icon.ico",
+      "bytes": 10312,
+      "sha256": "a2f7e07515ad8d50b28802cc0a7b2a0b13dd2162202b3df36c2df64a6aa797ce"
+    },
+    {
+      "file": "desktop/icon.png",
+      "bytes": 1183,
+      "sha256": "0d6938074600d9cdedc744808a35c523c49a621ae1bb83288186a424f3a10897"
+    }
+  ]
+}

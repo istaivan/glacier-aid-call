@@ -1,0 +1,85 @@
+{
+  "note": "Prepared geometry only; runtime registration and driving checks are separate. No existing corridor changed.",
+  "rows": [
+    {
+      "id": "pacific_i5_nb_exit",
+      "lengthM": 718.3506508003983,
+      "count": 37,
+      "maxGrade": 0.01889103349251844,
+      "minRadiusM": 194.5029776757091,
+      "adaptation": [
+        {
+          "delta": [
+            -16.609117529192503,
+            -10.173745680739046
+          ],
+          "dz": -0.3019283082128297,
+          "host": "i5_north_peacearch",
+          "metres": 31981.694414084093,
+          "planarM": 19.47736856648983
+        },
+        {
+          "delta": [
+            0.03652588811475965,
+            0
+          ],
+          "dz": 0.006867237092119893,
+          "host": "pacific_hwy15",
+          "metres": 151.30000000020775,
+          "planarM": 0.03652588811475965
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 7.416845093644042e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 7.820139948933047e-7
+        }
+      ],
+      "structureApproachLiftM": 0
+    },
+    {
+      "id": "pacific_i5_sb_entry",
+      "lengthM": 1059.7259666333264,
+      "count": 54,
+      "maxGrade": 0.0791433281634539,
+      "minRadiusM": 148.01020322888277,
+      "adaptation": [
+        {
+          "delta": [
+            -0.12037931492298526,
+            0.00438812936550903
+          ],
+          "dz": 0.0029471737119202146,
+          "host": "pacific_hwy15",
+          "metres": 0.5043798958951347,
+          "planarM": 0.12045926755819042
+        },
+        {
+          "delta": [
+            -0.07485144374970787,
+            -0.04298827206355327
+          ],
+          "dz": -0.0031198039387483334,
+          "host": "i5_north_peacearch",
+          "metres": 31569.689228943807,
+          "planarM": 0.08631761214506432
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.2007422490210047e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 3.3524978348964396e-7
+        }
+      ],
+      "structureApproachLiftM": 0.5388601876092558
+    }
+  ]
+}

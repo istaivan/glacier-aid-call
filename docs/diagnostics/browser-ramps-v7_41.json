@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "hannegan_high_sumas",
+    "stage": "hannegan_rd",
+    "distance": 8474.117961692813
+  },
+  "checks": {
+    "network": false,
+    "ramps": true,
+    "rampSelection": "all",
+    "itinerary": true,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 3
+  },
+  "kernelVersion": 741
+}

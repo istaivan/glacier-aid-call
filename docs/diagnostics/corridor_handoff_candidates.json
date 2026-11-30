@@ -1,0 +1,360 @@
+{
+  "note": "Authoring only. Four near-overlap highway handoffs; no payload installation. Both endpoints must pass exact seam preparation and actual driving validation.",
+  "paths": [
+    {
+      "nodes": [
+        2808978434,
+        6343941258,
+        2808978467,
+        37056475
+      ],
+      "coordinates": [
+        [
+          -122.74603,
+          48.994481
+        ],
+        [
+          -122.7462865,
+          48.9946211
+        ],
+        [
+          -122.7465429,
+          48.9947574
+        ],
+        [
+          -122.7485772,
+          48.9958204
+        ]
+      ],
+      "wayIds": [
+        448039426,
+        448039426,
+        448039426
+      ],
+      "lengthM": 238.42670642713745,
+      "fabricatedEdges": 0,
+      "id": "i5_peacearch_north",
+      "fromRoad": "i5_north_peacearch",
+      "toRoad": "peacearch_vgh",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 17.592884498564523,
+        "metres": 33430.30368766915
+      },
+      "destinationPin": {
+        "gapM": 0.28333031025912503,
+        "metres": 35725.895339837094
+      },
+      "label": "CONTINUE NORTH / PEACE ARCH / VANCOUVER",
+      "sharedCorridor": {
+        "ref": "I 5",
+        "source": "https://api.openstreetmap.org/api/0.6/map?bbox=-122.751,48.991,-122.742,48.997",
+        "note": "Overlapping two-way game highway references sampled from different carriageways. A short directed shared-pavement segment blends only the local representational offset; it is not a new real-world ramp."
+      },
+      "carriagewayAdaptation": {
+        "reason": "Reviewed shared highway reference offset; exact directed common carriageway nodes retained.",
+        "sourceGapM": 17.592884498564523,
+        "destinationGapM": 0.28333031025912503,
+        "maximumM": 21
+      },
+      "ways": [
+        {
+          "id": 448039426,
+          "tags": {
+            "bicycle": "yes",
+            "bus": "no",
+            "hgv": "no",
+            "highway": "motorway",
+            "lanes": "3",
+            "maxspeed": "35 mph",
+            "maxspeed:hgv": "60 mph",
+            "oneway": "yes",
+            "ref": "I 5",
+            "toll": "no"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        6344075553,
+        6344075557,
+        6344075548,
+        6344075555,
+        6344075552,
+        6344075546,
+        6344075542
+      ],
+      "coordinates": [
+        [
+          -122.747942,
+          48.9952741
+        ],
+        [
+          -122.746697,
+          48.9946307
+        ],
+        [
+          -122.7464506,
+          48.9945002
+        ],
+        [
+          -122.7461861,
+          48.9943575
+        ],
+        [
+          -122.7459449,
+          48.9942214
+        ],
+        [
+          -122.7457021,
+          48.9940765
+        ],
+        [
+          -122.7454628,
+          48.9939271
+        ]
+      ],
+      "wayIds": [
+        677785681,
+        677785681,
+        677785681,
+        677785681,
+        677785681,
+        677785681
+      ],
+      "lengthM": 235.2301383555927,
+      "fabricatedEdges": 0,
+      "id": "peacearch_i5_south",
+      "fromRoad": "peacearch_vgh",
+      "toRoad": "i5_north_peacearch",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 18.76185456223212,
+        "metres": 35652.39132213048
+      },
+      "destinationPin": {
+        "gapM": 0.08718778079864625,
+        "metres": 33358.09878472713
+      },
+      "label": "I-5 SOUTH / BELLINGHAM",
+      "sharedCorridor": {
+        "ref": "I 5",
+        "source": "https://api.openstreetmap.org/api/0.6/map?bbox=-122.751,48.991,-122.742,48.997",
+        "note": "Overlapping two-way game highway references sampled from different carriageways. A short directed shared-pavement segment blends only the local representational offset; it is not a new real-world ramp."
+      },
+      "carriagewayAdaptation": {
+        "reason": "Reviewed shared highway reference offset; exact directed common carriageway nodes retained.",
+        "sourceGapM": 18.76185456223212,
+        "destinationGapM": 0.08718778079864625,
+        "maximumM": 21
+      },
+      "ways": [
+        {
+          "id": 677785681,
+          "tags": {
+            "bicycle": "yes",
+            "bus": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "motorway",
+            "lanes": "2",
+            "maxspeed": "70 mph",
+            "maxspeed:hgv": "60 mph",
+            "oneway": "yes",
+            "ref": "I 5",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        3846298673,
+        3844259786,
+        3844259787,
+        3426156131
+      ],
+      "coordinates": [
+        [
+          -123.0570034,
+          49.1084229
+        ],
+        [
+          -123.05865,
+          49.1091815
+        ],
+        [
+          -123.058968,
+          49.1093273
+        ],
+        [
+          -123.0607319,
+          49.1101138
+        ]
+      ],
+      "wayIds": [
+        1275283990,
+        1275283990,
+        381185352
+      ],
+      "lengthM": 330.5448854330627,
+      "fabricatedEdges": 0,
+      "id": "point_roberts_bc99_north",
+      "fromRoad": "point_roberts_vgh",
+      "toRoad": "peacearch_vgh",
+      "fromDir": 1,
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 16.167199173309978,
+        "metres": 18482.721200557346
+      },
+      "destinationPin": {
+        "gapM": 0.4096236762213331,
+        "metres": 64943.37303861262
+      },
+      "label": "BC-99 NORTH / VANCOUVER",
+      "sharedCorridor": {
+        "ref": "BC 99",
+        "source": "https://api.openstreetmap.org/api/0.6/map?bbox=-123.065,49.103,-123.043,49.112",
+        "note": "Overlapping two-way game highway references sampled from different carriageways. A short directed shared-pavement segment blends only the local representational offset; it is not a new real-world ramp."
+      },
+      "carriagewayAdaptation": {
+        "reason": "Reviewed shared highway reference offset; exact directed common carriageway nodes retained.",
+        "sourceGapM": 16.167199173309978,
+        "destinationGapM": 0.4096236762213331,
+        "maximumM": 21
+      },
+      "ways": [
+        {
+          "id": 1275283990,
+          "tags": {
+            "bicycle": "no",
+            "foot": "no",
+            "hazmat": "designated",
+            "hgv": "designated",
+            "highway": "motorway",
+            "lanes": "2",
+            "lit": "yes",
+            "maxheight": "4.66",
+            "maxspeed": "80",
+            "name": "Highway 99",
+            "official_name": "Vancouver \u2013 Blaine Highway",
+            "oneway": "yes",
+            "ref": "BC 99",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 381185352,
+          "tags": {
+            "bicycle": "no",
+            "bicycle:conditional": "dismount @ \"Use shuttle bus\"",
+            "check_date": "2024-04-13",
+            "foot": "no",
+            "hazmat": "designated",
+            "hgv": "designated",
+            "highway": "motorway",
+            "lanes": "3",
+            "lit": "yes",
+            "maxspeed": "80",
+            "name": "Highway 99",
+            "official_name": "Vancouver \u2013 Blaine Highway",
+            "oneway": "yes",
+            "ref": "BC 99",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        3846298682,
+        3846298678,
+        3846298676,
+        3426156138
+      ],
+      "coordinates": [
+        [
+          -123.0608808,
+          49.1099569
+        ],
+        [
+          -123.0601802,
+          49.1096576
+        ],
+        [
+          -123.0595854,
+          49.1094034
+        ],
+        [
+          -123.0588995,
+          49.109079
+        ]
+      ],
+      "wayIds": [
+        382403902,
+        382403902,
+        382403902
+      ],
+      "lengthM": 174.39077595277388,
+      "fabricatedEdges": 0,
+      "id": "bc99_point_roberts_south",
+      "fromRoad": "peacearch_vgh",
+      "toRoad": "point_roberts_vgh",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 20.96218937644998,
+        "metres": 64942.751829041285
+      },
+      "destinationPin": {
+        "gapM": 0.4440460615749379,
+        "metres": 18638.14591475532
+      },
+      "label": "HIGHWAY 17 / TSAWWASSEN / POINT ROBERTS",
+      "sharedCorridor": {
+        "ref": "BC 99",
+        "source": "https://api.openstreetmap.org/api/0.6/map?bbox=-123.065,49.103,-123.043,49.112",
+        "note": "Overlapping two-way game highway references sampled from different carriageways. A short directed shared-pavement segment blends only the local representational offset; it is not a new real-world ramp."
+      },
+      "carriagewayAdaptation": {
+        "reason": "Reviewed shared highway reference offset; exact directed common carriageway nodes retained.",
+        "sourceGapM": 20.96218937644998,
+        "destinationGapM": 0.4440460615749379,
+        "maximumM": 21
+      },
+      "ways": [
+        {
+          "id": 382403902,
+          "tags": {
+            "bicycle": "no",
+            "bicycle:conditional": "dismount @ \"Use shuttle bus\"",
+            "change:lanes": "yes|not_right|not_left",
+            "check_date": "2024-04-13",
+            "foot": "no",
+            "hazmat": "no",
+            "hgv": "designated",
+            "highway": "motorway",
+            "lanes": "3",
+            "lit": "yes",
+            "maxspeed": "80",
+            "name": "Highway 99",
+            "official_name": "Vancouver \u2013 Blaine Highway",
+            "oneway": "yes",
+            "placement": "transition",
+            "ref": "BC 99",
+            "surface": "asphalt",
+            "turn:lanes": "through|through;slight_right|slight_right"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "dps-playthrough-recipe/v1",
+  "game": "Glacier Aid Call",
+  "slug": "GlacierAidCall",
+  "versionLastRecorded": "8.17",
+  "updatedAt": "2026-11-22",
+  "engine": "Three.js + 2D HUD Canvas + C/WASM AidKernel (1280x720)",
+  "genre": "driving_3d",
+  "recorderScript": "tools/record_take.mjs",
+  "dryVerifyCommand": "DRY=1 node tools/record_take.mjs",
+  "reusedHarnesses": [
+    "smoke: tools/probe_browser.mjs",
+    "tools/harness_combat.mjs",
+    "tools/harness_flight.mjs",
+    "tools/harness_missions.mjs",
+    "tools/harness_attract.mjs"
+  ],
+  "hooks": {
+    "indexHtml": "live/index.html",
+    "windowGlobals": ["AidGame", "AidRender", "AidInput", "AidCombat", "AidUI", "AidKernel", "AidTrack", "AidEra", "PXMusic", "GLACIER_AID_CALL"],
+    "hasProbeFlag": true,
+    "hasMusicManager": true,
+    "musicHudIds": ["music-mini", "mini-nowplaying", "mnp-title", "music-toast", "music-hud", "track-title"],
+    "hasRunSeed": true,
+    "queryParams": "?seed=<RUN_SEED>&stage=baker_stjoe&era=7&month=1&diff=1&hour=14"
+  },
+  "splashExplanations": {
+    "sourceRole": "SECONDARY AUTHORITATIVE SOURCE (in-game splash screen explanations)",
+    "files": ["live/js/ui.js"],
+    "keyRulesExtracted": [
+      "SPEED IS FREE. VIOLENCE IS NOT. Under about 0.35 g nothing accumulates — clean fast line beats a slow one.",
+      "Arriving with a stable patient nearly doubles your score.",
+      "RESPOND, THEN CARRY: empty rig corners are free; at the scene patient loads, turnaround, then every corner costs.",
+      "FLIGHT: One cyclic axis. Descending fast and slow puts you in your own downwash (vortex ring state). Put down under 2 m/s and 10 knots.",
+      "HANNEGAN RUN: Z/F fires active pickup, X cycles slots, C drops rear hazard, H siren shove."
+    ]
+  },
+  "doctrine": {
+    "purposefulWinningPlay": "Curvature-lookahead speed governor holding < 0.31 g carrying (0.62 g empty), pickup-seeking & debris-avoiding lane control, combat Z/C/H tactics, vortex-ring-safe flight, and real ARRIVED hospital finish.",
+    "waypointModel": "Riders of the Nine Planes seminal partway-through progression waypoints (12 waypoints, 300.0 s exact).",
+    "musicDisplayVisible": "ALWAYS keep #music-mini + #mini-nowplaying visible & synced 1:1 to PXMusic.play(trackId) during gameplay.",
+    "versionInVideoFilespec": "GlacierAidCall_Gameplay v8.17[ take N] - Y8 Itch GameJolt 1280 x 720.mp4 & ... - Y8 960 x 720.mp4"
+  },
+  "presets": {
+    "full_5min_300s": { "totalSecs": 300.0, "audioKbps": 128, "targetVideoKbps": 992, "estimatedMB": 40.05 }
+  }
+}

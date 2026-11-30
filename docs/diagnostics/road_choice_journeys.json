@@ -1,0 +1,3507 @@
+{
+  "pass": 2105,
+  "fail": 0,
+  "failures": [],
+  "journeys": [
+    {
+      "from": "baker_stjoe",
+      "to": "hannegan_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "hannegan_rd",
+          "gapM": 0.5836279361011611
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "hannegan_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "hannegan_rd",
+          "gapM": 0.5836279361011611
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "church_mtn_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "church_mtn_rd",
+          "gapM": 0.7443873539772505
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "church_mtn_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "church_mtn_rd",
+          "gapM": 0.7443873539772505
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "southpass_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kendall_542_wb_to_547",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_542_wb_to_547",
+          "to": "kendall_sr547",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_sr547",
+          "to": "southpass_rd",
+          "gapM": 0.263019660775391
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "southpass_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kendall_542_wb_to_547",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_542_wb_to_547",
+          "to": "kendall_sr547",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_sr547",
+          "to": "southpass_rd",
+          "gapM": 0.263019660775391
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "silverlake_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "silverlake_approach",
+          "gapM": 0
+        },
+        {
+          "from": "silverlake_approach",
+          "to": "silverlake_rd",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "silverlake_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "silverlake_approach",
+          "gapM": 0
+        },
+        {
+          "from": "silverlake_approach",
+          "to": "silverlake_rd",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "kendall_sr547",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kendall_542_wb_to_547",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_542_wb_to_547",
+          "to": "kendall_sr547",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "kendall_sr547",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kendall_542_wb_to_547",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_542_wb_to_547",
+          "to": "kendall_sr547",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "nooksack_sr9",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "deming_542_west_to_nooksack_sr9",
+          "gapM": 0
+        },
+        {
+          "from": "deming_542_west_to_nooksack_sr9",
+          "to": "nooksack_sr9",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "nooksack_sr9",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "deming_542_west_to_nooksack_sr9",
+          "gapM": 0
+        },
+        {
+          "from": "deming_542_west_to_nooksack_sr9",
+          "to": "nooksack_sr9",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "everson_north",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_west_to_everson_north",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_542_west_to_everson_north",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "everson_north",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_west_to_everson_north",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_542_west_to_everson_north",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "smith_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "smith_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "kelly_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kelly_rd",
+          "gapM": 0.22665582366522682
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "kelly_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kelly_rd",
+          "gapM": 0.22665582366522682
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "vanwyck_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "vanwyck_rd",
+          "gapM": 1.1387821221096217
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "vanwyck_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "vanwyck_rd",
+          "gapM": 1.1387821221096217
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "noon_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_rd",
+          "to": "noon_rd",
+          "gapM": 0.22904029796366485
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "noon_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_rd",
+          "to": "noon_rd",
+          "gapM": 0.22904029796366485
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "whatcom_lakes",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "britton_approach",
+          "gapM": 0
+        },
+        {
+          "from": "britton_approach",
+          "to": "whatcom_lakes",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "whatcom_lakes",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "britton_approach",
+          "gapM": 0
+        },
+        {
+          "from": "britton_approach",
+          "to": "whatcom_lakes",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "i5_north_peacearch",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "i5_north_peacearch",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "dewey_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "vanwyck_rd",
+          "gapM": 1.1387821221096217
+        },
+        {
+          "from": "vanwyck_rd",
+          "to": "dewey_rd",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "dewey_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "vanwyck_rd",
+          "gapM": 1.1387821221096217
+        },
+        {
+          "from": "vanwyck_rd",
+          "to": "dewey_rd",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "chuckanut_sr11",
+      "away": false,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "gapM": 0
+        },
+        {
+          "from": "harborview_i5",
+          "to": "lakeway_i5_sb_exit_west",
+          "gapM": 0
+        },
+        {
+          "from": "lakeway_i5_sb_exit_west",
+          "to": "chuckanut_sr11",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "baker_stjoe",
+      "to": "chuckanut_sr11",
+      "away": true,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "gapM": 0
+        },
+        {
+          "from": "harborview_i5",
+          "to": "lakeway_i5_sb_exit_west",
+          "gapM": 0
+        },
+        {
+          "from": "lakeway_i5_sb_exit_west",
+          "to": "chuckanut_sr11",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "smith_smith_rd_to_542_west",
+          "gapM": 0
+        },
+        {
+          "from": "smith_smith_rd_to_542_west",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "smith_smith_rd_to_542_west",
+          "gapM": 0
+        },
+        {
+          "from": "smith_smith_rd_to_542_west",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "noon_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "noon_rd",
+          "gapM": 0.22904029796366485
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "noon_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "noon_rd",
+          "gapM": 0.22904029796366485
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "kline_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "hannegan_lynden",
+          "gapM": 22.125347840169674
+        },
+        {
+          "from": "hannegan_lynden",
+          "to": "kline_rd",
+          "gapM": 0.04976211770650965
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "kline_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "hannegan_lynden",
+          "gapM": 22.125347840169674
+        },
+        {
+          "from": "hannegan_lynden",
+          "to": "kline_rd",
+          "gapM": 0.04976211770650965
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "i5_north_peacearch",
+      "away": false,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "noon_rd",
+          "gapM": 0.22904029796366485
+        },
+        {
+          "from": "noon_rd",
+          "to": "baker_stjoe",
+          "gapM": 11.470563247428348
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "i5_north_peacearch",
+      "away": true,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "noon_rd",
+          "gapM": 0.22904029796366485
+        },
+        {
+          "from": "noon_rd",
+          "to": "baker_stjoe",
+          "gapM": 11.470563247428348
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "noon_rd",
+          "gapM": 0.22904029796366485
+        },
+        {
+          "from": "noon_rd",
+          "to": "baker_stjoe",
+          "gapM": 11.470563247428348
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "smith_rd",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "noon_rd",
+          "gapM": 0.22904029796366485
+        },
+        {
+          "from": "noon_rd",
+          "to": "baker_stjoe",
+          "gapM": 11.470563247428348
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "noon_rd",
+      "to": "smith_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "noon_rd",
+          "to": "smith_rd",
+          "gapM": 0.22904029796366485
+        }
+      ]
+    },
+    {
+      "from": "noon_rd",
+      "to": "smith_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "noon_rd",
+          "to": "smith_rd",
+          "gapM": 0.22904029796366485
+        }
+      ]
+    },
+    {
+      "from": "noon_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "noon_rd",
+          "to": "baker_stjoe",
+          "gapM": 11.470563247428348
+        }
+      ]
+    },
+    {
+      "from": "noon_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "noon_rd",
+          "to": "baker_stjoe",
+          "gapM": 11.470563247428348
+        }
+      ]
+    },
+    {
+      "from": "kelly_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.22665582366522682
+        }
+      ]
+    },
+    {
+      "from": "kelly_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.22665582366522682
+        }
+      ]
+    },
+    {
+      "from": "kelly_rd",
+      "to": "kline_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "hannegan_lynden",
+          "gapM": 0.505654273978884
+        },
+        {
+          "from": "hannegan_lynden",
+          "to": "kline_rd",
+          "gapM": 0.04976211770650965
+        }
+      ]
+    },
+    {
+      "from": "kelly_rd",
+      "to": "kline_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "hannegan_lynden",
+          "gapM": 0.505654273978884
+        },
+        {
+          "from": "hannegan_lynden",
+          "to": "kline_rd",
+          "gapM": 0.04976211770650965
+        }
+      ]
+    },
+    {
+      "from": "kelly_rd",
+      "to": "i5_north_peacearch",
+      "away": false,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.22665582366522682
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "kelly_rd",
+      "to": "i5_north_peacearch",
+      "away": true,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.22665582366522682
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "kelly_rd",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.22665582366522682
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "kelly_rd",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.22665582366522682
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "kline_rd",
+      "to": "kelly_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "kline_rd",
+          "to": "hannegan_lynden",
+          "gapM": 0.04976211770650965
+        },
+        {
+          "from": "hannegan_lynden",
+          "to": "kelly_rd",
+          "gapM": 0.505654273978884
+        }
+      ]
+    },
+    {
+      "from": "kline_rd",
+      "to": "kelly_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "kline_rd",
+          "to": "hannegan_lynden",
+          "gapM": 0.04976211770650965
+        },
+        {
+          "from": "hannegan_lynden",
+          "to": "kelly_rd",
+          "gapM": 0.505654273978884
+        }
+      ]
+    },
+    {
+      "from": "kline_rd",
+      "to": "smith_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "kline_rd",
+          "to": "hannegan_lynden",
+          "gapM": 0.04976211770650965
+        },
+        {
+          "from": "hannegan_lynden",
+          "to": "smith_rd",
+          "gapM": 22.125347840169674
+        }
+      ]
+    },
+    {
+      "from": "kline_rd",
+      "to": "smith_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "kline_rd",
+          "to": "hannegan_lynden",
+          "gapM": 0.04976211770650965
+        },
+        {
+          "from": "hannegan_lynden",
+          "to": "smith_rd",
+          "gapM": 22.125347840169674
+        }
+      ]
+    },
+    {
+      "from": "vanwyck_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "vanwyck_rd",
+          "to": "baker_stjoe",
+          "gapM": 1.1387821221096217
+        }
+      ]
+    },
+    {
+      "from": "vanwyck_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "vanwyck_rd",
+          "to": "baker_stjoe",
+          "gapM": 1.1387821221096217
+        }
+      ]
+    },
+    {
+      "from": "vanwyck_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "vanwyck_rd",
+          "to": "baker_stjoe",
+          "gapM": 1.1387821221096217
+        }
+      ]
+    },
+    {
+      "from": "vanwyck_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "vanwyck_rd",
+          "to": "baker_stjoe",
+          "gapM": 1.1387821221096217
+        }
+      ]
+    },
+    {
+      "from": "dewey_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "dewey_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.03192584037131919
+        }
+      ]
+    },
+    {
+      "from": "dewey_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "dewey_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.03192584037131919
+        }
+      ]
+    },
+    {
+      "from": "dewey_rd",
+      "to": "vanwyck_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "dewey_rd",
+          "to": "vanwyck_rd",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "dewey_rd",
+      "to": "vanwyck_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "dewey_rd",
+          "to": "vanwyck_rd",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "hemmi_rd",
+      "to": "guide_sr539",
+      "away": false,
+      "route": [
+        {
+          "from": "hemmi_rd",
+          "to": "guide_sr539",
+          "gapM": 6.591997326208217
+        }
+      ]
+    },
+    {
+      "from": "hemmi_rd",
+      "to": "guide_sr539",
+      "away": true,
+      "route": [
+        {
+          "from": "hemmi_rd",
+          "to": "guide_sr539",
+          "gapM": 6.591997326208217
+        }
+      ]
+    },
+    {
+      "from": "kendall_sr547",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "kendall_sr547",
+          "to": "kendall_547_to_542_wb",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_547_to_542_wb",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "kendall_sr547",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "kendall_sr547",
+          "to": "kendall_547_to_542_wb",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_547_to_542_wb",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "kendall_sr547",
+      "to": "sumas_north",
+      "away": false,
+      "route": [
+        {
+          "from": "kendall_sr547",
+          "to": "sumas_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "kendall_sr547",
+      "to": "sumas_north",
+      "away": true,
+      "route": [
+        {
+          "from": "kendall_sr547",
+          "to": "sumas_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "southpass_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "southpass_rd",
+          "to": "kendall_sr547",
+          "gapM": 0.263019660775391
+        },
+        {
+          "from": "kendall_sr547",
+          "to": "kendall_547_to_542_wb",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_547_to_542_wb",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "southpass_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "southpass_rd",
+          "to": "kendall_sr547",
+          "gapM": 0.263019660775391
+        },
+        {
+          "from": "kendall_sr547",
+          "to": "kendall_547_to_542_wb",
+          "gapM": 0
+        },
+        {
+          "from": "kendall_547_to_542_wb",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "hannegan_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "hannegan_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.5836279361011611
+        }
+      ]
+    },
+    {
+      "from": "hannegan_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "hannegan_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.5836279361011611
+        }
+      ]
+    },
+    {
+      "from": "church_mtn_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "church_mtn_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.7443873539772505
+        }
+      ]
+    },
+    {
+      "from": "church_mtn_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "church_mtn_rd",
+          "to": "baker_stjoe",
+          "gapM": 0.7443873539772505
+        }
+      ]
+    },
+    {
+      "from": "silverlake_rd",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "silverlake_rd",
+          "to": "silverlake_approach",
+          "gapM": 0
+        },
+        {
+          "from": "silverlake_approach",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "silverlake_rd",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "silverlake_rd",
+          "to": "silverlake_approach",
+          "gapM": 0
+        },
+        {
+          "from": "silverlake_approach",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "nooksack_sr9",
+      "to": "everson_north",
+      "away": false,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "deming_nooksack_sr9_to_542_west",
+          "gapM": 0
+        },
+        {
+          "from": "deming_nooksack_sr9_to_542_west",
+          "to": "baker_stjoe",
+          "gapM": 0
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_west_to_everson_north",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_542_west_to_everson_north",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "nooksack_sr9",
+      "to": "everson_north",
+      "away": true,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "deming_nooksack_sr9_to_542_west",
+          "gapM": 0
+        },
+        {
+          "from": "deming_nooksack_sr9_to_542_west",
+          "to": "baker_stjoe",
+          "gapM": 0
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_west_to_everson_north",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_542_west_to_everson_north",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "nooksack_sr9",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "deming_nooksack_sr9_to_542_east",
+          "gapM": 0
+        },
+        {
+          "from": "deming_nooksack_sr9_to_542_east",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "nooksack_sr9",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "deming_nooksack_sr9_to_542_east",
+          "gapM": 0
+        },
+        {
+          "from": "deming_nooksack_sr9_to_542_east",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "nooksack_sr9",
+      "to": "skagit_sr20",
+      "away": false,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "sr9_to_sr20",
+          "gapM": 0
+        },
+        {
+          "from": "sr9_to_sr20",
+          "to": "skagit_sr20",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "nooksack_sr9",
+      "to": "skagit_sr20",
+      "away": true,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "sr9_to_sr20",
+          "gapM": 0
+        },
+        {
+          "from": "sr9_to_sr20",
+          "to": "skagit_sr20",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "chuckanut_sr11",
+      "away": false,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "lakeway_i5_nb_exit_east",
+          "gapM": 0
+        },
+        {
+          "from": "lakeway_i5_nb_exit_east",
+          "to": "chuckanut_sr11",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "chuckanut_sr11",
+      "away": true,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "lakeway_i5_nb_exit_east",
+          "gapM": 0
+        },
+        {
+          "from": "lakeway_i5_nb_exit_east",
+          "to": "chuckanut_sr11",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "sunset_i5_nb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_exit",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "sunset_i5_nb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_exit",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "i5_north_peacearch",
+      "away": false,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "i5_north_peacearch",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "i5_north_peacearch",
+      "away": true,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "i5_north_peacearch",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "axton_west",
+      "away": false,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "i5_north_peacearch",
+          "gapM": 0.26677105017789043
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_nb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_nb_exit",
+          "to": "lynden_vgh",
+          "gapM": 0
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "smith_rd",
+          "gapM": 1.6046150995140622
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "axton_west",
+          "gapM": 0.35821911419539204
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "axton_west",
+      "away": true,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "i5_north_peacearch",
+          "gapM": 0.26677105017789043
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_nb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_nb_exit",
+          "to": "lynden_vgh",
+          "gapM": 0
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "smith_rd",
+          "gapM": 1.6046150995140622
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "axton_west",
+          "gapM": 0.35821911419539204
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "polerd_west",
+      "away": false,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "i5_north_peacearch",
+          "gapM": 0.26677105017789043
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_nb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_nb_exit",
+          "to": "lynden_vgh",
+          "gapM": 0
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "smith_rd",
+          "gapM": 1.6046150995140622
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "pole_guide_nb_to_544",
+          "gapM": 0
+        },
+        {
+          "from": "pole_guide_nb_to_544",
+          "to": "polerd_west",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "polerd_west",
+      "away": true,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "i5_north_peacearch",
+          "gapM": 0.26677105017789043
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_nb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_nb_exit",
+          "to": "lynden_vgh",
+          "gapM": 0
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "smith_rd",
+          "gapM": 1.6046150995140622
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "pole_guide_nb_to_544",
+          "gapM": 0
+        },
+        {
+          "from": "pole_guide_nb_to_544",
+          "to": "polerd_west",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "chuckanut_sr11",
+      "away": false,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "lakeway_i5_nb_exit_east",
+          "gapM": 0
+        },
+        {
+          "from": "lakeway_i5_nb_exit_east",
+          "to": "chuckanut_sr11",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "chuckanut_sr11",
+      "away": true,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "lakeway_i5_nb_exit_east",
+          "gapM": 0
+        },
+        {
+          "from": "lakeway_i5_nb_exit_east",
+          "to": "chuckanut_sr11",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "skagit_sr20",
+      "away": false,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "chuckanut231_i5_sb_exit_north",
+          "gapM": 0
+        },
+        {
+          "from": "chuckanut231_i5_sb_exit_north",
+          "to": "chuckanut_sr11",
+          "gapM": 0
+        },
+        {
+          "from": "chuckanut_sr11",
+          "to": "skagit_sr20",
+          "gapM": 0.26750195959039047
+        }
+      ]
+    },
+    {
+      "from": "harborview_i5",
+      "to": "skagit_sr20",
+      "away": true,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "chuckanut231_i5_sb_exit_north",
+          "gapM": 0
+        },
+        {
+          "from": "chuckanut231_i5_sb_exit_north",
+          "to": "chuckanut_sr11",
+          "gapM": 0
+        },
+        {
+          "from": "chuckanut_sr11",
+          "to": "skagit_sr20",
+          "gapM": 0.26750195959039047
+        }
+      ]
+    },
+    {
+      "from": "skagit_sr20",
+      "to": "nooksack_sr9",
+      "away": false,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "sr20_to_sr9",
+          "gapM": 0
+        },
+        {
+          "from": "sr20_to_sr9",
+          "to": "nooksack_sr9",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "skagit_sr20",
+      "to": "nooksack_sr9",
+      "away": true,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "sr20_to_sr9",
+          "gapM": 0
+        },
+        {
+          "from": "sr20_to_sr9",
+          "to": "nooksack_sr9",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "skagit_sr20",
+      "to": "chuckanut_sr11",
+      "away": false,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "chuckanut_sr11",
+          "gapM": 0.26750195959039047
+        }
+      ]
+    },
+    {
+      "from": "skagit_sr20",
+      "to": "chuckanut_sr11",
+      "away": true,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "chuckanut_sr11",
+          "gapM": 0.26750195959039047
+        }
+      ]
+    },
+    {
+      "from": "skagit_sr20",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "burlington_i5_nb_entry_from_east",
+          "gapM": 0
+        },
+        {
+          "from": "burlington_i5_nb_entry_from_east",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "skagit_sr20",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "burlington_i5_nb_entry_from_east",
+          "gapM": 0
+        },
+        {
+          "from": "burlington_i5_nb_entry_from_east",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "chuckanut_sr11",
+      "to": "skagit_sr20",
+      "away": false,
+      "route": [
+        {
+          "from": "chuckanut_sr11",
+          "to": "skagit_sr20",
+          "gapM": 0.26750195959039047
+        }
+      ]
+    },
+    {
+      "from": "chuckanut_sr11",
+      "to": "skagit_sr20",
+      "away": true,
+      "route": [
+        {
+          "from": "chuckanut_sr11",
+          "to": "skagit_sr20",
+          "gapM": 0.26750195959039047
+        }
+      ]
+    },
+    {
+      "from": "chuckanut_sr11",
+      "to": "skagit_sr20",
+      "away": false,
+      "route": [
+        {
+          "from": "chuckanut_sr11",
+          "to": "skagit_sr20",
+          "gapM": 0.26750195959039047
+        }
+      ]
+    },
+    {
+      "from": "chuckanut_sr11",
+      "to": "skagit_sr20",
+      "away": true,
+      "route": [
+        {
+          "from": "chuckanut_sr11",
+          "to": "skagit_sr20",
+          "gapM": 0.26750195959039047
+        }
+      ]
+    },
+    {
+      "from": "chuckanut_sr11",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "chuckanut_sr11",
+          "to": "chuckanut231_i5_sb_entry_from_north",
+          "gapM": 0
+        },
+        {
+          "from": "chuckanut231_i5_sb_entry_from_north",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "chuckanut_sr11",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "chuckanut_sr11",
+          "to": "chuckanut231_i5_sb_entry_from_north",
+          "gapM": 0
+        },
+        {
+          "from": "chuckanut231_i5_sb_entry_from_north",
+          "to": "harborview_i5",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "chuckanut_sr11",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "chuckanut_sr11",
+          "to": "lakeway_i5_nb_entry_from_west",
+          "gapM": 0
+        },
+        {
+          "from": "lakeway_i5_nb_entry_from_west",
+          "to": "harborview_i5",
+          "gapM": 0
+        },
+        {
+          "from": "harborview_i5",
+          "to": "sunset_i5_nb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_exit",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "chuckanut_sr11",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "chuckanut_sr11",
+          "to": "lakeway_i5_nb_entry_from_west",
+          "gapM": 0
+        },
+        {
+          "from": "lakeway_i5_nb_entry_from_west",
+          "to": "harborview_i5",
+          "gapM": 0
+        },
+        {
+          "from": "harborview_i5",
+          "to": "sunset_i5_nb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_nb_exit",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "whatcom_lakes",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "whatcom_lakes",
+          "to": "britton_approach",
+          "gapM": 0
+        },
+        {
+          "from": "britton_approach",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "whatcom_lakes",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "whatcom_lakes",
+          "to": "britton_approach",
+          "gapM": 0
+        },
+        {
+          "from": "britton_approach",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "whatcom_lakes",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "whatcom_lakes",
+          "to": "britton_approach",
+          "gapM": 0
+        },
+        {
+          "from": "britton_approach",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "whatcom_lakes",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "whatcom_lakes",
+          "to": "britton_approach",
+          "gapM": 0
+        },
+        {
+          "from": "britton_approach",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "peacearch_vgh",
+      "to": "i5_north_peacearch",
+      "away": false,
+      "route": [
+        {
+          "from": "peacearch_vgh",
+          "to": "peacearch_i5_south",
+          "gapM": 0
+        },
+        {
+          "from": "peacearch_i5_south",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "peacearch_vgh",
+      "to": "i5_north_peacearch",
+      "away": true,
+      "route": [
+        {
+          "from": "peacearch_vgh",
+          "to": "peacearch_i5_south",
+          "gapM": 0
+        },
+        {
+          "from": "peacearch_i5_south",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "peacearch_vgh",
+      "to": "point_roberts_vgh",
+      "away": false,
+      "route": [
+        {
+          "from": "peacearch_vgh",
+          "to": "bc99_point_roberts_south",
+          "gapM": 0
+        },
+        {
+          "from": "bc99_point_roberts_south",
+          "to": "point_roberts_vgh",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "peacearch_vgh",
+      "to": "point_roberts_vgh",
+      "away": true,
+      "route": [
+        {
+          "from": "peacearch_vgh",
+          "to": "bc99_point_roberts_south",
+          "gapM": 0
+        },
+        {
+          "from": "bc99_point_roberts_south",
+          "to": "point_roberts_vgh",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "point_roberts_vgh",
+      "to": "peacearch_vgh",
+      "away": false,
+      "route": [
+        {
+          "from": "point_roberts_vgh",
+          "to": "point_roberts_bc99_north",
+          "gapM": 0
+        },
+        {
+          "from": "point_roberts_bc99_north",
+          "to": "peacearch_vgh",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "point_roberts_vgh",
+      "to": "peacearch_vgh",
+      "away": true,
+      "route": [
+        {
+          "from": "point_roberts_vgh",
+          "to": "point_roberts_bc99_north",
+          "gapM": 0
+        },
+        {
+          "from": "point_roberts_bc99_north",
+          "to": "peacearch_vgh",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "fraser_vgh",
+      "to": "lynden_vgh",
+      "away": false,
+      "route": [
+        {
+          "from": "fraser_vgh",
+          "to": "lynden_vgh",
+          "gapM": 1.750258489429146
+        }
+      ]
+    },
+    {
+      "from": "fraser_vgh",
+      "to": "lynden_vgh",
+      "away": true,
+      "route": [
+        {
+          "from": "fraser_vgh",
+          "to": "lynden_vgh",
+          "gapM": 1.750258489429146
+        }
+      ]
+    },
+    {
+      "from": "fraser_vgh",
+      "to": "sumas_abbotsford",
+      "away": false,
+      "route": [
+        {
+          "from": "fraser_vgh",
+          "to": "sumas_abbotsford",
+          "gapM": 1.4596049300242158
+        }
+      ]
+    },
+    {
+      "from": "fraser_vgh",
+      "to": "sumas_abbotsford",
+      "away": true,
+      "route": [
+        {
+          "from": "fraser_vgh",
+          "to": "sumas_abbotsford",
+          "gapM": 1.4596049300242158
+        }
+      ]
+    },
+    {
+      "from": "lynden_vgh",
+      "to": "fraser_vgh",
+      "away": false,
+      "route": [
+        {
+          "from": "lynden_vgh",
+          "to": "fraser_vgh",
+          "gapM": 1.750258489429146
+        }
+      ]
+    },
+    {
+      "from": "lynden_vgh",
+      "to": "fraser_vgh",
+      "away": true,
+      "route": [
+        {
+          "from": "lynden_vgh",
+          "to": "fraser_vgh",
+          "gapM": 1.750258489429146
+        }
+      ]
+    },
+    {
+      "from": "lynden_vgh",
+      "to": "lynden_west",
+      "away": false,
+      "route": [
+        {
+          "from": "lynden_vgh",
+          "to": "lynden_west",
+          "gapM": 0.8130410844029493
+        }
+      ]
+    },
+    {
+      "from": "lynden_vgh",
+      "to": "lynden_west",
+      "away": true,
+      "route": [
+        {
+          "from": "lynden_vgh",
+          "to": "lynden_west",
+          "gapM": 0.8130410844029493
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "nooksack_sr9",
+      "away": false,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "everson_north_circle_685999132_reverse",
+          "gapM": 0
+        },
+        {
+          "from": "everson_north_circle_685999132_reverse",
+          "to": "baker_stjoe",
+          "gapM": 0
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "deming_542_east_to_nooksack_sr9",
+          "gapM": 0
+        },
+        {
+          "from": "deming_542_east_to_nooksack_sr9",
+          "to": "nooksack_sr9",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "nooksack_sr9",
+      "away": true,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "everson_north_circle_685999132_reverse",
+          "gapM": 0
+        },
+        {
+          "from": "everson_north_circle_685999132_reverse",
+          "to": "baker_stjoe",
+          "gapM": 0
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "deming_542_east_to_nooksack_sr9",
+          "gapM": 0
+        },
+        {
+          "from": "deming_542_east_to_nooksack_sr9",
+          "to": "nooksack_sr9",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "nugent_everson_north_to_542_west",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_everson_north_to_542_west",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "nugent_everson_north_to_542_west",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_everson_north_to_542_west",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "axton_west",
+      "away": false,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "nugent_everson_north_to_542_west",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_everson_north_to_542_west",
+          "to": "baker_stjoe",
+          "gapM": 0
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "axton_west",
+          "gapM": 0.35821911419539204
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "axton_west",
+      "away": true,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "nugent_everson_north_to_542_west",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_everson_north_to_542_west",
+          "to": "baker_stjoe",
+          "gapM": 0
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "axton_west",
+          "gapM": 0.35821911419539204
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "lynden_west",
+      "away": false,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "lynden_west",
+          "gapM": 13.728854629658073
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "lynden_west",
+      "away": true,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "lynden_west",
+          "gapM": 13.728854629658073
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "polerd_west",
+      "away": false,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "polerd_west",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "polerd_west",
+      "away": true,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "polerd_west",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "sumas_north",
+      "away": false,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "sumas_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "everson_north",
+      "to": "sumas_north",
+      "away": true,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "sumas_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "sumas_north",
+      "to": "kendall_sr547",
+      "away": false,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "kendall_sr547",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "sumas_north",
+      "to": "kendall_sr547",
+      "away": true,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "kendall_sr547",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "sumas_north",
+      "to": "everson_north",
+      "away": false,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "sumas_north",
+      "to": "everson_north",
+      "away": true,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "sumas_north",
+      "to": "sumas_abbotsford",
+      "away": false,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "sumas_abbotsford",
+          "gapM": 4.392826852441618
+        }
+      ]
+    },
+    {
+      "from": "sumas_north",
+      "to": "sumas_abbotsford",
+      "away": true,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "sumas_abbotsford",
+          "gapM": 4.392826852441618
+        }
+      ]
+    },
+    {
+      "from": "lynden_west",
+      "to": "everson_north",
+      "away": false,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "everson_north",
+          "gapM": 13.728854629658073
+        }
+      ]
+    },
+    {
+      "from": "lynden_west",
+      "to": "everson_north",
+      "away": true,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "everson_north",
+          "gapM": 13.728854629658073
+        }
+      ]
+    },
+    {
+      "from": "lynden_west",
+      "to": "guide_sr539",
+      "away": false,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "guide_sr539",
+          "gapM": 0.8130410844029493
+        }
+      ]
+    },
+    {
+      "from": "lynden_west",
+      "to": "guide_sr539",
+      "away": true,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "guide_sr539",
+          "gapM": 0.8130410844029493
+        }
+      ]
+    },
+    {
+      "from": "lynden_west",
+      "to": "lynden_vgh",
+      "away": false,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "lynden_vgh",
+          "gapM": 0.8130410844029493
+        }
+      ]
+    },
+    {
+      "from": "lynden_west",
+      "to": "lynden_vgh",
+      "away": true,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "lynden_vgh",
+          "gapM": 0.8130410844029493
+        }
+      ]
+    },
+    {
+      "from": "axton_west",
+      "to": "everson_north",
+      "away": false,
+      "route": [
+        {
+          "from": "axton_west",
+          "to": "guide_sr539",
+          "gapM": 0.35821911419539204
+        },
+        {
+          "from": "guide_sr539",
+          "to": "smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_rd",
+          "to": "smith_smith_rd_to_542_east",
+          "gapM": 0
+        },
+        {
+          "from": "smith_smith_rd_to_542_east",
+          "to": "baker_stjoe",
+          "gapM": 0
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_east_to_everson_north",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_542_east_to_everson_north",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "axton_west",
+      "to": "everson_north",
+      "away": true,
+      "route": [
+        {
+          "from": "axton_west",
+          "to": "guide_sr539",
+          "gapM": 0.35821911419539204
+        },
+        {
+          "from": "guide_sr539",
+          "to": "smith_rd",
+          "gapM": 0
+        },
+        {
+          "from": "smith_rd",
+          "to": "smith_smith_rd_to_542_east",
+          "gapM": 0
+        },
+        {
+          "from": "smith_smith_rd_to_542_east",
+          "to": "baker_stjoe",
+          "gapM": 0
+        },
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_east_to_everson_north",
+          "gapM": 0
+        },
+        {
+          "from": "nugent_542_east_to_everson_north",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "axton_west",
+      "to": "i5_north_peacearch",
+      "away": false,
+      "route": [
+        {
+          "from": "axton_west",
+          "to": "guide_sr539",
+          "gapM": 0.35821911419539204
+        },
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "axton_west",
+      "to": "i5_north_peacearch",
+      "away": true,
+      "route": [
+        {
+          "from": "axton_west",
+          "to": "guide_sr539",
+          "gapM": 0.35821911419539204
+        },
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "axton_west",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "axton_west",
+          "to": "guide_sr539",
+          "gapM": 0.35821911419539204
+        },
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "harborview_i5",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "axton_west",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "axton_west",
+          "to": "guide_sr539",
+          "gapM": 0.35821911419539204
+        },
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "harborview_i5",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "polerd_west",
+      "to": "everson_north",
+      "away": false,
+      "route": [
+        {
+          "from": "polerd_west",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "polerd_west",
+      "to": "everson_north",
+      "away": true,
+      "route": [
+        {
+          "from": "polerd_west",
+          "to": "everson_north",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "polerd_west",
+      "to": "guide_sr539",
+      "away": false,
+      "route": [
+        {
+          "from": "polerd_west",
+          "to": "pole_544_to_guide_nb",
+          "gapM": 0
+        },
+        {
+          "from": "pole_544_to_guide_nb",
+          "to": "guide_sr539",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "polerd_west",
+      "to": "guide_sr539",
+      "away": true,
+      "route": [
+        {
+          "from": "polerd_west",
+          "to": "pole_544_to_guide_nb",
+          "gapM": 0
+        },
+        {
+          "from": "pole_544_to_guide_nb",
+          "to": "guide_sr539",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "polerd_west",
+      "to": "i5_north_peacearch",
+      "away": false,
+      "route": [
+        {
+          "from": "polerd_west",
+          "to": "pole_544_to_guide_nb",
+          "gapM": 0
+        },
+        {
+          "from": "pole_544_to_guide_nb",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "polerd_west",
+      "to": "i5_north_peacearch",
+      "away": true,
+      "route": [
+        {
+          "from": "polerd_west",
+          "to": "pole_544_to_guide_nb",
+          "gapM": 0
+        },
+        {
+          "from": "pole_544_to_guide_nb",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_nb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "polerd_west",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "polerd_west",
+          "to": "pole_544_to_guide_nb",
+          "gapM": 0
+        },
+        {
+          "from": "pole_544_to_guide_nb",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "harborview_i5",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "polerd_west",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "polerd_west",
+          "to": "pole_544_to_guide_nb",
+          "gapM": 0
+        },
+        {
+          "from": "pole_544_to_guide_nb",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "harborview_i5",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "sunset_i5_sb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_exit",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "sunset_i5_sb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_exit",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "harborview_i5",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "gapM": 0.3005639995575393
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "gapM": 0
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "harborview_i5",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "polerd_west",
+      "away": false,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "pole_guide_nb_to_544",
+          "gapM": 0
+        },
+        {
+          "from": "pole_guide_nb_to_544",
+          "to": "polerd_west",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "polerd_west",
+      "away": true,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "pole_guide_nb_to_544",
+          "gapM": 0
+        },
+        {
+          "from": "pole_guide_nb_to_544",
+          "to": "polerd_west",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "hemmi_rd",
+      "away": false,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "hemmi_rd",
+          "gapM": 6.591997326208217
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "hemmi_rd",
+      "away": true,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "hemmi_rd",
+          "gapM": 6.591997326208217
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "lynden_west",
+      "away": false,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_west",
+          "gapM": 0.8130410844029493
+        }
+      ]
+    },
+    {
+      "from": "guide_sr539",
+      "to": "lynden_west",
+      "away": true,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_west",
+          "gapM": 0.8130410844029493
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "baker_stjoe",
+      "away": false,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "sunset_i5_sb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_exit",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "baker_stjoe",
+      "away": true,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "sunset_i5_sb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "sunset_i5_sb_exit",
+          "to": "baker_stjoe",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "harborview_i5",
+      "away": false,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "harborview_i5",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "harborview_i5",
+      "away": true,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "harborview_i5",
+          "gapM": 0.26677105017789043
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "axton_west",
+      "away": false,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_sb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_exit",
+          "to": "lynden_vgh",
+          "gapM": 0
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "smith_rd",
+          "gapM": 1.6046150995140622
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "axton_west",
+          "gapM": 0.35821911419539204
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "axton_west",
+      "away": true,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_sb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_exit",
+          "to": "lynden_vgh",
+          "gapM": 0
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "smith_rd",
+          "gapM": 1.6046150995140622
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "axton_west",
+          "gapM": 0.35821911419539204
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "polerd_west",
+      "away": false,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_sb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_exit",
+          "to": "lynden_vgh",
+          "gapM": 0
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "smith_rd",
+          "gapM": 1.6046150995140622
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "pole_guide_nb_to_544",
+          "gapM": 0
+        },
+        {
+          "from": "pole_guide_nb_to_544",
+          "to": "polerd_west",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "polerd_west",
+      "away": true,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_sb_exit",
+          "gapM": 0
+        },
+        {
+          "from": "meridian_i5_sb_exit",
+          "to": "lynden_vgh",
+          "gapM": 0
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "smith_rd",
+          "gapM": 1.6046150995140622
+        },
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "gapM": 0
+        },
+        {
+          "from": "guide_sr539",
+          "to": "pole_guide_nb_to_544",
+          "gapM": 0
+        },
+        {
+          "from": "pole_guide_nb_to_544",
+          "to": "polerd_west",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "peacearch_vgh",
+      "away": false,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "i5_peacearch_north",
+          "gapM": 0
+        },
+        {
+          "from": "i5_peacearch_north",
+          "to": "peacearch_vgh",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "i5_north_peacearch",
+      "to": "peacearch_vgh",
+      "away": true,
+      "route": [
+        {
+          "from": "i5_north_peacearch",
+          "to": "i5_peacearch_north",
+          "gapM": 0
+        },
+        {
+          "from": "i5_peacearch_north",
+          "to": "peacearch_vgh",
+          "gapM": 0
+        }
+      ]
+    },
+    {
+      "from": "sumas_abbotsford",
+      "to": "sumas_north",
+      "away": false,
+      "route": [
+        {
+          "from": "sumas_abbotsford",
+          "to": "sumas_north",
+          "gapM": 4.392826852441618
+        }
+      ]
+    },
+    {
+      "from": "sumas_abbotsford",
+      "to": "sumas_north",
+      "away": true,
+      "route": [
+        {
+          "from": "sumas_abbotsford",
+          "to": "sumas_north",
+          "gapM": 4.392826852441618
+        }
+      ]
+    },
+    {
+      "from": "sumas_abbotsford",
+      "to": "fraser_vgh",
+      "away": false,
+      "route": [
+        {
+          "from": "sumas_abbotsford",
+          "to": "fraser_vgh",
+          "gapM": 1.4596049300242158
+        }
+      ]
+    },
+    {
+      "from": "sumas_abbotsford",
+      "to": "fraser_vgh",
+      "away": true,
+      "route": [
+        {
+          "from": "sumas_abbotsford",
+          "to": "fraser_vgh",
+          "gapM": 1.4596049300242158
+        }
+      ]
+    }
+  ],
+  "unverified": [],
+  "note": "Command journeys through actual asynchronous loader, not frame-by-frame or unverified component certification."
+}

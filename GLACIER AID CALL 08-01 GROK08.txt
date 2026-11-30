@@ -1,0 +1,48 @@
+Concise summary of Harborview details
+
+let's pretend they had to ambulance down there for some weird reason, build my supplement on that basis since i didnt really build it to be a helicopter game, but maybe include both sets of details and make Claude write the roadmap that after the game jam ends in a day here, we'll LATER have the helicopter flying
+
+Thought for 24s
+
+Eighth supplemental text (equal size & structure) – Hypothetical ground ambulance continuation to Harborview Medical Center + future helicopter roadmapFor the current game-jam build we treat the run as a continuous ground ambulance from the Chance Road / St. Joseph area all the way to Harborview (even though real-world Level I transfers are almost always by Airlift Northwest helicopter). This keeps the on-rails voxel experience coherent. After the jam we can add the helicopter leg as a separate mode or cut-scene.Hypothetical ground-ambulance route (westbound from Chance Road / St. Joseph → Harborview)From Chance Road (SR 542 MP ~2.46) or St. Joseph campus, return to I-5 southbound via Sunset Drive / Meridian Street / local arterials (Exit 255 or nearby).  
+I-5 south the entire way (~90 miles / 1 h 40 min–2 h 15 min under lights-and-sirens).  
+Major sequential segments:  Bellingham urban → Ferndale / rural Whatcom  
+Skagit Valley (Mount Vernon / Burlington, SR 20)  
+Stanwood → Marysville → Everett (Boeing / industrial)  
+Lynnwood / Mountlake Terrace  
+North Seattle / University District  
+Downtown Seattle collector-distributor lanes
+
+Final approach: I-5 southbound Exit 165A (James Street) or Exit 164A (Dearborn / James / Madison). East on James Street up First Hill → right onto 9th Avenue → Harborview ambulance / trauma bay (north side of the main complex between Jefferson & Alder).
+
+Harborview ambulance entrance details  Address: 325 9th Avenue, Seattle, WA 98104 (First Hill).  
+Dedicated ambulance bay / trauma entrance on the Ninth Avenue side; short drive under/near the main towers. Helipads are on the campus (rooftop or adjacent garage pad); in the hypothetical ground scenario the ambulance simply pulls into the bay.  
+Distinctive visual: multi-story brick Art-Deco + modern towers, “Harborview Medical Center” signage, steep First Hill grades, downtown skyline and Elliott Bay views.
+
+Decade-specific cues for the long I-5 leg (1950s–2020s)1950s–1960s: Two-lane or early four-lane U.S. 99 remnants; sparse interchanges; older green signs; more open farmland and forest.  
+1970s–1980s: Full Interstate completion; classic concrete barriers, reflective sheeting, growing commercial strips at exits.  
+1990s (voxel target): Mature multi-lane I-5 with HOV beginnings, period guide signs, Everett Boeing skyline, classic Seattle downtown approach.  
+2000s–2010s: Expanded HOV / express lanes, sound walls, modern variable-message signs, denser suburban development.  
+2020s: LED signs, ramp metering, ongoing fish-passage & seismic projects, current Harborview campus expansions.
+
+Ambulance realism notes (ground version)High-speed interstate running with occasional congestion around Everett and the Seattle express lanes.  
+Weather can shift dramatically (fog/rain north of Everett, heavy traffic south).  
+Final First Hill climb is steep and urban—tight signals, hospital wayfinding, ambulance-bay canopy.  
+This leg turns the game into a true long-haul inter-facility transfer after the mountain run.
+
+Future helicopter roadmap (post-jam)After the jam, Claude can add a helicopter mode that:Takes off from St. Joseph’s existing helipad (or the future rooftop pad once the Paulsen Pavilion is modeled).  
+Flies a direct southbound corridor roughly parallel to I-5 / the Cascades foothills.  
+Lands on Harborview’s rooftop or garage helipad, then a short gurney or ambulance transfer into the trauma bay.  
+Visual assets: Airlift Northwest-style helicopter, Bellingham-to-Seattle aerial views, Harborview pad markings.
+This keeps the current ground-ambulance on-rails experience intact while planning the realistic Level I transfer for later.
+
+This eighth block gives Claude everything needed for the extended ground run to Harborview plus a clean post-jam helicopter extension path.
+
+IMAGE DESCRIPTIONS
+GROK08-01: Harborview Medical Center main entrance / towers: Classic First Hill complex – final destination landmark.  
+GROK08-02: Harborview aerial with helipad: Shows the campus layout, ambulance approaches, and rooftop / garage pad for both ground and future helicopter modes.  
+GROK08-03: I-5 at Sunset Drive / Exit 255 (start of long leg): Southbound I-5 leaving Bellingham – exact merge point after St. Joseph.  
+DOUG's note note carefully 08-03 here which is viewing in the winter from slightly north in midair over I-5 south at the bridge where SR-542 goes westbound over it, can also be used for indirect data as SR-542 on the west side of that bridge turns into where i said Jerns Leveck funeral home is and the Greek Orthodox church, right? then you have Ellis and then going ot Squalicum and then St. Joes. so even though the 8th groks supplement refers to the Harborview run down to Seattle, GROK08-03 is useful for the aid call down SR 542 from the ski area too, in context of THOSE missions as well.
+GROK08-04: this is actually a view from a road west bound slightly north of Bellingham either exit 257 at the west end of bakerview, or exit 263 coming into Ferndale, or even exit 266 like Axton road or something. where coming west bound, going left goes to the southbound I-5 onramp and going right takes the northbound onramp going to Vancouver BC for the CANADA MISSIONS. think: the peace arch run thru Blaine.  Actually in this description i said it backwards but its the same idea, this is an eastbound picture because right is south to seattle. but its the idea that counts.  like this verywell on re-introspection could be eastbound out of Bellingham international airport 
+
+

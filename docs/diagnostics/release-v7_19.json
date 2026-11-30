@@ -1,0 +1,42 @@
+{
+  "version": "7.19",
+  "milestone": "25% main pathing intermediate delivery",
+  "artifacts": [
+    {
+      "file": "glacier-aid-call-v7_19-itch.zip",
+      "bytes": 481882711,
+      "sha256": "07777e098c1660163ce6a9744767ab1c5e85707092bc69fae8e1963fa9c16ec6"
+    },
+    {
+      "file": "glacier-aid-call-v7_19_FULL.zip",
+      "bytes": 485321963,
+      "sha256": "1871ed91b10ff0148cf7301b27711cdd2d7810208eb79e6a1ea6ff0cf06c79b3"
+    },
+    {
+      "file": "glacier-aid-call-v7_19_ARCHIVE_FULL.zip",
+      "bytes": 531675497,
+      "sha256": "8bfd90d50fcac3b479eee7317b75b305fa478da2f3edac09c6adff8010f1aaca"
+    },
+    {
+      "file": "GlacierAidCall-v7.19.0-win64.exe",
+      "bytes": 574818737,
+      "sha256": "19a982468d87c982c502893d3f413fc13de527d08660bbad98a21bda289d3d9a"
+    }
+  ],
+  "steamDepot": "dist-desktop/v7_19_0/win-unpacked",
+  "identicalLivePayloads": true,
+  "archivePoleReferences": true,
+  "fullProbeRoot": "C:\\Users\\exede\\AppData\\Local\\Temp\\gac_release_719__17ujy9x",
+  "checks": {
+    "sourceSuites": 21,
+    "sourceSuitesPassed": 21,
+    "zipCRCAndPaths": true,
+    "browserJunctionLoadsPassed": 6,
+    "browserJunctionErrors": 0,
+    "extractedFullRootLauncher": "PASS: PLAYING, driving, no console errors or NaN",
+    "unpackedExecutable": "PASS: native exit 0",
+    "portableExecutable": "PASS: native exit 0",
+    "desktopPayloadFilesMatched": 226
+  },
+  "remaining": "Wider road network, scripted physical itineraries, terrain/prop grounding, pole tension, hospital approaches and full helicopter weather/patient integration remain unfinished. The new splash tally is subsequent unreleased source work."
+}

@@ -1,0 +1,21 @@
+Fifth supplemental text (equal scope and detail to the previous blocks)  This section covers the stretch from the Kendall / SR 547 junction (MP ~22.91) westbound / downhill to the Mount Baker High School area in Deming (approximately MP 12–13 at the Mitchell Road / Deming Road access). This is the final lower-valley segment before the more open farmland and the approach into the greater Bellingham area. It is a frequent part of ambulance runs once calls clear the Maple Falls / Glacier zone, and it includes the school district campus that generates its own traffic and occasional medical responses. Use with the prior milepost lists so Claude places the high-school turn-off, Deming services, and the SR 9 concurrency correctly.Detailed corridor character (MP 22.91 → ~12, westbound)  MP 22.91–20 Kendall departure: Leave the SR 547 roundabout and head west on SR 542. Rural 2-lane with tree farms, private ranches, and occasional residences. Gentle grades, good shoulders in places, views of Sumas Mountain and surrounding foothills. Speed limit typically 50–55 mph with occasional slower zones.  
+MP 20–16.9 Mosquito Lake Rd area: Continuing rural valley. Mosquito Lake Road junction (right when eastbound) provides access to the North Fork Nooksack. Mixed second-growth forest and cleared land; road remains relatively straight with moderate curves.  
+MP 16–14.57 SR 9 concurrency zone: SR 542 joins / shares alignment with SR 9 through the Deming community. BNSF rail line parallels the highway in places. Transition from pure rural to small-community character.  
+MP 14–12 Deming core and Mount Baker High School: Community of Deming with post office, library, Foothill Center (groceries, restaurant, gas, services). Mount Baker Senior High School (and adjacent Junior High / district facilities) sits on the south/right side when eastbound (left when westbound). Primary access is via Mitchell Road / Deming Road intersection. This is the key turn-off for faculty, staff, and students parking. School campus includes athletic fields, stadium, and buildings with “BAKER” lettering visible from the highway in some angles. Speed drops to 45 mph near the school zone and intersection; documented safety concerns at the Mitchell Road turn due to high traffic volumes and student drivers.  
+West end of school access (~MP 12): The western edge of the high-school campus and related district facilities marks the practical end of this reference segment. Beyond this the highway continues toward Nugents Corner (SR 9 north junction ~MP 10) and more open farmland.
+
+Decade-specific cues for this stretch
+1950s–1960s: Narrower rural road, simpler school buildings, less commercial development in Deming.
+1970s–1980s: Growing school campus and local services, improved paving after floods.
+1990s (voxel target era): Standard 2-lane with era-correct striping and signs, classic small-town school architecture, moderate traffic.
+2000s–2020s: Added center turn lane near school after earlier crashes, brighter lighting, continued rural scale with more student vehicles at peak times.Ambulance / on-rails realism notes for MP 12–23  School zone and Mitchell Road intersection require accurate placement for traffic, pedestrians, and potential student-related calls.  
+Lower elevation and flatter grades allow higher average speeds than the upper mountain sections.  
+Rail line proximity and occasional freight traffic add visual and audio cues.  
+Deming services (gas, food) are the last concentrated commercial cluster before Kendall / Maple Falls when heading uphill.  
+Key landmarks: Mount Baker High School campus and stadium, Foothill Center, Mitchell Road turn-off, SR 9 split, Mosquito Lake Rd.
+
+This fifth block locks in the Deming-to-Kendall segment so Claude can correctly model the high-school access, the SR 9 concurrency, and the rural valley character that feeds into the higher-elevation aid-call routes.Equal number of reference images (16) focused on the Kendall (MP ~23) to Mount Baker High School / Deming (MP ~12) stretch  
+
+REFERENCE IMAGES
+GROK05-01:
+obviously this is the Mount Baker High School domed fieldhouse looking east across the football field at the bleachers on the other side and the back of those bleachers is just west of the Quik-Stop grocery

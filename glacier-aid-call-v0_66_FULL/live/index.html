@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Glacier Aid Call — Micro Jam 062</title>
+<meta name="description" content="An OutRun-style ambulance run down the real Mount Baker Highway, built on OpenStreetMap geometry and USGS 3DEP terrain. Micro Jam 062 · SPEED.">
+<link rel="stylesheet" href="css/style.css">
+<!-- inline so the zip never 404s a favicon on itch: a red beacon on black -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23090c14'/%3E%3Crect x='2' y='7' width='12' height='4' fill='%23e8331f'/%3E%3Crect x='2' y='7' width='5' height='4' fill='%234d6ee0'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<div id="stage">
+  <canvas id="view3d"></canvas>
+  <canvas id="hud"></canvas>
+  <div id="touch" aria-hidden="true"></div>
+</div>
+
+<div id="boot">
+  <div class="boot-inner">
+    <h1>GLACIER AID CALL</h1>
+    <p class="boot-sub">MOUNT BAKER HIGHWAY · SR-542</p>
+    <p id="boot-status">STARTING…</p>
+    <p id="kernel-note"></p>
+    <p class="boot-foot" data-aid-copyright="(c) 2026 Douglas P. Stoothoff"></p>
+  </div>
+</div>
+
+<!-- Now playing: the Stoothoff catalogue -->
+<div id="music-hud" hidden>
+  <div class="mh-row">
+    <span id="track-title">—</span>
+    <span id="music-album"></span>
+  </div>
+  <div class="mh-row mh-links">
+    <a id="music-spotify" target="_blank" rel="noopener">SP</a>
+    <a id="music-soundcloud" target="_blank" rel="noopener">SC</a>
+    <a id="music-tidal" target="_blank" rel="noopener">TD</a>
+    <a id="music-amazon" target="_blank" rel="noopener">AZ</a>
+    <a id="music-apple" target="_blank" rel="noopener">AP</a>
+    <button id="music-shuffle" type="button">SHUF</button>
+    <button id="music-mute" type="button">MUTE</button>
+  </div>
+  <div class="mh-row mh-sliders">
+    <label>MUS <input id="music-vol" type="range" min="0" max="1" step="0.01" value="0.5"></label>
+    <label>SFX <input id="sfx-vol" type="range" min="0" max="1" step="0.01" value="0.55"></label>
+  </div>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/kernel.js"></script>
+<script src="js/scores.js"></script>
+<script src="js/era.js"></script>
+<script src="js/track.js"></script>
+<script src="js/striping.js"></script>
+<script src="js/signs.js"></script>
+<script src="js/poles.js"></script>
+<script src="js/cars.js"></script>
+<script src="js/furniture.js"></script>
+<script src="js/render3d.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/input.js"></script>
+<script src="js/game.js"></script>
+<script src="js/cutscene.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/copyright.js"></script>
+<script src="js/main.js"></script>
+<script src="js/MusicManager.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+Sixth supplemental text (equal scope and detail to the previous blocks)  This final lower segment covers SR 542 from its western terminus at the I-5 interchange in Bellingham (MP 0.00, Exit 255 / Sunset Drive) eastbound to the Chance Road intersection (MP ~2.46), just outside the eastern city limits of Bellingham. This is the urban-to-suburban gateway of the Mount Baker Highway—the starting point for virtually every ambulance run originating from St. Joseph Hospital or city stations heading toward the foothills and ski area. It transitions from multi-lane commercial arterial to the edge of rural Whatcom County. Pair with the earlier milepost data so Claude correctly models city traffic signals, commercial density, Squalicum Creek crossings, and the exact Chance Road turn-off.Detailed corridor character (MP 0.00 → 2.46, eastbound)  MP 0.00–0.50 I-5 interchange and Sunset Square area: Partial cloverleaf with I-5. Multi-lane (typically 4–5 lanes with center turn lane) urban arterial still signed as Sunset Drive. Immediate commercial cluster: Sunset Square Mall (supermarkets, cinema, restaurants, services), gas stations on both sides, U.S. Post Office. High traffic volumes, traffic signals, sidewalks, and transit. Speed limit 35 mph.  
+MP 0.50–1.70 Through northeastern Bellingham neighborhoods: Continues as Sunset Drive / Mount Baker Highway along Squalicum Creek corridor. Passes residential areas, additional commercial nodes, Woburn Street / Hannegan Road intersection, Idell Drive, Vining Street, and Trickle Creek Blvd / E. McLeod Road. Bicycle lanes and two-way center turn lanes appear in sections. Leaves denser commercial and enters more suburban character.  
+MP 1.70–2.46 Approaching city limits and Chance Road: Roadway narrows toward standard 2-lane with shoulders in places. Speed limit rises toward 55 mph near the edge of town. Dewey Road intersection, then Chance Road (left/north side when eastbound) at MP 2.46. This is the practical eastern boundary of the urban Bellingham segment and a common local access point. Just beyond is Britton Road (MP 2.79) and the formal city limits exit (~MP 2.81). Squalicum High School is nearby in this northeastern quadrant (visible or accessible via side streets).
+
+Decade-specific cues for this stretch
+1950s–1960s: Narrower arterial, fewer signals, earlier commercial strip development.
+1970s–1980s: Expansion of Sunset Square and suburban growth, added turn lanes.
+1990s (voxel target era): Multi-lane with era-correct signals, striping, and signage; classic Pacific Northwest suburban commercial architecture.
+2000s–2020s: Updated lighting, bike facilities, fish-passage bridge work near Squalicum Creek, brighter LED signals, continued commercial density.Ambulance / on-rails realism notes for MP 0–2.5  Highest traffic volumes and signal density of the entire route; model realistic urban stop-and-go and emergency light/siren behavior.  
+Commercial density provides visual cues of the city exit (malls, gas, fast food → fewer buildings).  
+Chance Road is a clear local landmark for the transition out of Bellingham proper.  
+Proximity to Squalicum High School and residential neighborhoods means occasional school-zone or neighborhood-response overlays.  
+Key landmarks: I-5 ramps, Sunset Square, Squalicum Creek corridor, Chance Road intersection, city-limit signage.
+
+This sixth block completes the full continuous coverage of SR 542 from the I-5 western terminus through Chance Road, locking the urban start of every downhill aid-call simulation into St. Joseph Hospital territory.
+user: I ESCHEWED including THE REFERENCE IMAGES ON GROK06 because they were all not quite right
+
+
+

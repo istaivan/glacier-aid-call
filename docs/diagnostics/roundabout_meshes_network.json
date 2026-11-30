@@ -1,0 +1,1470 @@
+{
+  "year": 2025,
+  "note": "Mesh validity plus current rendered centreline/island intersections. Overlaps must be bypassed by directed circulating paths before driving certification.",
+  "failures": [],
+  "rows": [
+    {
+      "track": "baker_stjoe",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 54580,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        53.224386824007524,
+        0.5554788857840549,
+        53.03717922775286
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 67969.58530335885,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        54.34170037422882,
+        0.923186268131289,
+        47.15711996273967
+      ],
+      "centrelineIslandOverlap": 1,
+      "overlapStations": [
+        67968.54
+      ],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 75351.57975796644,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        52.877943247556686,
+        0.572241390902434,
+        43.95640130449647
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe",
+      "id": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "s": 77129.04173131184,
+      "meshes": 14,
+      "bad": 0,
+      "extent": [
+        67.49663367365429,
+        1.7146078511445637,
+        67.43545091715168
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539",
+      "id": "circle_121294945",
+      "name": "SR 539",
+      "s": 9330.143408337943,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        62.919225010069056,
+        0.5308697027073741,
+        68.43025283166753
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 11770.057647963626,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        64.83948583892797,
+        0.5065658237442108,
+        62.587020445631424
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539",
+      "id": "circle_121297301",
+      "name": "SR 539",
+      "s": 13489.269877653653,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        65.03236977133116,
+        2.5783814199234953,
+        73.18657866796639
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539",
+      "id": "circle_121297328",
+      "name": "SR 539",
+      "s": 15270.649053102026,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        65.75708683894851,
+        0.7786374664899434,
+        68.84080084007473
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_sr546",
+      "id": "circle_1532813649",
+      "name": "SR-546 / BENSON ROAD",
+      "s": 1610.622788480457,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        57.8690265653217,
+        0.2492281437993782,
+        61.125893016152304
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": false
+    },
+    {
+      "track": "lynden_sr546",
+      "id": "circle_275087764",
+      "name": "SR 546",
+      "s": 2429.962493227311,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        57.71649799918661,
+        0.3948531858514457,
+        56.7405049464287
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_sr546",
+      "id": "circle_275087763",
+      "name": "SR 546",
+      "s": 3229.379734602364,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        56.02477801351277,
+        0.44316907373061554,
+        52.45504538865089
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_sr546",
+      "id": "circle_1340015167",
+      "name": "SR 546",
+      "s": 5695.261446327803,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        47.364657343928215,
+        0.3981815745254025,
+        44.14706789168304
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh",
+      "id": "circle_121294945",
+      "name": "SR 539",
+      "s": 9749.161239618848,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        58.94773585670623,
+        0.5497469510702508,
+        68.9392575742786
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 12189.855292963384,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        69.35542365979768,
+        0.4943029601512592,
+        65.39643589445768
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh",
+      "id": "circle_121297301",
+      "name": "SR 539",
+      "s": 13890.38369165501,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        65.36715970526689,
+        2.3764913928677274,
+        78.76807478799128
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh",
+      "id": "circle_121297328",
+      "name": "SR 539",
+      "s": 15688.85244367237,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        66.1118555592501,
+        0.7895598209845094,
+        70.63492094403227
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "skagit_sr20",
+      "id": "circle_364942646",
+      "name": "SR 9;SR 20",
+      "s": 5.438972338936758,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        50.483085348512546,
+        0.8813697830257432,
+        56.23100902906701
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "skagit_sr20",
+      "id": "circle_597921669",
+      "name": "Sharpes Corner",
+      "s": 27580,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        85.46137125038149,
+        1.749050521656958,
+        85.50324288895354
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "skagit_sr20",
+      "id": "circle_590249261",
+      "name": "State Route 20",
+      "s": 28590.260942512,
+      "meshes": 8,
+      "bad": 0,
+      "extent": [
+        59.8593672372881,
+        2.8174717196545345,
+        64.70702524329499
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "smith_rd",
+      "id": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "s": 14.582943504151674,
+      "meshes": 14,
+      "bad": 0,
+      "extent": [
+        61.18702825791009,
+        1.3135811630333336,
+        60.822237941392714
+      ],
+      "centrelineIslandOverlap": 4,
+      "overlapStations": [
+        12,
+        14,
+        16,
+        18
+      ],
+      "modern": true
+    },
+    {
+      "track": "sr9_north",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 65.06668249408611,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        51.60645799608117,
+        0.5249638321403225,
+        55.053092084973
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "sumas_abbotsford",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 0,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        42.961955684845044,
+        0.4756404679132231,
+        49.36538774687094
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nooksack_sr9",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 1120,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        44.404357199413624,
+        0.5763006205421988,
+        56.45207406675718
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nooksack_sr9",
+      "id": "circle_169465283",
+      "name": "SR 9;SR 20",
+      "s": 38007.24349586432,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        54.858470977662364,
+        0.5350332778118272,
+        55.33925180764709
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nooksack_sr9",
+      "id": "circle_364942646",
+      "name": "SR 9;SR 20",
+      "s": 38490.719365943085,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        59.3380624268284,
+        0.4333756360802248,
+        59.17492078203941
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "peacearch_vgh",
+      "id": "circle_111559165",
+      "name": "ROUNDABOUT",
+      "s": 5293.1978068115895,
+      "meshes": 8,
+      "bad": 0,
+      "extent": [
+        56.65072585786129,
+        0.7320004639278608,
+        57.69278785811366
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "peacearch_vgh",
+      "id": "circle_673653968",
+      "name": "ROUNDABOUT",
+      "s": 15605.607779277092,
+      "meshes": 8,
+      "bad": 0,
+      "extent": [
+        56.74764138795399,
+        0.5517285547095305,
+        44.93923348399403
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "i5_north_peacearch",
+      "id": "circle_111559165",
+      "name": "ROUNDABOUT",
+      "s": 3205.1324265756957,
+      "meshes": 8,
+      "bad": 0,
+      "extent": [
+        56.317504022823414,
+        1.6784560148159997,
+        55.569144674214385
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "i5_north_peacearch",
+      "id": "circle_31059239",
+      "name": "Mitchell Way",
+      "s": 5646.063868073059,
+      "meshes": 9,
+      "bad": 0,
+      "extent": [
+        40.3628686309421,
+        1.273099993618871,
+        50.074357154368045
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "i5_north_peacearch",
+      "id": "circle_673653968",
+      "name": "ROUNDABOUT",
+      "s": 13541.084374882881,
+      "meshes": 8,
+      "bad": 0,
+      "extent": [
+        62.32375684382873,
+        0.9370883748396217,
+        42.88849853682768
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "kendall_sr547",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 0,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        44.45492701907094,
+        0.5966723217213428,
+        50.61580520682337
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "polerd_sr544",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 0,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        64.24950981140137,
+        0.5264544306475223,
+        68.09630485636882
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "kendall_542_eb_through",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 36.898913626795576,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        54.24033306055838,
+        0.39143625467733045,
+        52.924295124068806
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "kendall_542_eb_to_547",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 50.807556370594945,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        53.32479707156696,
+        0.38265767209372825,
+        50.96945303076358
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "kendall_542_wb_through",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 97.06598182434496,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        53.529571848528334,
+        0.3853083552635894,
+        51.11533040457459
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "kendall_542_wb_to_547",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 65.69471638727026,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        52.02152602715738,
+        0.3800000131130048,
+        48.041239267164016
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "kendall_547_to_542_eb",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 77.1109102827811,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        54.40827551473454,
+        0.3800000131130048,
+        52.95784710742393
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "kendall_547_to_542_wb",
+      "id": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "s": 52.13082858210926,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        53.18359852695455,
+        0.6755817179466419,
+        53.176158107741415
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "pole_544_to_guide_nb",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 57.74862169439042,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        76.19180825925544,
+        0.5258979271631965,
+        74.68152731128276
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "pole_544_to_guide_sb",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 120.08412135444263,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        74.04434423816129,
+        0.44041987790385306,
+        70.00918227275228
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "pole_guide_nb_through",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 22.115579078224382,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        67.89380046294971,
+        0.6633728820191749,
+        64.05046851394266
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "pole_guide_nb_to_544",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 1.1110275306290884,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        75.86474064376631,
+        0.43912559739675316,
+        73.55312294718965
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "pole_guide_sb_through",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 67.51447488847695,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        76.31023931953138,
+        0.42382359388051327,
+        74.43237396014423
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "pole_guide_sb_to_544",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 90.5825750051521,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        68.95403052949405,
+        0.3800000131130332,
+        65.13679577077468
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe_circle_685999132_forward",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 50.973445583203,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        55.54092340829946,
+        0.7523261320880152,
+        52.388912695206415
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe_circle_685999132_reverse",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 31.2326892150406,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        52.80524137289049,
+        0.8885706733647538,
+        44.53336596104387
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe_circle_755687139_forward",
+      "id": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "s": 68.1549528046077,
+      "meshes": 14,
+      "bad": 0,
+      "extent": [
+        67.6492355955567,
+        1.722394298852322,
+        63.7701906854285
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe_circle_755687139_reverse",
+      "id": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "s": 39.85707643584498,
+      "meshes": 14,
+      "bad": 0,
+      "extent": [
+        68.24091164445738,
+        1.0568041412519449,
+        68.22511496147455
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe_circle_865165246_forward",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 26.5172262534521,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        55.817690091160046,
+        0.7993988599855868,
+        46.22895522367034
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "baker_stjoe_circle_865165246_reverse",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 32.67971935782411,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        58.36368762933327,
+        1.1233101215870533,
+        52.67446307004357
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "deming_542_east_to_nooksack_sr9",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 33.36604882258556,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        58.94651465411693,
+        0.4057783348885238,
+        53.027805958760524
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "deming_542_west_to_nooksack_sr9",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 32.18948991599094,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        55.54828664986272,
+        0.5647977677718217,
+        48.73689018966574
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "deming_nooksack_sr9_to_542_east",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 37.5657291302487,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        58.30189748366517,
+        0.8878944871585333,
+        53.207254138011535
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "deming_nooksack_sr9_to_542_west",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 39.9589684312219,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        58.61690219534894,
+        0.41349700515425525,
+        52.318613857886945
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "everson_north_circle_685999132_forward",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 23.307443644959292,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        54.780656501435246,
+        0.4924003325991251,
+        52.461615902802905
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "everson_north_circle_685999132_reverse",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 31.413142537375368,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        55.48444227955116,
+        0.583173012752539,
+        52.321038398605296
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539_circle_121294945_forward",
+      "id": "circle_121294945",
+      "name": "SR 539",
+      "s": 27.3329535837046,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        74.56139146343112,
+        0.7381318298158561,
+        74.71966989953476
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539_circle_121294945_reverse",
+      "id": "circle_121294945",
+      "name": "SR 539",
+      "s": 71.29229407618544,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        76.8754436168264,
+        0.47050989846852076,
+        76.87551325944983
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539_circle_121297301_forward",
+      "id": "circle_121297301",
+      "name": "SR 539",
+      "s": 40.911214801456964,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        64.59747058394967,
+        3.57682194424239,
+        75.57960602382448
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539_circle_121297301_reverse",
+      "id": "circle_121297301",
+      "name": "SR 539",
+      "s": 75.91983787492393,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        77.9720504570544,
+        1.321685878953108,
+        79.63398249055905
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539_circle_121297328_forward",
+      "id": "circle_121297328",
+      "name": "SR 539",
+      "s": 31.774464558799643,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        74.26472667286731,
+        1.5762485659280685,
+        73.61260931452232
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "guide_sr539_circle_121297328_reverse",
+      "id": "circle_121297328",
+      "name": "SR 539",
+      "s": 71.08336952414325,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        76.66438967558062,
+        3.768076786183377,
+        77.13335356054091
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh_circle_121294945_forward",
+      "id": "circle_121294945",
+      "name": "SR 539",
+      "s": 27.29929888653971,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        74.6766402713778,
+        0.40981277745727596,
+        74.8193242869963
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh_circle_121294945_reverse",
+      "id": "circle_121294945",
+      "name": "SR 539",
+      "s": 70.96148714981499,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        76.72614449028545,
+        0.4132138726384369,
+        76.73308913279301
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh_circle_121297301_forward",
+      "id": "circle_121297301",
+      "name": "SR 539",
+      "s": 40.905840339475716,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        64.581970985855,
+        3.5750893870800695,
+        75.55266759731806
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh_circle_121297301_reverse",
+      "id": "circle_121297301",
+      "name": "SR 539",
+      "s": 72.92496122505425,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        76.02739081835318,
+        1.8617070661660087,
+        78.8728283247309
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh_circle_121297320_forward",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 45.29262899878975,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        68.01928317150787,
+        0.3800000131130332,
+        64.21443574558705
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh_circle_121297320_reverse",
+      "id": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "s": 27.60502396050139,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        74.28829695460038,
+        0.531849688144657,
+        70.42112052448127
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh_circle_121297328_forward",
+      "id": "circle_121297328",
+      "name": "SR 539",
+      "s": 31.918046204018893,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        74.25765367092039,
+        1.7610351491585998,
+        73.6194888425002
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_vgh_circle_121297328_reverse",
+      "id": "circle_121297328",
+      "name": "SR 539",
+      "s": 37.17468012797708,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        77.40936631977165,
+        2.2626657142862463,
+        77.56115219924317
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_west_circle_1340015167_forward",
+      "id": "circle_1340015167",
+      "name": "SR 546",
+      "s": 27.36477208360556,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        46.99895493799992,
+        0.3800000131130261,
+        50.96079195358264
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_west_circle_275087763_forward",
+      "id": "circle_275087763",
+      "name": "SR 546",
+      "s": 25.748209263328963,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        57.82737507094344,
+        0.5017311725502225,
+        60.10348193788988
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_west_circle_275087763_reverse",
+      "id": "circle_275087763",
+      "name": "SR 546",
+      "s": 35.44080127794271,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        55.61871902397188,
+        0.3800000131130332,
+        57.88484041403389
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_west_circle_275087764_forward",
+      "id": "circle_275087764",
+      "name": "SR 546",
+      "s": 64.06606365384361,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        59.382756737717216,
+        0.3800000131130332,
+        60.55186158523369
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "lynden_west_circle_275087764_reverse",
+      "id": "circle_275087764",
+      "name": "SR 546",
+      "s": 36.874685769225565,
+      "meshes": 12,
+      "bad": 0,
+      "extent": [
+        56.35223548661987,
+        0.3800000131130332,
+        57.07779347639473
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nooksack_sr9_circle_169465283_forward",
+      "id": "circle_169465283",
+      "name": "SR 9;SR 20",
+      "s": 31.164872314403596,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        57.07603043748149,
+        0.8170446641624416,
+        54.582162267676786
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nooksack_sr9_circle_169465283_reverse",
+      "id": "circle_169465283",
+      "name": "SR 9;SR 20",
+      "s": 26.06269432916781,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        57.46670529564108,
+        0.650682931377311,
+        54.464628016991185
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nooksack_sr9_circle_865165246_forward",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 31.73136888892637,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        58.92466784306339,
+        0.39888286500324455,
+        53.03913466568396
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nooksack_sr9_circle_865165246_reverse",
+      "id": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "s": 36.63270489611446,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        58.9234554688541,
+        0.5760385490148252,
+        53.26589143686964
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nugent_542_east_to_everson_north",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 50.620110158500985,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        54.302542269785896,
+        0.42796533617058685,
+        47.8826422571736
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nugent_542_west_to_everson_north",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 23.127720754863947,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        54.765846012022145,
+        0.47838051483549293,
+        52.47372446806784
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nugent_everson_north_to_542_east",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 31.418124700870404,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        55.4851535435496,
+        0.5831880976155261,
+        52.32010973987928
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "nugent_everson_north_to_542_west",
+      "id": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "s": 30.050523550881945,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        55.06283716701217,
+        1.3441301675728639,
+        52.664491268999384
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "skagit_sr20_circle_590249261_forward",
+      "id": "circle_590249261",
+      "name": "State Route 20",
+      "s": 71.23624302102318,
+      "meshes": 8,
+      "bad": 0,
+      "extent": [
+        65.1377856088349,
+        2.9816559368733877,
+        58.91140975827141
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "skagit_sr20_circle_590249261_reverse",
+      "id": "circle_590249261",
+      "name": "State Route 20",
+      "s": 45.060315990033,
+      "meshes": 8,
+      "bad": 0,
+      "extent": [
+        68.88124296075901,
+        3.5629142780316556,
+        68.65919988180588
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "smith_542_east_to_smith_rd",
+      "id": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "s": 80.85614616790129,
+      "meshes": 14,
+      "bad": 0,
+      "extent": [
+        66.60694121596553,
+        0.7667428473521767,
+        61.504713935072445
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "smith_542_west_to_smith_rd",
+      "id": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "s": 32.674971766337485,
+      "meshes": 14,
+      "bad": 0,
+      "extent": [
+        66.76948552789754,
+        0.5827336156360445,
+        60.3660302672776
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "smith_smith_rd_to_542_east",
+      "id": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "s": 116.21367546748735,
+      "meshes": 14,
+      "bad": 0,
+      "extent": [
+        68.55005777011066,
+        0.9576427609463849,
+        68.54283017994784
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "smith_smith_rd_to_542_west",
+      "id": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "s": 114.54270552417938,
+      "meshes": 14,
+      "bad": 0,
+      "extent": [
+        66.5219615221368,
+        1.588927800372275,
+        65.24435280148873
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "sr20_to_sr9",
+      "id": "circle_364942646",
+      "name": "SR 9;SR 20",
+      "s": 40.08257400673938,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        53.30444339093299,
+        0.5450789008963959,
+        59.605967759375076
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    },
+    {
+      "track": "sr9_to_sr20",
+      "id": "circle_364942646",
+      "name": "SR 9;SR 20",
+      "s": 27.909877694695172,
+      "meshes": 10,
+      "bad": 0,
+      "extent": [
+        62.590424998309935,
+        0.6128909245080756,
+        63.017971302107064
+      ],
+      "centrelineIslandOverlap": 0,
+      "overlapStations": [],
+      "modern": true
+    }
+  ]
+}

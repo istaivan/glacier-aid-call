@@ -1,0 +1,64 @@
+{
+  "version": "7.72",
+  "milestone": "63% main pathing intermediate delivery",
+  "status": "DELIVERED: all 63% milestone gates passed",
+  "artifacts": [
+    {
+      "file": "glacier-aid-call-v7_72-itch.zip",
+      "bytes": 482277648,
+      "sha256": "e0b017bad4b42492ca64d5ca6925cf1033b687b8078181c57d0e1a86157f74b7"
+    },
+    {
+      "file": "glacier-aid-call-v7_72_FULL.zip",
+      "bytes": 489803651,
+      "sha256": "f494da1f24d6c91e8d226cf6b75600e0f57b4f4d33987b1dea0b66578207585f"
+    },
+    {
+      "file": "glacier-aid-call-v7_72_ARCHIVE_FULL.zip",
+      "bytes": 536404614,
+      "sha256": "c22b1439e1a556f3c3dea4c05aea603f11a67c8adc1e54cea8d7d75d66b74d94"
+    },
+    {
+      "file": "GlacierAidCall-v7.72.0-win64.exe",
+      "bytes": 574989061,
+      "sha256": "84fc207c481af5357c6560fba0888cd1ea99c2b4122f76e36ae86cab9e660b59"
+    }
+  ],
+  "steamDepot": "dist-desktop/v7_72_0/win-unpacked",
+  "identicalLivePayloads": true,
+  "archivePoleReferences": true,
+  "checks": {
+    "sourceSuites": 31,
+    "sourceSuitesPassed": 31,
+    "sourceReport": "docs/diagnostics/source-v7_72-r2.txt",
+    "sourceResultsReusedForPackaging": true,
+    "zipCRCAndPaths": true,
+    "calibratedRoads": 100,
+    "physicalCommandJourneys": 9900,
+    "originalChoicesUnverified": 0,
+    "browserJunctionErrors": 0,
+    "browserKernel": 772,
+    "previousGeometryBrowser": "docs/diagnostics/browser-canada-v7_69.json",
+    "previousGeometryFullConnectorDrives": 16,
+    "logicalRoadChoiceBrowserJourney": true,
+    "scriptedHandoffAndDrivenReturn": true,
+    "splashTally": true,
+    "routeIntent": true,
+    "musicHover": "36/36 visible; 0 movement at three widths",
+    "unpackedExecutable": "PASS: native exit 0",
+    "portableExecutable": "PASS: native exit 0",
+    "desktopPayloadFilesMatched": 440,
+    "extractedFullRootLauncher": "PASS: PLAYING, five seconds driving, kernel772, no captured errors or NaN",
+    "desktopPayloadRecheckedAfterPackaging": true
+  },
+  "notes": [
+    "Milestone estimate, not all-network certification. No Steam or itch publication performed.",
+    "Browser choice test drives junctions and uses command fixtures for intervening highway miles.",
+    "Current browser covers route intent, choices, itinerary, tally and music. The 16 full connector drives were checked on v7.69 before the mission-intent changes; not claimed as v7.72 full-corridor drives.",
+    "No Steam or itch upload performed. Whole Windows depot is included as a separate local directory.",
+    "Non-fatal Node DEP0180 fs.Stats deprecation warning in packaged executable stderr; native exit0 and game errors[] verified.",
+    "Gates completed 2026-09-17 by Claude Code, resuming Astra (Codex) mid-release from its unexecuted _out/finish_release_v7_72.py; source unchanged since the frozen v7.72 snapshot."
+  ],
+  "remaining": "Remaining routing quality including direct Sumas connection, Whistler to VGH, SR542 folded terrain/shared prop surface, pole tension/Lynden/plates, hospital and bridge realism, full helicopter/weather/patient integration and roadmap reconciliation.",
+  "fullProbeRoot": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\release-v7_72-full"
+}

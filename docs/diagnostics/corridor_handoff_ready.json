@@ -1,0 +1,161 @@
+{
+  "note": "Prepared geometry only; runtime registration and driving checks are separate. No existing corridor changed.",
+  "rows": [
+    {
+      "id": "i5_peacearch_north",
+      "lengthM": 239.6408627831885,
+      "count": 13,
+      "maxGrade": 0.019075085842246587,
+      "minRadiusM": 164.32000143230906,
+      "adaptation": [
+        {
+          "delta": [
+            -11.554094623376436,
+            -13.266880931870446
+          ],
+          "dz": -0.17526660919181403,
+          "host": "i5_north_peacearch",
+          "metres": 33430.30368766915,
+          "planarM": 17.592817631816793
+        },
+        {
+          "delta": [
+            0.17173602020233147,
+            0.22535276849822594
+          ],
+          "dz": 0.018523119556881795,
+          "host": "peacearch_vgh",
+          "metres": 35725.895339837094,
+          "planarM": 0.28333219179039754
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.4332267340175804e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 9.66906767985165e-8
+        }
+      ]
+    },
+    {
+      "id": "peacearch_i5_south",
+      "lengthM": 237.65406355986153,
+      "count": 13,
+      "maxGrade": 0.01933268742038748,
+      "minRadiusM": 142.03105560282512,
+      "adaptation": [
+        {
+          "delta": [
+            11.372099359746983,
+            14.922698886922205
+          ],
+          "dz": 0.05630512940875576,
+          "host": "peacearch_vgh",
+          "metres": 35652.39132213048,
+          "planarM": 18.761971802497385
+        },
+        {
+          "delta": [
+            0.06292782550021059,
+            0.06034665233357828
+          ],
+          "dz": 0.15349639605043564,
+          "host": "i5_north_peacearch",
+          "metres": 33358.09878472713,
+          "planarM": 0.0871873251685973
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 1.9776813076077815e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 3.4619809952118885e-7
+        }
+      ]
+    },
+    {
+      "id": "point_roberts_bc99_north",
+      "lengthM": 331.9228909385787,
+      "count": 18,
+      "maxGrade": 0.025034553480444897,
+      "minRadiusM": 223.75623990400453,
+      "adaptation": [
+        {
+          "delta": [
+            -9.220746227308268,
+            -13.279807770047682
+          ],
+          "dz": -0.16597118534748478,
+          "host": "point_roberts_vgh",
+          "metres": 18482.721200557346,
+          "planarM": 16.167110298313624
+        },
+        {
+          "delta": [
+            0.22663644964501373,
+            0.3412172917646217
+          ],
+          "dz": -0.6368459649750022,
+          "host": "peacearch_vgh",
+          "metres": 64943.37303861262,
+          "planarM": 0.4096258298824426
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 9.37968023251301e-8
+        },
+        {
+          "planarM": 0,
+          "heightM": 1.0054623800215268e-7
+        }
+      ]
+    },
+    {
+      "id": "bc99_point_roberts_south",
+      "lengthM": 177.5968483198974,
+      "count": 10,
+      "maxGrade": 0.01135382949662443,
+      "minRadiusM": 97.31287988743082,
+      "adaptation": [
+        {
+          "delta": [
+            11.597829551492893,
+            17.46156004444572
+          ],
+          "dz": -0.13690473419104077,
+          "host": "peacearch_vgh",
+          "metres": 64942.751829041285,
+          "planarM": 20.96224533515589
+        },
+        {
+          "delta": [
+            0.19500960532235467,
+            0.3989329224253879
+          ],
+          "dz": 0.2524096443071304,
+          "host": "point_roberts_vgh",
+          "metres": 18638.14591475532,
+          "planarM": 0.44404529359384176
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 1.769934154793873e-8
+        },
+        {
+          "planarM": 0,
+          "heightM": 1.861467300301456e-7
+        }
+      ]
+    }
+  ]
+}

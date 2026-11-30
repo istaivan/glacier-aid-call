@@ -1,0 +1,7 @@
+{
+  "note": "Authoring evidence only. Directed shared-node OSM ramps; no fabricated edges; nothing installed. Pins are diagnostic projections onto the shipped tracks; carriageway offsets must be adapted explicitly, never hidden by tolerance.",
+  "interchange": "portkells",
+  "graphWays": 589,
+  "refused": [],
+  "paths": []
+}

@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "vip_fraser",
+    "stage": "fraser_vgh",
+    "distance": 20006.110666227338
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "routeIntent": [],
+  "checks": {
+    "intent": false,
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 5
+  },
+  "skytrain": {
+    "loaded": true,
+    "stage": "fraser_vgh",
+    "distance": 20002,
+    "year": 2025,
+    "sections": [
+      "fraser_valley",
+      "evergreen_capehorn",
+      "millennium_burnaby",
+      "broadway_oak_f"
+    ],
+    "groupVisible": true,
+    "girders": 70,
+    "trains": 0,
+    "cars": 0
+  },
+  "kernelVersion": 778
+}

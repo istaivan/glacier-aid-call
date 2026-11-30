@@ -1,0 +1,57 @@
+{
+  "version": "7.50",
+  "milestone": "50% main pathing intermediate delivery",
+  "status": "DELIVERED: all 50% milestone gates passed",
+  "artifacts": [
+    {
+      "file": "glacier-aid-call-v7_50-itch.zip",
+      "bytes": 481917000,
+      "sha256": "acd996e226aecf1f85b9bd0f4bcd5949ed301a30ad45b0f15ae2aea04c9f89d3"
+    },
+    {
+      "file": "glacier-aid-call-v7_50_FULL.zip",
+      "bytes": 485662226,
+      "sha256": "07e9a9c58547fd3a172b9189a14537c8cca5f079b26ff4673df561d33efd7bb5"
+    },
+    {
+      "file": "glacier-aid-call-v7_50_ARCHIVE_FULL.zip",
+      "bytes": 532033513,
+      "sha256": "13f4db6e0a5e3d4c92ae98542b5bace4458b07ad31adfec7115eb99fb7d44046"
+    },
+    {
+      "file": "GlacierAidCall-v7.50.0-win64.exe",
+      "bytes": 574805535,
+      "sha256": "75cf683d80138546fe24618fdc2ff6abfe5d935e04118e1156917c2c38001024"
+    }
+  ],
+  "steamDepot": "dist-desktop/v7_50_0/win-unpacked",
+  "identicalLivePayloads": true,
+  "archivePoleReferences": true,
+  "checks": {
+    "sourceSuites": 28,
+    "sourceSuitesPassed": 28,
+    "sourceReport": "docs/diagnostics/source-v7_50.txt",
+    "sourceResultsReusedForPackaging": true,
+    "zipCRCAndPaths": true,
+    "browserJunctionLoadsPassed": 62,
+    "calibratedPairs": 36,
+    "browserJunctionErrors": 0,
+    "browserKernel": 750,
+    "fullRampDrivesPassed": 5,
+    "logicalRoadChoiceBrowserJourney": true,
+    "scriptedHandoffAndDrivenReturn": true,
+    "splashTally": true,
+    "unpackedExecutable": "PASS: native exit 0",
+    "portableExecutable": "PASS: native exit 0",
+    "desktopPayloadFilesMatched": 239,
+    "extractedFullRootLauncher": "PASS: PLAYING, five seconds driving, kernel750, no captured errors or NaN"
+  },
+  "notes": [
+    "Milestone estimate, not all-network certification. No Steam or itch publication performed.",
+    "Browser choice test drives junctions and uses command fixtures for intervening highway miles.",
+    "Direct Guide/Pole and Baker/Kendall roundabout links await the prepared connector work; current choices follow longer calibrated journeys.",
+    "Non-fatal Node DEP0180 fs.Stats deprecation warning on executable stderr; no captured game errors."
+  ],
+  "remaining": "Unverified road connections/roundabout connectors; SR542 folded terrain/shared prop surface; pole tension/Lynden/plates; hospital realism; full helicopter/weather/patient integration and roadmap reconciliation.",
+  "fullProbeRoot": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\release-v7_50-full"
+}

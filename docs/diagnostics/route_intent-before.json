@@ -1,0 +1,334 @@
+{
+  "pass": 70,
+  "fail": 95,
+  "failures": [
+    "STAY clears selected itinerary -1/false",
+    "STAY restores previous objective -1/false",
+    "STAY clears selected itinerary 1/false",
+    "STAY restores previous objective 1/false",
+    "STAY clears selected itinerary -1/true",
+    "STAY restores previous objective -1/true",
+    "STAY clears selected itinerary 1/true",
+    "STAY restores previous objective 1/true",
+    "pickup lies beyond actual circulating pavement kendall_542_wb_through",
+    "through lane retains reachable pickup kendall_542_wb_through",
+    "spawn outside obsolete circle chord kendall_542_wb_through",
+    "pickup lies beyond actual circulating pavement kendall_542_eb_through",
+    "through lane retains reachable pickup kendall_542_eb_through",
+    "spawn outside obsolete circle chord kendall_542_eb_through",
+    "pickup lies beyond actual circulating pavement pole_guide_nb_through",
+    "through lane retains reachable pickup pole_guide_nb_through",
+    "spawn outside obsolete circle chord pole_guide_nb_through",
+    "pickup lies beyond actual circulating pavement pole_guide_sb_through",
+    "through lane retains reachable pickup pole_guide_sb_through",
+    "spawn outside obsolete circle chord pole_guide_sb_through",
+    "pickup lies beyond actual circulating pavement baker_stjoe_circle_865165246_forward",
+    "through lane retains reachable pickup baker_stjoe_circle_865165246_forward",
+    "spawn outside obsolete circle chord baker_stjoe_circle_865165246_forward",
+    "pickup lies beyond actual circulating pavement baker_stjoe_circle_865165246_reverse",
+    "through lane retains reachable pickup baker_stjoe_circle_865165246_reverse",
+    "spawn outside obsolete circle chord baker_stjoe_circle_865165246_reverse",
+    "pickup lies beyond actual circulating pavement baker_stjoe_circle_685999132_forward",
+    "through lane retains reachable pickup baker_stjoe_circle_685999132_forward",
+    "spawn outside obsolete circle chord baker_stjoe_circle_685999132_forward",
+    "pickup lies beyond actual circulating pavement baker_stjoe_circle_685999132_reverse",
+    "through lane retains reachable pickup baker_stjoe_circle_685999132_reverse",
+    "spawn outside obsolete circle chord baker_stjoe_circle_685999132_reverse",
+    "pickup lies beyond actual circulating pavement baker_stjoe_circle_755687139_forward",
+    "through lane retains reachable pickup baker_stjoe_circle_755687139_forward",
+    "spawn outside obsolete circle chord baker_stjoe_circle_755687139_forward",
+    "pickup lies beyond actual circulating pavement baker_stjoe_circle_755687139_reverse",
+    "through lane retains reachable pickup baker_stjoe_circle_755687139_reverse",
+    "spawn outside obsolete circle chord baker_stjoe_circle_755687139_reverse",
+    "pickup lies beyond actual circulating pavement guide_sr539_circle_121294945_forward",
+    "through lane retains reachable pickup guide_sr539_circle_121294945_forward",
+    "spawn outside obsolete circle chord guide_sr539_circle_121294945_forward",
+    "pickup lies beyond actual circulating pavement guide_sr539_circle_121294945_reverse",
+    "through lane retains reachable pickup guide_sr539_circle_121294945_reverse",
+    "spawn outside obsolete circle chord guide_sr539_circle_121294945_reverse",
+    "pickup lies beyond actual circulating pavement guide_sr539_circle_121297301_forward",
+    "through lane retains reachable pickup guide_sr539_circle_121297301_forward",
+    "spawn outside obsolete circle chord guide_sr539_circle_121297301_forward",
+    "pickup lies beyond actual circulating pavement guide_sr539_circle_121297301_reverse",
+    "through lane retains reachable pickup guide_sr539_circle_121297301_reverse",
+    "spawn outside obsolete circle chord guide_sr539_circle_121297301_reverse",
+    "pickup lies beyond actual circulating pavement guide_sr539_circle_121297328_forward",
+    "through lane retains reachable pickup guide_sr539_circle_121297328_forward",
+    "spawn outside obsolete circle chord guide_sr539_circle_121297328_forward",
+    "pickup lies beyond actual circulating pavement guide_sr539_circle_121297328_reverse",
+    "through lane retains reachable pickup guide_sr539_circle_121297328_reverse",
+    "spawn outside obsolete circle chord guide_sr539_circle_121297328_reverse",
+    "pickup lies beyond actual circulating pavement lynden_west_circle_275087763_forward",
+    "through lane retains reachable pickup lynden_west_circle_275087763_forward",
+    "spawn outside obsolete circle chord lynden_west_circle_275087763_forward",
+    "pickup lies beyond actual circulating pavement lynden_west_circle_275087763_reverse",
+    "through lane retains reachable pickup lynden_west_circle_275087763_reverse",
+    "spawn outside obsolete circle chord lynden_west_circle_275087763_reverse",
+    "pickup lies beyond actual circulating pavement lynden_west_circle_1340015167_forward",
+    "through lane retains reachable pickup lynden_west_circle_1340015167_forward",
+    "spawn outside obsolete circle chord lynden_west_circle_1340015167_forward",
+    "pickup lies beyond actual circulating pavement lynden_vgh_circle_121294945_forward",
+    "through lane retains reachable pickup lynden_vgh_circle_121294945_forward",
+    "spawn outside obsolete circle chord lynden_vgh_circle_121294945_forward",
+    "pickup lies beyond actual circulating pavement lynden_vgh_circle_121294945_reverse",
+    "through lane retains reachable pickup lynden_vgh_circle_121294945_reverse",
+    "spawn outside obsolete circle chord lynden_vgh_circle_121294945_reverse",
+    "pickup lies beyond actual circulating pavement lynden_vgh_circle_121297320_forward",
+    "through lane retains reachable pickup lynden_vgh_circle_121297320_forward",
+    "spawn outside obsolete circle chord lynden_vgh_circle_121297320_forward",
+    "pickup lies beyond actual circulating pavement lynden_vgh_circle_121297320_reverse",
+    "through lane retains reachable pickup lynden_vgh_circle_121297320_reverse",
+    "spawn outside obsolete circle chord lynden_vgh_circle_121297320_reverse",
+    "pickup lies beyond actual circulating pavement lynden_vgh_circle_121297301_forward",
+    "through lane retains reachable pickup lynden_vgh_circle_121297301_forward",
+    "spawn outside obsolete circle chord lynden_vgh_circle_121297301_forward",
+    "pickup lies beyond actual circulating pavement lynden_vgh_circle_121297301_reverse",
+    "through lane retains reachable pickup lynden_vgh_circle_121297301_reverse",
+    "spawn outside obsolete circle chord lynden_vgh_circle_121297301_reverse",
+    "pickup lies beyond actual circulating pavement lynden_vgh_circle_121297328_forward",
+    "through lane retains reachable pickup lynden_vgh_circle_121297328_forward",
+    "spawn outside obsolete circle chord lynden_vgh_circle_121297328_forward",
+    "pickup lies beyond actual circulating pavement lynden_vgh_circle_121297328_reverse",
+    "through lane retains reachable pickup lynden_vgh_circle_121297328_reverse",
+    "spawn outside obsolete circle chord lynden_vgh_circle_121297328_reverse",
+    "pickup lies beyond actual circulating pavement skagit_sr20_circle_590249261_forward",
+    "through lane retains reachable pickup skagit_sr20_circle_590249261_forward",
+    "spawn outside obsolete circle chord skagit_sr20_circle_590249261_forward",
+    "pickup lies beyond actual circulating pavement skagit_sr20_circle_590249261_reverse",
+    "through lane retains reachable pickup skagit_sr20_circle_590249261_reverse",
+    "spawn outside obsolete circle chord skagit_sr20_circle_590249261_reverse"
+  ],
+  "rows": [
+    {
+      "kind": "stay",
+      "explicitArm": false,
+      "dir": -1,
+      "goal": 91413.60570639247,
+      "choiceStillActive": true
+    },
+    {
+      "kind": "stay",
+      "explicitArm": false,
+      "dir": 1,
+      "goal": 91413.60570639247,
+      "choiceStillActive": true
+    },
+    {
+      "kind": "stay",
+      "explicitArm": true,
+      "dir": -1,
+      "goal": 91413.60570639247,
+      "choiceStillActive": true
+    },
+    {
+      "kind": "stay",
+      "explicitArm": true,
+      "dir": 1,
+      "goal": 91413.60570639247,
+      "choiceStillActive": true
+    },
+    {
+      "kind": "circle",
+      "id": "kendall_542_wb_through",
+      "originalM": 54568.59414719319,
+      "goal": 54568.59414719319,
+      "spawnM": 54568.59414719319
+    },
+    {
+      "kind": "circle",
+      "id": "kendall_542_eb_through",
+      "originalM": 54568.59414719319,
+      "goal": 54568.59414719319,
+      "spawnM": 54568.59414719319
+    },
+    {
+      "kind": "circle",
+      "id": "pole_guide_nb_through",
+      "originalM": 11774.655643179296,
+      "goal": 11774.655643179296,
+      "spawnM": 11774.655643179296
+    },
+    {
+      "kind": "circle",
+      "id": "pole_guide_sb_through",
+      "originalM": 11774.655643179296,
+      "goal": 11774.655643179296,
+      "spawnM": 11774.655643179296
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_865165246_forward",
+      "originalM": 67970.54637104877,
+      "goal": 67970.54637104877,
+      "spawnM": 67970.54637104877
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_865165246_reverse",
+      "originalM": 67968.0851477941,
+      "goal": 67968.0851477941,
+      "spawnM": 67968.0851477941
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_685999132_forward",
+      "originalM": 75354.0716131517,
+      "goal": 75354.0716131517,
+      "spawnM": 75354.0716131517
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_685999132_reverse",
+      "originalM": 75350.02884399207,
+      "goal": 75350.02884399207,
+      "spawnM": 75350.02884399207
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_755687139_forward",
+      "originalM": 77127.509304751,
+      "goal": 77127.509304751,
+      "spawnM": 77127.509304751
+    },
+    {
+      "kind": "circle",
+      "id": "baker_stjoe_circle_755687139_reverse",
+      "originalM": 77123.61241489364,
+      "goal": 77123.61241489364,
+      "spawnM": 77123.61241489364
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121294945_forward",
+      "originalM": 9339.363715484522,
+      "goal": 9339.363715484522,
+      "spawnM": 9339.363715484522
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121294945_reverse",
+      "originalM": 9335.112342215307,
+      "goal": 9335.112342215307,
+      "spawnM": 9335.112342215307
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121297301_forward",
+      "originalM": 13485.942856944199,
+      "goal": 13485.942856944199,
+      "spawnM": 13485.942856944199
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121297301_reverse",
+      "originalM": 13490.712486803708,
+      "goal": 13490.712486803708,
+      "spawnM": 13490.712486803708
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121297328_forward",
+      "originalM": 15278.062090795444,
+      "goal": 15278.062090795444,
+      "spawnM": 15278.062090795444
+    },
+    {
+      "kind": "circle",
+      "id": "guide_sr539_circle_121297328_reverse",
+      "originalM": 15278.344487524613,
+      "goal": 15278.344487524615,
+      "spawnM": 15278.344487524615
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_west_circle_275087763_forward",
+      "originalM": 3238.7425708829965,
+      "goal": 3238.7425708829965,
+      "spawnM": 3238.7425708829965
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_west_circle_275087763_reverse",
+      "originalM": 3235.063025947883,
+      "goal": 3235.0630259478835,
+      "spawnM": 3235.0630259478835
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_west_circle_1340015167_forward",
+      "originalM": 5700.784461316851,
+      "goal": 5700.784461316851,
+      "spawnM": 5700.784461316851
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121294945_forward",
+      "originalM": 9749.658603247728,
+      "goal": 9749.658603247728,
+      "spawnM": 9749.658603247728
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "originalM": 9745.485525778888,
+      "goal": 9745.485525778888,
+      "spawnM": 9745.485525778888
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297320_forward",
+      "originalM": 12185.227264633508,
+      "goal": 12185.227264633508,
+      "spawnM": 12185.227264633508
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "originalM": 12184.067316883678,
+      "goal": 12184.067316883678,
+      "spawnM": 12184.067316883678
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297301_forward",
+      "originalM": 13896.611271307756,
+      "goal": 13896.611271307756,
+      "spawnM": 13896.611271307756
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "originalM": 13897.456500721157,
+      "goal": 13897.456500721157,
+      "spawnM": 13897.456500721157
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297328_forward",
+      "originalM": 15688.063449653178,
+      "goal": 15688.063449653178,
+      "spawnM": 15688.063449653178
+    },
+    {
+      "kind": "circle",
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "originalM": 15685.200434009672,
+      "goal": 15685.200434009672,
+      "spawnM": 15685.200434009672
+    },
+    {
+      "kind": "circle",
+      "id": "skagit_sr20_circle_590249261_forward",
+      "originalM": 28592.800510885663,
+      "goal": 28592.800510885663,
+      "spawnM": 28592.800510885663
+    },
+    {
+      "kind": "circle",
+      "id": "skagit_sr20_circle_590249261_reverse",
+      "originalM": 28593.34159617946,
+      "goal": 28593.341596179456,
+      "spawnM": 28593.341596179456
+    }
+  ]
+}

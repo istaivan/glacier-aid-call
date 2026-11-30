@@ -1,0 +1,1665 @@
+{
+  "pass": 1476,
+  "fail": 0,
+  "journeys": [
+    {
+      "mission": "air_glacier_harborview",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "at": 91413.60570639247,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "at": 235.67008198708376,
+          "entry": 417.3514629517345,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "falls_parking_stjoe",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "wellscreek_rd",
+          "to": "baker_stjoe",
+          "at": 0,
+          "entry": 25931.952,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "falls_parking_glacier",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "wellscreek_rd",
+          "to": "baker_stjoe",
+          "at": 0,
+          "entry": 25931.952,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "hannegan_rd",
+          "at": 16502.891,
+          "entry": 0.386,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "hannegan_rd",
+          "to": "baker_stjoe",
+          "at": 0.386,
+          "entry": 16502.891,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kendall_542_eb_to_547",
+          "at": 54618.05190973291,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "kendall_542_eb_to_547",
+          "to": "kendall_sr547",
+          "at": 125.80421087999667,
+          "entry": 0.20714285702589613,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "kendall_sr547",
+          "to": "sumas_abbotsford",
+          "at": 17180,
+          "entry": 17222.42200176426,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "hannegan_rd",
+          "at": 16502.891,
+          "entry": 0.386,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "hannegan_rd",
+          "to": "baker_stjoe",
+          "at": 0.386,
+          "entry": 16502.891,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_west_to_everson_north",
+          "at": 75320.20983520197,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "nugent_542_west_to_everson_north",
+          "to": "everson_north",
+          "at": 41.6298973587551,
+          "entry": 88.56482430261423,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "lynden_west",
+          "at": 15542.733,
+          "entry": 12880,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 20305.2,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "hannegan_rd",
+          "at": 16502.891,
+          "entry": 0.386,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "hannegan_rd",
+          "to": "baker_stjoe",
+          "at": 0.386,
+          "entry": 16502.891,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kendall_542_eb_to_547",
+          "at": 54618.05190973291,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "kendall_542_eb_to_547",
+          "to": "kendall_sr547",
+          "at": 125.80421087999667,
+          "entry": 0.20714285702589613,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_sumas",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "kendall_sr547",
+          "to": "sumas_abbotsford",
+          "at": 17180,
+          "entry": 17222.42200176426,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "hannegan_rd",
+          "at": 16502.891,
+          "entry": 0.386,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "hannegan_rd",
+          "to": "baker_stjoe",
+          "at": 0.386,
+          "entry": 16502.891,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_west_to_everson_north",
+          "at": 75320.20983520197,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "nugent_542_west_to_everson_north",
+          "to": "everson_north",
+          "at": 41.6298973587551,
+          "entry": 88.56482430261423,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "lynden_west",
+          "at": 15542.733,
+          "entry": 12880,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "hannegan_high_lynden",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 20305.2,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_west_to_everson_north",
+          "at": 75320.20983520197,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "nugent_542_west_to_everson_north",
+          "to": "everson_north",
+          "at": 41.6298973587551,
+          "entry": 88.56482430261423,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "nugent_everson_north_to_542_west",
+          "at": 95.71999905066386,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "nugent_everson_north_to_542_west",
+          "to": "baker_stjoe",
+          "at": 58.79814706388264,
+          "entry": 75387.93339110143,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_nb_entry",
+          "at": 91296.88235791982,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "at": 526.450519921606,
+          "entry": 112.52790494097069,
+          "physical": true
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_nb_exit",
+          "at": 1289.0910780042882,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "meridian_i5_nb_exit",
+          "to": "lynden_vgh",
+          "at": 612.1765811799976,
+          "entry": 187.8444444445343,
+          "physical": true
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "guide_sr539",
+          "at": 410.8111111111321,
+          "entry": 0,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_west",
+          "at": 19895.2,
+          "entry": 0,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 20305.2,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": []
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "sr9_to_sr20",
+          "at": 38458.12300698517,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sr9_to_sr20",
+          "to": "skagit_sr20",
+          "at": 89.67247589359536,
+          "entry": 41.459094556146965,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": []
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "sr20_to_sr9",
+          "at": 34.932614676024244,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sr20_to_sr9",
+          "to": "nooksack_sr9",
+          "at": 90.13118934930758,
+          "entry": 38447.21635362492,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "deming_nooksack_sr9_to_542_east",
+          "at": 1155.9750936089565,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "deming_nooksack_sr9_to_542_east",
+          "to": "baker_stjoe",
+          "at": 75.17169505180118,
+          "entry": 67926.66809855656,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "at": 91413.60570639247,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "at": 235.67008198708376,
+          "entry": 417.3514629517345,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kelly_rd",
+          "at": 79371.979,
+          "entry": 0.074,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "at": 0.074,
+          "entry": 79371.979,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "at": 77087.71259884919,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "at": 156.6165504600083,
+          "entry": 136.62777033242307,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "at": 13260,
+          "entry": 5281.6005342181925,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 410.8111111111321,
+          "physical": true
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "at": 13.528663972335785,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "at": 538.0764261042877,
+          "entry": 1287.9348014889022,
+          "physical": true
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "sunset_i5_sb_exit",
+          "at": 0.2563633955050545,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_exit",
+          "to": "baker_stjoe",
+          "at": 430.43975237531436,
+          "entry": 91493.6546182165,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "nugent_542_west_to_everson_north",
+          "at": 75320.20983520197,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "nugent_542_west_to_everson_north",
+          "to": "everson_north",
+          "at": 41.6298973587551,
+          "entry": 88.56482430261423,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "nugent_everson_north_to_542_west",
+          "at": 95.71999905066386,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "nugent_everson_north_to_542_west",
+          "to": "baker_stjoe",
+          "at": 58.79814706388264,
+          "entry": 75387.93339110143,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_nb_entry",
+          "at": 91296.88235791982,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_nb_entry",
+          "to": "i5_north_peacearch",
+          "at": 526.450519921606,
+          "entry": 112.52790494097069,
+          "physical": true
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "meridian_i5_nb_exit",
+          "at": 1289.0910780042882,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "meridian_i5_nb_exit",
+          "to": "lynden_vgh",
+          "at": 612.1765811799976,
+          "entry": 187.8444444445343,
+          "physical": true
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "guide_sr539",
+          "at": 410.8111111111321,
+          "entry": 0,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_west",
+          "at": 19895.2,
+          "entry": 0,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_nooksack_vgh",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 20305.2,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": []
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "sr9_to_sr20",
+          "at": 38458.12300698517,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sr9_to_sr20",
+          "to": "skagit_sr20",
+          "at": 89.67247589359536,
+          "entry": 41.459094556146965,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": []
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "sr20_to_sr9",
+          "at": 34.932614676024244,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sr20_to_sr9",
+          "to": "nooksack_sr9",
+          "at": 90.13118934930758,
+          "entry": 38447.21635362492,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "deming_nooksack_sr9_to_542_east",
+          "at": 1155.9750936089565,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "deming_nooksack_sr9_to_542_east",
+          "to": "baker_stjoe",
+          "at": 75.17169505180118,
+          "entry": 67926.66809855656,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_skagit_harbor",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "at": 91413.60570639247,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "at": 235.67008198708376,
+          "entry": 417.3514629517345,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kelly_rd",
+          "at": 79371.979,
+          "entry": 0.074,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "at": 0.074,
+          "entry": 79371.979,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "at": 77087.71259884919,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "at": 156.6165504600083,
+          "entry": 136.62777033242307,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "at": 13260,
+          "entry": 5281.6005342181925,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "flood_grid_stjoe",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 410.8111111111321,
+          "physical": true
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "at": 13.528663972335785,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "at": 538.0764261042877,
+          "entry": 1287.9348014889022,
+          "physical": true
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "sunset_i5_sb_exit",
+          "at": 0.2563633955050545,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_exit",
+          "to": "baker_stjoe",
+          "at": 430.43975237531436,
+          "entry": 91493.6546182165,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_glacier_cutoff",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": []
+    },
+    {
+      "mission": "storm_glacier_cutoff",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_glacier_cutoff",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": []
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "sumas_abbotsford",
+          "at": 21200,
+          "entry": 17222.42200176426,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "sumas_abbotsford",
+          "to": "sumas_north",
+          "at": 17222.42200176426,
+          "entry": 21200,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "everson_north",
+          "at": 10295.458,
+          "entry": 10295.458,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "lynden_west",
+          "at": 15542.733,
+          "entry": 12880,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 20305.2,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kelly_rd",
+          "at": 79371.979,
+          "entry": 0.074,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "at": 0.074,
+          "entry": 79371.979,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "at": 77087.71259884919,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "at": 156.6165504600083,
+          "entry": 136.62777033242307,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "at": 13260,
+          "entry": 5281.6005342181925,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 410.8111111111321,
+          "physical": true
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "at": 13.528663972335785,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "at": 538.0764261042877,
+          "entry": 1287.9348014889022,
+          "physical": true
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "sunset_i5_sb_exit",
+          "at": 0.2563633955050545,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_exit",
+          "to": "baker_stjoe",
+          "at": 430.43975237531436,
+          "entry": 91493.6546182165,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "at": 91413.60570639247,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "at": 235.67008198708376,
+          "entry": 417.3514629517345,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "sunset_i5_nb_exit",
+          "at": 687.4234479531333,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_nb_exit",
+          "to": "baker_stjoe",
+          "at": 313.5408801295936,
+          "entry": 91296.88235791982,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "deming_542_west_to_nooksack_sr9",
+          "at": 67942.96296296285,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "deming_542_west_to_nooksack_sr9",
+          "to": "nooksack_sr9",
+          "at": 84.19211304307449,
+          "entry": 1143.5235464305338,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "sr9_to_sr20",
+          "at": 38458.12300698517,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sr9_to_sr20",
+          "to": "skagit_sr20",
+          "at": 89.67247589359536,
+          "entry": 41.459094556146965,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "burlington_i5_nb_entry_from_west",
+          "at": 8804.344897467934,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "burlington_i5_nb_entry_from_west",
+          "to": "harborview_i5",
+          "at": 620.2349398646401,
+          "entry": 39951.03673143854,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_point_roberts",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": []
+    },
+    {
+      "mission": "storm_point_roberts",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_glacier_cutoff",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": []
+    },
+    {
+      "mission": "storm_glacier_cutoff",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_glacier_cutoff",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": []
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "sumas_abbotsford",
+          "at": 21200,
+          "entry": 17222.42200176426,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "sumas_abbotsford",
+          "to": "sumas_north",
+          "at": 17222.42200176426,
+          "entry": 21200,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "sumas_north",
+          "to": "everson_north",
+          "at": 10295.458,
+          "entry": 10295.458,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "everson_north",
+          "to": "lynden_west",
+          "at": 15542.733,
+          "entry": 12880,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_prairie_abby",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "lynden_west",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 20305.2,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "kelly_rd",
+          "at": 79371.979,
+          "entry": 0.074,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "kelly_rd",
+          "to": "baker_stjoe",
+          "at": 0.074,
+          "entry": 79371.979,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "smith_542_west_to_smith_rd",
+          "at": 77087.71259884919,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "smith_542_west_to_smith_rd",
+          "to": "smith_rd",
+          "at": 156.6165504600083,
+          "entry": 136.62777033242307,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "smith_rd",
+          "to": "guide_sr539",
+          "at": 13260,
+          "entry": 5281.6005342181925,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_columbus",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "guide_sr539",
+          "to": "lynden_vgh",
+          "at": 0,
+          "entry": 410.8111111111321,
+          "physical": true
+        },
+        {
+          "from": "lynden_vgh",
+          "to": "meridian_i5_sb_entry",
+          "at": 13.528663972335785,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "meridian_i5_sb_entry",
+          "to": "i5_north_peacearch",
+          "at": 538.0764261042877,
+          "entry": 1287.9348014889022,
+          "physical": true
+        },
+        {
+          "from": "i5_north_peacearch",
+          "to": "sunset_i5_sb_exit",
+          "at": 0.2563633955050545,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_exit",
+          "to": "baker_stjoe",
+          "at": 430.43975237531436,
+          "entry": 91493.6546182165,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "sunset_i5_sb_entry_loop",
+          "at": 91413.60570639247,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_sb_entry_loop",
+          "to": "harborview_i5",
+          "at": 235.67008198708376,
+          "entry": 417.3514629517345,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 2,
+      "toLeg": 3,
+      "route": [
+        {
+          "from": "harborview_i5",
+          "to": "sunset_i5_nb_exit",
+          "at": 687.4234479531333,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sunset_i5_nb_exit",
+          "to": "baker_stjoe",
+          "at": 313.5408801295936,
+          "entry": 91296.88235791982,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 3,
+      "toLeg": 4,
+      "route": [
+        {
+          "from": "baker_stjoe",
+          "to": "deming_542_west_to_nooksack_sr9",
+          "at": 67942.96296296285,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "deming_542_west_to_nooksack_sr9",
+          "to": "nooksack_sr9",
+          "at": 84.19211304307449,
+          "entry": 1143.5235464305338,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 4,
+      "toLeg": 5,
+      "route": [
+        {
+          "from": "nooksack_sr9",
+          "to": "sr9_to_sr20",
+          "at": 38458.12300698517,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "sr9_to_sr20",
+          "to": "skagit_sr20",
+          "at": 89.67247589359536,
+          "entry": 41.459094556146965,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_i5_slide",
+      "fromLeg": 5,
+      "toLeg": 6,
+      "route": [
+        {
+          "from": "skagit_sr20",
+          "to": "burlington_i5_nb_entry_from_west",
+          "at": 8804.344897467934,
+          "entry": 0,
+          "physical": true
+        },
+        {
+          "from": "burlington_i5_nb_entry_from_west",
+          "to": "harborview_i5",
+          "at": 620.2349398646401,
+          "entry": 39951.03673143854,
+          "physical": true
+        }
+      ]
+    },
+    {
+      "mission": "storm_point_roberts",
+      "fromLeg": 0,
+      "toLeg": 1,
+      "route": []
+    },
+    {
+      "mission": "storm_point_roberts",
+      "fromLeg": 1,
+      "toLeg": 2,
+      "route": []
+    }
+  ]
+}

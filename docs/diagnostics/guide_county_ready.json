@@ -1,0 +1,35 @@
+{
+  "note": "Prepared terminal repairs, not installed. Existing station indices and every previous sample preserved.",
+  "rows": [
+    {
+      "id": "smith_rd",
+      "node": 37132995,
+      "guideM": 5281.6005342181925,
+      "countyM": 13260,
+      "appendedSurveyedM": 16.186911100731972,
+      "appendedGameM": 20,
+      "previousStationsUnchanged": 663,
+      "endingHeightM": 56.20998664454518
+    },
+    {
+      "id": "kelly_rd",
+      "node": 37065746,
+      "guideM": 3659.0777777780186,
+      "countyM": 11660,
+      "appendedSurveyedM": 10.263445953883995,
+      "appendedGameM": 20,
+      "previousStationsUnchanged": 583,
+      "endingHeightM": 59.25
+    },
+    {
+      "id": "kline_rd",
+      "node": 37110728,
+      "guideM": 3258.3333333335963,
+      "countyM": 3400,
+      "appendedSurveyedM": 8.813968803551328,
+      "appendedGameM": 20,
+      "previousStationsUnchanged": 170,
+      "endingHeightM": 58.479166666669954
+    }
+  ]
+}

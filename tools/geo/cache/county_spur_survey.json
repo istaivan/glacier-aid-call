@@ -1,0 +1,392 @@
+{
+  "authority": [
+    "1 WSDOT State Highway Log (wsdot_mileposts.json)",
+    "2 OSM projected onto stage centreline",
+    "3 WA DoH Group A general export (membership + source lat/lon when present)",
+    "4 Douglas testimony for era/side/order",
+    "5 Water-district lists = membership only"
+  ],
+  "wsdot_endpoint_check": [
+    {
+      "stage": "smith_rd",
+      "label": "Smith @ 542",
+      "wsdot_mp": 8.86,
+      "projected_mp": 8.86,
+      "delta_mp": 0.0,
+      "dist_to_542_m": 1.3,
+      "pin": [
+        48.83209,
+        -122.30529
+      ]
+    },
+    {
+      "stage": "kelly_rd",
+      "label": "Kelly @ 542",
+      "wsdot_mp": 7.48,
+      "projected_mp": 7.47,
+      "delta_mp": -0.01,
+      "dist_to_542_m": 8.1,
+      "pin": [
+        48.81813,
+        -122.3271
+      ]
+    },
+    {
+      "stage": "noon_rd",
+      "label": "Noon @ 542",
+      "wsdot_mp": 3.8,
+      "projected_mp": 3.79,
+      "delta_mp": -0.01,
+      "dist_to_542_m": 12.3,
+      "pin": [
+        48.80335,
+        -122.3989
+      ]
+    },
+    {
+      "stage": "vanwyck_rd",
+      "label": "Van Wyck @ 542",
+      "wsdot_mp": 3.9,
+      "projected_mp": 3.94,
+      "delta_mp": 0.04,
+      "dist_to_542_m": 6.6,
+      "pin": [
+        48.80409,
+        -122.396
+      ]
+    },
+    {
+      "stage": "dewey_rd",
+      "label": "Dewey @ 542",
+      "wsdot_mp": 2.1,
+      "projected_mp": 2.1,
+      "delta_mp": 0.0,
+      "dist_to_542_m": 1.3,
+      "pin": [
+        48.78647,
+        -122.42524
+      ]
+    }
+  ],
+  "by_stage": {
+    "smith_rd": [
+      {
+        "name": "Fire Station #13 (E. Smith)",
+        "kind": "fire_station",
+        "lat": 48.8333275,
+        "lon": -122.3654293,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "fire_station",
+          "name": "Fire Station #13 (E. Smith)",
+          "operator": "Whatcom County Fire District 21 (North Whatcom Fire & Rescue)"
+        },
+        "proj": {
+          "f": 0.3334,
+          "s": 4420.0,
+          "dist_m": 52.3,
+          "side": -1,
+          "lat_m": -51.8,
+          "track_lat": 48.83286,
+          "track_lon": -122.36551,
+          "pin_lat": 48.833328,
+          "pin_lon": -122.365429
+        }
+      },
+      {
+        "name": "New Grounds",
+        "kind": "cafe",
+        "lat": 48.832714,
+        "lon": -122.37703,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "cafe",
+          "name": "New Grounds"
+        },
+        "proj": {
+          "f": 0.3968,
+          "s": 5260.0,
+          "dist_m": 33.1,
+          "side": 1,
+          "lat_m": 32.7,
+          "track_lat": 48.83301,
+          "track_lon": -122.37698,
+          "pin_lat": 48.832714,
+          "pin_lon": -122.37703
+        }
+      },
+      {
+        "name": "Martin's Automotive And Mufflers",
+        "kind": "car_repair",
+        "lat": 48.830201,
+        "lon": -122.485139,
+        "source": "OSM Overpass",
+        "tags": {
+          "name": "Martin's Automotive And Mufflers",
+          "shop": "car_repair"
+        },
+        "proj": {
+          "f": 0.9957,
+          "s": 13200.0,
+          "dist_m": 349.1,
+          "side": 1,
+          "lat_m": 347.0,
+          "track_lat": 48.83334,
+          "track_lon": -122.48522,
+          "pin_lat": 48.830201,
+          "pin_lon": -122.485139
+        }
+      },
+      {
+        "name": "",
+        "kind": "convenience",
+        "lat": 48.8330339,
+        "lon": -122.485176,
+        "source": "OSM Overpass",
+        "tags": {
+          "shop": "convenience"
+        },
+        "proj": {
+          "f": 0.9957,
+          "s": 13200.0,
+          "dist_m": 34.2,
+          "side": 1,
+          "lat_m": 33.8,
+          "track_lat": 48.83334,
+          "track_lon": -122.48522,
+          "pin_lat": 48.833034,
+          "pin_lon": -122.485176
+        }
+      },
+      {
+        "name": "",
+        "kind": "fuel",
+        "lat": 48.8330292,
+        "lon": -122.4854676,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "fuel"
+        },
+        "proj": {
+          "f": 0.9973,
+          "s": 13220.0,
+          "dist_m": 34.6,
+          "side": 1,
+          "lat_m": 34.4,
+          "track_lat": 48.83334,
+          "track_lon": -122.48549,
+          "pin_lat": 48.833029,
+          "pin_lon": -122.485468
+        }
+      },
+      {
+        "name": "Sonny & Jim's Barber Shop",
+        "kind": "hairdresser",
+        "lat": 48.8337682,
+        "lon": -122.4863442,
+        "source": "OSM Overpass",
+        "tags": {
+          "name": "Sonny & Jim's Barber Shop",
+          "shop": "hairdresser"
+        },
+        "proj": {
+          "f": 0.9988,
+          "s": 13240.0,
+          "dist_m": 63.5,
+          "side": -1,
+          "lat_m": -47.3,
+          "track_lat": 48.83334,
+          "track_lon": -122.48577,
+          "pin_lat": 48.833768,
+          "pin_lon": -122.486344
+        }
+      }
+    ],
+    "noon_rd": [],
+    "kelly_rd": [
+      {
+        "name": "Harmony School",
+        "kind": "school",
+        "lat": 48.8220574,
+        "lon": -122.3773854,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "school",
+          "name": "Harmony School"
+        },
+        "proj": {
+          "f": 0.3159,
+          "s": 3680.0,
+          "dist_m": 398.9,
+          "side": -1,
+          "lat_m": -396.6,
+          "track_lat": 48.81847,
+          "track_lon": -122.3773,
+          "pin_lat": 48.822057,
+          "pin_lon": -122.377385
+        }
+      },
+      {
+        "name": "Franz",
+        "kind": "bakery",
+        "lat": 48.8190538,
+        "lon": -122.4830415,
+        "source": "OSM Overpass",
+        "tags": {
+          "name": "Franz",
+          "shop": "bakery"
+        },
+        "proj": {
+          "f": 0.982,
+          "s": 11440.0,
+          "dist_m": 36.0,
+          "side": -1,
+          "lat_m": -34.9,
+          "track_lat": 48.81874,
+          "track_lon": -122.48316,
+          "pin_lat": 48.819054,
+          "pin_lon": -122.483041
+        }
+      },
+      {
+        "name": "Penny Pinchers Estate Clearence",
+        "kind": "antiques",
+        "lat": 48.8186331,
+        "lon": -122.4853568,
+        "source": "OSM Overpass",
+        "tags": {
+          "name": "Penny Pinchers Estate Clearence",
+          "shop": "antiques"
+        },
+        "proj": {
+          "f": 0.9957,
+          "s": 11600.0,
+          "dist_m": 14.2,
+          "side": 1,
+          "lat_m": 14.1,
+          "track_lat": 48.81876,
+          "track_lon": -122.48534,
+          "pin_lat": 48.818633,
+          "pin_lon": -122.485357
+        }
+      }
+    ],
+    "kline_rd": [],
+    "vanwyck_rd": [],
+    "dewey_rd": [],
+    "hemmi_rd": [
+      {
+        "name": "Fire Station #69 (Laurel)",
+        "kind": "fire_station",
+        "lat": 48.8595974,
+        "lon": -122.484647,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "fire_station",
+          "name": "Fire Station #69 (Laurel)",
+          "operator": "Whatcom Fire District 21 (North Whatcom Fire & Rescue)"
+        },
+        "proj": {
+          "f": 0.9934,
+          "s": 10040.0,
+          "dist_m": 315.0,
+          "side": 1,
+          "lat_m": 312.6,
+          "track_lat": 48.86242,
+          "track_lon": -122.48502,
+          "pin_lat": 48.859597,
+          "pin_lon": -122.484647
+        }
+      },
+      {
+        "name": "Meridian High School",
+        "kind": "school",
+        "lat": 48.8563367,
+        "lon": -122.491023,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "school",
+          "name": "Meridian High School",
+          "operator": "Meridian School District 505"
+        },
+        "proj": {
+          "f": 0.9993,
+          "s": 10100.0,
+          "dist_m": 774.5,
+          "side": 1,
+          "lat_m": 671.3,
+          "track_lat": 48.86241,
+          "track_lon": -122.48584,
+          "pin_lat": 48.856337,
+          "pin_lon": -122.491023
+        }
+      },
+      {
+        "name": "",
+        "kind": "fuel",
+        "lat": 48.8560223,
+        "lon": -122.4867872,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "fuel"
+        },
+        "proj": {
+          "f": 0.9993,
+          "s": 10100.0,
+          "dist_m": 713.7,
+          "side": 1,
+          "lat_m": 706.1,
+          "track_lat": 48.86241,
+          "track_lon": -122.48584,
+          "pin_lat": 48.856022,
+          "pin_lon": -122.486787
+        }
+      },
+      {
+        "name": "",
+        "kind": "fuel",
+        "lat": 48.8556446,
+        "lon": -122.4864064,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "fuel"
+        },
+        "proj": {
+          "f": 0.9993,
+          "s": 10100.0,
+          "dist_m": 753.4,
+          "side": 1,
+          "lat_m": 747.8,
+          "track_lat": 48.86241,
+          "track_lon": -122.48584,
+          "pin_lat": 48.855645,
+          "pin_lon": -122.486406
+        }
+      },
+      {
+        "name": "Meridian Supermart",
+        "kind": "fuel",
+        "lat": 48.8556445,
+        "lon": -122.4866881,
+        "source": "OSM Overpass",
+        "tags": {
+          "amenity": "fuel",
+          "name": "Meridian Supermart"
+        },
+        "proj": {
+          "f": 0.9993,
+          "s": 10100.0,
+          "dist_m": 754.8,
+          "side": 1,
+          "lat_m": 747.9,
+          "track_lat": 48.86241,
+          "track_lon": -122.48584,
+          "pin_lat": 48.855644,
+          "pin_lon": -122.486688
+        }
+      }
+    ]
+  },
+  "doh_group_a_count": 0,
+  "osm_pin_count": 200
+}

@@ -1,0 +1,183 @@
+PATHING AUDIT  2026-09-17T02:26:42.896Z
+missions: 49   stages: 30
+
+transport_glacier  (1 leg)
+  ok
+
+response_glacier  (1 leg)
+  ok
+
+air_glacier_harborview  (2 legs)
+  ok
+
+transport_stjoe  (1 leg)
+  ok
+
+hannegan_high_sumas  (6 legs)
+  ok
+
+hannegan_high_lynden  (7 legs)
+  ok
+
+flood_nooksack_vgh  (7 legs)
+  ok
+
+flood_skagit_harbor  (7 legs)
+  ok
+
+flood_grid_stjoe  (7 legs)
+  ok
+
+storm_glacier_cutoff  (4 legs)
+  ok
+
+storm_prairie_abby  (7 legs)
+  ok
+
+storm_i5_slide  (7 legs)
+  ok
+
+storm_point_roberts  (3 legs)
+  ok
+
+united_sr9  (1 leg)
+  ok
+
+united_response  (1 leg)
+  ok
+
+sr9_return  (1 leg)
+  ok
+
+united_sr20  (1 leg)
+  ok
+
+skagit_valley_sr20  (1 leg)
+  ok
+
+whidbey_sr20  (1 leg)
+  ok
+
+chuckanut_stjoe  (1 leg)
+  ok
+
+whatcom_lakes_stjoe  (1 leg)
+  ok
+
+skagit_valley_i5  (1 leg)
+  ok
+
+harborview_north  (1 leg)
+  ok
+
+harborview_south  (1 leg)
+  ok
+
+harborview_return  (1 leg)
+  ok
+
+vip_peacearch  (1 leg)
+  ok
+
+peacearch_return  (1 leg)
+  ok
+
+vip_point_roberts  (1 leg)
+  ok
+
+air_point_roberts  (1 leg)
+  ok
+
+vip_point_roberts_stjoe  (1 leg)
+  ok
+
+vip_fraser  (1 leg)
+  ok
+
+fraser_return  (1 leg)
+  ok
+
+vip_lynden  (1 leg)
+  ok
+
+lynden_vgh_return  (1 leg)
+  ok
+
+vip_guide_direct  (1 leg)
+  ok
+
+vip_sumas_kendall  (1 leg)
+  ok
+
+vip_sumas_polerd  (1 leg)
+  ok
+
+vip_everson_north  (1 leg)
+  ok
+
+everson_return  (1 leg)
+  ok
+
+vip_sumas_north  (1 leg)
+  ok
+
+sumas_return  (1 leg)
+  ok
+
+vip_lynden_west  (1 leg)
+  ok
+
+lynden_west_return  (1 leg)
+  ok
+
+vip_axton_i5  (1 leg)
+  ok
+
+axton_return  (1 leg)
+  ok
+
+vip_polerd_i5  (1 leg)
+  ok
+
+polerd_return  (1 leg)
+  ok
+
+vip_i5_peacearch  (1 leg)
+  ok
+
+i5_south_return  (1 leg)
+  ok
+
+-- destination reachability (declared stage hosts the dest) --
+  warn  transport_glacier: 'GLACIER FIRE HALL' is not a pad or stage-dest on 'baker_stjoe' — a run displaced onto another track has nothing to steer to
+  warn  air_glacier_harborview: 'HARBORVIEW MEDICAL CENTER' is not a pad or stage-dest on 'baker_stjoe' — a run displaced onto another track has nothing to steer to
+  warn  hannegan_high_sumas: 'ABBOTSFORD REGIONAL' is not a pad or stage-dest on 'baker_stjoe' — a run displaced onto another track has nothing to steer to
+  warn  hannegan_high_lynden: 'VANCOUVER GENERAL' is not a pad or stage-dest on 'baker_stjoe' — a run displaced onto another track has nothing to steer to
+  warn  flood_nooksack_vgh: 'VANCOUVER GENERAL' is not a pad or stage-dest on 'baker_stjoe' — a run displaced onto another track has nothing to steer to
+  warn  flood_skagit_harbor: 'HARBORVIEW MEDICAL CENTER' is not a pad or stage-dest on 'nooksack_sr9' — a run displaced onto another track has nothing to steer to
+  warn  storm_prairie_abby: 'VANCOUVER GENERAL' is not a pad or stage-dest on 'sumas_north' — a run displaced onto another track has nothing to steer to
+  warn  storm_i5_slide: 'HARBORVIEW MEDICAL CENTER' is not a pad or stage-dest on 'baker_stjoe' — a run displaced onto another track has nothing to steer to
+  warn  storm_point_roberts: 'POINT ROBERTS STATION' is not a pad or stage-dest on 'point_roberts_vgh' — a run displaced onto another track has nothing to steer to
+  warn  sr9_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'nooksack_sr9' — a run displaced onto another track has nothing to steer to
+  warn  skagit_valley_sr20: 'SKAGIT VALLEY HOSPITAL' is not a pad or stage-dest on 'skagit_sr20' — a run displaced onto another track has nothing to steer to
+  warn  chuckanut_stjoe: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'chuckanut_sr11' — a run displaced onto another track has nothing to steer to
+  warn  whatcom_lakes_stjoe: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'whatcom_lakes' — a run displaced onto another track has nothing to steer to
+  warn  harborview_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'harborview_i5' — a run displaced onto another track has nothing to steer to
+  warn  peacearch_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'peacearch_vgh' — a run displaced onto another track has nothing to steer to
+  warn  vip_point_roberts_stjoe: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'peacearch_vgh' — a run displaced onto another track has nothing to steer to
+  warn  lynden_vgh_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'lynden_vgh' — a run displaced onto another track has nothing to steer to
+  warn  vip_everson_north: 'VANCOUVER GENERAL' is not a pad or stage-dest on 'everson_north' — a run displaced onto another track has nothing to steer to
+  warn  everson_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'everson_north' — a run displaced onto another track has nothing to steer to
+  warn  vip_sumas_north: 'ABBOTSFORD REGIONAL' is not a pad or stage-dest on 'sumas_north' — a run displaced onto another track has nothing to steer to
+  warn  sumas_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'sumas_north' — a run displaced onto another track has nothing to steer to
+  warn  vip_lynden_west: 'VANCOUVER GENERAL' is not a pad or stage-dest on 'lynden_west' — a run displaced onto another track has nothing to steer to
+  warn  lynden_west_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'lynden_west' — a run displaced onto another track has nothing to steer to
+  warn  vip_axton_i5: 'VANCOUVER GENERAL' is not a pad or stage-dest on 'axton_west' — a run displaced onto another track has nothing to steer to
+  warn  axton_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'axton_west' — a run displaced onto another track has nothing to steer to
+  warn  vip_polerd_i5: 'VANCOUVER GENERAL' is not a pad or stage-dest on 'polerd_west' — a run displaced onto another track has nothing to steer to
+  warn  polerd_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'polerd_west' — a run displaced onto another track has nothing to steer to
+  warn  vip_i5_peacearch: 'VANCOUVER GENERAL' is not a pad or stage-dest on 'i5_north_peacearch' — a run displaced onto another track has nothing to steer to
+  warn  i5_south_return: 'PEACEHEALTH ST JOSEPH' is not a pad or stage-dest on 'i5_north_peacearch' — a run displaced onto another track has nothing to steer to
+
+============================================================
+FAIL 0   warn 29

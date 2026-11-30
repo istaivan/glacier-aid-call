@@ -1,0 +1,35 @@
+Packaging Glacier Aid Call v7.32 (itch + FULL + ARCHIVE_FULL)
+  stream DEFLATE level=6  (equal quality, lower peak — LOW_RAM_SHIP_PLAYBOOK)
+  free RAM ≈ 9.68 GB
+Road data inventory: 77 shipped datasets
+Code-lines inventory (every version bump → ROADMAP.md):
+Splash tally: 78,802 programming/header lines + 582 HTML/CSS; 146 files
+LOC inventory → ROADMAP.md  core=289,773  grand=382,204  v7.32
+Version agreement:
+  aid_kernel.c AC_VERSION = 732 (want 732)
+  kernel.js twin ac_version = 732 (want 732)
+  UE5 kernel is byte-identical = True (86583 vs 86583 bytes)
+Harnesses: SKIPPED (--skip-harness)
+ITCH: 223 files
+  glacier-aid-call-v7_32-itch.zip.partial: 223 entries, 459.6 MB, backslash=0
+    index@root=True
+    wasm=True
+    three=True
+    font=True
+    music=85
+    data=77
+    case audit=clean
+    VERSION=7.32
+    VERIFY OK
+FULL: 470 files
+  glacier-aid-call-v7_32_FULL.zip.partial: 470 entries, 463.0 MB, backslash=0
+    ue5 source files=9
+    UE5 payload complete — the same aid_kernel.c compiles on all four targets
+    VERIFY OK
+ARCHIVE: 876 files
+  glacier-aid-call-v7_32_ARCHIVE_FULL.zip.partial: 876 entries, 507.3 MB, backslash=0
+    ue5 source files=9
+    UE5 payload complete — the same aid_kernel.c compiles on all four targets
+    VERIFY OK
+DELIVERY OK: itch, full, archive for v7.32
+  reminder: node tools/probe_browser.mjs   (real browser + console gate — run it ALONE, before packaging)

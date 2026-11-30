@@ -1,0 +1,31 @@
+Large text extract for Claude / 3D modeling pipeline – Glacier Aid Call northern diversion routesPrimary diversion: North off SR 542 at Kendall onto SR 547 (“the Kendall–Sumas connector”)At the community of Kendall (Whatcom County), SR 542 (Mount Baker Highway) meets SR 547 at a modern roundabout. This is the key northern diversion for theoretical Aid Calls that leave the Mount Baker corridor and head for Canadian border crossings and ultimately Vancouver General Hospital.SR 547 is a short, rural 10.79-mile (17.36 km) two-lane state highway that runs northwest from the Kendall roundabout to a signalized junction with SR 9 in the town of Sumas. It was designated in 1984 but follows an older alignment that roughly paralleled a former Chicago, Milwaukee, St. Paul and Pacific Railroad grade. Scenery is classic northern Whatcom County: rolling farmland, scattered homes, foothills of Sumas Mountain, patches of forest, and open fields. Key waypoints northbound:Immediately north of the SR 542 roundabout: Kendall Road, passing Kendall Elementary School.
+Crosses Kendall Creek into the small community of Balford.
+Continues past the former Baker’s Edge Golf Course site, Peaceful Valley, and Columbia.
+Becomes Reese Hill Road while traversing the northern foothills of Sumas Mountain.
+Transitions to Hillview Road / Sumas Road, then Rock Road and Front Street.
+Crosses the Sumas River and enters the town of Sumas.
+Terminates at SR 9 (Cherry Street) in Sumas, only about 0.67 miles south of the Canada–U.S. border.
+
+Landmark – Holy Smoke a Tavern (historical)
+Located at approximately 8794 Kendall Road (on SR 547). Originally built in 1910 as St. Peter Catholic Church (after an earlier church on Heady Road burned in 1908). The congregation moved to a new building on Mount Baker Highway west of Kendall in 1972. Local resident Joe Shearer later converted the old church into the Holy Smoke a Tavern. It changed hands several times (including a 2006 remodel) before North County Christ the King Church purchased the 5-acre property and began converting it back into a church. For game purposes this is a distinctive roadside landmark on the early stretch of SR 547 — a former church/tavern building with rural character that can serve as a visual or narrative beat on the diversion.From Sumas into Canada
+From the SR 547 / SR 9 junction, continue north a short distance on SR 9 to the Sumas–Huntingdon border crossing (open 24 hours). Crossing into British Columbia puts the player on Highway 11 in Abbotsford. From Abbotsford the route continues west on the Trans-Canada Highway (Highway 1) through the Fraser Valley (Abbotsford → Chilliwack corridor if needed for longer permutations, then west toward Langley / Surrey) and into Metro Vancouver, ultimately reaching Vancouver General Hospital (899 West 12th Avenue, Vancouver).Related northern / western permutations for Aid Calls  SR 539 (Guide Meridian / “the Guide”) — The major straight north–south corridor. Begins at I-5 in Bellingham, runs due north as Meridian Street / Guide Meridian Road through farmland, Laurel, over Wiser Lake and the Nooksack River, through Lynden, and ends at the Lynden–Aldergrove border crossing. Becomes British Columbia Highway 13, which continues to Aldergrove and an interchange with Highway 1 east of Langley. From there it is a direct westbound run on Highway 1 into Vancouver and Vancouver General Hospital. This is the primary “from the east into Vancouver” approach mentioned.  
+SR 544 — Short east–west connector (≈8.9 miles) from a roundabout on SR 539 (Guide Meridian) near Lynden / Wiser Lake eastward through farmland to Everson and a junction with SR 9 in Nooksack. Useful for lateral moves between the Guide Meridian and the Sumas corridor.  
+Other border options — Sumas–Huntingdon (via SR 9 / Hwy 11 into Abbotsford) and Lynden–Aldergrove (via SR 539 / Hwy 13). Both feed into the Highway 1 corridor west toward Vancouver. Peace Arch / Pacific Highway (I-5 / Hwy 99) are farther west and not primary for the “east into Vancouver” routing.
+
+Overall Aid Call flavor for these northern diversions
+Rural two-lane roads with farm fields, occasional forest patches, small communities (Kendall, Peaceful Valley, Sumas, Lynden, Everson, Nooksack), former railroad grades, river crossings, and clear views of the Cascade foothills and Sumas Mountain. After the border the character shifts to Fraser Valley agricultural land, then denser suburban/commercial approaches through Abbotsford and the Highway 1 corridor into Metro Vancouver. Utility poles, older wood-frame buildings, and classic Pacific Northwest roadside character dominate the U.S. side; Canadian side adds metric signage, different highway standards, and denser development closer to Vancouver.This text block is ready for Claude to use as the authoritative route and landmark reference for 3D environment, road geometry, and narrative beats on the northern Canadian-bound Aid Calls.Supplemental reference JPEGs (AI-generated photorealistic views matching the routes and landmarks above)
+
+IMAGE DESCRIPTIONS
+GROK13-01: Holy Smoke a Tavern / former church building on Kendall Road (SR 547)  
+
+GROK 13-02: Approaching Sumas on SR 547 / Rock Road / Front Street  
+
+
+GROK 13-03: Typical mid-route stretch of SR 547 through farmland and foothills  
+
+GROK 13-04: Sumas–Huntingdon border crossing into Abbotsford BC  
+
+GROK 13-05: Highway 11 / Highway 1 corridor through Abbotsford toward Vancouver  
+
+GROK 13-06: Guide Meridian SR 539 looking north toward Lynden / Canadian border  
+

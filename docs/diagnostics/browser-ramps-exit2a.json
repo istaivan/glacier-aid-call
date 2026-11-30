@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "whatcom_lakes_stjoe",
+    "stage": "peacearch_vgh",
+    "distance": 37910.56541026788
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "routeIntent": [],
+  "checks": {
+    "intent": false,
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": false,
+    "ramps": true,
+    "rampSelection": "exit2a_hwy99_nb_exit_east,exit2a_hwy99_sb_exit_east,exit2a_hwy99_sb_entry_from_west,exit2a_hwy99_nb_entry_from_east",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 1
+  },
+  "skytrain": null,
+  "kernelVersion": 799
+}

@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\release-v7_32-full",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "transport_stjoe",
+    "stage": "baker_stjoe",
+    "distance": 17962.112955035936
+  },
+  "checks": {
+    "network": false,
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 5
+  },
+  "kernelVersion": 732
+}

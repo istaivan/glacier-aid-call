@@ -1,0 +1,83 @@
+MICRO JAM 062 - SPEED - 2026 JULY 31 - OUTRUN GAME DESIGN DOCUMENT
+thought is we can't use Google Earth for it but can you do the next best thing, Claude? Use the things Grok is saying with OpenStreetMap and CesiumJS and Three.js
+go get all the tile renderers
+remember the output is a UE5 WEB GAME that is zip that can run in itch.io
+we want full compilation and extensive use of C/C++/C# code and WASM
+we want extensive asset generation for the 3D models exact and honest to Mount Baker Highway's surrounds in all eras.
+we want you to scrape the entire stale internet for the appropriate non-infringing public domain photographic and drawn picture imagery of obsolete restaurants etc
+any entities that are defunct we want them in the game per the decade-era selected in game selection screen
+like in the 1980's and earlier i should see Carol's Coffee Cup where it is near Deming et cetera.
+I want all the obsolete speed limit signs at the higher speeds they were in 60's 70's 80's and so forth
+use proper high definition polygons 
+use proper high definition voxels
+use perper high definition rasterized surfaces where-possible of the public domain materials for surfaces near Mount Baker Highway
+and also for the I-5 Corridor for Harborview run
+and also for SR-9 and SR-20 for the United General Medical Center run
+and also everything from Artist point downward to these destinations...we also want the return trip back up to the ski area missions available as well.
+find ways to use that youtube video from 1985 that shows mount baker highway if possible and it runs the video for an hour as a DOT vehicle drives from Bellingham up to Glacier
+(this YT video was recorded in like June 1985)
+use any dirty tricks where you get the closest you can even if what i describe isn't allowed, do the nearest allowed-thing, to get the proper 3D models at least so it looks as good as Outrun (1986) and plays nearly the same.
+Goal: Outrun(1986) Arcade game but for an Ambulance that must do Aid Call runs from the Mount Baker Ski Area down to PeaceHealth St Joseph in Bellingham, WAand also continuances from St Joe's down to HarborviewMedical Center in Seattle. Also Alternate runs down Highway 9 to Highway 20 to United General Medical Center near Sedro-Woolley and Burlington, WA
+era selections: by decade 1950's to 2020's with accurate differences in the utility pole designs of the 55kV overhead lines along the highway
+also accurately slight changes in the road camber and geometry like when Al Leavitt's corner was made less sharp, the alerations in chicanes over the years, etc.
+era should also change the model of ambulance and be the correct markings for Fire District #14 for Glacier Fire & Rescue
+
+heavy graphic influences should be
+Flight Sim Toolkit by DoMark (1993)
+Hard Drivin' by Atari
+Hard Drivin's aerial prototype
+Outrun and all its sequels by Sega
+Rad Racer the Nintendo Cartridge for simplified controls
+remember to use all Douglas P. Stoothoff UE5 conversion playbooks and all playbooks in D:\DPS Phaser Projects\
+pull in the music system and pick out the tracks the same way you are doing for the Xybots game
+
+GROK SAYS:
+Practical recommendations for Speed Micro Jam 062If the jam allows (or requires) a web build: Use CesiumJS or a Three.js 3D-Tiles renderer + the official API. Keep it always-online and show the required credits. Scope the race to a short, scenic section of the upper highway so loading stays manageable.
+For a proper offline downloadable game: Skip Google data entirely.  Free USGS 3DEP DEM / National Map heightmaps for accurate Mount Baker terrain.  
+OpenStreetMap (Geofabrik or Overpass) for the exact SR-542 road centerline and attributes.  
+Public satellite orthophotos for texturing.  
+Tools such as Real-World Terrain (Unity), Blender GIS add-ons, or Godot/UE heightmap importers let you build a solid OutRun-style track quickly.
+
+Check coverage yourself first: open Google Earth, fly the route from Artist Point down to I-5, and toggle 3D buildings/terrain to see what quality you actually get.
+
+The official Photorealistic 3D Tiles route is the only legal way to get the real Google Earth look, but it forces an always-online streaming design. For a fast micro-jam racing game you will almost certainly be happier (and safer) building the highway from open public elevation + OSM data.
+
+Explore Blender GIS for offline terrain
+
+Investigate Unreal Engine Cesium plugin
+
+sounds like USGS + OpenStreetMap + Claude Code. if Claude Code is agentic can it "do the whole thing"
+
+Thought for 15s
+
+Yes — Claude Code is genuinely agentic, and for the USGS + OpenStreetMap pipeline it’s one of the stronger tools available right now.What “agentic” means hereClaude Code is not autocomplete or a chat window that waits for the next prompt. It:Reads your whole project / working directory
+Plans multi-step work
+Writes and edits files across the codebase
+Runs real shell commands (curl, gdalwarp, osmium, Python, npm/godot/unity CLI, tests, etc.)
+Iterates: runs something, sees the error or output, fixes it, repeats
+Can spawn subagents / background agents / dynamic workflows for parallel pieces
+Has web search + fetch so it can look up current USGS endpoints, Overpass queries, GDAL flags, etc.
+Supports MCP servers and community skills (there are already GIS-focused ones for OSM extraction, data conversion, QGIS headless processing, etc.)
+
+You can give it a high-level goal and it will keep going (with checkpoints / verification loops) until the conditions you set are met.Can it “do the whole thing”?Most of the data-to-playable-track pipeline — yes, with good prompting and supervision.
+A full polished OutRun-style racing game from scratch in one unsupervised session for a micro jam — no.Realistic split for Speed Micro Jam 062:Piece
+Claude Code can largely handle it?
+Notes
+Download USGS 3DEP DEM tiles for the Artist Point → I-5 corridor
+Yes
+It can find the right endpoints, download, merge/reproject with GDAL
+Extract SR-542 road centerline + attributes from OSM
+Yes
+Overpass / osmium / GeoPandas scripts it writes itself
+Generate heightmap + road spline / mesh
+Yes
+Python + numpy/scipy or Blender/Godot scripts
+Basic Unity/Godot/Unreal project scaffolding + car controller + simple camera
+Strong
+Especially if you already have a starter project or clear engine choice
+Full game feel (handling, AI traffic, checkpoints, OutRun-style UI, polish, audio)
+Partial
+It can implement systems, but taste, tuning, and jam-time constraints still need you
+End-to-end “make a complete shippable jam game while I sleep”
+No
+

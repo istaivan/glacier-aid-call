@@ -1,0 +1,2451 @@
+{
+  "stage": "harborview_i5",
+  "source": "Washington State Department of Transportation \u2014 Washington State Bridge Inventory System (WSBIS), State Bridge Structures (On). Public open data.",
+  "applied": [
+    {
+      "name": "NBCD-7TH RAMP BR",
+      "number": "  5/545N-E",
+      "mp": 165.25,
+      "length_ft": 672.0,
+      "min_vert_under_ft": 1410,
+      "i0": 7221,
+      "i1": 7233,
+      "length_m": 260.0,
+      "mp_span": [
+        165.26,
+        165.11
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SB VIADUCT   STA 2195",
+      "number": "  5/545W",
+      "mp": 165.31,
+      "length_ft": 807.0,
+      "min_vert_under_ft": 2306,
+      "i0": 7221,
+      "i1": 7234,
+      "length_m": 280.0,
+      "mp_span": [
+        165.26,
+        165.1
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "EXP OVER JAMES & CHERRY",
+      "number": "  5/545R",
+      "mp": 165.32,
+      "length_ft": 672.0,
+      "min_vert_under_ft": 2102,
+      "i0": 7221,
+      "i1": 7233,
+      "length_m": 260.0,
+      "mp_span": [
+        165.26,
+        165.11
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "NB VIADUCT   STA 2195",
+      "number": "  5/545E",
+      "mp": 165.32,
+      "length_ft": 4724.0,
+      "min_vert_under_ft": 1408,
+      "i0": 7158,
+      "i1": 7233,
+      "length_m": 1520.0,
+      "mp_span": [
+        166.04,
+        165.11
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-SENECA RAMP OVER I-5 SB",
+      "number": "  5/545N-W",
+      "mp": 165.33,
+      "length_ft": 971.5,
+      "min_vert_under_ft": 1503,
+      "i0": 7206,
+      "i1": 7222,
+      "length_m": 340.0,
+      "mp_span": [
+        165.45,
+        165.25
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SPRING ST RAMP OVER SBCD",
+      "number": "  5/547E-S",
+      "mp": 165.45,
+      "length_ft": 176.0,
+      "min_vert_under_ft": 1804,
+      "i0": 7207,
+      "i1": 7210,
+      "length_m": 80.0,
+      "mp_span": [
+        165.44,
+        165.4
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "NBCD RAMP BR",
+      "number": "  5/539NCD",
+      "mp": 165.63,
+      "length_ft": 151.0,
+      "min_vert_under_ft": 0,
+      "i0": 7190,
+      "i1": 7192,
+      "length_m": 60.0,
+      "mp_span": [
+        165.65,
+        165.62
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SBCD OVER DEARBORN ST",
+      "number": "  5/542SCD",
+      "mp": 165.63,
+      "length_ft": 216.0,
+      "min_vert_under_ft": 2106,
+      "i0": 7189,
+      "i1": 7192,
+      "length_m": 80.0,
+      "mp_span": [
+        165.66,
+        165.62
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SBCD OVER KING-JACKSON",
+      "number": "  5/543SCD",
+      "mp": 165.63,
+      "length_ft": 709.0,
+      "min_vert_under_ft": 1710,
+      "i0": 7185,
+      "i1": 7196,
+      "length_m": 240.0,
+      "mp_span": [
+        165.71,
+        165.57
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SBCD VIADUCT  STA 2195",
+      "number": "  5/545SCD",
+      "mp": 165.63,
+      "length_ft": 806.0,
+      "min_vert_under_ft": 1604,
+      "i0": 7221,
+      "i1": 7234,
+      "length_m": 280.0,
+      "mp_span": [
+        165.26,
+        165.1
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SBCD VIADUCT STA 2133",
+      "number": "  5/539SCD",
+      "mp": 165.63,
+      "length_ft": 729.0,
+      "min_vert_under_ft": 0,
+      "i0": 7185,
+      "i1": 7196,
+      "length_m": 240.0,
+      "mp_span": [
+        165.71,
+        165.57
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DEARBORN-N RAMP",
+      "number": "  5/542E-N",
+      "mp": 165.67,
+      "length_ft": 749.0,
+      "min_vert_under_ft": 1705,
+      "i0": 7182,
+      "i1": 7193,
+      "length_m": 240.0,
+      "mp_span": [
+        165.75,
+        165.61
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "UNIV-N RAMP OVER I-5 SB",
+      "number": "  5/549E-N",
+      "mp": 165.97,
+      "length_ft": 630.3,
+      "min_vert_under_ft": 1510,
+      "i0": 7189,
+      "i1": 7199,
+      "length_m": 220.0,
+      "mp_span": [
+        165.66,
+        165.53
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "YALE ST RAMP",
+      "number": "  5/553E-S",
+      "mp": 166.15,
+      "length_ft": 61.5,
+      "min_vert_under_ft": 1500,
+      "i0": 7155,
+      "i1": 7156,
+      "length_m": 40.0,
+      "mp_span": [
+        166.08,
+        166.07
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DENNY WAY-LAKEVIEW V",
+      "number": "  5/566W",
+      "mp": 166.36,
+      "length_ft": 7077.0,
+      "min_vert_under_ft": 1410,
+      "i0": 7038,
+      "i1": 7147,
+      "length_m": 2200.0,
+      "mp_span": [
+        167.54,
+        166.18
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-W RAMP OVER E-N RAMP",
+      "number": "  5/556N-W",
+      "mp": 166.39,
+      "length_ft": 95.0,
+      "min_vert_under_ft": 1607,
+      "i0": 7108,
+      "i1": 7109,
+      "length_m": 40.0,
+      "mp_span": [
+        166.67,
+        166.65
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "EXP S-W RAMP BRIDGE",
+      "number": "  5/564RSW",
+      "mp": 166.46,
+      "length_ft": 743.0,
+      "min_vert_under_ft": 0,
+      "i0": 7085,
+      "i1": 7097,
+      "length_m": 260.0,
+      "mp_span": [
+        166.95,
+        166.8
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "S-STEWART RAMP BR",
+      "number": "  5/555S-W",
+      "mp": 166.66,
+      "length_ft": 213.0,
+      "min_vert_under_ft": 0,
+      "i0": 7125,
+      "i1": 7129,
+      "length_m": 100.0,
+      "mp_span": [
+        166.45,
+        166.4
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "NB LANES VIADUCT",
+      "number": "  5/562E",
+      "mp": 166.91,
+      "length_ft": 381.0,
+      "min_vert_under_ft": 0,
+      "i0": 7097,
+      "i1": 7104,
+      "length_m": 160.0,
+      "mp_span": [
+        166.8,
+        166.72
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "S-W RAMP BR",
+      "number": "  5/566S-W",
+      "mp": 167.21,
+      "length_ft": 732.0,
+      "min_vert_under_ft": 0,
+      "i0": 7086,
+      "i1": 7097,
+      "length_m": 240.0,
+      "mp_span": [
+        166.94,
+        166.8
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "GALER-LAKEVIEW V",
+      "number": "  5/566E",
+      "mp": 167.35,
+      "length_ft": 1671.0,
+      "min_vert_under_ft": 2005,
+      "i0": 7042,
+      "i1": 7068,
+      "length_m": 540.0,
+      "mp_span": [
+        167.49,
+        167.16
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "EXP GALER-LAKEVIEW V",
+      "number": "  5/566R",
+      "mp": 167.36,
+      "length_ft": 1907.7,
+      "min_vert_under_ft": 1908,
+      "i0": 7040,
+      "i1": 7070,
+      "length_m": 620.0,
+      "mp_span": [
+        167.51,
+        167.14
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-HARVARD RAMP BR",
+      "number": "  5/566N-E",
+      "mp": 167.37,
+      "length_ft": 181.0,
+      "min_vert_under_ft": 0,
+      "i0": 7057,
+      "i1": 7061,
+      "length_m": 100.0,
+      "mp_span": [
+        167.3,
+        167.25
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "NEWTON-S RAMP BRIDGE",
+      "number": "  5/566E-S",
+      "mp": 167.39,
+      "length_ft": 619.0,
+      "min_vert_under_ft": 0,
+      "i0": 7041,
+      "i1": 7051,
+      "length_m": 220.0,
+      "mp_span": [
+        167.5,
+        167.37
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 / SR 520 REVERSIBLE RAMP",
+      "number": "  5/568R",
+      "mp": 168.04,
+      "length_ft": 438.2,
+      "min_vert_under_ft": 1704,
+      "i0": 7011,
+      "i1": 7018,
+      "length_m": 160.0,
+      "mp_span": [
+        167.87,
+        167.78
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "LAKE WASHINGTON SHIP CANAL",
+      "number": "  5/570",
+      "mp": 168.34,
+      "length_ft": 4429.0,
+      "min_vert_under_ft": 1400,
+      "i0": 6920,
+      "i1": 6988,
+      "length_m": 1380.0,
+      "mp_span": [
+        169.0,
+        168.16
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "EXP N-42ND RAMP",
+      "number": "  5/570RNE",
+      "mp": 168.96,
+      "length_ft": 273.0,
+      "min_vert_under_ft": 1401,
+      "i0": 6927,
+      "i1": 6932,
+      "length_m": 120.0,
+      "mp_span": [
+        168.92,
+        168.85
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "EXP OVER RAVENNA BLVD",
+      "number": "  5/578R",
+      "mp": 169.38,
+      "length_ft": 1349.0,
+      "min_vert_under_ft": 1609,
+      "i0": 6812,
+      "i1": 6834,
+      "length_m": 460.0,
+      "mp_span": [
+        170.34,
+        170.07
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "45TH-N RAMP",
+      "number": "  5/573N-N",
+      "mp": 169.5,
+      "length_ft": 44.3,
+      "min_vert_under_ft": 1607,
+      "i0": 6896,
+      "i1": 6898,
+      "length_m": 60.0,
+      "mp_span": [
+        169.3,
+        169.28
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "S-S RAMP OVER S-S RAMP",
+      "number": "  5/573S-S",
+      "mp": 169.5,
+      "length_ft": 243.0,
+      "min_vert_under_ft": 1608,
+      "i0": 6894,
+      "i1": 6899,
+      "length_m": 120.0,
+      "mp_span": [
+        169.33,
+        169.26
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAVENNA BLVD",
+      "number": "  5/578E",
+      "mp": 170.25,
+      "length_ft": 1325.0,
+      "min_vert_under_ft": 1607,
+      "i0": 6813,
+      "i1": 6835,
+      "length_m": 460.0,
+      "mp_span": [
+        170.33,
+        170.06
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAVENNA BLVD",
+      "number": "  5/578W",
+      "mp": 170.25,
+      "length_ft": 1372.0,
+      "min_vert_under_ft": 1607,
+      "i0": 6810,
+      "i1": 6832,
+      "length_m": 460.0,
+      "mp_span": [
+        170.37,
+        170.1
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "EXP RAMP OVER I-5",
+      "number": "  5/580RNE",
+      "mp": 170.47,
+      "length_ft": 423.6,
+      "min_vert_under_ft": 2204,
+      "i0": 6791,
+      "i1": 6797,
+      "length_m": 140.0,
+      "mp_span": [
+        170.61,
+        170.53
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "WEEDIN PLACE FALLOUT SHELTER",
+      "number": "  5/579",
+      "mp": 170.57,
+      "length_ft": 57.0,
+      "min_vert_under_ft": 0,
+      "i0": 6808,
+      "i1": 6810,
+      "length_m": 60.0,
+      "mp_span": [
+        170.39,
+        170.37
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "8TH-N RAMP BR",
+      "number": "  5/580N-N",
+      "mp": 170.83,
+      "length_ft": 182.1,
+      "min_vert_under_ft": 1410,
+      "i0": 6799,
+      "i1": 6802,
+      "length_m": 80.0,
+      "mp_span": [
+        170.51,
+        170.47
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "85TH-S RAMP",
+      "number": "  5/584E-S",
+      "mp": 171.5,
+      "length_ft": 60.0,
+      "min_vert_under_ft": 1800,
+      "i0": 6733,
+      "i1": 6735,
+      "length_m": 60.0,
+      "mp_span": [
+        171.33,
+        171.3
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-85TH RAMP OVER I-5",
+      "number": "  5/584N-W",
+      "mp": 171.5,
+      "length_ft": 416.0,
+      "min_vert_under_ft": 1609,
+      "i0": 6731,
+      "i1": 6736,
+      "length_m": 120.0,
+      "mp_span": [
+        171.35,
+        171.29
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER EXP LANES RAMP",
+      "number": "  5/587E",
+      "mp": 172.32,
+      "length_ft": 141.0,
+      "min_vert_under_ft": 1704,
+      "i0": 6665,
+      "i1": 6668,
+      "length_m": 80.0,
+      "mp_span": [
+        172.17,
+        172.13
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER NORTHGATE WAY",
+      "number": "  5/588E",
+      "mp": 172.76,
+      "length_ft": 166.0,
+      "min_vert_under_ft": 1610,
+      "i0": 6629,
+      "i1": 6632,
+      "length_m": 80.0,
+      "mp_span": [
+        172.62,
+        172.58
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER NORTHGATE WAY",
+      "number": "  5/588W",
+      "mp": 172.76,
+      "length_ft": 166.0,
+      "min_vert_under_ft": 1603,
+      "i0": 6629,
+      "i1": 6632,
+      "length_m": 80.0,
+      "mp_span": [
+        172.62,
+        172.58
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-N RAMP OVER NORTHGATE",
+      "number": "  5/588N-N",
+      "mp": 172.76,
+      "length_ft": 164.0,
+      "min_vert_under_ft": 1702,
+      "i0": 6629,
+      "i1": 6633,
+      "length_m": 100.0,
+      "mp_span": [
+        172.62,
+        172.57
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SBCD OVER NORTHGATE WAY",
+      "number": "  5/588SCD",
+      "mp": 173.08,
+      "length_ft": 166.0,
+      "min_vert_under_ft": 1600,
+      "i0": 6629,
+      "i1": 6632,
+      "length_m": 80.0,
+      "mp_span": [
+        172.62,
+        172.58
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER NE 155TH ST",
+      "number": "  5/593E",
+      "mp": 175.11,
+      "length_ft": 147.0,
+      "min_vert_under_ft": 1509,
+      "i0": 6440,
+      "i1": 6443,
+      "length_m": 80.0,
+      "mp_span": [
+        174.97,
+        174.93
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER NE 155TH ST",
+      "number": "  5/593W",
+      "mp": 175.11,
+      "length_ft": 147.0,
+      "min_vert_under_ft": 1907,
+      "i0": 6439,
+      "i1": 6442,
+      "length_m": 80.0,
+      "mp_span": [
+        174.98,
+        174.94
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER METRO ACCESS",
+      "number": "  5/594",
+      "mp": 175.51,
+      "length_ft": 40.0,
+      "min_vert_under_ft": 1607,
+      "i0": 6408,
+      "i1": 6410,
+      "length_m": 60.0,
+      "mp_span": [
+        175.37,
+        175.34
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER NE 175TH ST",
+      "number": "  5/595E",
+      "mp": 176.13,
+      "length_ft": 163.0,
+      "min_vert_under_ft": 1606,
+      "i0": 6356,
+      "i1": 6359,
+      "length_m": 80.0,
+      "mp_span": [
+        176.01,
+        175.97
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER NE 175TH ST",
+      "number": "  5/595W",
+      "mp": 176.13,
+      "length_ft": 163.0,
+      "min_vert_under_ft": 1807,
+      "i0": 6356,
+      "i1": 6360,
+      "length_m": 100.0,
+      "mp_span": [
+        176.01,
+        175.96
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "NBCD OVR SR 104/NE 205TH",
+      "number": "  5/599NCD",
+      "mp": 177.17,
+      "length_ft": 206.0,
+      "min_vert_under_ft": 1904,
+      "i0": 6226,
+      "i1": 6230,
+      "length_m": 100.0,
+      "mp_span": [
+        177.63,
+        177.58
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 104/NE 205TH",
+      "number": "  5/599E",
+      "mp": 177.75,
+      "length_ft": 200.0,
+      "min_vert_under_ft": 1804,
+      "i0": 6226,
+      "i1": 6230,
+      "length_m": 100.0,
+      "mp_span": [
+        177.63,
+        177.58
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 104/NE 205TH",
+      "number": "  5/599W",
+      "mp": 177.75,
+      "length_ft": 188.0,
+      "min_vert_under_ft": 1603,
+      "i0": 6226,
+      "i1": 6230,
+      "length_m": 100.0,
+      "mp_span": [
+        177.63,
+        177.58
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SBCD OVR SR 104/NE 205TH",
+      "number": "  5/599SCD",
+      "mp": 177.75,
+      "length_ft": 189.0,
+      "min_vert_under_ft": 1610,
+      "i0": 6226,
+      "i1": 6231,
+      "length_m": 120.0,
+      "mp_span": [
+        177.63,
+        177.56
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-E RAMP OVER NBCD",
+      "number": "  5/601N-E",
+      "mp": 178.13,
+      "length_ft": 383.0,
+      "min_vert_under_ft": 1702,
+      "i0": 6193,
+      "i1": 6200,
+      "length_m": 160.0,
+      "mp_span": [
+        178.04,
+        177.95
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "S-S RAMP OVER S-E RAMP",
+      "number": "  5/601S-S",
+      "mp": 178.22,
+      "length_ft": 308.0,
+      "min_vert_under_ft": 1706,
+      "i0": 6192,
+      "i1": 6198,
+      "length_m": 140.0,
+      "mp_span": [
+        178.05,
+        177.97
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER 212TH ST SW",
+      "number": "  5/607W",
+      "mp": 179.89,
+      "length_ft": 278.0,
+      "min_vert_under_ft": 2305,
+      "i0": 6052,
+      "i1": 6057,
+      "length_m": 120.0,
+      "mp_span": [
+        179.79,
+        179.73
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER 212TH ST SW",
+      "number": "  5/607E",
+      "mp": 179.91,
+      "length_ft": 278.0,
+      "min_vert_under_ft": 2704,
+      "i0": 6049,
+      "i1": 6054,
+      "length_m": 120.0,
+      "mp_span": [
+        179.83,
+        179.76
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER 52ND AVE W",
+      "number": "  5/608E",
+      "mp": 180.07,
+      "length_ft": 189.0,
+      "min_vert_under_ft": 1507,
+      "i0": 6038,
+      "i1": 6042,
+      "length_m": 100.0,
+      "mp_span": [
+        179.96,
+        179.91
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER 52ND AVE W",
+      "number": "  5/608W",
+      "mp": 180.08,
+      "length_ft": 172.0,
+      "min_vert_under_ft": 1411,
+      "i0": 6037,
+      "i1": 6040,
+      "length_m": 80.0,
+      "mp_span": [
+        179.98,
+        179.94
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "LYNNWOOD PARK & RIDE RAMP",
+      "number": "  5/609.5",
+      "mp": 180.63,
+      "length_ft": 603.0,
+      "min_vert_under_ft": 1304,
+      "i0": 5990,
+      "i1": 6000,
+      "length_m": 220.0,
+      "mp_span": [
+        180.56,
+        180.44
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 HOV OVER 44TH AVE W",
+      "number": "  5/609HOV",
+      "mp": 180.71,
+      "length_ft": 269.0,
+      "min_vert_under_ft": 3105,
+      "i0": 5985,
+      "i1": 5990,
+      "length_m": 120.0,
+      "mp_span": [
+        180.62,
+        180.56
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 524 SPUR",
+      "number": "  5/609E",
+      "mp": 180.71,
+      "length_ft": 245.0,
+      "min_vert_under_ft": 1607,
+      "i0": 5986,
+      "i1": 5990,
+      "length_m": 100.0,
+      "mp_span": [
+        180.61,
+        180.56
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 524 SPUR",
+      "number": "  5/609W",
+      "mp": 180.71,
+      "length_ft": 259.7,
+      "min_vert_under_ft": 2001,
+      "i0": 5984,
+      "i1": 5989,
+      "length_m": 120.0,
+      "mp_span": [
+        180.63,
+        180.57
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 N-S RAMP",
+      "number": "405/112N-S",
+      "mp": 181.55,
+      "length_ft": 1270.0,
+      "min_vert_under_ft": 1711,
+      "i0": 5825,
+      "i1": 5837,
+      "length_m": 260.0,
+      "mp_span": [
+        182.61,
+        182.46
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAMPS/UNDER I-405",
+      "number": "  5/612E",
+      "mp": 182.57,
+      "length_ft": 274.0,
+      "min_vert_under_ft": 1903,
+      "i0": 5837,
+      "i1": 5843,
+      "length_m": 140.0,
+      "mp_span": [
+        182.46,
+        182.39
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DETENTION VAULT A",
+      "number": "  5/610.4DV",
+      "mp": 182.59,
+      "length_ft": 270.0,
+      "min_vert_under_ft": 0,
+      "i0": 5893,
+      "i1": 5898,
+      "length_m": 120.0,
+      "mp_span": [
+        181.77,
+        181.7
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DETENTION VAULT B",
+      "number": "  5/610.5DV",
+      "mp": 182.59,
+      "length_ft": 205.0,
+      "min_vert_under_ft": 0,
+      "i0": 5876,
+      "i1": 5880,
+      "length_m": 100.0,
+      "mp_span": [
+        181.98,
+        181.93
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAMPS/UNDER I-405",
+      "number": "  5/612W",
+      "mp": 182.62,
+      "length_ft": 275.0,
+      "min_vert_under_ft": 1606,
+      "i0": 5833,
+      "i1": 5838,
+      "length_m": 120.0,
+      "mp_span": [
+        182.51,
+        182.45
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "ASH WAY OVER I-5 SB",
+      "number": "  5/616",
+      "mp": 184.15,
+      "length_ft": 108.0,
+      "min_vert_under_ft": 1605,
+      "i0": 5715,
+      "i1": 5716,
+      "length_m": 40.0,
+      "mp_span": [
+        183.98,
+        183.96
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-W RAMP OVER I-5",
+      "number": "  5/622N-W",
+      "mp": 188.11,
+      "length_ft": 1765.0,
+      "min_vert_under_ft": 1602,
+      "i0": 5294,
+      "i1": 5313,
+      "length_m": 400.0,
+      "mp_span": [
+        189.21,
+        188.97
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "BROADWAY OVR SR 526 RAMP",
+      "number": "526/30E-S",
+      "mp": 188.93,
+      "length_ft": 56.8,
+      "min_vert_under_ft": 1702,
+      "i0": 5315,
+      "i1": 5317,
+      "length_m": 60.0,
+      "mp_span": [
+        188.95,
+        188.92
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SR 526 E-N RAMP OVER I-5",
+      "number": "526/24E-N",
+      "mp": 189.97,
+      "length_ft": 1043.0,
+      "min_vert_under_ft": 1704,
+      "i0": 5281,
+      "i1": 5292,
+      "length_m": 240.0,
+      "mp_span": [
+        189.37,
+        189.23
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER LOWELL RD",
+      "number": "  5/626E",
+      "mp": 191.52,
+      "length_ft": 142.0,
+      "min_vert_under_ft": 1508,
+      "i0": 5122,
+      "i1": 5125,
+      "length_m": 80.0,
+      "mp_span": [
+        191.35,
+        191.31
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER LOWELL RD",
+      "number": "  5/626W",
+      "mp": 191.52,
+      "length_ft": 210.5,
+      "min_vert_under_ft": 1501,
+      "i0": 5121,
+      "i1": 5125,
+      "length_m": 100.0,
+      "mp_span": [
+        191.36,
+        191.31
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 N-N RAMP OVER I-5",
+      "number": "  5/628N-N",
+      "mp": 191.77,
+      "length_ft": 1323.0,
+      "min_vert_under_ft": 1809,
+      "i0": 5045,
+      "i1": 5065,
+      "length_m": 420.0,
+      "mp_span": [
+        192.3,
+        192.06
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER HOV RAMPS",
+      "number": "  5/628W",
+      "mp": 192.31,
+      "length_ft": 164.0,
+      "min_vert_under_ft": 1704,
+      "i0": 5057,
+      "i1": 5061,
+      "length_m": 100.0,
+      "mp_span": [
+        192.15,
+        192.1
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER ABANDONED RR",
+      "number": "  5/631E",
+      "mp": 192.81,
+      "length_ft": 260.0,
+      "min_vert_under_ft": 0,
+      "i0": 5017,
+      "i1": 5022,
+      "length_m": 120.0,
+      "mp_span": [
+        192.65,
+        192.59
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER ABANDONED RR",
+      "number": "  5/631W",
+      "mp": 192.81,
+      "length_ft": 271.0,
+      "min_vert_under_ft": 0,
+      "i0": 5015,
+      "i1": 5021,
+      "length_m": 140.0,
+      "mp_span": [
+        192.68,
+        192.6
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SMITH AVE",
+      "number": "  5/632E",
+      "mp": 193.0,
+      "length_ft": 109.9,
+      "min_vert_under_ft": 1500,
+      "i0": 5003,
+      "i1": 5006,
+      "length_m": 80.0,
+      "mp_span": [
+        192.83,
+        192.79
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SMITH AVE",
+      "number": "  5/632W",
+      "mp": 193.0,
+      "length_ft": 109.9,
+      "min_vert_under_ft": 1810,
+      "i0": 5002,
+      "i1": 5005,
+      "length_m": 80.0,
+      "mp_span": [
+        192.84,
+        192.8
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 NB OVER RAILROAD",
+      "number": "  5/633E",
+      "mp": 193.08,
+      "length_ft": 968.0,
+      "min_vert_under_ft": 2406,
+      "i0": 4983,
+      "i1": 4998,
+      "length_m": 320.0,
+      "mp_span": [
+        193.07,
+        192.89
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 SB OVER RAILROAD",
+      "number": "  5/633W",
+      "mp": 193.08,
+      "length_ft": 884.0,
+      "min_vert_under_ft": 2205,
+      "i0": 4984,
+      "i1": 4999,
+      "length_m": 320.0,
+      "mp_span": [
+        193.06,
+        192.88
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "N-E RAMP OVER HEWITT AVE",
+      "number": "  5/636N-E",
+      "mp": 193.6,
+      "length_ft": 121.0,
+      "min_vert_under_ft": 1602,
+      "i0": 4938,
+      "i1": 4941,
+      "length_m": 80.0,
+      "mp_span": [
+        193.63,
+        193.6
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 529 - PACIFIC AVE",
+      "number": "  5/635E",
+      "mp": 193.63,
+      "length_ft": 96.0,
+      "min_vert_under_ft": 1811,
+      "i0": 4952,
+      "i1": 4955,
+      "length_m": 80.0,
+      "mp_span": [
+        193.46,
+        193.42
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 529 - PACIFIC AVE",
+      "number": "  5/635W",
+      "mp": 193.63,
+      "length_ft": 96.0,
+      "min_vert_under_ft": 1506,
+      "i0": 4953,
+      "i1": 4955,
+      "length_m": 60.0,
+      "mp_span": [
+        193.45,
+        193.42
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "W-S RAMP OVER S-E RAMP",
+      "number": "  2/2W-S",
+      "mp": 193.65,
+      "length_ft": 39.0,
+      "min_vert_under_ft": 1606,
+      "i0": 4928,
+      "i1": 4930,
+      "length_m": 60.0,
+      "mp_span": [
+        193.76,
+        193.73
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER HEWITT AVE",
+      "number": "  5/636E",
+      "mp": 193.79,
+      "length_ft": 115.0,
+      "min_vert_under_ft": 1705,
+      "i0": 4939,
+      "i1": 4941,
+      "length_m": 60.0,
+      "mp_span": [
+        193.62,
+        193.6
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER HEWITT AVE",
+      "number": "  5/636W",
+      "mp": 193.79,
+      "length_ft": 115.0,
+      "min_vert_under_ft": 1900,
+      "i0": 4939,
+      "i1": 4942,
+      "length_m": 80.0,
+      "mp_span": [
+        193.62,
+        193.58
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAMPS",
+      "number": "  5/638W",
+      "mp": 193.91,
+      "length_ft": 361.0,
+      "min_vert_under_ft": 1608,
+      "i0": 4926,
+      "i1": 4932,
+      "length_m": 140.0,
+      "mp_span": [
+        193.78,
+        193.71
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAMPS",
+      "number": "  5/638E",
+      "mp": 193.92,
+      "length_ft": 252.0,
+      "min_vert_under_ft": 1710,
+      "i0": 4926,
+      "i1": 4931,
+      "length_m": 120.0,
+      "mp_span": [
+        193.78,
+        193.72
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER EVERETT AVE",
+      "number": "  5/640E",
+      "mp": 194.02,
+      "length_ft": 128.0,
+      "min_vert_under_ft": 1702,
+      "i0": 4920,
+      "i1": 4923,
+      "length_m": 80.0,
+      "mp_span": [
+        193.86,
+        193.82
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER EVERETT AVE",
+      "number": "  5/640W",
+      "mp": 194.02,
+      "length_ft": 128.0,
+      "min_vert_under_ft": 1508,
+      "i0": 4920,
+      "i1": 4923,
+      "length_m": 80.0,
+      "mp_span": [
+        193.86,
+        193.82
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SNOHOMISH R BN RR",
+      "number": "  5/645E",
+      "mp": 194.81,
+      "length_ft": 1623.0,
+      "min_vert_under_ft": 1602,
+      "i0": 4834,
+      "i1": 4860,
+      "length_m": 540.0,
+      "mp_span": [
+        194.93,
+        194.6
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SNOHOMISH R BN RR",
+      "number": "  5/645W",
+      "mp": 194.81,
+      "length_ft": 1623.0,
+      "min_vert_under_ft": 1601,
+      "i0": 4835,
+      "i1": 4860,
+      "length_m": 520.0,
+      "mp_span": [
+        194.91,
+        194.6
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "UNION SLOUGH",
+      "number": "  5/647E",
+      "mp": 197.09,
+      "length_ft": 396.0,
+      "min_vert_under_ft": 0,
+      "i0": 4670,
+      "i1": 4677,
+      "length_m": 160.0,
+      "mp_span": [
+        196.96,
+        196.88
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "UNION SLOUGH",
+      "number": "  5/647W",
+      "mp": 197.09,
+      "length_ft": 396.0,
+      "min_vert_under_ft": 0,
+      "i0": 4670,
+      "i1": 4677,
+      "length_m": 160.0,
+      "mp_span": [
+        196.96,
+        196.88
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "STEAMBOAT SLOUGH",
+      "number": "  5/648W",
+      "mp": 197.9,
+      "length_ft": 1026.0,
+      "min_vert_under_ft": 0,
+      "i0": 4594,
+      "i1": 4610,
+      "length_m": 340.0,
+      "mp_span": [
+        197.91,
+        197.71
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "STEAMBOAT SLOUGH",
+      "number": "  5/648E",
+      "mp": 197.91,
+      "length_ft": 1026.0,
+      "min_vert_under_ft": 0,
+      "i0": 4594,
+      "i1": 4610,
+      "length_m": 340.0,
+      "mp_span": [
+        197.91,
+        197.71
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 529",
+      "number": "  5/649E",
+      "mp": 198.27,
+      "length_ft": 245.0,
+      "min_vert_under_ft": 1704,
+      "i0": 4577,
+      "i1": 4582,
+      "length_m": 120.0,
+      "mp_span": [
+        198.12,
+        198.06
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 529",
+      "number": "  5/649W",
+      "mp": 198.27,
+      "length_ft": 229.0,
+      "min_vert_under_ft": 1611,
+      "i0": 4578,
+      "i1": 4582,
+      "length_m": 100.0,
+      "mp_span": [
+        198.11,
+        198.06
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER EBEY/SR 529/RR",
+      "number": "  5/650E",
+      "mp": 198.5,
+      "length_ft": 2062.0,
+      "min_vert_under_ft": 2103,
+      "i0": 4531,
+      "i1": 4563,
+      "length_m": 660.0,
+      "mp_span": [
+        198.69,
+        198.29
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER EBEY/SR 529/RR",
+      "number": "  5/650W",
+      "mp": 198.51,
+      "length_ft": 1920.0,
+      "min_vert_under_ft": 1805,
+      "i0": 4532,
+      "i1": 4562,
+      "length_m": 620.0,
+      "mp_span": [
+        198.68,
+        198.31
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 S-S RAMP",
+      "number": "  5/650S-S",
+      "mp": 198.61,
+      "length_ft": 67.7,
+      "min_vert_under_ft": 1610,
+      "i0": 4569,
+      "i1": 4571,
+      "length_m": 60.0,
+      "mp_span": [
+        198.22,
+        198.19
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 528/4TH ST",
+      "number": "  5/651E",
+      "mp": 199.11,
+      "length_ft": 124.0,
+      "min_vert_under_ft": 1507,
+      "i0": 4511,
+      "i1": 4513,
+      "length_m": 60.0,
+      "mp_span": [
+        198.94,
+        198.92
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 528/4TH ST",
+      "number": "  5/651W",
+      "mp": 199.11,
+      "length_ft": 124.0,
+      "min_vert_under_ft": 1601,
+      "i0": 4510,
+      "i1": 4513,
+      "length_m": 80.0,
+      "mp_span": [
+        198.95,
+        198.92
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "QUILCEDA CREEK",
+      "number": "  5/653W",
+      "mp": 200.04,
+      "length_ft": 712.0,
+      "min_vert_under_ft": 0,
+      "i0": 4427,
+      "i1": 4439,
+      "length_m": 260.0,
+      "mp_span": [
+        199.98,
+        199.83
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "QUILCEDA CREEK",
+      "number": "  5/653E",
+      "mp": 200.06,
+      "length_ft": 112.0,
+      "min_vert_under_ft": 0,
+      "i0": 4435,
+      "i1": 4438,
+      "length_m": 80.0,
+      "mp_span": [
+        199.88,
+        199.85
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAILROAD",
+      "number": "  5/658E",
+      "mp": 204.12,
+      "length_ft": 421.0,
+      "min_vert_under_ft": 2300,
+      "i0": 4103,
+      "i1": 4111,
+      "length_m": 180.0,
+      "mp_span": [
+        204.01,
+        203.91
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAILROAD",
+      "number": "  5/658W",
+      "mp": 204.14,
+      "length_ft": 421.0,
+      "min_vert_under_ft": 2400,
+      "i0": 4101,
+      "i1": 4109,
+      "length_m": 180.0,
+      "mp_span": [
+        204.04,
+        203.94
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "PORTAGE CREEK",
+      "number": "  5/663E",
+      "mp": 207.97,
+      "length_ft": 120.0,
+      "min_vert_under_ft": 0,
+      "i0": 3798,
+      "i1": 3801,
+      "length_m": 80.0,
+      "mp_span": [
+        207.8,
+        207.76
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "PORTAGE CREEK",
+      "number": "  5/663W",
+      "mp": 207.98,
+      "length_ft": 121.0,
+      "min_vert_under_ft": 0,
+      "i0": 3797,
+      "i1": 3800,
+      "length_m": 80.0,
+      "mp_span": [
+        207.81,
+        207.78
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "STILLAGUAMISH RIVER",
+      "number": "  5/670E",
+      "mp": 209.35,
+      "length_ft": 661.0,
+      "min_vert_under_ft": 1511,
+      "i0": 3679,
+      "i1": 3690,
+      "length_m": 240.0,
+      "mp_span": [
+        209.28,
+        209.14
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "STILLAGUAMISH RIVER",
+      "number": "  5/670W",
+      "mp": 209.35,
+      "length_ft": 859.0,
+      "min_vert_under_ft": 1105,
+      "i0": 3676,
+      "i1": 3690,
+      "length_m": 300.0,
+      "mp_span": [
+        209.32,
+        209.14
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "PILCHUCK CREEK",
+      "number": "  5/672E",
+      "mp": 210.6,
+      "length_ft": 306.0,
+      "min_vert_under_ft": 0,
+      "i0": 3582,
+      "i1": 3588,
+      "length_m": 140.0,
+      "mp_span": [
+        210.48,
+        210.41
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "PILCHUCK CREEK",
+      "number": "  5/672W",
+      "mp": 210.6,
+      "length_ft": 213.0,
+      "min_vert_under_ft": 0,
+      "i0": 3585,
+      "i1": 3589,
+      "length_m": 100.0,
+      "mp_span": [
+        210.45,
+        210.4
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 NB OVER SECRET CREEK",
+      "number": "  5/672.5",
+      "mp": 211.48,
+      "length_ft": 69.6,
+      "min_vert_under_ft": 0,
+      "i0": 3500,
+      "i1": 3502,
+      "length_m": 60.0,
+      "mp_span": [
+        211.5,
+        211.48
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 SB OVER SECRET CREEK",
+      "number": "  5/672.6",
+      "mp": 211.66,
+      "length_ft": 69.6,
+      "min_vert_under_ft": 0,
+      "i0": 3502,
+      "i1": 3504,
+      "length_m": 60.0,
+      "mp_span": [
+        211.48,
+        211.45
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 532/268TH ST",
+      "number": "  5/673W",
+      "mp": 212.63,
+      "length_ft": 135.0,
+      "min_vert_under_ft": 1704,
+      "i0": 3420,
+      "i1": 3423,
+      "length_m": 80.0,
+      "mp_span": [
+        212.5,
+        212.46
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 532/268TH ST",
+      "number": "  5/673E",
+      "mp": 212.66,
+      "length_ft": 135.0,
+      "min_vert_under_ft": 1602,
+      "i0": 3421,
+      "i1": 3424,
+      "length_m": 80.0,
+      "mp_span": [
+        212.49,
+        212.45
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER 300TH ST NW",
+      "number": "  5/674E",
+      "mp": 215.04,
+      "length_ft": 119.0,
+      "min_vert_under_ft": 1506,
+      "i0": 3229,
+      "i1": 3232,
+      "length_m": 80.0,
+      "mp_span": [
+        214.87,
+        214.83
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER 300TH ST NW",
+      "number": "  5/674W",
+      "mp": 215.05,
+      "length_ft": 150.0,
+      "min_vert_under_ft": 1407,
+      "i0": 3229,
+      "i1": 3232,
+      "length_m": 80.0,
+      "mp_span": [
+        214.87,
+        214.83
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER 44TH AVE NW",
+      "number": "  5/675E",
+      "mp": 216.77,
+      "length_ft": 138.0,
+      "min_vert_under_ft": 1606,
+      "i0": 3090,
+      "i1": 3093,
+      "length_m": 80.0,
+      "mp_span": [
+        216.6,
+        216.56
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER 44TH AVE NW",
+      "number": "  5/675W",
+      "mp": 216.77,
+      "length_ft": 119.0,
+      "min_vert_under_ft": 1505,
+      "i0": 3091,
+      "i1": 3093,
+      "length_m": 60.0,
+      "mp_span": [
+        216.59,
+        216.56
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "FISHER CREEK BRIDGE",
+      "number": "  5/701.7E",
+      "mp": 219.46,
+      "length_ft": 110.0,
+      "min_vert_under_ft": 0,
+      "i0": 2873,
+      "i1": 2876,
+      "length_m": 80.0,
+      "mp_span": [
+        219.3,
+        219.26
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "FISHER CREEK BRIDGE",
+      "number": "  5/701.7W",
+      "mp": 219.47,
+      "length_ft": 110.0,
+      "min_vert_under_ft": 0,
+      "i0": 2872,
+      "i1": 2875,
+      "length_m": 80.0,
+      "mp_span": [
+        219.31,
+        219.27
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HILL DITCH",
+      "number": "  5/702W",
+      "mp": 219.79,
+      "length_ft": 106.0,
+      "min_vert_under_ft": 0,
+      "i0": 2845,
+      "i1": 2848,
+      "length_m": 80.0,
+      "mp_span": [
+        219.64,
+        219.61
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HILL DITCH",
+      "number": "  5/702E",
+      "mp": 219.8,
+      "length_ft": 122.0,
+      "min_vert_under_ft": 0,
+      "i0": 2845,
+      "i1": 2847,
+      "length_m": 60.0,
+      "mp_span": [
+        219.64,
+        219.62
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "BENT CULVERT",
+      "number": "  5/703C",
+      "mp": 221.3,
+      "length_ft": 21.0,
+      "min_vert_under_ft": 0,
+      "i0": 2724,
+      "i1": 2725,
+      "length_m": 40.0,
+      "mp_span": [
+        221.15,
+        221.14
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DRAINAGE CULVERT",
+      "number": "  5/703.5C",
+      "mp": 223.74,
+      "length_ft": 75.0,
+      "min_vert_under_ft": 0,
+      "i0": 2534,
+      "i1": 2537,
+      "length_m": 80.0,
+      "mp_span": [
+        223.51,
+        223.47
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 536/KINCAID",
+      "number": "  5/708",
+      "mp": 226.39,
+      "length_ft": 146.0,
+      "min_vert_under_ft": 1401,
+      "i0": 2313,
+      "i1": 2316,
+      "length_m": 80.0,
+      "mp_span": [
+        226.26,
+        226.22
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RR & CAMERON WAY",
+      "number": "  5/710",
+      "mp": 226.99,
+      "length_ft": 467.0,
+      "min_vert_under_ft": 2109,
+      "i0": 2259,
+      "i1": 2267,
+      "length_m": 180.0,
+      "mp_span": [
+        226.93,
+        226.83
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 538",
+      "number": "  5/711",
+      "mp": 227.73,
+      "length_ft": 124.0,
+      "min_vert_under_ft": 1405,
+      "i0": 2204,
+      "i1": 2207,
+      "length_m": 80.0,
+      "mp_span": [
+        227.61,
+        227.57
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "TROOPER SEAN M O'CONNELL JR MEM BR",
+      "number": "  5/712",
+      "mp": 228.25,
+      "length_ft": 1112.0,
+      "min_vert_under_ft": 1904,
+      "i0": 2147,
+      "i1": 2165,
+      "length_m": 380.0,
+      "mp_span": [
+        228.32,
+        228.09
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "GAGES SLOUGH",
+      "number": "  5/713E",
+      "mp": 229.33,
+      "length_ft": 104.0,
+      "min_vert_under_ft": 0,
+      "i0": 2076,
+      "i1": 2079,
+      "length_m": 80.0,
+      "mp_span": [
+        229.2,
+        229.16
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "GAGES SLOUGH",
+      "number": "  5/713W",
+      "mp": 229.33,
+      "length_ft": 104.0,
+      "min_vert_under_ft": 0,
+      "i0": 2076,
+      "i1": 2079,
+      "length_m": 80.0,
+      "mp_span": [
+        229.2,
+        229.16
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 20 & RR",
+      "number": "  5/714",
+      "mp": 230.14,
+      "length_ft": 244.0,
+      "min_vert_under_ft": 2002,
+      "i0": 2009,
+      "i1": 2014,
+      "length_m": 120.0,
+      "mp_span": [
+        230.03,
+        229.97
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5/SR 20  RAMPS",
+      "number": "  5/714S-E",
+      "mp": 230.31,
+      "length_ft": 115.0,
+      "min_vert_under_ft": 1706,
+      "i0": 2028,
+      "i1": 2029,
+      "length_m": 40.0,
+      "mp_span": [
+        229.8,
+        229.78
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "JOE LEARY SLOUGH",
+      "number": "  5/716E",
+      "mp": 231.79,
+      "length_ft": 68.0,
+      "min_vert_under_ft": 0,
+      "i0": 1879,
+      "i1": 1881,
+      "length_m": 60.0,
+      "mp_span": [
+        231.65,
+        231.62
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "JOE LEARY SLOUGH",
+      "number": "  5/716W",
+      "mp": 231.79,
+      "length_ft": 68.0,
+      "min_vert_under_ft": 0,
+      "i0": 1879,
+      "i1": 1881,
+      "length_m": 60.0,
+      "mp_span": [
+        231.65,
+        231.62
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAILROAD",
+      "number": "  5/718E",
+      "mp": 233.33,
+      "length_ft": 270.0,
+      "min_vert_under_ft": 2307,
+      "i0": 1752,
+      "i1": 1757,
+      "length_m": 120.0,
+      "mp_span": [
+        233.23,
+        233.17
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER RAILROAD",
+      "number": "  5/718W",
+      "mp": 233.35,
+      "length_ft": 270.0,
+      "min_vert_under_ft": 2309,
+      "i0": 1751,
+      "i1": 1756,
+      "length_m": 120.0,
+      "mp_span": [
+        233.24,
+        233.18
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DRAINAGE DITCH",
+      "number": "  5/719E",
+      "mp": 233.65,
+      "length_ft": 152.0,
+      "min_vert_under_ft": 0,
+      "i0": 1728,
+      "i1": 1731,
+      "length_m": 80.0,
+      "mp_span": [
+        233.53,
+        233.49
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DRAINAGE DITCH",
+      "number": "  5/719W",
+      "mp": 233.65,
+      "length_ft": 152.0,
+      "min_vert_under_ft": 0,
+      "i0": 1728,
+      "i1": 1731,
+      "length_m": 80.0,
+      "mp_span": [
+        233.53,
+        233.49
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SAMISH RIVER",
+      "number": "  5/720E",
+      "mp": 234.04,
+      "length_ft": 187.0,
+      "min_vert_under_ft": 1306,
+      "i0": 1696,
+      "i1": 1700,
+      "length_m": 100.0,
+      "mp_span": [
+        233.92,
+        233.87
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SAMISH RIVER",
+      "number": "  5/720W",
+      "mp": 234.04,
+      "length_ft": 187.0,
+      "min_vert_under_ft": 1310,
+      "i0": 1696,
+      "i1": 1700,
+      "length_m": 100.0,
+      "mp_span": [
+        233.92,
+        233.87
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER COLONY RD",
+      "number": "  5/724E",
+      "mp": 240.02,
+      "length_ft": 258.0,
+      "min_vert_under_ft": 1601,
+      "i0": 1212,
+      "i1": 1217,
+      "length_m": 120.0,
+      "mp_span": [
+        239.94,
+        239.88
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER COLONY RD",
+      "number": "  5/724W",
+      "mp": 240.02,
+      "length_ft": 273.0,
+      "min_vert_under_ft": 1510,
+      "i0": 1213,
+      "i1": 1219,
+      "length_m": 140.0,
+      "mp_span": [
+        239.93,
+        239.85
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "FRIDAY CREEK",
+      "number": "  5/726E",
+      "mp": 242.36,
+      "length_ft": 112.0,
+      "min_vert_under_ft": 0,
+      "i0": 1025,
+      "i1": 1028,
+      "length_m": 80.0,
+      "mp_span": [
+        242.26,
+        242.22
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "FRIDAY CREEK",
+      "number": "  5/726W",
+      "mp": 242.36,
+      "length_ft": 111.4,
+      "min_vert_under_ft": 0,
+      "i0": 1024,
+      "i1": 1027,
+      "length_m": 80.0,
+      "mp_span": [
+        242.27,
+        242.24
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER NULLE RD",
+      "number": "  5/801E",
+      "mp": 242.86,
+      "length_ft": 149.0,
+      "min_vert_under_ft": 1811,
+      "i0": 984,
+      "i1": 987,
+      "length_m": 80.0,
+      "mp_span": [
+        242.77,
+        242.73
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER NULLE RD",
+      "number": "  5/801W",
+      "mp": 242.86,
+      "length_ft": 141.0,
+      "min_vert_under_ft": 1601,
+      "i0": 984,
+      "i1": 987,
+      "length_m": 80.0,
+      "mp_span": [
+        242.77,
+        242.73
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "LAKE CREEK NB",
+      "number": "5/802E",
+      "mp": 245.74,
+      "length_ft": 29.5,
+      "min_vert_under_ft": 0,
+      "i0": 754,
+      "i1": 755,
+      "length_m": 40.0,
+      "mp_span": [
+        245.63,
+        245.62
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "LAKE CREEK SB",
+      "number": "5/802W",
+      "mp": 245.74,
+      "length_ft": 28.3,
+      "min_vert_under_ft": 0,
+      "i0": 754,
+      "i1": 756,
+      "length_m": 60.0,
+      "mp_span": [
+        245.63,
+        245.6
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 NB OVER PADDEN CREEK",
+      "number": "  5/805E",
+      "mp": 250.53,
+      "length_ft": 68.0,
+      "min_vert_under_ft": 0,
+      "i0": 363,
+      "i1": 365,
+      "length_m": 60.0,
+      "mp_span": [
+        250.49,
+        250.46
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 SB OVER PADDEN CREEK",
+      "number": "  5/805W",
+      "mp": 250.53,
+      "length_ft": 68.0,
+      "min_vert_under_ft": 0,
+      "i0": 363,
+      "i1": 365,
+      "length_m": 60.0,
+      "mp_span": [
+        250.49,
+        250.46
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 11",
+      "number": "  5/806E",
+      "mp": 250.73,
+      "length_ft": 169.0,
+      "min_vert_under_ft": 1601,
+      "i0": 346,
+      "i1": 349,
+      "length_m": 80.0,
+      "mp_span": [
+        250.7,
+        250.66
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER SR 11",
+      "number": "  5/806W",
+      "mp": 250.73,
+      "length_ft": 169.0,
+      "min_vert_under_ft": 1603,
+      "i0": 345,
+      "i1": 349,
+      "length_m": 100.0,
+      "mp_span": [
+        250.71,
+        250.66
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER LAKEWAY DRIVE",
+      "number": "  5/809E",
+      "mp": 252.97,
+      "length_ft": 84.0,
+      "min_vert_under_ft": 1400,
+      "i0": 166,
+      "i1": 169,
+      "length_m": 80.0,
+      "mp_span": [
+        252.94,
+        252.9
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER LAKEWAY DRIVE",
+      "number": "  5/809W",
+      "mp": 252.97,
+      "length_ft": 84.0,
+      "min_vert_under_ft": 1410,
+      "i0": 167,
+      "i1": 169,
+      "length_m": 60.0,
+      "mp_span": [
+        252.92,
+        252.9
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER MEADOR AVE",
+      "number": "  5/810E",
+      "mp": 253.52,
+      "length_ft": 280.0,
+      "min_vert_under_ft": 1502,
+      "i0": 120,
+      "i1": 125,
+      "length_m": 120.0,
+      "mp_span": [
+        253.51,
+        253.45
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER MEADOR AVE",
+      "number": "  5/810W",
+      "mp": 253.53,
+      "length_ft": 226.0,
+      "min_vert_under_ft": 1303,
+      "i0": 119,
+      "i1": 124,
+      "length_m": 120.0,
+      "mp_span": [
+        253.52,
+        253.46
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "WHATCOM CREEK",
+      "number": "  5/811E",
+      "mp": 253.62,
+      "length_ft": 119.0,
+      "min_vert_under_ft": 0,
+      "i0": 114,
+      "i1": 116,
+      "length_m": 60.0,
+      "mp_span": [
+        253.58,
+        253.56
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "WHATCOM CREEK",
+      "number": "  5/811W",
+      "mp": 253.62,
+      "length_ft": 154.0,
+      "min_vert_under_ft": 0,
+      "i0": 113,
+      "i1": 116,
+      "length_m": 80.0,
+      "mp_span": [
+        253.6,
+        253.56
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER IOWA ST",
+      "number": "  5/812",
+      "mp": 253.79,
+      "length_ft": 138.0,
+      "min_vert_under_ft": 1701,
+      "i0": 100,
+      "i1": 103,
+      "length_m": 80.0,
+      "mp_span": [
+        253.76,
+        253.72
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "I-5 OVER KENTUCKY ST",
+      "number": "  5/813",
+      "mp": 253.88,
+      "length_ft": 130.0,
+      "min_vert_under_ft": 2504,
+      "i0": 93,
+      "i1": 96,
+      "length_m": 80.0,
+      "mp_span": [
+        253.84,
+        253.81
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    }
+  ]
+}

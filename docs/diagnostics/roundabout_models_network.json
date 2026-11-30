@@ -1,0 +1,972 @@
+{
+  "note": "Prepared model data only. Rendering, era review and driving verification remain separate.",
+  "completeRings": 20,
+  "incomplete": [
+    {
+      "ways": [
+        169463021,
+        487907181
+      ],
+      "reason": "Missing or branching mapped ring segments"
+    },
+    {
+      "ways": [
+        281136279,
+        1443555152
+      ],
+      "reason": "Missing or branching mapped ring segments"
+    },
+    {
+      "ways": [
+        487540330,
+        926474827,
+        926474828
+      ],
+      "reason": "Missing or branching mapped ring segments"
+    },
+    {
+      "ways": [
+        487540331,
+        926474829,
+        926474830
+      ],
+      "reason": "Missing or branching mapped ring segments"
+    },
+    {
+      "ways": [
+        487540334
+      ],
+      "reason": "Missing or branching mapped ring segments"
+    },
+    {
+      "ways": [
+        628433668,
+        926474833,
+        926474834
+      ],
+      "reason": "Missing or branching mapped ring segments"
+    },
+    {
+      "ways": [
+        628433684,
+        926474831,
+        926474832
+      ],
+      "reason": "Missing or branching mapped ring segments"
+    },
+    {
+      "ways": [
+        1443555153
+      ],
+      "reason": "Missing or branching mapped ring segments"
+    }
+  ],
+  "coverage": [
+    {
+      "track": "baker_stjoe",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 75351.57975796644,
+          "offset": 12.271138428098226
+        },
+        {
+          "id": "circle_755687139",
+          "name": "SMITH RD / ALLISON RD",
+          "s": 77129.04173131184,
+          "offset": 18.434520774315747
+        },
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 67969.58530335885,
+          "offset": 9.167546361711175
+        },
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 54580.0,
+          "offset": 13.72150021924988
+        }
+      ]
+    },
+    {
+      "track": "baker_stjoe_circle_685999132_forward",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 50.973445583203,
+          "offset": 14.460532742159815
+        }
+      ]
+    },
+    {
+      "track": "baker_stjoe_circle_685999132_reverse",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 31.2326892150406,
+          "offset": 14.838984992499311
+        }
+      ]
+    },
+    {
+      "track": "baker_stjoe_circle_755687139_forward",
+      "circles": [
+        {
+          "id": "circle_755687139",
+          "name": "SMITH RD / ALLISON RD",
+          "s": 68.1549528046077,
+          "offset": 19.18577756852906
+        }
+      ]
+    },
+    {
+      "track": "baker_stjoe_circle_755687139_reverse",
+      "circles": [
+        {
+          "id": "circle_755687139",
+          "name": "SMITH RD / ALLISON RD",
+          "s": 39.85707643584498,
+          "offset": 20.455086201609177
+        }
+      ]
+    },
+    {
+      "track": "baker_stjoe_circle_865165246_forward",
+      "circles": [
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 26.5172262534521,
+          "offset": 14.576248527551114
+        }
+      ]
+    },
+    {
+      "track": "baker_stjoe_circle_865165246_reverse",
+      "circles": [
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 32.67971935782411,
+          "offset": 14.180148533896444
+        }
+      ]
+    },
+    {
+      "track": "deming_542_east_to_nooksack_sr9",
+      "circles": [
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 33.36604882258556,
+          "offset": 14.717120750091418
+        }
+      ]
+    },
+    {
+      "track": "deming_542_west_to_nooksack_sr9",
+      "circles": [
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 32.18948991599094,
+          "offset": 14.455737731122849
+        }
+      ]
+    },
+    {
+      "track": "deming_nooksack_sr9_to_542_east",
+      "circles": [
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 37.5657291302487,
+          "offset": 14.893705380422988
+        }
+      ]
+    },
+    {
+      "track": "deming_nooksack_sr9_to_542_west",
+      "circles": [
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 39.9589684312219,
+          "offset": 14.345565126638364
+        }
+      ]
+    },
+    {
+      "track": "everson_north_circle_685999132_forward",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 23.307443644959292,
+          "offset": 15.075674352728823
+        }
+      ]
+    },
+    {
+      "track": "everson_north_circle_685999132_reverse",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 31.418124700870404,
+          "offset": 14.79508718673103
+        }
+      ]
+    },
+    {
+      "track": "guide_sr539",
+      "circles": [
+        {
+          "id": "circle_121294945",
+          "name": "SR 539",
+          "s": 9330.143408337943,
+          "offset": 20.71861165434286
+        },
+        {
+          "id": "circle_121297301",
+          "name": "SR 539",
+          "s": 13489.269877653653,
+          "offset": 20.489144161646212
+        },
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 11770.057647963626,
+          "offset": 19.833697491117917
+        },
+        {
+          "id": "circle_121297328",
+          "name": "SR 539",
+          "s": 15270.649053102026,
+          "offset": 19.939136112851724
+        }
+      ]
+    },
+    {
+      "track": "guide_sr539_circle_121294945_forward",
+      "circles": [
+        {
+          "id": "circle_121294945",
+          "name": "SR 539",
+          "s": 27.3329535837046,
+          "offset": 22.301631764776435
+        }
+      ]
+    },
+    {
+      "track": "guide_sr539_circle_121294945_reverse",
+      "circles": [
+        {
+          "id": "circle_121294945",
+          "name": "SR 539",
+          "s": 71.29229407618544,
+          "offset": 21.451029169414927
+        }
+      ]
+    },
+    {
+      "track": "guide_sr539_circle_121297301_forward",
+      "circles": [
+        {
+          "id": "circle_121297301",
+          "name": "SR 539",
+          "s": 40.911214801456964,
+          "offset": 21.931595517240364
+        }
+      ]
+    },
+    {
+      "track": "guide_sr539_circle_121297301_reverse",
+      "circles": [
+        {
+          "id": "circle_121297301",
+          "name": "SR 539",
+          "s": 75.91983787492393,
+          "offset": 21.207644445715182
+        }
+      ]
+    },
+    {
+      "track": "guide_sr539_circle_121297328_forward",
+      "circles": [
+        {
+          "id": "circle_121297328",
+          "name": "SR 539",
+          "s": 31.774464558799643,
+          "offset": 21.563999281815647
+        }
+      ]
+    },
+    {
+      "track": "guide_sr539_circle_121297328_reverse",
+      "circles": [
+        {
+          "id": "circle_121297328",
+          "name": "SR 539",
+          "s": 71.08336952414325,
+          "offset": 20.595656287600356
+        }
+      ]
+    },
+    {
+      "track": "i5_north_peacearch",
+      "circles": [
+        {
+          "id": "circle_31059239",
+          "name": "Mitchell Way",
+          "s": 5646.063868073059,
+          "offset": 87.8695773095804
+        },
+        {
+          "id": "circle_111559165",
+          "name": "ROUNDABOUT",
+          "s": 3205.1324265756957,
+          "offset": 56.8407665717362
+        },
+        {
+          "id": "circle_673653968",
+          "name": "ROUNDABOUT",
+          "s": 13541.084374882881,
+          "offset": 72.10782969409372
+        }
+      ]
+    },
+    {
+      "track": "kendall_542_eb_through",
+      "circles": [
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 36.898913626795576,
+          "offset": 14.010881664184168
+        }
+      ]
+    },
+    {
+      "track": "kendall_542_eb_to_547",
+      "circles": [
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 50.807556370594945,
+          "offset": 13.978754767984315
+        }
+      ]
+    },
+    {
+      "track": "kendall_542_wb_through",
+      "circles": [
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 97.06598182434496,
+          "offset": 14.042511334088854
+        }
+      ]
+    },
+    {
+      "track": "kendall_542_wb_to_547",
+      "circles": [
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 65.69471638727026,
+          "offset": 14.022996636221576
+        }
+      ]
+    },
+    {
+      "track": "kendall_547_to_542_eb",
+      "circles": [
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 77.1109102827811,
+          "offset": 14.012947439030269
+        }
+      ]
+    },
+    {
+      "track": "kendall_547_to_542_wb",
+      "circles": [
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 52.13082858210926,
+          "offset": 14.197869148296272
+        }
+      ]
+    },
+    {
+      "track": "kendall_sr547",
+      "circles": [
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 0,
+          "offset": 58.24105882769551
+        }
+      ]
+    },
+    {
+      "track": "lynden_sr546",
+      "circles": [
+        {
+          "id": "circle_275087763",
+          "name": "SR 546",
+          "s": 3229.379734602364,
+          "offset": 14.174064366173972
+        },
+        {
+          "id": "circle_275087764",
+          "name": "SR 546",
+          "s": 2429.962493227311,
+          "offset": 14.77938257326787
+        },
+        {
+          "id": "circle_1340015167",
+          "name": "SR 546",
+          "s": 5695.261446327803,
+          "offset": 10.143856889170479
+        },
+        {
+          "id": "circle_1532813649",
+          "name": "SR-546 / BENSON ROAD",
+          "s": 1610.622788480457,
+          "offset": 9.202936096764939
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh",
+      "circles": [
+        {
+          "id": "circle_121294945",
+          "name": "SR 539",
+          "s": 9749.161239618848,
+          "offset": 20.159141237592962
+        },
+        {
+          "id": "circle_121297301",
+          "name": "SR 539",
+          "s": 13890.38369165501,
+          "offset": 20.380164716270816
+        },
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 12189.855292963384,
+          "offset": 20.01100879802408
+        },
+        {
+          "id": "circle_121297328",
+          "name": "SR 539",
+          "s": 15688.85244367237,
+          "offset": 19.82195557108662
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh_circle_121294945_forward",
+      "circles": [
+        {
+          "id": "circle_121294945",
+          "name": "SR 539",
+          "s": 27.29929888653971,
+          "offset": 22.299200725941024
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh_circle_121294945_reverse",
+      "circles": [
+        {
+          "id": "circle_121294945",
+          "name": "SR 539",
+          "s": 70.96148714981499,
+          "offset": 21.69097451921034
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh_circle_121297301_forward",
+      "circles": [
+        {
+          "id": "circle_121297301",
+          "name": "SR 539",
+          "s": 40.905840339475716,
+          "offset": 21.92660627943777
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh_circle_121297301_reverse",
+      "circles": [
+        {
+          "id": "circle_121297301",
+          "name": "SR 539",
+          "s": 72.92496122505425,
+          "offset": 21.011146848432205
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh_circle_121297320_forward",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 45.29262899878975,
+          "offset": 21.775861819005772
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh_circle_121297320_reverse",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 27.60502396050139,
+          "offset": 20.20064303506313
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh_circle_121297328_forward",
+      "circles": [
+        {
+          "id": "circle_121297328",
+          "name": "SR 539",
+          "s": 31.918046204018893,
+          "offset": 21.583515215229625
+        }
+      ]
+    },
+    {
+      "track": "lynden_vgh_circle_121297328_reverse",
+      "circles": [
+        {
+          "id": "circle_121297328",
+          "name": "SR 539",
+          "s": 37.17468012797708,
+          "offset": 21.179111474890423
+        }
+      ]
+    },
+    {
+      "track": "lynden_west_circle_1340015167_forward",
+      "circles": [
+        {
+          "id": "circle_1340015167",
+          "name": "SR 546",
+          "s": 27.36477208360556,
+          "offset": 10.129577221475392
+        }
+      ]
+    },
+    {
+      "track": "lynden_west_circle_275087763_forward",
+      "circles": [
+        {
+          "id": "circle_275087763",
+          "name": "SR 546",
+          "s": 25.748209263328963,
+          "offset": 16.026773835001983
+        }
+      ]
+    },
+    {
+      "track": "lynden_west_circle_275087763_reverse",
+      "circles": [
+        {
+          "id": "circle_275087763",
+          "name": "SR 546",
+          "s": 35.44080127794271,
+          "offset": 16.77493088065605
+        }
+      ]
+    },
+    {
+      "track": "lynden_west_circle_275087764_forward",
+      "circles": [
+        {
+          "id": "circle_275087764",
+          "name": "SR 546",
+          "s": 64.06606365384361,
+          "offset": 16.511314445420133
+        }
+      ]
+    },
+    {
+      "track": "lynden_west_circle_275087764_reverse",
+      "circles": [
+        {
+          "id": "circle_275087764",
+          "name": "SR 546",
+          "s": 36.874685769225565,
+          "offset": 17.25807342610093
+        }
+      ]
+    },
+    {
+      "track": "nooksack_sr9",
+      "circles": [
+        {
+          "id": "circle_169465283",
+          "name": "SR 9;SR 20",
+          "s": 38007.24349586432,
+          "offset": 13.772232650733537
+        },
+        {
+          "id": "circle_364942646",
+          "name": "SR 9;SR 20",
+          "s": 38490.719365943085,
+          "offset": 15.533803073447793
+        },
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 1120.0,
+          "offset": 14.01927369534778
+        }
+      ]
+    },
+    {
+      "track": "nooksack_sr9_circle_169465283_forward",
+      "circles": [
+        {
+          "id": "circle_169465283",
+          "name": "SR 9;SR 20",
+          "s": 31.164872314403596,
+          "offset": 15.613370775501032
+        }
+      ]
+    },
+    {
+      "track": "nooksack_sr9_circle_169465283_reverse",
+      "circles": [
+        {
+          "id": "circle_169465283",
+          "name": "SR 9;SR 20",
+          "s": 26.06269432916781,
+          "offset": 14.99884429192343
+        }
+      ]
+    },
+    {
+      "track": "nooksack_sr9_circle_865165246_forward",
+      "circles": [
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 31.73136888892637,
+          "offset": 14.670121490566354
+        }
+      ]
+    },
+    {
+      "track": "nooksack_sr9_circle_865165246_reverse",
+      "circles": [
+        {
+          "id": "circle_865165246",
+          "name": "DEMING / SR-9",
+          "s": 36.63270489611446,
+          "offset": 13.693937143238383
+        }
+      ]
+    },
+    {
+      "track": "nugent_542_east_to_everson_north",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 50.620110158500985,
+          "offset": 14.829968980221132
+        }
+      ]
+    },
+    {
+      "track": "nugent_542_west_to_everson_north",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 23.127720754863947,
+          "offset": 15.080457593596815
+        }
+      ]
+    },
+    {
+      "track": "nugent_everson_north_to_542_east",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 31.418124700870404,
+          "offset": 14.79508718673103
+        }
+      ]
+    },
+    {
+      "track": "nugent_everson_north_to_542_west",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 30.050523550881945,
+          "offset": 14.866853456442882
+        }
+      ]
+    },
+    {
+      "track": "peacearch_vgh",
+      "circles": [
+        {
+          "id": "circle_111559165",
+          "name": "ROUNDABOUT",
+          "s": 5293.1978068115895,
+          "offset": 34.56317898911997
+        },
+        {
+          "id": "circle_673653968",
+          "name": "ROUNDABOUT",
+          "s": 15605.607779277092,
+          "offset": 53.44863515935056
+        }
+      ]
+    },
+    {
+      "track": "pole_544_to_guide_nb",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 57.74862169439042,
+          "offset": 22.080116504308243
+        }
+      ]
+    },
+    {
+      "track": "pole_544_to_guide_sb",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 120.08412135444263,
+          "offset": 21.346164984862448
+        }
+      ]
+    },
+    {
+      "track": "pole_guide_nb_through",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 22.115579078224382,
+          "offset": 21.743598853348278
+        }
+      ]
+    },
+    {
+      "track": "pole_guide_nb_to_544",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 1.1110275306290884,
+          "offset": 23.70143033332186
+        }
+      ]
+    },
+    {
+      "track": "pole_guide_sb_through",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 67.51447488847695,
+          "offset": 21.640211535018953
+        }
+      ]
+    },
+    {
+      "track": "pole_guide_sb_to_544",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 90.5825750051521,
+          "offset": 21.677443814862954
+        }
+      ]
+    },
+    {
+      "track": "polerd_sr544",
+      "circles": [
+        {
+          "id": "circle_121297320",
+          "name": "GUIDE MERIDIAN / POLE ROAD",
+          "s": 0,
+          "offset": 70.39914954534167
+        }
+      ]
+    },
+    {
+      "track": "skagit_sr20",
+      "circles": [
+        {
+          "id": "circle_364942646",
+          "name": "SR 9;SR 20",
+          "s": 5.438972338936758,
+          "offset": 17.480462943802806
+        },
+        {
+          "id": "circle_590249261",
+          "name": "State Route 20",
+          "s": 28590.260942512,
+          "offset": 18.719638165352748
+        },
+        {
+          "id": "circle_597921669",
+          "name": "Sharpes Corner",
+          "s": 27580.0,
+          "offset": 38.36341539436112
+        }
+      ]
+    },
+    {
+      "track": "skagit_sr20_circle_590249261_forward",
+      "circles": [
+        {
+          "id": "circle_590249261",
+          "name": "State Route 20",
+          "s": 71.23624302102318,
+          "offset": 19.162170003918604
+        }
+      ]
+    },
+    {
+      "track": "skagit_sr20_circle_590249261_reverse",
+      "circles": [
+        {
+          "id": "circle_590249261",
+          "name": "State Route 20",
+          "s": 45.060315990033,
+          "offset": 20.829048942498115
+        }
+      ]
+    },
+    {
+      "track": "smith_542_east_to_smith_rd",
+      "circles": [
+        {
+          "id": "circle_755687139",
+          "name": "SMITH RD / ALLISON RD",
+          "s": 80.85614616790129,
+          "offset": 20.46758791132773
+        }
+      ]
+    },
+    {
+      "track": "smith_542_west_to_smith_rd",
+      "circles": [
+        {
+          "id": "circle_755687139",
+          "name": "SMITH RD / ALLISON RD",
+          "s": 32.674971766337485,
+          "offset": 17.53552517108968
+        }
+      ]
+    },
+    {
+      "track": "smith_rd",
+      "circles": [
+        {
+          "id": "circle_755687139",
+          "name": "SMITH RD / ALLISON RD",
+          "s": 14.582943504151674,
+          "offset": 14.041943815064421
+        }
+      ]
+    },
+    {
+      "track": "smith_smith_rd_to_542_east",
+      "circles": [
+        {
+          "id": "circle_755687139",
+          "name": "SMITH RD / ALLISON RD",
+          "s": 116.21367546748735,
+          "offset": 20.490908571263176
+        }
+      ]
+    },
+    {
+      "track": "smith_smith_rd_to_542_west",
+      "circles": [
+        {
+          "id": "circle_755687139",
+          "name": "SMITH RD / ALLISON RD",
+          "s": 114.54270552417938,
+          "offset": 19.183803685272643
+        }
+      ]
+    },
+    {
+      "track": "sr20_to_sr9",
+      "circles": [
+        {
+          "id": "circle_364942646",
+          "name": "SR 9;SR 20",
+          "s": 40.08257400673938,
+          "offset": 17.81976127929941
+        }
+      ]
+    },
+    {
+      "track": "sr9_north",
+      "circles": [
+        {
+          "id": "circle_685999132",
+          "name": "NUGENT'S CORNER",
+          "s": 65.06668249408611,
+          "offset": 14.112950690664329
+        }
+      ]
+    },
+    {
+      "track": "sr9_to_sr20",
+      "circles": [
+        {
+          "id": "circle_364942646",
+          "name": "SR 9;SR 20",
+          "s": 27.909877694695172,
+          "offset": 17.00278921202675
+        }
+      ]
+    },
+    {
+      "track": "sumas_abbotsford",
+      "circles": [
+        {
+          "id": "circle_1220666966",
+          "name": "SR-547 / KENDALL",
+          "s": 0.0,
+          "offset": 14.383662931648814
+        }
+      ]
+    }
+  ]
+}

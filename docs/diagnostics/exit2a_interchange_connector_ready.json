@@ -1,0 +1,309 @@
+{
+  "note": "Prepared geometry only; runtime registration and driving checks are separate. No existing corridor changed.",
+  "rows": [
+    {
+      "id": "exit2a_hwy99_nb_exit_east",
+      "lengthM": 675.7256188877287,
+      "count": 137,
+      "maxGrade": 0.06298861263378817,
+      "minRadiusM": 21.345839236487343,
+      "adaptation": [
+        {
+          "delta": [
+            -0.2409358408829192,
+            7.909761734481435e-10
+          ],
+          "dz": -0.14552537706181923,
+          "host": "peacearch_vgh",
+          "metres": 37607.822222222836,
+          "planarM": 0.2409358408829192
+        },
+        {
+          "delta": [
+            0.05992925375350833,
+            1.0611647998851481
+          ],
+          "dz": -0.20668595051591865,
+          "host": "eighth_ave",
+          "metres": 316.5348760412734,
+          "planarM": 1.0628557042095315
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.9842412391521975e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 6.938154228919302e-8
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "exit2a_hwy99_nb_exit_west",
+      "lengthM": 824.9295527225603,
+      "count": 166,
+      "maxGrade": 0.07636004810331039,
+      "minRadiusM": 19.817783844084172,
+      "adaptation": [
+        {
+          "delta": [
+            -0.2409303942312775,
+            7.909193300292827e-10
+          ],
+          "dz": -0.14552537706181923,
+          "host": "peacearch_vgh",
+          "metres": 37607.822222222836,
+          "planarM": 0.2409303942312775
+        },
+        {
+          "delta": [
+            0,
+            -0.8126360000048294
+          ],
+          "dz": 0.3706249999916693,
+          "host": "eighth_ave",
+          "metres": 210.3500000006664,
+          "planarM": 0.8126360000048294
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.9842412391521975e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 4.5775534118774885e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "exit2a_hwy99_sb_exit_east",
+      "lengthM": 935.8705700770519,
+      "count": 48,
+      "maxGrade": 0.06901195928910243,
+      "minRadiusM": 67.45747675933897,
+      "adaptation": [
+        {
+          "delta": [
+            15.382142848704895,
+            5.933338669443913
+          ],
+          "dz": -0.04551948431526398,
+          "host": "peacearch_vgh",
+          "metres": 38708.08233462495,
+          "planarM": 16.486807646851513
+        },
+        {
+          "delta": [
+            -0.009564062578586885,
+            0.08467742587640714
+          ],
+          "dz": -0.7475416740677012,
+          "host": "eighth_ave",
+          "metres": 119.96066678508325,
+          "planarM": 0.08521583037242289
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 6.091931936680339e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 2.464553965353389e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_east",
+      "lengthM": 677.0918767616354,
+      "count": 137,
+      "maxGrade": 0.08011975999481216,
+      "minRadiusM": 16.493746300155454,
+      "adaptation": [
+        {
+          "delta": [
+            0.09322197593929049,
+            -0.4126781211621733
+          ],
+          "dz": 0.5145087565489206,
+          "host": "eighth_ave",
+          "metres": 72.94643315869547,
+          "planarM": 0.42307631520089495
+        },
+        {
+          "delta": [
+            17.14505428469502,
+            4.3733010332664435
+          ],
+          "dz": 2.2859985011197193,
+          "host": "peacearch_vgh",
+          "metres": 37914.676205765776,
+          "planarM": 17.694028607208377
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 4.445008841003073e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 1.5669833253184606e-7
+        }
+      ],
+      "structureApproachLiftM": 0.23987983913468014,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.29,
+        "reason": "Hwy 99 at 8 Avenue runs in a cut; the shipped peacearch_vgh reference follows the northbound lanes and the southbound carriageway the ramp merges onto (17.7 m across, declared) sits 2.29 m lower (runtime host surface, measured 2026-09-18)."
+      }
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_east",
+      "lengthM": 888.3972545448313,
+      "count": 179,
+      "maxGrade": 0.06330883873201544,
+      "minRadiusM": 26.264377417091204,
+      "adaptation": [
+        {
+          "delta": [
+            0.06329119565447172,
+            -1.120757723113286
+          ],
+          "dz": 1.5824081097266642,
+          "host": "eighth_ave",
+          "metres": 688.8642162593777,
+          "planarM": 1.1225433841796268
+        },
+        {
+          "delta": [
+            -0.33573321833318914,
+            -0.11655268835681909
+          ],
+          "dz": -0.0957327183152259,
+          "host": "peacearch_vgh",
+          "metres": 38761.288587550756,
+          "planarM": 0.35538897430219
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 1.583716837672e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 9.242628991046331e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "exit2a_hwy99_sb_entry_from_west",
+      "lengthM": 630.1916786821771,
+      "count": 128,
+      "maxGrade": 0.07668920610436937,
+      "minRadiusM": 16.43454507734191,
+      "adaptation": [
+        {
+          "delta": [
+            -0.20383845355945596,
+            0.40105093830845817
+          ],
+          "dz": 0,
+          "host": "eighth_ave",
+          "metres": 0.02567134970986699,
+          "planarM": 0.4498799509509233
+        },
+        {
+          "delta": [
+            17.145063094631865,
+            4.3733010332664435
+          ],
+          "dz": 2.2859985011197193,
+          "host": "peacearch_vgh",
+          "metres": 37914.676205765776,
+          "planarM": 17.694037143808558
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0
+        },
+        {
+          "planarM": 0,
+          "heightM": 1.5669833253184606e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.29,
+        "reason": "Hwy 99 at 8 Avenue runs in a cut; the shipped peacearch_vgh reference follows the northbound lanes and the southbound carriageway the ramp merges onto (17.7 m across, declared) sits 2.29 m lower (runtime host surface, measured 2026-09-18)."
+      }
+    },
+    {
+      "id": "exit2a_hwy99_nb_entry_from_west",
+      "lengthM": 542.2150495172897,
+      "count": 110,
+      "maxGrade": 0.06443100986362595,
+      "minRadiusM": 19.246005615474434,
+      "adaptation": [
+        {
+          "delta": [
+            0.05992590984321566,
+            1.0611647998851481
+          ],
+          "dz": -0.20668595051591865,
+          "host": "eighth_ave",
+          "metres": 316.5348760412734,
+          "planarM": 1.0628555156679689
+        },
+        {
+          "delta": [
+            -0.33573222307541073,
+            -0.11655268835681909
+          ],
+          "dz": -0.0957327183152259,
+          "host": "peacearch_vgh",
+          "metres": 38761.288587550756,
+          "planarM": 0.3553880340900058
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 6.938154228919302e-8
+        },
+        {
+          "planarM": 0,
+          "heightM": 9.242628991046331e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    }
+  ]
+}

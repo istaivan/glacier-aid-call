@@ -1,0 +1,16 @@
+{
+  "baker_stjoe/rookie": 0,
+  "baker_stjoe/normal": 21,
+  "baker_stjoe/veteran": 70,
+  "baker_stjoe/arcade": 137,
+  "harborview_i5/rookie": 0,
+  "harborview_i5/normal": 21,
+  "harborview_i5/veteran": 65,
+  "harborview_i5/arcade": 130,
+  "peacearch_vgh/rookie": 0,
+  "peacearch_vgh/normal": 21,
+  "peacearch_vgh/veteran": 65,
+  "peacearch_vgh/arcade": 130
+}
+Expected missing-campus routing warnings observed: 1080
+PASS 9279 FAIL 0

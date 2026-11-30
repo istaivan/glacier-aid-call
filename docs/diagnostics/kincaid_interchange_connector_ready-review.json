@@ -1,0 +1,402 @@
+{
+  "review": [
+    {
+      "id": "kincaid_i5_sb_exit_east",
+      "maxGrade": 0.09602597732034295,
+      "minRadiusM": 298.75986964929075
+    },
+    {
+      "id": "kincaid_i5_sb_exit_west",
+      "maxGrade": 0.09604866433810817,
+      "minRadiusM": 59.5725201188337
+    },
+    {
+      "id": "kincaid_i5_nb_entry_from_west",
+      "maxGrade": 0.03625968970991975,
+      "minRadiusM": 23.268915596184257
+    },
+    {
+      "id": "kincaid_i5_nb_entry_from_east",
+      "maxGrade": 0.03625968970991975,
+      "minRadiusM": 23.268915596184257
+    }
+  ],
+  "rows": [
+    {
+      "id": "kincaid_i5_sb_exit_east",
+      "lengthM": 335.3732996860765,
+      "count": 18,
+      "maxGrade": 0.09602597732034295,
+      "minRadiusM": 298.75986964929075,
+      "adaptation": [
+        {
+          "delta": [
+            0.11798608133934607,
+            0.04145306482655542
+          ],
+          "dz": 7.974523921346659,
+          "host": "harborview_i5",
+          "metres": 45953.73266146881,
+          "planarM": 0.12505627522571344
+        },
+        {
+          "delta": [
+            1.0499050517864816e-9,
+            -0.28943200021842586
+          ],
+          "dz": -0.048055555557509955,
+          "host": "kincaid_st",
+          "metres": 416.1555555553992,
+          "planarM": 0.28943200021842586
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.770351355569801e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 9.324620098283276e-8
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 9,
+        "measuredM": 7.97,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 7.97 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "id": "kincaid_i5_sb_exit_west",
+      "lengthM": 346.9312730241373,
+      "count": 19,
+      "maxGrade": 0.09604866433810817,
+      "minRadiusM": 59.5725201188337,
+      "adaptation": [
+        {
+          "delta": [
+            0.11798703407991695,
+            0.04145306482655542
+          ],
+          "dz": 7.974523921346659,
+          "host": "harborview_i5",
+          "metres": 45953.73266146881,
+          "planarM": 0.1250571741024484
+        },
+        {
+          "delta": [
+            0,
+            0.36735599954710096
+          ],
+          "dz": 0.25,
+          "host": "kincaid_st",
+          "metres": 374.37777777789927,
+          "planarM": 0.36735599954710096
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.770351355569801e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 9,
+        "measuredM": 7.97,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 7.97 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "id": "kincaid_i5_nb_exit_west",
+      "lengthM": 404.9731943429497,
+      "count": 22,
+      "maxGrade": 0.0820710953578259,
+      "minRadiusM": 44.05430515514974,
+      "adaptation": [
+        {
+          "delta": [
+            -12.561866221036606,
+            -0.926463859287594
+          ],
+          "dz": 8.502389762008988,
+          "host": "harborview_i5",
+          "metres": 46689.9802809317,
+          "planarM": 12.59598421076283
+        },
+        {
+          "delta": [
+            -0.07222100161439471,
+            -0.6470785734472884
+          ],
+          "dz": 0.47922921750870984,
+          "host": "kincaid_st",
+          "metres": 486.1127791335656,
+          "planarM": 0.6510964239563631
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 1.4582792573492043e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 2.4412003796214776e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 9,
+        "measuredM": 8.5,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 8.50 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "id": "kincaid_i5_sb_entry_from_west",
+      "lengthM": 569.8537553196643,
+      "count": 30,
+      "maxGrade": 0.041848676712273256,
+      "minRadiusM": 169.533283144769,
+      "adaptation": [
+        {
+          "delta": [
+            1.0499832114874152e-9,
+            -0.28943200021842586
+          ],
+          "dz": -0.048055555557509955,
+          "host": "kincaid_st",
+          "metres": 416.1555555553992,
+          "planarM": 0.28943200021842586
+        },
+        {
+          "delta": [
+            0.3102735008508972,
+            0.0228844538352746
+          ],
+          "dz": 2.946221841463048,
+          "host": "harborview_i5",
+          "metres": 46858.89938071037,
+          "planarM": 0.3111162862301016
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 9.324620098283276e-8
+        },
+        {
+          "planarM": 0,
+          "heightM": 4.6383480345468797e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.95,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 2.95 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "id": "kincaid_i5_sb_entry_from_east",
+      "lengthM": 628.4409903681286,
+      "count": 33,
+      "maxGrade": 0.04185053511966959,
+      "minRadiusM": 26.07660699382058,
+      "adaptation": [
+        {
+          "delta": [
+            -0.026285944681877282,
+            -0.47102474199164135
+          ],
+          "dz": 0.43828169737548883,
+          "host": "kincaid_st",
+          "metres": 475.0625357900391,
+          "planarM": 0.47175762681286987
+        },
+        {
+          "delta": [
+            0.31027257281145637,
+            0.0228844538352746
+          ],
+          "dz": 2.946221841463048,
+          "host": "harborview_i5",
+          "metres": 46858.89938071037,
+          "planarM": 0.3111153607046417
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.155639642926644e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 4.6383480345468797e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.95,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 2.95 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "id": "kincaid_i5_nb_entry_from_west",
+      "lengthM": 537.1013475239021,
+      "count": 28,
+      "maxGrade": 0.03625968970991975,
+      "minRadiusM": 23.268915596184257,
+      "adaptation": [
+        {
+          "delta": [
+            -0.07221732473259834,
+            -0.6470785734472884
+          ],
+          "dz": 0.47922921750870984,
+          "host": "kincaid_st",
+          "metres": 486.1127791335656,
+          "planarM": 0.65109601611906
+        },
+        {
+          "delta": [
+            -10.229429397364243,
+            -3.9931682587507566
+          ],
+          "dz": 2.01868799884636,
+          "host": "harborview_i5",
+          "metres": 45842.408361965274,
+          "planarM": 10.98119385760739
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 2.4412003796214776e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 2.030579366874008e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.02,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 2.02 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "id": "kincaid_i5_nb_exit_east",
+      "lengthM": 404.9731943429497,
+      "count": 22,
+      "maxGrade": 0.0820710953578259,
+      "minRadiusM": 44.05430515514974,
+      "adaptation": [
+        {
+          "delta": [
+            -12.561866221036606,
+            -0.926463859287594
+          ],
+          "dz": 8.502389762008988,
+          "host": "harborview_i5",
+          "metres": 46689.9802809317,
+          "planarM": 12.59598421076283
+        },
+        {
+          "delta": [
+            -0.07222100161439471,
+            -0.6470785734472884
+          ],
+          "dz": 0.47922921750870984,
+          "host": "kincaid_st",
+          "metres": 486.1127791335656,
+          "planarM": 0.6510964239563631
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 1.4582792573492043e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 2.4412003796214776e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 9,
+        "measuredM": 8.5,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 8.50 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "id": "kincaid_i5_nb_entry_from_east",
+      "lengthM": 537.1013475239021,
+      "count": 28,
+      "maxGrade": 0.03625968970991975,
+      "minRadiusM": 23.268915596184257,
+      "adaptation": [
+        {
+          "delta": [
+            -0.07221732473259834,
+            -0.6470785734472884
+          ],
+          "dz": 0.47922921750870984,
+          "host": "kincaid_st",
+          "metres": 486.1127791335656,
+          "planarM": 0.65109601611906
+        },
+        {
+          "delta": [
+            -10.229429397364243,
+            -3.9931682587507566
+          ],
+          "dz": 2.01868799884636,
+          "host": "harborview_i5",
+          "metres": 45842.408361965274,
+          "planarM": 10.98119385760739
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 2.4412003796214776e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 2.030579366874008e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.02,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 2.02 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    }
+  ]
+}

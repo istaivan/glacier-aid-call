@@ -1,0 +1,2236 @@
+{
+  "note": "Nearest geometry is a diagnostic candidate, not proof of a legal junction. Grade-separated crossings and missing connectors require source verification.",
+  "rows": [
+    {
+      "from": "peacearch_vgh",
+      "index": 0,
+      "side": "right",
+      "to": "point_roberts_vgh",
+      "prompt": "BORDER - CHOOSE",
+      "sourceM": 6696.96,
+      "sourceInBounds": true,
+      "destinationM": 16913.34,
+      "gapM": 51804.202444212104,
+      "nearest": {
+        "gapM": 44594.12527279332,
+        "metres": 200
+      },
+      "source": {
+        "lat": 48.79082024,
+        "lon": -122.52117111999999
+      },
+      "destination": {
+        "lat": 49.09504006,
+        "lon": -123.05733
+      }
+    },
+    {
+      "from": "polerd_west",
+      "index": 2,
+      "side": "right",
+      "to": "harborview_i5",
+      "prompt": "THE ON-RAMP - NORTH OR SOUTH",
+      "sourceM": 12991.342,
+      "sourceInBounds": true,
+      "destinationM": 17385.444,
+      "gapM": 28187.862220936608,
+      "nearest": {
+        "gapM": 18723.874275300142,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.92014567099999,
+        "lon": -122.33944688300001
+      },
+      "destination": {
+        "lat": 48.668090058000004,
+        "lon": -122.376182838
+      }
+    },
+    {
+      "from": "peacearch_vgh",
+      "index": 0,
+      "side": "left",
+      "to": "i5_north_peacearch",
+      "prompt": "BORDER - CHOOSE",
+      "sourceM": 6696.96,
+      "sourceInBounds": true,
+      "destinationM": 33250.63,
+      "gapM": 27833.543869492412,
+      "nearest": {
+        "gapM": 20.84739679497582,
+        "metres": 4618.514566087691
+      },
+      "source": {
+        "lat": 48.79082024,
+        "lon": -122.52117111999999
+      },
+      "destination": {
+        "lat": 48.993199725000004,
+        "lon": -122.744490355
+      }
+    },
+    {
+      "from": "harborview_i5",
+      "index": 2,
+      "side": "right",
+      "to": "polerd_west",
+      "prompt": "FERNDALE CONNECTORS - CHOOSE",
+      "sourceM": 17385.444,
+      "sourceInBounds": true,
+      "destinationM": 1142.096,
+      "gapM": 25802.84392241435,
+      "nearest": {
+        "gapM": 24839.082220174223,
+        "metres": 7820
+      },
+      "source": {
+        "lat": 48.668090058000004,
+        "lon": -122.376182838
+      },
+      "destination": {
+        "lat": 48.89167,
+        "lon": -122.468971704
+      }
+    },
+    {
+      "from": "point_roberts_vgh",
+      "index": 0,
+      "side": "left",
+      "to": "peacearch_vgh",
+      "prompt": "LEAVE EXCLAVE - CHOOSE",
+      "sourceM": 4510.223999999999,
+      "sourceInBounds": true,
+      "destinationM": 37670.4,
+      "gapM": 23902.69763274538,
+      "nearest": {
+        "gapM": 10960.81991028856,
+        "metres": 62100
+      },
+      "source": {
+        "lat": 49.00446,
+        "lon": -123.084643136
+      },
+      "destination": {
+        "lat": 49.011323600000004,
+        "lon": -122.75747
+      }
+    },
+    {
+      "from": "axton_west",
+      "index": 1,
+      "side": "right",
+      "to": "harborview_i5",
+      "prompt": "THE ON-RAMP - NORTH OR SOUTH",
+      "sourceM": 9935.640000000001,
+      "sourceInBounds": true,
+      "destinationM": 17385.444,
+      "gapM": 23563.937450603673,
+      "nearest": {
+        "gapM": 10063.573291124396,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.84788,
+        "lon": -122.54566114
+      },
+      "destination": {
+        "lat": 48.668090058000004,
+        "lon": -122.376182838
+      }
+    },
+    {
+      "from": "sumas_abbotsford",
+      "index": 0,
+      "side": "right",
+      "to": "fraser_vgh",
+      "prompt": "CROSSING / HWY 1 - CHOOSE",
+      "sourceM": 3036.18,
+      "sourceInBounds": true,
+      "destinationM": 13690.176,
+      "gapM": 22488.931719644515,
+      "nearest": {
+        "gapM": 13519.776929514563,
+        "metres": 3540
+      },
+      "source": {
+        "lat": 48.93979752999999,
+        "lon": -122.14818281
+      },
+      "destination": {
+        "lat": 49.062125791999996,
+        "lon": -122.393247024
+      }
+    },
+    {
+      "from": "lynden_vgh",
+      "index": 0,
+      "side": "right",
+      "to": "fraser_vgh",
+      "prompt": "LYNDEN CORRIDOR - CHOOSE",
+      "sourceM": 11850.630000000001,
+      "sourceInBounds": true,
+      "destinationM": 17112.72,
+      "gapM": 21435.138416750604,
+      "nearest": {
+        "gapM": 19048.399065846035,
+        "metres": 26780
+      },
+      "source": {
+        "lat": 48.88856567,
+        "lon": -122.48547
+      },
+      "destination": {
+        "lat": 49.07806724,
+        "lon": -122.43343264
+      }
+    },
+    {
+      "from": "harborview_i5",
+      "index": 2,
+      "side": "left",
+      "to": "axton_west",
+      "prompt": "FERNDALE CONNECTORS - CHOOSE",
+      "sourceM": 17385.444,
+      "sourceInBounds": true,
+      "destinationM": 883.168,
+      "gapM": 20299.406629369932,
+      "nearest": {
+        "gapM": 20167.390072969167,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.668090058000004,
+        "lon": -122.376182838
+      },
+      "destination": {
+        "lat": 48.847911584,
+        "lon": -122.42210276799999
+      }
+    },
+    {
+      "from": "polerd_west",
+      "index": 2,
+      "side": "left",
+      "to": "i5_north_peacearch",
+      "prompt": "THE ON-RAMP - NORTH OR SOUTH",
+      "sourceM": 12991.342,
+      "sourceInBounds": true,
+      "destinationM": 13711.6,
+      "gapM": 19386.947219450234,
+      "nearest": {
+        "gapM": 18420.30463746824,
+        "metres": 960
+      },
+      "source": {
+        "lat": 48.92014567099999,
+        "lon": -122.33944688300001
+      },
+      "destination": {
+        "lat": 48.859544400000004,
+        "lon": -122.5877648
+      }
+    },
+    {
+      "from": "fraser_vgh",
+      "index": 0,
+      "side": "left",
+      "to": "sumas_abbotsford",
+      "prompt": "FRASER VALLEY - CHOOSE",
+      "sourceM": 11408.480000000001,
+      "sourceInBounds": true,
+      "destinationM": 5060.3,
+      "gapM": 18543.19293087031,
+      "nearest": {
+        "gapM": 4208.4580045541325,
+        "metres": 25300
+      },
+      "source": {
+        "lat": 49.0512724,
+        "lon": -122.36668752
+      },
+      "destination": {
+        "lat": 48.95694255,
+        "lon": -122.15740135
+      }
+    },
+    {
+      "from": "southpass_rd",
+      "index": 0,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 11680.044000000002,
+      "sourceInBounds": true,
+      "destinationM": 47942.35776,
+      "gapM": 17215.320759408234,
+      "nearest": {
+        "gapM": 8536.767070135835,
+        "metres": 75200
+      },
+      "source": {
+        "lat": 48.920240022,
+        "lon": -122.290450616
+      },
+      "destination": {
+        "lat": 48.92122056896,
+        "lon": -122.05510829312
+      }
+    },
+    {
+      "from": "everson_north",
+      "index": 3,
+      "side": "left",
+      "to": "polerd_west",
+      "prompt": "POLE ROAD - CHOOSE YOUR CROSSING",
+      "sourceM": 18229.334000000003,
+      "sourceInBounds": true,
+      "destinationM": 1427.6200000000001,
+      "gapM": 16249.22145650225,
+      "nearest": {
+        "gapM": 6244.483154654817,
+        "metres": 14260
+      },
+      "source": {
+        "lat": 48.966859338999996,
+        "lon": -122.27465733100001
+      },
+      "destination": {
+        "lat": 48.89165,
+        "lon": -122.46507332
+      }
+    },
+    {
+      "from": "smith_rd",
+      "index": 3,
+      "side": "right",
+      "to": "harborview_i5",
+      "prompt": "I-5 - CHOOSE",
+      "sourceM": 12195.888,
+      "sourceInBounds": true,
+      "destinationM": 11590.296,
+      "gapM": 16070.449603086827,
+      "nearest": {
+        "gapM": 6619.96942597069,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.83344,
+        "lon": -122.471522432
+      },
+      "destination": {
+        "lat": 48.69114426,
+        "lon": -122.434596152
+      }
+    },
+    {
+      "from": "sumas_north",
+      "index": 0,
+      "side": "right",
+      "to": "kendall_sr547",
+      "prompt": "SOUTH FROM SUMAS - CHOOSE",
+      "sourceM": 2543.628,
+      "sourceInBounds": true,
+      "destinationM": 15799.896,
+      "gapM": 15053.147519327822,
+      "nearest": {
+        "gapM": 12698.852395833746,
+        "metres": 11600
+      },
+      "source": {
+        "lat": 48.861117209999996,
+        "lon": -122.30078358200001
+      },
+      "destination": {
+        "lat": 48.991759064,
+        "lon": -122.24766
+      }
+    },
+    {
+      "from": "fraser_vgh",
+      "index": 0,
+      "side": "right",
+      "to": "lynden_vgh",
+      "prompt": "FRASER VALLEY - CHOOSE",
+      "sourceM": 11408.480000000001,
+      "sourceInBounds": true,
+      "destinationM": 17775.945,
+      "gapM": 14980.85261262836,
+      "nearest": {
+        "gapM": 9187.560575814845,
+        "metres": 30120
+      },
+      "source": {
+        "lat": 49.0512724,
+        "lon": -122.36668752
+      },
+      "destination": {
+        "lat": 48.941523505,
+        "lon": -122.48539
+      }
+    },
+    {
+      "from": "polerd_west",
+      "index": 0,
+      "side": "left",
+      "to": "everson_north",
+      "prompt": "BACK EAST - CHOOSE",
+      "sourceM": 1713.144,
+      "sourceInBounds": true,
+      "destinationM": 16957.52,
+      "gapM": 14890.209690755408,
+      "nearest": {
+        "gapM": 10292.88003634081,
+        "metres": 6920
+      },
+      "source": {
+        "lat": 48.89166,
+        "lon": -122.461172556
+      },
+      "destination": {
+        "lat": 48.963958760000004,
+        "lon": -122.28988471999999
+      }
+    },
+    {
+      "from": "lynden_vgh",
+      "index": 0,
+      "side": "left",
+      "to": "lynden_west",
+      "prompt": "LYNDEN CORRIDOR - CHOOSE",
+      "sourceM": 11850.630000000001,
+      "sourceInBounds": true,
+      "destinationM": 11859.720000000001,
+      "gapM": 14518.45749908244,
+      "nearest": {
+        "gapM": 8424.16613816888,
+        "metres": 20
+      },
+      "source": {
+        "lat": 48.88856567,
+        "lon": -122.48547
+      },
+      "destination": {
+        "lat": 48.96377,
+        "lon": -122.32329378
+      }
+    },
+    {
+      "from": "kelly_rd",
+      "index": 2,
+      "side": "right",
+      "to": "harborview_i5",
+      "prompt": "I-5 - CHOOSE",
+      "sourceM": 10718.092,
+      "sourceInBounds": true,
+      "destinationM": 11590.296,
+      "gapM": 14478.958454936032,
+      "nearest": {
+        "gapM": 4992.332836950627,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.818680954,
+        "lon": -122.473314242
+      },
+      "destination": {
+        "lat": 48.69114426,
+        "lon": -122.434596152
+      }
+    },
+    {
+      "from": "lynden_west",
+      "index": 2,
+      "side": "left",
+      "to": "lynden_vgh",
+      "prompt": "CROSSING NORTH - CHOOSE",
+      "sourceM": 11601.9,
+      "sourceInBounds": true,
+      "destinationM": 14220.756,
+      "gapM": 13081.471676224182,
+      "nearest": {
+        "gapM": 11575.003315375758,
+        "metres": 20280
+      },
+      "source": {
+        "lat": 48.96379,
+        "lon": -122.32681435
+      },
+      "destination": {
+        "lat": 48.909676804,
+        "lon": -122.48561
+      }
+    },
+    {
+      "from": "guide_sr539",
+      "index": 1,
+      "side": "right",
+      "to": "polerd_west",
+      "prompt": "HEMMI / POLE - CHOOSE",
+      "sourceM": 8440.04,
+      "sourceInBounds": true,
+      "destinationM": 12848.580000000002,
+      "gapM": 12417.068324619759,
+      "nearest": {
+        "gapM": 3321.0161493977803,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.86172036,
+        "lon": -122.48593998
+      },
+      "destination": {
+        "lat": 48.92012,
+        "lon": -122.34139988
+      }
+    },
+    {
+      "from": "sumas_north",
+      "index": 0,
+      "side": "left",
+      "to": "everson_north",
+      "prompt": "SOUTH FROM SUMAS - CHOOSE",
+      "sourceM": 2543.628,
+      "sourceInBounds": true,
+      "destinationM": 18653.272,
+      "gapM": 12347.223146639753,
+      "nearest": {
+        "gapM": 8.49164261441854e-10,
+        "metres": 2543.6280000002425
+      },
+      "source": {
+        "lat": 48.861117209999996,
+        "lon": -122.30078358200001
+      },
+      "destination": {
+        "lat": 48.970542812,
+        "lon": -122.27320354800001
+      }
+    },
+    {
+      "from": "axton_west",
+      "index": 0,
+      "side": "left",
+      "to": "everson_north",
+      "prompt": "BACK EAST - CHOOSE",
+      "sourceM": 1324.752,
+      "sourceInBounds": true,
+      "destinationM": 11658.295000000002,
+      "gapM": 12214.169948787183,
+      "nearest": {
+        "gapM": 8853.794290723237,
+        "metres": 6180
+      },
+      "source": {
+        "lat": 48.84793,
+        "lon": -122.42812652799999
+      },
+      "destination": {
+        "lat": 48.932484654999996,
+        "lon": -122.32178
+      }
+    },
+    {
+      "from": "everson_north",
+      "index": 3,
+      "side": "right",
+      "to": "sumas_north",
+      "prompt": "POLE ROAD - CHOOSE YOUR CROSSING",
+      "sourceM": 18229.334000000003,
+      "sourceInBounds": true,
+      "destinationM": 2543.628,
+      "gapM": 11925.383188063688,
+      "nearest": {
+        "gapM": 7.155745127464569e-10,
+        "metres": 18229.33399999944
+      },
+      "source": {
+        "lat": 48.966859338999996,
+        "lon": -122.27465733100001
+      },
+      "destination": {
+        "lat": 48.861117209999996,
+        "lon": -122.30078358200001
+      }
+    },
+    {
+      "from": "lynden_west",
+      "index": 0,
+      "side": "left",
+      "to": "everson_north",
+      "prompt": "BACK TO SR-9 - CHOOSE",
+      "sourceM": 1289.1000000000001,
+      "sourceInBounds": true,
+      "destinationM": 14837.83,
+      "gapM": 11593.947652660056,
+      "nearest": {
+        "gapM": 10889.405929141123,
+        "metres": 13400
+      },
+      "source": {
+        "lat": 48.96453,
+        "lon": -122.4675526
+      },
+      "destination": {
+        "lat": 48.95748047,
+        "lon": -122.30929
+      }
+    },
+    {
+      "from": "everson_north",
+      "index": 1,
+      "side": "left",
+      "to": "axton_west",
+      "prompt": "AXTON ROAD - CHOOSE",
+      "sourceM": 11022.388,
+      "sourceInBounds": true,
+      "destinationM": 1103.96,
+      "gapM": 11583.796624655437,
+      "nearest": {
+        "gapM": 10898.623456480153,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.926771492,
+        "lon": -122.32183
+      },
+      "destination": {
+        "lat": 48.84793,
+        "lon": -122.42511346
+      }
+    },
+    {
+      "from": "everson_north",
+      "index": 2,
+      "side": "left",
+      "to": "lynden_west",
+      "prompt": "SR-546 JUNCTION - CHOOSE",
+      "sourceM": 15261.768,
+      "sourceInBounds": true,
+      "destinationM": 1289.1000000000001,
+      "gapM": 11575.539973928211,
+      "nearest": {
+        "gapM": 284.38252959691084,
+        "metres": 12880
+      },
+      "source": {
+        "lat": 48.961285911999994,
+        "lon": -122.30924911599999
+      },
+      "destination": {
+        "lat": 48.96453,
+        "lon": -122.4675526
+      }
+    },
+    {
+      "from": "lynden_west",
+      "index": 1,
+      "side": "left",
+      "to": "guide_sr539",
+      "prompt": "GUIDE MERIDIAN - CHOOSE",
+      "sourceM": 5156.400000000001,
+      "sourceInBounds": true,
+      "destinationM": 9645.76,
+      "gapM": 11445.057962513472,
+      "nearest": {
+        "gapM": 5135.06282054036,
+        "metres": 19880
+      },
+      "source": {
+        "lat": 48.9641,
+        "lon": -122.4149286
+      },
+      "destination": {
+        "lat": 48.872451840000004,
+        "lon": -122.48583288
+      }
+    },
+    {
+      "from": "sumas_north",
+      "index": 1,
+      "side": "left",
+      "to": "sumas_abbotsford",
+      "prompt": "THE CROSSING - CHOOSE",
+      "sourceM": 18653.272,
+      "sourceInBounds": true,
+      "destinationM": 2024.1200000000001,
+      "gapM": 10411.825285981842,
+      "nearest": {
+        "gapM": 2519.7202982246963,
+        "metres": 15180
+      },
+      "source": {
+        "lat": 48.970542812,
+        "lon": -122.27320354800001
+      },
+      "destination": {
+        "lat": 48.932017079999994,
+        "lon": -122.14342206
+      }
+    },
+    {
+      "from": "i5_north_peacearch",
+      "index": 1,
+      "side": "left",
+      "to": "axton_west",
+      "prompt": "COUNTY ROADS - CHOOSE",
+      "sourceM": 10283.699999999999,
+      "sourceInBounds": true,
+      "destinationM": 1103.96,
+      "gapM": 10302.682248365514,
+      "nearest": {
+        "gapM": 1429.5217102278384,
+        "metres": 11020
+      },
+      "source": {
+        "lat": 48.833137750000006,
+        "lon": -122.5639259
+      },
+      "destination": {
+        "lat": 48.84793,
+        "lon": -122.42511346
+      }
+    },
+    {
+      "from": "guide_sr539",
+      "index": 0,
+      "side": "right",
+      "to": "harborview_i5",
+      "prompt": "BACK TO BELLINGHAM - CHOOSE",
+      "sourceM": 1929.152,
+      "sourceInBounds": true,
+      "destinationM": 7243.935000000001,
+      "gapM": 10234.01899551477,
+      "nearest": {
+        "gapM": 3553.189517720068,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.803232368,
+        "lon": -122.48604
+      },
+      "destination": {
+        "lat": 48.711546552499996,
+        "lon": -122.4758137725
+      }
+    },
+    {
+      "from": "i5_north_peacearch",
+      "index": 1,
+      "side": "right",
+      "to": "polerd_west",
+      "prompt": "COUNTY ROADS - CHOOSE",
+      "sourceM": 10283.699999999999,
+      "sourceInBounds": true,
+      "destinationM": 1713.144,
+      "gapM": 9953.268454616771,
+      "nearest": {
+        "gapM": 8721.956969077317,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.833137750000006,
+        "lon": -122.5639259
+      },
+      "destination": {
+        "lat": 48.89166,
+        "lon": -122.461172556
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 2,
+      "side": "left",
+      "to": "southpass_rd",
+      "prompt": "SOUTH PASS ROAD - CHOOSE",
+      "sourceM": 47942.35776,
+      "sourceInBounds": true,
+      "destinationM": 1015.6560000000001,
+      "gapM": 9850.851101697726,
+      "nearest": {
+        "gapM": 9414.415978266921,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.92122056896,
+        "lon": -122.05510829312
+      },
+      "destination": {
+        "lat": 48.962435656000004,
+        "lon": -122.174329184
+      }
+    },
+    {
+      "from": "sumas_abbotsford",
+      "index": 0,
+      "side": "left",
+      "to": "sumas_north",
+      "prompt": "CROSSING / HWY 1 - CHOOSE",
+      "sourceM": 3036.18,
+      "sourceInBounds": true,
+      "destinationM": 18653.272,
+      "gapM": 9758.66066183353,
+      "nearest": {
+        "gapM": 9724.926367082788,
+        "metres": 18180
+      },
+      "source": {
+        "lat": 48.93979752999999,
+        "lon": -122.14818281
+      },
+      "destination": {
+        "lat": 48.970542812,
+        "lon": -122.27320354800001
+      }
+    },
+    {
+      "from": "smith_rd",
+      "index": 3,
+      "side": "left",
+      "to": "i5_north_peacearch",
+      "prompt": "I-5 - CHOOSE",
+      "sourceM": 12195.888,
+      "sourceInBounds": true,
+      "destinationM": 13711.6,
+      "gapM": 8997.778475619978,
+      "nearest": {
+        "gapM": 5722.865354874952,
+        "metres": 6640
+      },
+      "source": {
+        "lat": 48.83344,
+        "lon": -122.471522432
+      },
+      "destination": {
+        "lat": 48.859544400000004,
+        "lon": -122.5877648
+      }
+    },
+    {
+      "from": "kelly_rd",
+      "index": 2,
+      "side": "left",
+      "to": "i5_north_peacearch",
+      "prompt": "I-5 - CHOOSE",
+      "sourceM": 10718.092,
+      "sourceInBounds": true,
+      "destinationM": 13026.02,
+      "gapM": 8975.701212833614,
+      "nearest": {
+        "gapM": 4114.84823395745,
+        "metres": 1700
+      },
+      "source": {
+        "lat": 48.818680954,
+        "lon": -122.473314242
+      },
+      "destination": {
+        "lat": 48.85416515,
+        "lon": -122.58331214
+      }
+    },
+    {
+      "from": "everson_north",
+      "index": 0,
+      "side": "right",
+      "to": "nooksack_sr9",
+      "prompt": "NUGENT'S / 542 - CHOOSE",
+      "sourceM": 2119.69,
+      "sourceInBounds": true,
+      "destinationM": 1155.114,
+      "gapM": 8418.837851255652,
+      "nearest": {
+        "gapM": 7338.766385411566,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.85836,
+        "lon": -122.297615815
+      },
+      "destination": {
+        "lat": 48.815683974,
+        "lon": -122.202757557
+      }
+    },
+    {
+      "from": "harborview_i5",
+      "index": 1,
+      "side": "right",
+      "to": "i5_north_peacearch",
+      "prompt": "BELLINGHAM - CHOOSE",
+      "sourceM": 8692.722,
+      "sourceInBounds": true,
+      "destinationM": 68.558,
+      "gapM": 8248.043220367232,
+      "nearest": {
+        "gapM": 8194.914120163616,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.700500029,
+        "lon": -122.47027641899999
+      },
+      "destination": {
+        "lat": 48.774559906,
+        "lon": -122.466912743
+      }
+    },
+    {
+      "from": "harborview_i5",
+      "index": 1,
+      "side": "left",
+      "to": "baker_stjoe",
+      "prompt": "BELLINGHAM - CHOOSE",
+      "sourceM": 8692.722,
+      "sourceInBounds": true,
+      "destinationM": 91331.8068,
+      "gapM": 7888.104597167648,
+      "nearest": {
+        "gapM": 7696.6615717206205,
+        "metres": 91902.69770370243
+      },
+      "source": {
+        "lat": 48.700500029,
+        "lon": -122.47027641899999
+      },
+      "destination": {
+        "lat": 48.7711968694,
+        "lon": -122.4629957782
+      }
+    },
+    {
+      "from": "guide_sr539",
+      "index": 2,
+      "side": "left",
+      "to": "lynden_west",
+      "prompt": "LYNDEN CROSSING - CHOOSE",
+      "sourceM": 16880.08,
+      "sourceInBounds": true,
+      "destinationM": 7090.05,
+      "gapM": 7678.953368820158,
+      "nearest": {
+        "gapM": 3014.6871725354586,
+        "metres": 20
+      },
+      "source": {
+        "lat": 48.937160719999994,
+        "lon": -122.48541
+      },
+      "destination": {
+        "lat": 48.96384,
+        "lon": -122.388544325
+      }
+    },
+    {
+      "from": "nooksack_sr9",
+      "index": 0,
+      "side": "right",
+      "to": "everson_north",
+      "prompt": "SR-542 / DEMING - CHOOSE",
+      "sourceM": 1232.1216000000002,
+      "sourceInBounds": true,
+      "destinationM": 635.907,
+      "gapM": 7311.798934700434,
+      "nearest": {
+        "gapM": 7008.066625839406,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.8150009056,
+        "lon": -122.2028481824
+      },
+      "destination": {
+        "lat": 48.848573163,
+        "lon": -122.28861
+      }
+    },
+    {
+      "from": "silverlake_rd",
+      "index": 0,
+      "side": "left",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 6610.95,
+      "sourceInBounds": true,
+      "destinationM": 48747.02976,
+      "gapM": 6996.073412475858,
+      "nearest": {
+        "gapM": 6431.97053366047,
+        "metres": 46986.355414677346
+      },
+      "source": {
+        "lat": 48.98222855,
+        "lon": -122.076506425
+      },
+      "destination": {
+        "lat": 48.91979945536,
+        "lon": -122.06549490175999
+      }
+    },
+    {
+      "from": "polerd_west",
+      "index": 1,
+      "side": "left",
+      "to": "guide_sr539",
+      "prompt": "THE GUIDE - CHOOSE",
+      "sourceM": 5710.4800000000005,
+      "sourceInBounds": true,
+      "destinationM": 9645.76,
+      "gapM": 6182.672009794322,
+      "nearest": {
+        "gapM": 5759.918764244373,
+        "metres": 11780
+      },
+      "source": {
+        "lat": 48.89158,
+        "lon": -122.40654328
+      },
+      "destination": {
+        "lat": 48.872451840000004,
+        "lon": -122.48583288
+      }
+    },
+    {
+      "from": "harborview_i5",
+      "index": 3,
+      "side": "left",
+      "to": "chuckanut_sr11",
+      "prompt": "SR-11 / CHUCKANUT - CHOOSE",
+      "sourceM": 29700.1335,
+      "sourceInBounds": true,
+      "destinationM": 11832,
+      "gapM": 5393.296099781026,
+      "nearest": {
+        "gapM": 4513.824412273438,
+        "metres": 8780
+      },
+      "source": {
+        "lat": 48.5615787985,
+        "lon": -122.348660267
+      },
+      "destination": {
+        "lat": 48.563202000000004,
+        "lon": -122.421826
+      }
+    },
+    {
+      "from": "guide_sr539",
+      "index": 0,
+      "side": "left",
+      "to": "baker_stjoe",
+      "prompt": "BACK TO BELLINGHAM - CHOOSE",
+      "sourceM": 1929.152,
+      "sourceInBounds": true,
+      "destinationM": 90750.90816,
+      "gapM": 3946.5516415660927,
+      "nearest": {
+        "gapM": 3584.3378999612714,
+        "metres": 92440
+      },
+      "source": {
+        "lat": 48.803232368,
+        "lon": -122.48604
+      },
+      "destination": {
+        "lat": 48.77376091328,
+        "lon": -122.45613089792
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 12,
+      "side": "left",
+      "to": "harborview_i5",
+      "prompt": "I-5 - CHOOSE",
+      "sourceM": 87371.28576,
+      "sourceInBounds": true,
+      "destinationM": 434.63610000000006,
+      "gapM": 3905.678009372726,
+      "nearest": {
+        "gapM": 3859.473631444365,
+        "metres": 220
+      },
+      "source": {
+        "lat": 48.79123099968,
+        "lon": -122.42022592896
+      },
+      "destination": {
+        "lat": 48.77073559315,
+        "lon": -122.4634414556
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 12,
+      "side": "right",
+      "to": "i5_north_peacearch",
+      "prompt": "I-5 - CHOOSE",
+      "sourceM": 87371.28576,
+      "sourceInBounds": true,
+      "destinationM": 0,
+      "gapM": 3884.68500554223,
+      "nearest": {
+        "gapM": 3884.1814584497884,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.79123099968,
+        "lon": -122.42022592896
+      },
+      "destination": {
+        "lat": 48.77407,
+        "lon": -122.46634
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 14,
+      "side": "left",
+      "to": "chuckanut_sr11",
+      "prompt": "WOBURN / LAKEWAY - CHOOSE",
+      "sourceM": 89897.95584,
+      "sourceInBounds": true,
+      "destinationM": 37862.4,
+      "gapM": 3852.2079201326555,
+      "nearest": {
+        "gapM": 3484.1320870438635,
+        "metres": 39200
+      },
+      "source": {
+        "lat": 48.776695110400006,
+        "lon": -122.44546240384
+      },
+      "destination": {
+        "lat": 48.74499,
+        "lon": -122.4664976
+      }
+    },
+    {
+      "from": "chuckanut_sr11",
+      "index": 1,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "LAKEWAY DR - CHOOSE",
+      "sourceM": 37862.4,
+      "sourceInBounds": true,
+      "destinationM": 89897.95584,
+      "gapM": 3852.2079201326555,
+      "nearest": {
+        "gapM": 2751.7087144456955,
+        "metres": 91780
+      },
+      "source": {
+        "lat": 48.74499,
+        "lon": -122.4664976
+      },
+      "destination": {
+        "lat": 48.776695110400006,
+        "lon": -122.44546240384
+      }
+    },
+    {
+      "from": "smith_rd",
+      "index": 2,
+      "side": "left",
+      "to": "kline_rd",
+      "prompt": "KLINE ROAD - CHOOSE",
+      "sourceM": 7291.02,
+      "sourceInBounds": true,
+      "destinationM": 508.26,
+      "gapM": 3707.6700400610694,
+      "nearest": {
+        "gapM": 3282.3591943014003,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.8332,
+        "lon": -122.40468877
+      },
+      "destination": {
+        "lat": 48.81468,
+        "lon": -122.44673564
+      }
+    },
+    {
+      "from": "i5_north_peacearch",
+      "index": 0,
+      "side": "left",
+      "to": "baker_stjoe",
+      "prompt": "BELLINGHAM / I-5 - CHOOSE",
+      "sourceM": 3427.9,
+      "sourceInBounds": true,
+      "destinationM": 91331.8068,
+      "gapM": 3616.004923392274,
+      "nearest": {
+        "gapM": 2878.2467912787374,
+        "metres": 92440
+      },
+      "source": {
+        "lat": 48.7853216,
+        "lon": -122.50738480000001
+      },
+      "destination": {
+        "lat": 48.7711968694,
+        "lon": -122.4629957782
+      }
+    },
+    {
+      "from": "i5_north_peacearch",
+      "index": 0,
+      "side": "right",
+      "to": "harborview_i5",
+      "prompt": "BELLINGHAM / I-5 - CHOOSE",
+      "sourceM": 3427.9,
+      "sourceInBounds": true,
+      "destinationM": 289.7574,
+      "gapM": 3507.48276762863,
+      "nearest": {
+        "gapM": 3260.668195256413,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.7853216,
+        "lon": -122.50738480000001
+      },
+      "destination": {
+        "lat": 48.7719619408,
+        "lon": -122.4640814556
+      }
+    },
+    {
+      "from": "vanwyck_rd",
+      "index": 1,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "TURN BACK - SR-542",
+      "sourceM": 3173.54,
+      "sourceInBounds": true,
+      "destinationM": 85118.20416000001,
+      "gapM": 3117.1097052359173,
+      "nearest": {
+        "gapM": 1993.9145996042485,
+        "metres": 87360
+      },
+      "source": {
+        "lat": 48.80408,
+        "lon": -122.43919956
+      },
+      "destination": {
+        "lat": 48.803974489599995,
+        "lon": -122.39668575616
+      }
+    },
+    {
+      "from": "i5_north_peacearch",
+      "index": 2,
+      "side": "left",
+      "to": "peacearch_vgh",
+      "prompt": "PEACE ARCH - CHOOSE",
+      "sourceM": 31536.68,
+      "sourceInBounds": true,
+      "destinationM": 36665.856,
+      "gapM": 3044.638121430747,
+      "nearest": {
+        "gapM": 19.354853467839828,
+        "metres": 33590.12249941244
+      },
+      "source": {
+        "lat": 48.9809651,
+        "lon": -122.73046676000001
+      },
+      "destination": {
+        "lat": 49.002436848,
+        "lon": -122.75628513599999
+      }
+    },
+    {
+      "from": "kendall_sr547",
+      "index": 1,
+      "side": "left",
+      "to": "sumas_north",
+      "prompt": "SUMAS - CHOOSE",
+      "sourceM": 16415.3088,
+      "sourceInBounds": true,
+      "destinationM": 18653.272,
+      "gapM": 2820.2456066732702,
+      "nearest": {
+        "gapM": 759.397342166044,
+        "metres": 21180
+      },
+      "source": {
+        "lat": 48.99274,
+        "lon": -122.2545966688
+      },
+      "destination": {
+        "lat": 48.970542812,
+        "lon": -122.27320354800001
+      }
+    },
+    {
+      "from": "kline_rd",
+      "index": 1,
+      "side": "left",
+      "to": "smith_rd",
+      "prompt": "SMITH ROAD - CHOOSE",
+      "sourceM": 2880.14,
+      "sourceInBounds": true,
+      "destinationM": 11267.939999999999,
+      "gapM": 2531.8459649791034,
+      "nearest": {
+        "gapM": 2048.865620817021,
+        "metres": 12800
+      },
+      "source": {
+        "lat": 48.81500007,
+        "lon": -122.47909188999999
+      },
+      "destination": {
+        "lat": 48.83343397,
+        "lon": -122.45885719
+      }
+    },
+    {
+      "from": "axton_west",
+      "index": 1,
+      "side": "left",
+      "to": "i5_north_peacearch",
+      "prompt": "THE ON-RAMP - NORTH OR SOUTH",
+      "sourceM": 9935.640000000001,
+      "sourceInBounds": true,
+      "destinationM": 12511.835,
+      "gapM": 2484.6222502810024,
+      "nearest": {
+        "gapM": 2011.189977486142,
+        "metres": 10960
+      },
+      "source": {
+        "lat": 48.84788,
+        "lon": -122.54566114
+      },
+      "destination": {
+        "lat": 48.850338762499995,
+        "lon": -122.579372845
+      }
+    },
+    {
+      "from": "kelly_rd",
+      "index": 1,
+      "side": "left",
+      "to": "kline_rd",
+      "prompt": "KLINE ROAD - CHOOSE",
+      "sourceM": 6407.555,
+      "sourceInBounds": true,
+      "destinationM": 508.26,
+      "gapM": 2403.0122552989997,
+      "nearest": {
+        "gapM": 1913.1463784572065,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.81865,
+        "lon": -122.4145119925
+      },
+      "destination": {
+        "lat": 48.81468,
+        "lon": -122.44673564
+      }
+    },
+    {
+      "from": "kline_rd",
+      "index": 0,
+      "side": "left",
+      "to": "kelly_rd",
+      "prompt": "KELLY ROAD - CHOOSE",
+      "sourceM": 508.26,
+      "sourceInBounds": true,
+      "destinationM": 6407.555,
+      "gapM": 2403.0122552989997,
+      "nearest": {
+        "gapM": 439.71399999956844,
+        "metres": 8769.688571428676
+      },
+      "source": {
+        "lat": 48.81468,
+        "lon": -122.44673564
+      },
+      "destination": {
+        "lat": 48.81865,
+        "lon": -122.4145119925
+      }
+    },
+    {
+      "from": "everson_north",
+      "index": 0,
+      "side": "left",
+      "to": "baker_stjoe",
+      "prompt": "NUGENT'S / 542 - CHOOSE",
+      "sourceM": 2119.69,
+      "sourceInBounds": true,
+      "destinationM": 75333.39264,
+      "gapM": 1795.1334352163747,
+      "nearest": {
+        "gapM": 1779.9741753397461,
+        "metres": 75440
+      },
+      "source": {
+        "lat": 48.85836,
+        "lon": -122.297615815
+      },
+      "destination": {
+        "lat": 48.84336312576,
+        "lon": -122.288607408
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 3,
+      "side": "left",
+      "to": "silverlake_rd",
+      "prompt": "SILVER LAKE ROAD - CHOOSE",
+      "sourceM": 48747.02976,
+      "sourceInBounds": true,
+      "destinationM": 587.64,
+      "gapM": 1418.8631089140615,
+      "nearest": {
+        "gapM": 1402.2515280386515,
+        "metres": 460
+      },
+      "source": {
+        "lat": 48.91979945536,
+        "lon": -122.06549490175999
+      },
+      "destination": {
+        "lat": 48.9320382,
+        "lon": -122.07091213999999
+      }
+    },
+    {
+      "from": "chuckanut_sr11",
+      "index": 0,
+      "side": "left",
+      "to": "skagit_sr20",
+      "prompt": "SR-20 / BURLINGTON - CHOOSE",
+      "sourceM": 1183.2,
+      "sourceInBounds": true,
+      "destinationM": 7920.990000000001,
+      "gapM": 1136.4282305882125,
+      "nearest": {
+        "gapM": 918.4248035339101,
+        "metres": 7680
+      },
+      "source": {
+        "lat": 48.4858572,
+        "lon": -122.33843960000002
+      },
+      "destination": {
+        "lat": 48.475821090000004,
+        "lon": -122.33562
+      }
+    },
+    {
+      "from": "chuckanut_sr11",
+      "index": 0,
+      "side": "right",
+      "to": "skagit_sr20",
+      "prompt": "SR-20 / BURLINGTON - CHOOSE",
+      "sourceM": 1183.2,
+      "sourceInBounds": true,
+      "destinationM": 7920.990000000001,
+      "gapM": 1136.4282305882125,
+      "nearest": {
+        "gapM": 918.4248035339101,
+        "metres": 7680
+      },
+      "source": {
+        "lat": 48.4858572,
+        "lon": -122.33843960000002
+      },
+      "destination": {
+        "lat": 48.475821090000004,
+        "lon": -122.33562
+      }
+    },
+    {
+      "from": "nooksack_sr9",
+      "index": 1,
+      "side": "right",
+      "to": "skagit_sr20",
+      "prompt": "SR-20 JUNCTION - CHOOSE",
+      "sourceM": 37156.167,
+      "sourceInBounds": true,
+      "destinationM": 48.006,
+      "gapM": 1089.831915035117,
+      "nearest": {
+        "gapM": 1057.380577516133,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.51048,
+        "lon": -122.23013825449999
+      },
+      "destination": {
+        "lat": 48.506967945999996,
+        "lon": -122.24393200899999
+      }
+    },
+    {
+      "from": "smith_rd",
+      "index": 0,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 1060.512,
+      "sourceInBounds": true,
+      "destinationM": 77135.85792,
+      "gapM": 1057.3768960730474,
+      "nearest": {
+        "gapM": 769.2671139700166,
+        "metres": 77861.10182489052
+      },
+      "source": {
+        "lat": 48.83251,
+        "lon": -122.319677168
+      },
+      "destination": {
+        "lat": 48.83210485248,
+        "lon": -122.30526065024
+      }
+    },
+    {
+      "from": "skagit_sr20",
+      "index": 0,
+      "side": "left",
+      "to": "nooksack_sr9",
+      "prompt": "SR-9 JUNCTION - CHOOSE",
+      "sourceM": 960.12,
+      "sourceInBounds": true,
+      "destinationM": 38426.792400000006,
+      "gapM": 956.9580972452289,
+      "nearest": {
+        "gapM": 928.6363033737912,
+        "metres": 38500
+      },
+      "source": {
+        "lat": 48.50249946,
+        "lon": -122.25388138
+      },
+      "destination": {
+        "lat": 48.5079888684,
+        "lon": -122.2438964152
+      }
+    },
+    {
+      "from": "kelly_rd",
+      "index": 0,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 932.008,
+      "sourceInBounds": true,
+      "destinationM": 79356.75264,
+      "gapM": 943.0708984746838,
+      "nearest": {
+        "gapM": 651.1349586383003,
+        "metres": 80060
+      },
+      "source": {
+        "lat": 48.81809,
+        "lon": -122.33981210799999
+      },
+      "destination": {
+        "lat": 48.818221107839996,
+        "lon": -122.32694752639999
+      }
+    },
+    {
+      "from": "whatcom_lakes",
+      "index": 0,
+      "side": "left",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 / BRITTON - CHOOSE",
+      "sourceM": 10719.456,
+      "sourceInBounds": true,
+      "destinationM": 86904.576,
+      "gapM": 934.6632635701069,
+      "nearest": {
+        "gapM": 888.0143877580417,
+        "metres": 87200
+      },
+      "source": {
+        "lat": 48.786685104,
+        "lon": -122.41
+      },
+      "destination": {
+        "lat": 48.794190256,
+        "lon": -122.41571347200001
+      }
+    },
+    {
+      "from": "whatcom_lakes",
+      "index": 0,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 / BRITTON - CHOOSE",
+      "sourceM": 10719.456,
+      "sourceInBounds": true,
+      "destinationM": 86904.576,
+      "gapM": 934.6632635701069,
+      "nearest": {
+        "gapM": 888.0143877580417,
+        "metres": 87200
+      },
+      "source": {
+        "lat": 48.786685104,
+        "lon": -122.41
+      },
+      "destination": {
+        "lat": 48.794190256,
+        "lon": -122.41571347200001
+      }
+    },
+    {
+      "from": "smith_rd",
+      "index": 1,
+      "side": "left",
+      "to": "noon_rd",
+      "prompt": "NOON ROAD - CHOOSE",
+      "sourceM": 5965.38,
+      "sourceInBounds": true,
+      "destinationM": 268.096,
+      "gapM": 915.0246903133674,
+      "nearest": {
+        "gapM": 885.0273745969984,
+        "metres": 40
+      },
+      "source": {
+        "lat": 48.83306,
+        "lon": -122.38660263
+      },
+      "destination": {
+        "lat": 48.830947136000006,
+        "lon": -122.39867
+      }
+    },
+    {
+      "from": "noon_rd",
+      "index": 0,
+      "side": "left",
+      "to": "smith_rd",
+      "prompt": "SMITH ROAD - CHOOSE",
+      "sourceM": 268.096,
+      "sourceInBounds": true,
+      "destinationM": 5965.38,
+      "gapM": 915.0246903133674,
+      "nearest": {
+        "gapM": 244.32510752243044,
+        "metres": 6840
+      },
+      "source": {
+        "lat": 48.830947136000006,
+        "lon": -122.39867
+      },
+      "destination": {
+        "lat": 48.83306,
+        "lon": -122.38660263
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 11,
+      "side": "left",
+      "to": "whatcom_lakes",
+      "prompt": "BRITTON ROAD - CHOOSE",
+      "sourceM": 86904.576,
+      "sourceInBounds": true,
+      "destinationM": 10831.117,
+      "gapM": 837.131362909407,
+      "nearest": {
+        "gapM": 542.6428160885074,
+        "metres": 11160
+      },
+      "source": {
+        "lat": 48.794190256,
+        "lon": -122.41571347200001
+      },
+      "destination": {
+        "lat": 48.787680053,
+        "lon": -122.41
+      }
+    },
+    {
+      "from": "skagit_sr20",
+      "index": 1,
+      "side": "left",
+      "to": "chuckanut_sr11",
+      "prompt": "BURLINGTON BLVD / SR-11 - CHOOSE",
+      "sourceM": 7920.990000000001,
+      "sourceInBounds": true,
+      "destinationM": 788.8000000000001,
+      "gapM": 748.2836220952254,
+      "nearest": {
+        "gapM": 0.3322349237827989,
+        "metres": 28.997795096414947
+      },
+      "source": {
+        "lat": 48.475821090000004,
+        "lon": -122.33562
+      },
+      "destination": {
+        "lat": 48.4825048,
+        "lon": -122.3366996
+      }
+    },
+    {
+      "from": "kendall_sr547",
+      "index": 0,
+      "side": "left",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 JUNCTION - CHOOSE",
+      "sourceM": 804.672,
+      "sourceInBounds": true,
+      "destinationM": 54572.855039999995,
+      "gapM": 641.0924156894607,
+      "nearest": {
+        "gapM": 640.613279574322,
+        "metres": 54560
+      },
+      "source": {
+        "lat": 48.921532048,
+        "lon": -122.14324
+      },
+      "destination": {
+        "lat": 48.91710286976,
+        "lon": -122.13763855040001
+      }
+    },
+    {
+      "from": "hemmi_rd",
+      "index": 0,
+      "side": "left",
+      "to": "guide_sr539",
+      "prompt": "GUIDE MERIDIAN - CHOOSE",
+      "sourceM": 9500.768,
+      "sourceInBounds": true,
+      "destinationM": 8440.04,
+      "gapM": 613.3458568670768,
+      "nearest": {
+        "gapM": 605.6168010815726,
+        "metres": 8533.333333333334
+      },
+      "source": {
+        "lat": 48.86255,
+        "lon": -122.477660368
+      },
+      "destination": {
+        "lat": 48.86172036,
+        "lon": -122.48593998
+      }
+    },
+    {
+      "from": "guide_sr539",
+      "index": 1,
+      "side": "left",
+      "to": "hemmi_rd",
+      "prompt": "HEMMI / POLE - CHOOSE",
+      "sourceM": 8440.04,
+      "sourceInBounds": true,
+      "destinationM": 9500.768,
+      "gapM": 613.3458568670768,
+      "nearest": {
+        "gapM": 77.11910559339849,
+        "metres": 10100
+      },
+      "source": {
+        "lat": 48.86172036,
+        "lon": -122.48593998
+      },
+      "destination": {
+        "lat": 48.86255,
+        "lon": -122.477660368
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 7,
+      "side": "left",
+      "to": "smith_rd",
+      "prompt": "SMITH / ALLISON - CHOOSE",
+      "sourceM": 77135.85792,
+      "sourceInBounds": true,
+      "destinationM": 530.256,
+      "gapM": 527.6994172069606,
+      "nearest": {
+        "gapM": 2.712780884008228,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.83210485248,
+        "lon": -122.30526065024
+      },
+      "destination": {
+        "lat": 48.832395127999995,
+        "lon": -122.312448456
+      }
+    },
+    {
+      "from": "hannegan_rd",
+      "index": 0,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 511.104,
+      "sourceInBounds": true,
+      "destinationM": 16560.14976,
+      "gapM": 488.6542551463018,
+      "nearest": {
+        "gapM": 448.1446941862893,
+        "metres": 16460
+      },
+      "source": {
+        "lat": 48.905554448,
+        "lon": -121.687720096
+      },
+      "destination": {
+        "lat": 48.907201272959995,
+        "lon": -121.69391067392002
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 8,
+      "side": "left",
+      "to": "kelly_rd",
+      "prompt": "KELLY ROAD - CHOOSE",
+      "sourceM": 79356.75264,
+      "sourceInBounds": true,
+      "destinationM": 466.004,
+      "gapM": 477.5660443133875,
+      "nearest": {
+        "gapM": 15.091990471816537,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.818221107839996,
+        "lon": -122.32694752639999
+      },
+      "destination": {
+        "lat": 48.81812,
+        "lon": -122.333461054
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 0,
+      "side": "left",
+      "to": "hannegan_rd",
+      "prompt": "HANNEGAN PASS ROAD  MP 46.5 - CHOOSE",
+      "sourceM": 16560.14976,
+      "sourceInBounds": true,
+      "destinationM": 340.736,
+      "gapM": 323.71665241036413,
+      "nearest": {
+        "gapM": 57.23374442520915,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.907201272959995,
+        "lon": -121.69391067392002
+      },
+      "destination": {
+        "lat": 48.905916688,
+        "lon": -121.68994153599999
+      }
+    },
+    {
+      "from": "noon_rd",
+      "index": 1,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 3083.104,
+      "sourceInBounds": true,
+      "destinationM": 85279.13856,
+      "gapM": 258.66246881763124,
+      "nearest": {
+        "gapM": 232.40871893128696,
+        "metres": 85190.53665366038
+      },
+      "source": {
+        "lat": 48.805662063999996,
+        "lon": -122.39889
+      },
+      "destination": {
+        "lat": 48.80334430719999,
+        "lon": -122.39864009344001
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 4,
+      "side": "left",
+      "to": "kendall_sr547",
+      "prompt": "KENDALL - SR-547 CHOOSE",
+      "sourceM": 54572.855039999995,
+      "sourceInBounds": true,
+      "destinationM": 171.738,
+      "gapM": 247.7388057654588,
+      "nearest": {
+        "gapM": 75.72217470466859,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.91710286976,
+        "lon": -122.13763855040001
+      },
+      "destination": {
+        "lat": 48.91715,
+        "lon": -122.141024332
+      }
+    },
+    {
+      "from": "dewey_rd",
+      "index": 1,
+      "side": "left",
+      "to": "vanwyck_rd",
+      "prompt": "VAN WYCK - CHOOSE",
+      "sourceM": 2026.6200000000001,
+      "sourceInBounds": true,
+      "destinationM": 1897.2250000000001,
+      "gapM": 233.63534415599867,
+      "nearest": {
+        "gapM": 224.91315440089238,
+        "metres": 1834.074074074308
+      },
+      "source": {
+        "lat": 48.802049579999995,
+        "lon": -122.42093
+      },
+      "destination": {
+        "lat": 48.80407,
+        "lon": -122.4217925375
+      }
+    },
+    {
+      "from": "vanwyck_rd",
+      "index": 0,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 275.96,
+      "sourceInBounds": true,
+      "destinationM": 85118.20416000001,
+      "gapM": 225.6509657835867,
+      "nearest": {
+        "gapM": 117.1171547958525,
+        "metres": 85299.60437880497
+      },
+      "source": {
+        "lat": 48.80412,
+        "lon": -122.39975546
+      },
+      "destination": {
+        "lat": 48.803974489599995,
+        "lon": -122.39668575616
+      }
+    },
+    {
+      "from": "dewey_rd",
+      "index": 0,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 180.144,
+      "sourceInBounds": true,
+      "destinationM": 88015.02335999999,
+      "gapM": 179.24943296403646,
+      "nearest": {
+        "gapM": 177.6286624885016,
+        "metres": 87991.48026316435
+      },
+      "source": {
+        "lat": 48.787711008,
+        "lon": -122.426821296
+      },
+      "destination": {
+        "lat": 48.78651483648,
+        "lon": -122.42518521024
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 10,
+      "side": "left",
+      "to": "noon_rd",
+      "prompt": "NOON ROAD - CHOOSE",
+      "sourceM": 85279.13856,
+      "sourceInBounds": true,
+      "destinationM": 3183.64,
+      "gapM": 158.35133801095654,
+      "nearest": {
+        "gapM": 19.066992874603102,
+        "metres": 3340
+      },
+      "source": {
+        "lat": 48.80334430719999,
+        "lon": -122.39864009344001
+      },
+      "destination": {
+        "lat": 48.80475724,
+        "lon": -122.39889
+      }
+    },
+    {
+      "from": "nooksack_sr9",
+      "index": 0,
+      "side": "left",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 / DEMING - CHOOSE",
+      "sourceM": 1232.1216000000002,
+      "sourceInBounds": true,
+      "destinationM": 67962.59711999999,
+      "gapM": 127.9502417847733,
+      "nearest": {
+        "gapM": 125.06185188762537,
+        "metres": 68000
+      },
+      "source": {
+        "lat": 48.8150009056,
+        "lon": -122.2028481824
+      },
+      "destination": {
+        "lat": 48.81614,
+        "lon": -122.20261506112
+      }
+    },
+    {
+      "from": "church_mtn_rd",
+      "index": 0,
+      "side": "right",
+      "to": "baker_stjoe",
+      "prompt": "SR-542 - CHOOSE",
+      "sourceM": 103.39200000000001,
+      "sourceInBounds": true,
+      "destinationM": 28952.098560000006,
+      "gapM": 111.52598672896032,
+      "nearest": {
+        "gapM": 100.02967148609373,
+        "metres": 28995.789143515976
+      },
+      "source": {
+        "lat": 48.907357136,
+        "lon": -121.84614625600001
+      },
+      "destination": {
+        "lat": 48.90648604928,
+        "lon": -121.84539333055999
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 1,
+      "side": "left",
+      "to": "church_mtn_rd",
+      "prompt": "CHURCH MOUNTAIN ROAD - CHOOSE",
+      "sourceM": 28952.098560000006,
+      "sourceInBounds": true,
+      "destinationM": 77.544,
+      "gapM": 93.31085990816943,
+      "nearest": {
+        "gapM": 33.42106671406518,
+        "metres": 0
+      },
+      "source": {
+        "lat": 48.90648604928,
+        "lon": -121.84539333055999
+      },
+      "destination": {
+        "lat": 48.907137895999995,
+        "lon": -121.846195088
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 13,
+      "side": "left",
+      "to": "dewey_rd",
+      "prompt": "DEWEY ROAD - CHOOSE",
+      "sourceM": 88015.02335999999,
+      "sourceInBounds": true,
+      "destinationM": 90.072,
+      "gapM": 89.17230023496906,
+      "nearest": {
+        "gapM": 6.292413916351297,
+        "metres": 1.1857384610653192
+      },
+      "source": {
+        "lat": 48.78651483648,
+        "lon": -122.42518521024
+      },
+      "destination": {
+        "lat": 48.787090504,
+        "lon": -122.426030648
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 9,
+      "side": "left",
+      "to": "vanwyck_rd",
+      "prompt": "VAN WYCK ROAD - CHOOSE",
+      "sourceM": 85118.20416000001,
+      "sourceInBounds": true,
+      "destinationM": 137.98,
+      "gapM": 88.73326166249711,
+      "nearest": {
+        "gapM": 17.88411134307874,
+        "metres": 49.782331030169466
+      },
+      "source": {
+        "lat": 48.803974489599995,
+        "lon": -122.39668575616
+      },
+      "destination": {
+        "lat": 48.80413,
+        "lon": -122.39787273
+      }
+    },
+    {
+      "from": "harborview_i5",
+      "index": 0,
+      "side": "left",
+      "to": "chuckanut_sr11",
+      "prompt": "LAKEWAY DR / EXIT 253 - CHOOSE",
+      "sourceM": 3332.2101000000002,
+      "sourceInBounds": true,
+      "destinationM": 37862.4,
+      "gapM": 35.990338902050695,
+      "nearest": {
+        "gapM": 28.088173344137886,
+        "metres": 37885.1073703707
+      },
+      "source": {
+        "lat": 48.7452423192,
+        "lon": -122.4661910505
+      },
+      "destination": {
+        "lat": 48.74499,
+        "lon": -122.4664976
+      }
+    },
+    {
+      "from": "chuckanut_sr11",
+      "index": 1,
+      "side": "left",
+      "to": "harborview_i5",
+      "prompt": "LAKEWAY DR - CHOOSE",
+      "sourceM": 37862.4,
+      "sourceInBounds": true,
+      "destinationM": 3332.2101000000002,
+      "gapM": 35.990338902050695,
+      "nearest": {
+        "gapM": 9.847625450393645,
+        "metres": 3366.7134637970316
+      },
+      "source": {
+        "lat": 48.74499,
+        "lon": -122.4664976
+      },
+      "destination": {
+        "lat": 48.7452423192,
+        "lon": -122.4661910505
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 5,
+      "side": "left",
+      "to": "nooksack_sr9",
+      "prompt": "SR-9 JUNCTION - CHOOSE",
+      "sourceM": 67962.59711999999,
+      "sourceInBounds": true,
+      "destinationM": 1116.6102,
+      "gapM": 26.982694186755182,
+      "nearest": {
+        "gapM": 25.290329077339006,
+        "metres": 1120
+      },
+      "source": {
+        "lat": 48.81614,
+        "lon": -122.20261506112
+      },
+      "destination": {
+        "lat": 48.8159884745,
+        "lon": -122.2029023725
+      }
+    },
+    {
+      "from": "baker_stjoe",
+      "index": 6,
+      "side": "left",
+      "to": "everson_north",
+      "prompt": "NUGENT'S CORNER - CHOOSE",
+      "sourceM": 75333.39264,
+      "sourceInBounds": true,
+      "destinationM": 21.196900000000003,
+      "gapM": 17.342742072408793,
+      "nearest": {
+        "gapM": 0.010843152016459178,
+        "metres": 38.98858341207426
+      },
+      "source": {
+        "lat": 48.84336312576,
+        "lon": -122.288607408
+      },
+      "destination": {
+        "lat": 48.8434164093,
+        "lon": -122.28838496125
+      }
+    },
+    {
+      "from": "harborview_i5",
+      "index": 4,
+      "side": "left",
+      "to": "skagit_sr20",
+      "prompt": "COOK RD / SR-20 - CHOOSE",
+      "sourceM": 40276.278600000005,
+      "sourceInBounds": true,
+      "destinationM": 8881.11,
+      "gapM": 16.93987510430672,
+      "nearest": {
+        "gapM": 14.84110726931377,
+        "metres": 8889.348698805672
+      },
+      "source": {
+        "lat": 48.47047349259999,
+        "lon": -122.34209186070001
+      },
+      "destination": {
+        "lat": 48.47062556,
+        "lon": -122.34208332
+      }
+    },
+    {
+      "from": "skagit_sr20",
+      "index": 2,
+      "side": "right",
+      "to": "harborview_i5",
+      "prompt": "I-5 / BURLINGTON - CHOOSE",
+      "sourceM": 8881.11,
+      "sourceInBounds": true,
+      "destinationM": 40276.278600000005,
+      "gapM": 16.93987510430672,
+      "nearest": {
+        "gapM": 1.253025398788915,
+        "metres": 40259.428257774445
+      },
+      "source": {
+        "lat": 48.47062556,
+        "lon": -122.34208332
+      },
+      "destination": {
+        "lat": 48.47047349259999,
+        "lon": -122.34209186070001
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "note": "Candidate ramps only; deltas require continuous joins before gameplay installation. Positive delta means ramp is higher than the existing road.",
+  "rows": [
+    {
+      "id": "sunset_i5_sb_exit",
+      "sourceHeightDeltaM": 0.006409084887629035,
+      "destinationHeightDeltaM": -0.15863454458758497,
+      "maxGrade": 0.0317,
+      "samples": 23,
+      "firstPin": {
+        "gapM": 0.14459362263425246,
+        "metres": 0.2563633955050545
+      },
+      "lastPin": {
+        "gapM": 0.18625302174275804,
+        "metres": 91493.6546182165
+      }
+    },
+    {
+      "id": "sunset_i5_nb_entry",
+      "sourceHeightDeltaM": 0.5,
+      "destinationHeightDeltaM": -0.1868023764757325,
+      "maxGrade": 0.0311,
+      "samples": 28,
+      "firstPin": {
+        "gapM": 1.1390933865569493,
+        "metres": 91296.88235791982
+      },
+      "lastPin": {
+        "gapM": 21.665930302035743,
+        "metres": 112.52790494097069
+      }
+    },
+    {
+      "id": "sunset_i5_nb_exit",
+      "sourceHeightDeltaM": 0.09279309941416614,
+      "destinationHeightDeltaM": 0.5,
+      "maxGrade": 0.0283,
+      "samples": 17,
+      "firstPin": {
+        "gapM": 14.051333326792378,
+        "metres": 687.4234479531333
+      },
+      "lastPin": {
+        "gapM": 1.1390933865569493,
+        "metres": 91296.88235791982
+      }
+    },
+    {
+      "id": "sunset_i5_sb_entry_west",
+      "sourceHeightDeltaM": -0.15863454458758497,
+      "destinationHeightDeltaM": 0.03310671310332225,
+      "maxGrade": 0.0357,
+      "samples": 13,
+      "firstPin": {
+        "gapM": 0.18625302174275804,
+        "metres": 91493.6546182165
+      },
+      "lastPin": {
+        "gapM": 0.019109058886805863,
+        "metres": 417.3514629517345
+      }
+    },
+    {
+      "id": "sunset_i5_sb_entry_loop",
+      "sourceHeightDeltaM": 0.6700713299057952,
+      "destinationHeightDeltaM": 0.03310671310332225,
+      "maxGrade": 0.0381,
+      "samples": 13,
+      "firstPin": {
+        "gapM": 0.09917351676776033,
+        "metres": 91413.60570639247
+      },
+      "lastPin": {
+        "gapM": 0.019109058886805863,
+        "metres": 417.3514629517345
+      }
+    }
+  ]
+}

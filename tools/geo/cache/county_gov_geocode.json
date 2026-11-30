@@ -1,0 +1,252 @@
+[
+  {
+    "key": "doh_smith_road_water",
+    "name": "Smith Road Water Association",
+    "doh_id": "80550",
+    "lat": 48.8334,
+    "lon": -122.455,
+    "geocode_source": "fallback_prior_survey",
+    "display": "646 E Smith Rd, Bellingham, WA 98226",
+    "best_stage": "smith_rd",
+    "proj": {
+      "f": 0.8283,
+      "s": 10980.0,
+      "dist_m": 5.6,
+      "side": 1,
+      "lat_m": 2.2
+    }
+  },
+  {
+    "key": "doh_wahl_noon",
+    "name": "Wahl Water Association",
+    "doh_id": "92150",
+    "lat": 48.812,
+    "lon": -122.3989,
+    "geocode_source": "fallback_prior_survey",
+    "display": "5483 Noon Rd, Bellingham, WA 98226",
+    "best_stage": "noon_rd",
+    "proj": {
+      "f": 0.7102,
+      "s": 2380.0,
+      "dist_m": 3.3,
+      "side": -1,
+      "lat_m": 0.0
+    }
+  },
+  {
+    "key": "doh_vanwyck_primary",
+    "name": "Primary School Van Wyck",
+    "doh_id": "14611",
+    "lat": 48.804217,
+    "lon": -122.4780443,
+    "geocode_source": "nominatim",
+    "display": "Van Wyck Road, Bellingham, Whatcom County, Washington, 98226, United States",
+    "best_stage": "kline_rd",
+    "proj": {
+      "f": 0.8204,
+      "s": 2780.0,
+      "dist_m": 1195.9,
+      "side": 1,
+      "lat_m": 1188.8
+    }
+  },
+  {
+    "key": "doh_hemmi_irene",
+    "name": "Irene Reither Primary",
+    "doh_id": "52901",
+    "lat": 48.8655487,
+    "lon": -122.4399776,
+    "geocode_source": "nominatim",
+    "display": "Irene Reither Elementary, 954, East Hemmi Road, Goshen, Everson, Whatcom County, Washington, 98247, United States",
+    "best_stage": "hemmi_rd",
+    "proj": {
+      "f": 0.6669,
+      "s": 6740.0,
+      "dist_m": 340.1,
+      "side": -1,
+      "lat_m": -337.7
+    }
+  },
+  {
+    "key": "doh_kline_northside",
+    "name": "Northside Community Church",
+    "doh_id": "AE042",
+    "lat": 48.8149301,
+    "lon": -122.4753094,
+    "geocode_source": "nominatim",
+    "display": "Kline Road, Bellingham, Whatcom County, Washington, 98226, United States",
+    "best_stage": "kline_rd",
+    "proj": {
+      "f": 0.7673,
+      "s": 2600.0,
+      "dist_m": 2.9,
+      "side": 1,
+      "lat_m": 0.1
+    }
+  },
+  {
+    "key": "doh_golf_smith",
+    "name": "North Bellingham Golf Course",
+    "doh_id": "04050",
+    "lat": 48.8251274,
+    "lon": -122.4997564,
+    "geocode_source": "nominatim",
+    "display": "North Bellingham Golf Course, 205, West Smith Road, Bellingham, Whatcom County, Washington, 98226, United States",
+    "best_stage": "kelly_rd",
+    "proj": {
+      "f": 0.9991,
+      "s": 11640.0,
+      "dist_m": 1237.1,
+      "side": -1,
+      "lat_m": -702.7
+    }
+  },
+  {
+    "key": "doh_laurel_guide",
+    "name": "Laurel Water Assoc",
+    "doh_id": "46296",
+    "lat": 48.8556445,
+    "lon": -122.4866881,
+    "geocode_source": "nominatim",
+    "display": "Meridian Supermart, 5927, Guide Meridian, Bellingham, Whatcom County, Washington, 98226, United States",
+    "best_stage": "hemmi_rd",
+    "proj": {
+      "f": 0.9993,
+      "s": 10100.0,
+      "dist_m": 754.8,
+      "side": 1,
+      "lat_m": 747.9
+    }
+  },
+  {
+    "key": "doh_victor_hannegan",
+    "name": "Victor Water Association",
+    "doh_id": "91650",
+    "lat": 48.7913212,
+    "lon": -122.4425795,
+    "geocode_source": "nominatim",
+    "display": "Hannegan Road, Irongate, Bellingham, Whatcom County, Washington, 98226, United States",
+    "best_stage": "dewey_rd",
+    "proj": {
+      "f": 0.302,
+      "s": 680.0,
+      "dist_m": 997.8,
+      "side": 1,
+      "lat_m": 998.9
+    }
+  },
+  {
+    "key": "doh_good_shepherd",
+    "name": "Good Shepherd Community Church",
+    "doh_id": "52906",
+    "error": "no geocode"
+  },
+  {
+    "key": "farm_country_gardens",
+    "name": "Bellingham Country Gardens",
+    "doh_id": null,
+    "lat": 48.8181,
+    "lon": -122.34,
+    "geocode_source": "fallback_prior_survey",
+    "display": "2838 E Kelly Rd, Bellingham, WA 98226",
+    "best_stage": "kelly_rd",
+    "proj": {
+      "f": 0.0807,
+      "s": 940.0,
+      "dist_m": 6.0,
+      "side": -1,
+      "lat_m": -1.1
+    }
+  },
+  {
+    "key": "farm_ctk",
+    "name": "CTK Food Share Farm",
+    "doh_id": null,
+    "lat": 48.7968681,
+    "lon": -122.4427573,
+    "geocode_source": "nominatim",
+    "display": "Hannegan Road, Irongate, Bellingham, Whatcom County, Washington, 98226, United States",
+    "best_stage": "vanwyck_rd",
+    "proj": {
+      "f": 0.9914,
+      "s": 3420.0,
+      "dist_m": 804.3,
+      "side": 1,
+      "lat_m": 799.5
+    }
+  },
+  {
+    "key": "heritage_kettells",
+    "name": "349 Kline Rd Bellingham",
+    "doh_id": null,
+    "lat": 48.8148061,
+    "lon": -122.4728592,
+    "geocode_source": "nominatim",
+    "display": "349, Kline Road, Bellingham, Whatcom County, Washington, 98226, United States",
+    "best_stage": "kline_rd",
+    "proj": {
+      "f": 0.7142,
+      "s": 2420.0,
+      "dist_m": 10.0,
+      "side": 1,
+      "lat_m": 9.4
+    }
+  },
+  {
+    "key": "fire_e_smith",
+    "name": "Fire Station 13 East Smith",
+    "doh_id": null,
+    "lat": 48.8333275,
+    "lon": -122.3654293,
+    "geocode_source": "nominatim",
+    "display": "Fire Station #13 (E. Smith), 2308, East Smith Road, Wahl, Bellingham, Whatcom County, Washington, United States",
+    "best_stage": "smith_rd",
+    "proj": {
+      "f": 0.3334,
+      "s": 4420.0,
+      "dist_m": 52.3,
+      "side": -1,
+      "lat_m": -51.8
+    }
+  },
+  {
+    "key": "fire_laurel",
+    "name": "Fire Station 69 Laurel",
+    "doh_id": null,
+    "lat": 48.8595974,
+    "lon": -122.484647,
+    "geocode_source": "nominatim",
+    "display": "Fire Station #69 (Laurel), 6028, Guide Meridian, Bellingham, Whatcom County, Washington, 98225, United States",
+    "best_stage": "hemmi_rd",
+    "proj": {
+      "f": 0.9934,
+      "s": 10040.0,
+      "dist_m": 315.0,
+      "side": 1,
+      "lat_m": 312.6
+    }
+  },
+  {
+    "key": "harmony_school",
+    "name": "Harmony Elementary",
+    "doh_id": null,
+    "error": "no geocode"
+  },
+  {
+    "key": "allison_smith_roundabout",
+    "name": "Smith Allison SR-542",
+    "doh_id": null,
+    "lat": 48.83208,
+    "lon": -122.3053,
+    "geocode_source": "fallback_prior_survey",
+    "display": "Smith Road and Allison Road, Bellingham, WA",
+    "best_stage": "smith_rd",
+    "proj": {
+      "f": 0.0,
+      "s": 0.0,
+      "dist_m": 1.3,
+      "side": 1,
+      "lat_m": 1.3
+    }
+  }
+]

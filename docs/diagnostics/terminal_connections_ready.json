@@ -1,0 +1,53 @@
+{
+  "note": "Prepared only, not installed; source hashes gate installation. The shared SR9-north asset also serves everson_north.",
+  "rows": [
+    {
+      "id": "dewey_rd",
+      "file": "track_dewey_rd.json",
+      "node": 37084867,
+      "host": "vanwyck_rd",
+      "hostM": 1818.1142857145092,
+      "endM": 2260,
+      "gapM": 12.39724126168489,
+      "grade": 0.04646428571470409,
+      "endingHeightM": 65.42928571429408,
+      "unchangedSamples": 113
+    },
+    {
+      "id": "polerd_west",
+      "file": "track_polerd_sr544.json",
+      "node": 37072364,
+      "host": "everson_north",
+      "hostM": 10295.457692533635,
+      "endM": 14280,
+      "gapM": 20.01106380520729,
+      "grade": 0,
+      "endingHeightM": 27.5,
+      "unchangedSamples": 714
+    },
+    {
+      "id": "kendall_sr547",
+      "file": "track_kendall_sr547.json",
+      "node": 11457640733,
+      "host": "sumas_north",
+      "hostM": 21200,
+      "endM": 17180,
+      "gapM": 13.590409962293915,
+      "grade": 0,
+      "endingHeightM": 13.5,
+      "unchangedSamples": 859
+    },
+    {
+      "id": "sumas_north",
+      "file": "track_sr9_north.json",
+      "node": 11457640733,
+      "host": "kendall_sr547",
+      "hostM": 17180,
+      "endM": 21200,
+      "gapM": 17.07374312707248,
+      "grade": 0,
+      "endingHeightM": 13.5,
+      "unchangedSamples": 1060
+    }
+  ]
+}

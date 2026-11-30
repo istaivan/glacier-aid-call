@@ -1,0 +1,487 @@
+[
+  {
+    "from": "baker_stjoe",
+    "to": "hannegan_rd",
+    "label": "HANNEGAN PASS RD  HIGH"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "church_mtn_rd",
+    "label": "NF-3040  CHURCH MTN"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "southpass_rd",
+    "label": "SOUTH PASS RD"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "silverlake_rd",
+    "label": "SILVER LAKE RD  NORTH"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "kendall_sr547",
+    "label": "SR-547 NORTH  SUMAS"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "nooksack_sr9",
+    "label": "SR-9 SOUTH  SEDRO-WOOLLEY"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "everson_north",
+    "label": "SR-9 NORTH  EVERSON"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "smith_rd",
+    "label": "SMITH RD  TO I-5"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "kelly_rd",
+    "label": "KELLY RD  WEST"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "vanwyck_rd",
+    "label": "VAN WYCK RD  WEST"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "noon_rd",
+    "label": "NOON RD  TO SMITH"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "whatcom_lakes",
+    "label": "BRITTON  LAKE WHATCOM / PADDEN"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "harborview_i5",
+    "label": "I-5 SOUTH  SEATTLE"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "i5_north_peacearch",
+    "label": "I-5 NORTH  PEACE ARCH"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "dewey_rd",
+    "label": "DEWEY RD  NORTH"
+  },
+  {
+    "from": "baker_stjoe",
+    "to": "chuckanut_sr11",
+    "label": "WOBURN  CHUCKANUT  SR-11"
+  },
+  {
+    "from": "smith_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "smith_rd",
+    "to": "noon_rd",
+    "label": "NOON RD  TO 542"
+  },
+  {
+    "from": "smith_rd",
+    "to": "kline_rd",
+    "label": "KLINE RD"
+  },
+  {
+    "from": "smith_rd",
+    "to": "i5_north_peacearch",
+    "label": "I-5 NORTH"
+  },
+  {
+    "from": "smith_rd",
+    "to": "harborview_i5",
+    "label": "I-5 SOUTH"
+  },
+  {
+    "from": "noon_rd",
+    "to": "smith_rd",
+    "label": "SMITH RD"
+  },
+  {
+    "from": "noon_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "kelly_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "kelly_rd",
+    "to": "kline_rd",
+    "label": "KLINE RD"
+  },
+  {
+    "from": "kelly_rd",
+    "to": "i5_north_peacearch",
+    "label": "I-5 NORTH"
+  },
+  {
+    "from": "kelly_rd",
+    "to": "harborview_i5",
+    "label": "I-5 SOUTH"
+  },
+  {
+    "from": "kline_rd",
+    "to": "kelly_rd",
+    "label": "KELLY RD"
+  },
+  {
+    "from": "kline_rd",
+    "to": "smith_rd",
+    "label": "SMITH RD"
+  },
+  {
+    "from": "vanwyck_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "vanwyck_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "dewey_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "dewey_rd",
+    "to": "vanwyck_rd",
+    "label": "VAN WYCK RD"
+  },
+  {
+    "from": "hemmi_rd",
+    "to": "guide_sr539",
+    "label": "SR-539  GUIDE"
+  },
+  {
+    "from": "kendall_sr547",
+    "to": "baker_stjoe",
+    "label": "SR-542  MOUNT BAKER HWY"
+  },
+  {
+    "from": "kendall_sr547",
+    "to": "sumas_north",
+    "label": "SR-9  SUMAS / CROSSING"
+  },
+  {
+    "from": "southpass_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "hannegan_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "church_mtn_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "silverlake_rd",
+    "to": "baker_stjoe",
+    "label": "SR-542  HIGHWAY"
+  },
+  {
+    "from": "nooksack_sr9",
+    "to": "everson_north",
+    "label": "SR-9 NORTH  EVERSON"
+  },
+  {
+    "from": "nooksack_sr9",
+    "to": "baker_stjoe",
+    "label": "SR-542  MOUNT BAKER HWY"
+  },
+  {
+    "from": "nooksack_sr9",
+    "to": "skagit_sr20",
+    "label": "SR-20 WEST  UNITED GENERAL"
+  },
+  {
+    "from": "harborview_i5",
+    "to": "chuckanut_sr11",
+    "label": "LAKEWAY  CHUCKANUT  SR-11"
+  },
+  {
+    "from": "harborview_i5",
+    "to": "baker_stjoe",
+    "label": "SR-542 EAST  GLACIER"
+  },
+  {
+    "from": "harborview_i5",
+    "to": "i5_north_peacearch",
+    "label": "I-5 NORTH  PEACE ARCH"
+  },
+  {
+    "from": "harborview_i5",
+    "to": "axton_west",
+    "label": "AXTON RD EAST"
+  },
+  {
+    "from": "harborview_i5",
+    "to": "polerd_west",
+    "label": "POLE RD EAST"
+  },
+  {
+    "from": "harborview_i5",
+    "to": "chuckanut_sr11",
+    "label": "SR-11 NORTH  CHUCKANUT  BELLINGHAM"
+  },
+  {
+    "from": "harborview_i5",
+    "to": "skagit_sr20",
+    "label": "SR-20 EAST  SEDRO-WOOLLEY / UNITED"
+  },
+  {
+    "from": "skagit_sr20",
+    "to": "nooksack_sr9",
+    "label": "SR-9 NORTH  DEMING"
+  },
+  {
+    "from": "skagit_sr20",
+    "to": "chuckanut_sr11",
+    "label": "BLVD NORTH  CHUCKANUT  SR-11"
+  },
+  {
+    "from": "skagit_sr20",
+    "to": "harborview_i5",
+    "label": "I-5  FREEWAY"
+  },
+  {
+    "from": "chuckanut_sr11",
+    "to": "skagit_sr20",
+    "label": "SR-20 EAST  SEDRO / UNITED"
+  },
+  {
+    "from": "chuckanut_sr11",
+    "to": "skagit_sr20",
+    "label": "SR-20 WEST  WHIDBEY"
+  },
+  {
+    "from": "chuckanut_sr11",
+    "to": "harborview_i5",
+    "label": "I-5  EXIT 253  MOORE / KING"
+  },
+  {
+    "from": "chuckanut_sr11",
+    "to": "baker_stjoe",
+    "label": "WOBURN  SR-542  ST JOE"
+  },
+  {
+    "from": "whatcom_lakes",
+    "to": "baker_stjoe",
+    "label": "SR-542 EAST  GLACIER"
+  },
+  {
+    "from": "whatcom_lakes",
+    "to": "baker_stjoe",
+    "label": "SR-542 WEST  ST JOE"
+  },
+  {
+    "from": "peacearch_vgh",
+    "to": "i5_north_peacearch",
+    "label": "I-5 SOUTH  US"
+  },
+  {
+    "from": "peacearch_vgh",
+    "to": "point_roberts_vgh",
+    "label": "POINT ROBERTS  EXCLAVE"
+  },
+  {
+    "from": "point_roberts_vgh",
+    "to": "peacearch_vgh",
+    "label": "TSAWWASSEN / BC-99"
+  },
+  {
+    "from": "fraser_vgh",
+    "to": "lynden_vgh",
+    "label": "GUIDE / LYNDEN APPROACH"
+  },
+  {
+    "from": "fraser_vgh",
+    "to": "sumas_abbotsford",
+    "label": "EAST  ABBOTSFORD / SUMAS"
+  },
+  {
+    "from": "lynden_vgh",
+    "to": "fraser_vgh",
+    "label": "HWY 1  VANCOUVER"
+  },
+  {
+    "from": "lynden_vgh",
+    "to": "lynden_west",
+    "label": "BACK TO LYNDEN CROSSING"
+  },
+  {
+    "from": "everson_north",
+    "to": "nooksack_sr9",
+    "label": "SR-9 SOUTH  DEMING"
+  },
+  {
+    "from": "everson_north",
+    "to": "baker_stjoe",
+    "label": "SR-542  MOUNT BAKER HWY"
+  },
+  {
+    "from": "everson_north",
+    "to": "axton_west",
+    "label": "AXTON ROAD WEST  I-5"
+  },
+  {
+    "from": "everson_north",
+    "to": "lynden_west",
+    "label": "SR-546 WEST  LYNDEN"
+  },
+  {
+    "from": "everson_north",
+    "to": "polerd_west",
+    "label": "POLE RD WEST  I-5 EXIT 266"
+  },
+  {
+    "from": "everson_north",
+    "to": "sumas_north",
+    "label": "SR-9 NORTH  SUMAS"
+  },
+  {
+    "from": "sumas_north",
+    "to": "kendall_sr547",
+    "label": "SR-547  KENDALL"
+  },
+  {
+    "from": "sumas_north",
+    "to": "everson_north",
+    "label": "SR-9 SOUTH  EVERSON"
+  },
+  {
+    "from": "sumas_north",
+    "to": "sumas_abbotsford",
+    "label": "BC-11  ABBOTSFORD"
+  },
+  {
+    "from": "lynden_west",
+    "to": "everson_north",
+    "label": "SR-9  EVERSON"
+  },
+  {
+    "from": "lynden_west",
+    "to": "guide_sr539",
+    "label": "SR-539  GUIDE"
+  },
+  {
+    "from": "lynden_west",
+    "to": "lynden_vgh",
+    "label": "BC-13 / VGH CORRIDOR"
+  },
+  {
+    "from": "axton_west",
+    "to": "everson_north",
+    "label": "SR-9  EVERSON"
+  },
+  {
+    "from": "axton_west",
+    "to": "i5_north_peacearch",
+    "label": "I-5 NORTH  CANADA"
+  },
+  {
+    "from": "axton_west",
+    "to": "harborview_i5",
+    "label": "I-5 SOUTH  SEATTLE"
+  },
+  {
+    "from": "polerd_west",
+    "to": "everson_north",
+    "label": "SR-9  EVERSON"
+  },
+  {
+    "from": "polerd_west",
+    "to": "guide_sr539",
+    "label": "SR-539  GUIDE MERIDIAN"
+  },
+  {
+    "from": "polerd_west",
+    "to": "i5_north_peacearch",
+    "label": "I-5 NORTH  CANADA"
+  },
+  {
+    "from": "polerd_west",
+    "to": "harborview_i5",
+    "label": "I-5 SOUTH  SEATTLE"
+  },
+  {
+    "from": "guide_sr539",
+    "to": "baker_stjoe",
+    "label": "SR-542 EAST  GLACIER"
+  },
+  {
+    "from": "guide_sr539",
+    "to": "harborview_i5",
+    "label": "I-5 SOUTH  SEATTLE"
+  },
+  {
+    "from": "guide_sr539",
+    "to": "polerd_west",
+    "label": "SR-544 WEST  CUSTER"
+  },
+  {
+    "from": "guide_sr539",
+    "to": "hemmi_rd",
+    "label": "HEMMI RD  EAST"
+  },
+  {
+    "from": "guide_sr539",
+    "to": "lynden_west",
+    "label": "SR-546 WEST  BORDER"
+  },
+  {
+    "from": "i5_north_peacearch",
+    "to": "baker_stjoe",
+    "label": "SR-542 EAST  GLACIER"
+  },
+  {
+    "from": "i5_north_peacearch",
+    "to": "harborview_i5",
+    "label": "I-5 SOUTH  SEATTLE"
+  },
+  {
+    "from": "i5_north_peacearch",
+    "to": "axton_west",
+    "label": "AXTON RD EAST"
+  },
+  {
+    "from": "i5_north_peacearch",
+    "to": "polerd_west",
+    "label": "POLE RD EAST"
+  },
+  {
+    "from": "i5_north_peacearch",
+    "to": "peacearch_vgh",
+    "label": "BC-99 NORTH  VGH"
+  },
+  {
+    "from": "sumas_abbotsford",
+    "to": "sumas_north",
+    "label": "SUMAS  BACK TO US"
+  },
+  {
+    "from": "sumas_abbotsford",
+    "to": "fraser_vgh",
+    "label": "HWY 1 WEST  VANCOUVER"
+  }
+]

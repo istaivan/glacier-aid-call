@@ -1,0 +1,18 @@
+{
+  "phaseMarks": {
+    "title_attract": 0,
+    "select_dispatch": 4,
+    "mt_baker_winter": 12,
+    "response_1980s_rain": 52,
+    "deception_pass_1950s": 78,
+    "peace_arch_canada": 108,
+    "hannegan_run_combat": 142,
+    "air_ambulance_flight": 184,
+    "sea_to_sky_whistler": 218,
+    "hospital_arrival": 250,
+    "splash_explanations": 278,
+    "hiscore_coda": 292
+  },
+  "takeSeed": "#735594FE",
+  "runSeed": "#ED62ED4F"
+}

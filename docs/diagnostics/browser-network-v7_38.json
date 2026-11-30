@@ -1,0 +1,24 @@
+{
+  "ok": false,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [
+    "CONSOLE [MISSION] transport_stjoe on i5_north_peacearch would have arrived after 0 m - leg start 20 goal 30851 dir -1 - HELD until the rig moves"
+  ],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "hannegan_high_sumas",
+    "stage": "hannegan_rd",
+    "distance": 8474.121033096315
+  },
+  "checks": {
+    "network": true,
+    "ramps": true,
+    "itinerary": true,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 3
+  },
+  "kernelVersion": 738
+}

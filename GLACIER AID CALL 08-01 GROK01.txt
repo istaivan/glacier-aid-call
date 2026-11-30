@@ -1,0 +1,63 @@
+GLACIER AID CALL 08-01 GROK01
+R 542 (Mount Baker Highway) intersecting roads/streets with mileposts (SRMP/ARM from WSDOT State Highway Logs, Wikipedia, and local guides).  WSDOT State Highway Logs record features primarily to the nearest 0.01 mile (hundredths). Thousandths are not standard in the published logs I could access (2024 Northwest Region and older 2014 versions); values below are the most precise available from official extracts and cross-checked sources. Equations (realignments) exist at a few points (e.g., near SR 547). Length is ~57.24–57.29 mi from I-5 (MP 0.00) in Bellingham to the Mt. Baker Ski Area / Artist Point area (eastern end ~MP 57.24, with seasonal closure often near Heather Meadows ~MP 54). 
+
+en.wikipedia.org
+
+Key / major junctions (highest-confidence official values)0.00–0.06: I-5 interchange (western terminus; partial cloverleaf / Sunset Drive / Mt. Baker Hwy begin; bridge 542/001).  
+~9.98: SR 9 north (Nugents Corner / Nooksack River area; west end of short SR 9 overlap / roundabout in modern config).  
+~14.57: SR 9 south (Deming area; east end of SR 9 overlap).  
+~22.91–22.89: SR 547 (Kendall / Kendall Corner; roundabout; southern terminus of SR 547).  
+~57.24: Mt. Baker Ski Area / eastern terminus (Austin Pass / Artist Point vicinity; Heather Meadows ~MP 54–55). 
+
+en.wikipedia.org
+
+Compiled intersecting roads/streets & features (sequential eastbound from Bellingham, primarily from WSDOT log extracts + local milepost guides)Values to 0.01 where logged; approximate from visitor guides noted. Focus on named public roads/streets (many private drives, logging roads, and Forest Service roads also exist).Bellingham / urban start (MP 0–~3):0.19–0.21: Barkley Blvd / James St  
+0.29–0.32: Orleans St  
+0.93: Woburn St / Hannegan Rd  
+1.51: Idell Dr  
+1.65–1.66: Vining St  
+1.74–1.77: E McLeod Rd / Trickle Creek Blvd  
+2.10: Dewey Rd  
+2.46: Chance Rd  
+2.79: Britton Rd  
+~2.81: Leave City of Bellingham
+
+Rural / foothills (MP ~3–15):3.80: Noon Rd  
+3.85 / 3.95: Van Wyck Rd (wye)  
+4.80: Everson-Goshen Rd  
+5.81: Mission Rd  
+6.07: Y Rd  
+6.42: Squalicum Lake Rd  
+7.13: Sand Rd  
+7.48: Kelly Rd  
+~8.85–8.88: Smith Rd / Allison Rd (roundabout area; Whatcom Co Parks nearby)  
+15.91 / 16.14: Marshall Hill Rd
+
+Nooksack Valley / Deming–Kendall (MP ~16–25):16.85: Mosquito Lake Rd  
+17.24: James Rd  
+17.39–17.40: Bells Creek Rd (wye)  
+17.76: Co Rd #269  
+20.75 / 20.87: Markel Rd  
+21.04 / 21.36: Hatchery Rd (Kendall Creek Hatchery access)  
+22.88–22.89: SR 547 (roundabout; equations nearby at ~22.94B = 22.98)  
+23.10–23.14: Casey Rd
+
+Maple Falls–Glacier & upper (MP ~25+; more Forest Service / recreational access):Maple Falls area ~25.8 (Silver Lake Rd access noted in guides)  
+Glacier ~33–34 (Glacier Creek Rd / Deadhorse Creek Rd ~34.4; USFS Glacier Public Service Center ~33.8)  
+~40.7: Wells Creek Rd (Nooksack Falls access)  
+~46.2–46.3: Twin Lakes Rd / Hannegan Pass Rd area  
+Ski Area / White Salmon Lodge ~52; Heather Meadows / Picture Lake ~55; Artist Point end ~57–58
+
+Additional logged bridges/creeks (useful for landmarks): Squalicum Creek (~3.44–3.46), Anderson Creek (~6.53), Nooksack tributaries, Bells Creek, Coal Creek, Kendall Creek, etc. Many Forest Service roads (e.g., Glacier Creek, Wells Creek, Twin Lakes) branch off east of Glacier. Full exhaustive private driveways are not listed in the public logs. 
+
+wsdot.wa.gov
+
+Notes for Claude / game use:  Use USGS terrain you already have + these mileposts for signage/landmark placement (road signs currently 5 mi off can be corrected by matching these).  
+SR 542 is mostly 2-lane (some wider/urban near Bellingham, roundabouts at key junctions). Speed limits drop in towns; sharp curves/switchbacks climb steeply after ~MP 46–48.  
+Seasonal closure typically last ~2.7 mi to Artist Point (after Heather Meadows ~MP 54).  
+Ambulance route context: Glacier / ski area → down-valley through Maple Falls, Kendall, Deming, Nugents Corner → Bellingham (St. Joseph Hospital is near the western urban section / Sunset Drive corridor).
+
+Cross-check live WSDOT Locate Mileposts tool or latest full State Highway Log PDF for any post-2024 changes. Local visitor guides (mt-baker.com, Washington State Tours driving guide) align closely on major points but are approximate. 
+
+mt-baker.com
+

@@ -1,0 +1,2642 @@
+{
+  "paths": [
+    {
+      "nodes": [
+        4761224151,
+        1446663597,
+        4065627517,
+        4065627518,
+        4761224157,
+        1446663602,
+        1446663594,
+        3876202947,
+        37087015,
+        1446663571,
+        1887837232,
+        1446663590
+      ],
+      "coordinates": [
+        [
+          -122.3050804,
+          48.8325036
+        ],
+        [
+          -122.3051756,
+          48.8324691
+        ],
+        [
+          -122.3052936,
+          48.8324451
+        ],
+        [
+          -122.3053763,
+          48.832452
+        ],
+        [
+          -122.3054434,
+          48.8324456
+        ],
+        [
+          -122.3055063,
+          48.832429
+        ],
+        [
+          -122.3055615,
+          48.832403
+        ],
+        [
+          -122.3056058,
+          48.8323691
+        ],
+        [
+          -122.3057171,
+          48.8323435
+        ],
+        [
+          -122.3058697,
+          48.8323342
+        ],
+        [
+          -122.3061406,
+          48.8323271
+        ],
+        [
+          -122.3070741,
+          48.8323227
+        ]
+      ],
+      "wayIds": [
+        131450142,
+        131450142,
+        924969867,
+        924969866,
+        924969866,
+        924969866,
+        924969866,
+        131450135,
+        131450135,
+        131450135,
+        131450135
+      ],
+      "lengthM": 151.15079628990665,
+      "fabricatedEdges": 0,
+      "id": "smith_542_west_to_smith_rd",
+      "fromRoad": "baker_stjoe",
+      "fromDir": 1,
+      "toRoad": "smith_rd",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 8.332290506641975,
+        "metres": 77087.71259884919
+      },
+      "destinationPin": {
+        "gapM": 0.48903454087869314,
+        "metres": 136.62777033242307
+      },
+      "circle": "circle_755687139",
+      "label": "SMITH ROAD WEST / GUIDE",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 8.332290506641975,
+        "destinationGapM": 0.48903454087869314,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 131450142,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969867,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969866,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 131450135,
+          "tags": {
+            "bicycle": "yes",
+            "cycleway": "no",
+            "foot": "yes",
+            "highway": "secondary",
+            "lanes": "1",
+            "maxspeed": "50 mph",
+            "name": "East Smith Road",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Smith",
+            "tiger:name_direction_prefix": "E",
+            "tiger:reviewed": "no"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1446663590,
+        4761224171,
+        4761224170,
+        4761224169,
+        1446663596,
+        4761224172,
+        4761224173,
+        1446663583,
+        1446663577,
+        4065627519,
+        4761224168,
+        4761224167
+      ],
+      "coordinates": [
+        [
+          -122.3070741,
+          48.8323227
+        ],
+        [
+          -122.3068902,
+          48.8323068
+        ],
+        [
+          -122.3065644,
+          48.8322935
+        ],
+        [
+          -122.306331,
+          48.8322759
+        ],
+        [
+          -122.3061406,
+          48.8322688
+        ],
+        [
+          -122.3059287,
+          48.8322803
+        ],
+        [
+          -122.3058536,
+          48.8322768
+        ],
+        [
+          -122.3057624,
+          48.8322609
+        ],
+        [
+          -122.3056468,
+          48.8322231
+        ],
+        [
+          -122.3056244,
+          48.8321819
+        ],
+        [
+          -122.3056638,
+          48.8321298
+        ],
+        [
+          -122.3057242,
+          48.8320512
+        ]
+      ],
+      "wayIds": [
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        924969872,
+        131450143,
+        131450143
+      ],
+      "lengthM": 127.32552653805321,
+      "fabricatedEdges": 0,
+      "id": "smith_smith_rd_to_542_west",
+      "fromRoad": "smith_rd",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.48903454087869314,
+        "metres": 136.62777033242307
+      },
+      "destinationPin": {
+        "gapM": 10.033228234218646,
+        "metres": 77167.30601065281
+      },
+      "circle": "circle_755687139",
+      "label": "SR-542 WEST / BELLINGHAM",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 0.48903454087869314,
+        "destinationGapM": 10.033228234218646,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 131450136,
+          "tags": {
+            "bicycle": "yes",
+            "cycleway": "no",
+            "foot": "yes",
+            "highway": "secondary",
+            "lanes": "1",
+            "maxspeed": "50 mph",
+            "name": "East Smith Road",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Smith",
+            "tiger:name_direction_prefix": "E",
+            "tiger:reviewed": "no"
+          }
+        },
+        {
+          "id": 924969872,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 131450143,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lit": "yes",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761224178,
+        1446663570,
+        1446663576,
+        37102784,
+        1446663589,
+        3962678590,
+        4065627520,
+        1446663587,
+        1446663574,
+        1446663600,
+        37102786,
+        1446663585,
+        4065627517,
+        4065627518,
+        4761224157,
+        1446663602,
+        1446663594,
+        3876202947,
+        37087015,
+        1446663571,
+        1887837232,
+        1446663590
+      ],
+      "coordinates": [
+        [
+          -122.3056363,
+          48.8319987
+        ],
+        [
+          -122.3055196,
+          48.832049
+        ],
+        [
+          -122.3053868,
+          48.8320782
+        ],
+        [
+          -122.3052907,
+          48.8320853
+        ],
+        [
+          -122.3052038,
+          48.8321131
+        ],
+        [
+          -122.3051362,
+          48.8321584
+        ],
+        [
+          -122.3050955,
+          48.8322161
+        ],
+        [
+          -122.3050865,
+          48.8322794
+        ],
+        [
+          -122.3050984,
+          48.8323205
+        ],
+        [
+          -122.3051277,
+          48.8323629
+        ],
+        [
+          -122.3051719,
+          48.8323992
+        ],
+        [
+          -122.3052283,
+          48.8324272
+        ],
+        [
+          -122.3052936,
+          48.8324451
+        ],
+        [
+          -122.3053763,
+          48.832452
+        ],
+        [
+          -122.3054434,
+          48.8324456
+        ],
+        [
+          -122.3055063,
+          48.832429
+        ],
+        [
+          -122.3055615,
+          48.832403
+        ],
+        [
+          -122.3056058,
+          48.8323691
+        ],
+        [
+          -122.3057171,
+          48.8323435
+        ],
+        [
+          -122.3058697,
+          48.8323342
+        ],
+        [
+          -122.3061406,
+          48.8323271
+        ],
+        [
+          -122.3070741,
+          48.8323227
+        ]
+      ],
+      "wayIds": [
+        131450141,
+        131450141,
+        924969871,
+        924969870,
+        924969870,
+        924969870,
+        924969870,
+        924969869,
+        924969868,
+        924969868,
+        924969868,
+        924969868,
+        924969867,
+        924969866,
+        924969866,
+        924969866,
+        924969866,
+        131450135,
+        131450135,
+        131450135,
+        131450135
+      ],
+      "lengthM": 215.39477049725878,
+      "fabricatedEdges": 0,
+      "id": "smith_542_east_to_smith_rd",
+      "fromRoad": "baker_stjoe",
+      "fromDir": -1,
+      "toRoad": "smith_rd",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 1.3566764525729842,
+        "metres": 77166.68234548863
+      },
+      "destinationPin": {
+        "gapM": 0.48903454087869314,
+        "metres": 136.62777033242307
+      },
+      "circle": "circle_755687139",
+      "label": "SMITH ROAD WEST / GUIDE",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 1.3566764525729842,
+        "destinationGapM": 0.48903454087869314,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 131450141,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969871,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969870,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969869,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969868,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969867,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969866,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 131450135,
+          "tags": {
+            "bicycle": "yes",
+            "cycleway": "no",
+            "foot": "yes",
+            "highway": "secondary",
+            "lanes": "1",
+            "maxspeed": "50 mph",
+            "name": "East Smith Road",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Smith",
+            "tiger:name_direction_prefix": "E",
+            "tiger:reviewed": "no"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1446663590,
+        4761224171,
+        4761224170,
+        4761224169,
+        1446663596,
+        4761224172,
+        4761224173,
+        1446663583,
+        1446663577,
+        4065627519,
+        1446663581,
+        1446663572,
+        1446663606,
+        1446663576,
+        37102784,
+        1446663589,
+        3962678590,
+        4065627520,
+        1446663587,
+        1446663574,
+        1887837233,
+        4761224145
+      ],
+      "coordinates": [
+        [
+          -122.3070741,
+          48.8323227
+        ],
+        [
+          -122.3068902,
+          48.8323068
+        ],
+        [
+          -122.3065644,
+          48.8322935
+        ],
+        [
+          -122.306331,
+          48.8322759
+        ],
+        [
+          -122.3061406,
+          48.8322688
+        ],
+        [
+          -122.3059287,
+          48.8322803
+        ],
+        [
+          -122.3058536,
+          48.8322768
+        ],
+        [
+          -122.3057624,
+          48.8322609
+        ],
+        [
+          -122.3056468,
+          48.8322231
+        ],
+        [
+          -122.3056244,
+          48.8321819
+        ],
+        [
+          -122.3055829,
+          48.8321412
+        ],
+        [
+          -122.3055268,
+          48.832109
+        ],
+        [
+          -122.3054599,
+          48.8320875
+        ],
+        [
+          -122.3053868,
+          48.8320782
+        ],
+        [
+          -122.3052907,
+          48.8320853
+        ],
+        [
+          -122.3052038,
+          48.8321131
+        ],
+        [
+          -122.3051362,
+          48.8321584
+        ],
+        [
+          -122.3050955,
+          48.8322161
+        ],
+        [
+          -122.3050865,
+          48.8322794
+        ],
+        [
+          -122.3050984,
+          48.8323205
+        ],
+        [
+          -122.3050311,
+          48.8324128
+        ],
+        [
+          -122.3049379,
+          48.8325272
+        ]
+      ],
+      "wayIds": [
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        131450136,
+        924969872,
+        755687139,
+        755687139,
+        755687139,
+        755687139,
+        924969871,
+        924969870,
+        924969870,
+        924969870,
+        924969870,
+        924969869,
+        131450140,
+        131450140
+      ],
+      "lengthM": 198.76304584474096,
+      "fabricatedEdges": 0,
+      "id": "smith_smith_rd_to_542_east",
+      "fromRoad": "smith_rd",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": -1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.48903454087869314,
+        "metres": 136.62777033242307
+      },
+      "destinationPin": {
+        "gapM": 0.36346736682420544,
+        "metres": 77080.54248429865
+      },
+      "circle": "circle_755687139",
+      "label": "SR-542 EAST / GLACIER",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 0.48903454087869314,
+        "destinationGapM": 0.36346736682420544,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 131450136,
+          "tags": {
+            "bicycle": "yes",
+            "cycleway": "no",
+            "foot": "yes",
+            "highway": "secondary",
+            "lanes": "1",
+            "maxspeed": "50 mph",
+            "name": "East Smith Road",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Smith",
+            "tiger:name_direction_prefix": "E",
+            "tiger:reviewed": "no"
+          }
+        },
+        {
+          "id": 924969872,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 755687139,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969871,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969870,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 924969869,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lit": "yes",
+            "maxspeed": "25 mph",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 131450140,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "postal_code": "98226",
+            "ref": "SR 542",
+            "reg_name": "State Route 542",
+            "sidewalk": "right",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        8063974189,
+        8587086784,
+        8063970570,
+        8587086783,
+        8063970569,
+        8063970579,
+        8063970578,
+        8063970577,
+        8063970576,
+        8063970568,
+        8063970567,
+        8063970566,
+        8063970565,
+        8063970564,
+        8063974190,
+        8063974191
+      ],
+      "coordinates": [
+        [
+          -122.20235,
+          48.8161358
+        ],
+        [
+          -122.2024426,
+          48.8161265
+        ],
+        [
+          -122.202544,
+          48.8161384
+        ],
+        [
+          -122.2025756,
+          48.8161604
+        ],
+        [
+          -122.2026195,
+          48.8161785
+        ],
+        [
+          -122.202686,
+          48.8161914
+        ],
+        [
+          -122.2027552,
+          48.816189
+        ],
+        [
+          -122.2028192,
+          48.8161715
+        ],
+        [
+          -122.2028706,
+          48.8161409
+        ],
+        [
+          -122.2029037,
+          48.8161008
+        ],
+        [
+          -122.2029145,
+          48.8160558
+        ],
+        [
+          -122.202902,
+          48.8160109
+        ],
+        [
+          -122.2028674,
+          48.8159714
+        ],
+        [
+          -122.2028147,
+          48.8159417
+        ],
+        [
+          -122.2027709,
+          48.8158746
+        ],
+        [
+          -122.2027315,
+          48.8157878
+        ]
+      ],
+      "wayIds": [
+        865165248,
+        865165248,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        924969880,
+        924969880,
+        924969880,
+        924969879,
+        924969879,
+        865165250,
+        865165250
+      ],
+      "lengthM": 85.51395428343875,
+      "fabricatedEdges": 0,
+      "id": "deming_542_west_to_nooksack_sr9",
+      "fromRoad": "baker_stjoe",
+      "fromDir": 1,
+      "toRoad": "nooksack_sr9",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.4675439999269315,
+        "metres": 67942.96296296285
+      },
+      "destinationPin": {
+        "gapM": 1.4862266120095942,
+        "metres": 1143.5235464305338
+      },
+      "circle": "circle_865165246",
+      "label": "SR-9 SOUTH / SEDRO-WOOLLEY",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 0.4675439999269315,
+        "destinationGapM": 1.4862266120095942,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 865165248,
+          "tags": {
+            "alt_name": "State Highway 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "secondary",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 865165246,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 924969880,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 924969879,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165250,
+          "tags": {
+            "alt_name": "State Route 9",
+            "destination": "Acme;Sedro-Woolley",
+            "destination:ref": "SR 9 South",
+            "highway": "primary_link",
+            "maxspeed": "50 mph",
+            "name": "Valley Highway",
+            "oneway": "yes",
+            "ref": "SR 9",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Valley",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_type": "Hwy",
+            "tiger:reviewed": "no"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        8063970561,
+        8063970584,
+        8063974185,
+        8063970575,
+        8063970574,
+        8063970573,
+        8063970572,
+        8063970571,
+        8063970570,
+        8587086783,
+        8063970569,
+        8063970579,
+        8063970578,
+        8063970577,
+        8063970576,
+        8063974197
+      ],
+      "coordinates": [
+        [
+          -122.2026449,
+          48.8156735
+        ],
+        [
+          -122.202614,
+          48.8158856
+        ],
+        [
+          -122.2025874,
+          48.8159515
+        ],
+        [
+          -122.2025661,
+          48.8159615
+        ],
+        [
+          -122.2025278,
+          48.8159958
+        ],
+        [
+          -122.2025076,
+          48.8160364
+        ],
+        [
+          -122.2025077,
+          48.8160791
+        ],
+        [
+          -122.2025281,
+          48.8161196
+        ],
+        [
+          -122.202544,
+          48.8161384
+        ],
+        [
+          -122.2025756,
+          48.8161604
+        ],
+        [
+          -122.2026195,
+          48.8161785
+        ],
+        [
+          -122.202686,
+          48.8161914
+        ],
+        [
+          -122.2027552,
+          48.816189
+        ],
+        [
+          -122.2028192,
+          48.8161715
+        ],
+        [
+          -122.2028706,
+          48.8161409
+        ],
+        [
+          -122.2030937,
+          48.8161087
+        ]
+      ],
+      "wayIds": [
+        865165245,
+        865165245,
+        924969881,
+        924969881,
+        924969878,
+        924969878,
+        924969878,
+        924969878,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165246,
+        865165251
+      ],
+      "lengthM": 98.85135768659528,
+      "fabricatedEdges": 0,
+      "id": "deming_nooksack_sr9_to_542_west",
+      "fromRoad": "nooksack_sr9",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 8.29513308239611,
+        "metres": 1155.9750936089565
+      },
+      "destinationPin": {
+        "gapM": 0.46346596402410306,
+        "metres": 67998.1297791347
+      },
+      "circle": "circle_865165246",
+      "label": "SR-542 WEST / BELLINGHAM",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 8.29513308239611,
+        "destinationGapM": 0.46346596402410306,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 865165245,
+          "tags": {
+            "alt_name": "State Route 9",
+            "highway": "primary_link",
+            "maxspeed": "50 mph",
+            "name": "Valley Highway",
+            "oneway": "yes",
+            "ref": "SR 9",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Valley",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_type": "Hwy",
+            "tiger:reviewed": "no"
+          }
+        },
+        {
+          "id": 924969881,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 924969878,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165246,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165251,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "destination": "Sumas;Bellingham",
+            "destination:ref": "SR 9 North;SR 542 West",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary_link",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "railway": "abandoned",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        8063970582,
+        8063970583,
+        8063970566,
+        8063970565,
+        8063970564,
+        8063974190,
+        8063974191
+      ],
+      "coordinates": [
+        [
+          -122.2032544,
+          48.8160431
+        ],
+        [
+          -122.2030675,
+          48.8160283
+        ],
+        [
+          -122.202902,
+          48.8160109
+        ],
+        [
+          -122.2028674,
+          48.8159714
+        ],
+        [
+          -122.2028147,
+          48.8159417
+        ],
+        [
+          -122.2027709,
+          48.8158746
+        ],
+        [
+          -122.2027315,
+          48.8157878
+        ]
+      ],
+      "wayIds": [
+        865165247,
+        865165247,
+        924969879,
+        924969879,
+        865165250,
+        865165250
+      ],
+      "lengthM": 54.460096871826366,
+      "fabricatedEdges": 0,
+      "id": "deming_542_east_to_nooksack_sr9",
+      "fromRoad": "baker_stjoe",
+      "fromDir": -1,
+      "toRoad": "nooksack_sr9",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 7.9888072913640045,
+        "metres": 68009.50219703163
+      },
+      "destinationPin": {
+        "gapM": 1.4862266120095942,
+        "metres": 1143.5235464305338
+      },
+      "circle": "circle_865165246",
+      "label": "SR-9 SOUTH / SEDRO-WOOLLEY",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 7.9888072913640045,
+        "destinationGapM": 1.4862266120095942,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 865165247,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "railway": "abandoned",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969879,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165250,
+          "tags": {
+            "alt_name": "State Route 9",
+            "destination": "Acme;Sedro-Woolley",
+            "destination:ref": "SR 9 South",
+            "highway": "primary_link",
+            "maxspeed": "50 mph",
+            "name": "Valley Highway",
+            "oneway": "yes",
+            "ref": "SR 9",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Valley",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_type": "Hwy",
+            "tiger:reviewed": "no"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        8063970561,
+        8063970584,
+        8063974185,
+        8063970575,
+        8063970574,
+        8587086785,
+        37101983
+      ],
+      "coordinates": [
+        [
+          -122.2026449,
+          48.8156735
+        ],
+        [
+          -122.202614,
+          48.8158856
+        ],
+        [
+          -122.2025874,
+          48.8159515
+        ],
+        [
+          -122.2025661,
+          48.8159615
+        ],
+        [
+          -122.2025278,
+          48.8159958
+        ],
+        [
+          -122.2024228,
+          48.8160259
+        ],
+        [
+          -122.2020923,
+          48.8160966
+        ]
+      ],
+      "wayIds": [
+        865165245,
+        865165245,
+        924969881,
+        924969881,
+        865165249,
+        865165249
+      ],
+      "lengthM": 71.83395311233119,
+      "fabricatedEdges": 0,
+      "id": "deming_nooksack_sr9_to_542_east",
+      "fromRoad": "nooksack_sr9",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": -1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 8.29513308239611,
+        "metres": 1155.9750936089565
+      },
+      "destinationPin": {
+        "gapM": 9.837215218458327,
+        "metres": 67926.66809855656
+      },
+      "circle": "circle_865165246",
+      "label": "SR-542 EAST / GLACIER",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 8.29513308239611,
+        "destinationGapM": 9.837215218458327,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 865165245,
+          "tags": {
+            "alt_name": "State Route 9",
+            "highway": "primary_link",
+            "maxspeed": "50 mph",
+            "name": "Valley Highway",
+            "oneway": "yes",
+            "ref": "SR 9",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Valley",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_type": "Hwy",
+            "tiger:reviewed": "no"
+          }
+        },
+        {
+          "id": 924969881,
+          "tags": {
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1"
+          }
+        },
+        {
+          "id": 865165249,
+          "tags": {
+            "alt_name": "State Highway 542",
+            "destination": "Glacier;Mount Baker",
+            "destination:ref": "SR 542 East",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "secondary_link",
+            "maxspeed": "55 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761223775,
+        4761223776,
+        4761223777,
+        1358352570,
+        4065630932,
+        4065630933,
+        4761223770,
+        4761223769
+      ],
+      "coordinates": [
+        [
+          -122.2884665,
+          48.8434462
+        ],
+        [
+          -122.2885416,
+          48.8434435
+        ],
+        [
+          -122.2886126,
+          48.8434559
+        ],
+        [
+          -122.2886993,
+          48.8434782
+        ],
+        [
+          -122.2887206,
+          48.8435002
+        ],
+        [
+          -122.2887478,
+          48.8435191
+        ],
+        [
+          -122.2887762,
+          48.8435936
+        ],
+        [
+          -122.2887937,
+          48.8436563
+        ]
+      ],
+      "wayIds": [
+        121298039,
+        121298039,
+        121298039,
+        924969877,
+        924969877,
+        404289208,
+        404289208
+      ],
+      "lengthM": 39.16012778305965,
+      "fabricatedEdges": 0,
+      "id": "nugent_542_west_to_everson_north",
+      "fromRoad": "baker_stjoe",
+      "fromDir": 1,
+      "toRoad": "everson_north",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 4.468190582917416,
+        "metres": 75320.20983520197
+      },
+      "destinationPin": {
+        "gapM": 0.7998579751983752,
+        "metres": 88.56482430261423
+      },
+      "circle": "circle_685999132",
+      "label": "SR-9 NORTH / EVERSON",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 4.468190582917416,
+        "destinationGapM": 0.7998579751983752,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298039,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969877,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 404289208,
+          "tags": {
+            "destination": "Nooksack;Sumas",
+            "destination:ref": "SR 9 North",
+            "highway": "secondary",
+            "name": "Lawrence Road",
+            "oneway": "yes",
+            "postal_code": "98247",
+            "ref": "SR 9",
+            "reg_name": "State Route 9"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358352567,
+        4761223767,
+        4761223768,
+        1358352572,
+        1358352560,
+        1358352555,
+        4761223785,
+        4761223784
+      ],
+      "coordinates": [
+        [
+          -122.288803,
+          48.8437208
+        ],
+        [
+          -122.2888581,
+          48.8436404
+        ],
+        [
+          -122.2889184,
+          48.8435865
+        ],
+        [
+          -122.2889845,
+          48.8435352
+        ],
+        [
+          -122.2890325,
+          48.8435108
+        ],
+        [
+          -122.2890677,
+          48.8434783
+        ],
+        [
+          -122.2892148,
+          48.8434171
+        ],
+        [
+          -122.2893301,
+          48.8433809
+        ]
+      ],
+      "wayIds": [
+        121298033,
+        121298033,
+        121298033,
+        924969873,
+        924969873,
+        121298041,
+        121298041
+      ],
+      "lengthM": 55.75194278595677,
+      "fabricatedEdges": 0,
+      "id": "nugent_everson_north_to_542_west",
+      "fromRoad": "everson_north",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.6942612741721872,
+        "metres": 95.71999905066386
+      },
+      "destinationPin": {
+        "gapM": 7.043578163797844,
+        "metres": 75387.93339110143
+      },
+      "circle": "circle_685999132",
+      "label": "SR-542 WEST / BELLINGHAM",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 0.6942612741721872,
+        "destinationGapM": 7.043578163797844,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298033,
+          "tags": {
+            "highway": "secondary",
+            "name": "Lawrence Road",
+            "oneway": "yes",
+            "postal_code": "98247",
+            "ref": "SR 9",
+            "reg_name": "State Route 9"
+          }
+        },
+        {
+          "id": 924969873,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 121298041,
+          "tags": {
+            "alt_name": "State Highway 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        4761223780,
+        4761223779,
+        4761223778,
+        37074789,
+        1358352556,
+        1358352574,
+        1358352573,
+        1358352552,
+        4065630930,
+        4065630931,
+        1358352569,
+        1358352557,
+        1358352570,
+        4065630932,
+        4065630933,
+        4761223770,
+        4761223769
+      ],
+      "coordinates": [
+        [
+          -122.2892832,
+          48.8433306
+        ],
+        [
+          -122.2891947,
+          48.8433376
+        ],
+        [
+          -122.2891196,
+          48.8433367
+        ],
+        [
+          -122.2890343,
+          48.8433232
+        ],
+        [
+          -122.2889806,
+          48.8432962
+        ],
+        [
+          -122.2889166,
+          48.843282
+        ],
+        [
+          -122.2888491,
+          48.8432822
+        ],
+        [
+          -122.2887852,
+          48.8432967
+        ],
+        [
+          -122.2887318,
+          48.8433239
+        ],
+        [
+          -122.2886966,
+          48.8433581
+        ],
+        [
+          -122.2886787,
+          48.8433977
+        ],
+        [
+          -122.2886796,
+          48.843439
+        ],
+        [
+          -122.2886993,
+          48.8434782
+        ],
+        [
+          -122.2887206,
+          48.8435002
+        ],
+        [
+          -122.2887478,
+          48.8435191
+        ],
+        [
+          -122.2887762,
+          48.8435936
+        ],
+        [
+          -122.2887937,
+          48.8436563
+        ]
+      ],
+      "wayIds": [
+        121298034,
+        121298034,
+        121298034,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        924969874,
+        924969874,
+        924969874,
+        924969874,
+        924969877,
+        924969877,
+        404289208,
+        404289208
+      ],
+      "lengthM": 83.04421953954832,
+      "fabricatedEdges": 0,
+      "id": "nugent_542_east_to_everson_north",
+      "fromRoad": "baker_stjoe",
+      "fromDir": -1,
+      "toRoad": "everson_north",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.7052209051046762,
+        "metres": 75386.1923161049
+      },
+      "destinationPin": {
+        "gapM": 0.7998579751983752,
+        "metres": 88.56482430261423
+      },
+      "circle": "circle_685999132",
+      "label": "SR-9 NORTH / EVERSON",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 0.7052209051046762,
+        "destinationGapM": 0.7998579751983752,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298034,
+          "tags": {
+            "alt_name": "State Highway 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969875,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969874,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969877,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 404289208,
+          "tags": {
+            "destination": "Nooksack;Sumas",
+            "destination:ref": "SR 9 North",
+            "highway": "secondary",
+            "name": "Lawrence Road",
+            "oneway": "yes",
+            "postal_code": "98247",
+            "ref": "SR 9",
+            "reg_name": "State Route 9"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        1358352567,
+        4761223767,
+        4761223768,
+        1358352572,
+        1358352560,
+        1358352555,
+        4065630935,
+        1358352553,
+        1358352554,
+        37074789,
+        1358352556,
+        1358352574,
+        1358352573,
+        1358352552,
+        4065630930,
+        4761223772,
+        4761223771
+      ],
+      "coordinates": [
+        [
+          -122.288803,
+          48.8437208
+        ],
+        [
+          -122.2888581,
+          48.8436404
+        ],
+        [
+          -122.2889184,
+          48.8435865
+        ],
+        [
+          -122.2889845,
+          48.8435352
+        ],
+        [
+          -122.2890325,
+          48.8435108
+        ],
+        [
+          -122.2890677,
+          48.8434783
+        ],
+        [
+          -122.2890875,
+          48.8434388
+        ],
+        [
+          -122.2890883,
+          48.8433973
+        ],
+        [
+          -122.28907,
+          48.8433575
+        ],
+        [
+          -122.2890343,
+          48.8433232
+        ],
+        [
+          -122.2889806,
+          48.8432962
+        ],
+        [
+          -122.2889166,
+          48.843282
+        ],
+        [
+          -122.2888491,
+          48.8432822
+        ],
+        [
+          -122.2887852,
+          48.8432967
+        ],
+        [
+          -122.2887318,
+          48.8433239
+        ],
+        [
+          -122.2885469,
+          48.8433782
+        ],
+        [
+          -122.2883605,
+          48.8434259
+        ]
+      ],
+      "wayIds": [
+        121298033,
+        121298033,
+        121298033,
+        924969873,
+        924969873,
+        685999132,
+        685999132,
+        685999132,
+        685999132,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        121298035,
+        121298035
+      ],
+      "lengthM": 106.37950051872524,
+      "fabricatedEdges": 0,
+      "id": "nugent_everson_north_to_542_east",
+      "fromRoad": "everson_north",
+      "fromDir": -1,
+      "toRoad": "baker_stjoe",
+      "joinDir": -1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 0.6942612741721872,
+        "metres": 95.71999905066386
+      },
+      "destinationPin": {
+        "gapM": 0.06534388513916092,
+        "metres": 75313.86537187923
+      },
+      "circle": "circle_685999132",
+      "label": "SR-542 EAST / GLACIER",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 0.6942612741721872,
+        "destinationGapM": 0.06534388513916092,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298033,
+          "tags": {
+            "highway": "secondary",
+            "name": "Lawrence Road",
+            "oneway": "yes",
+            "postal_code": "98247",
+            "ref": "SR 9",
+            "reg_name": "State Route 9"
+          }
+        },
+        {
+          "id": 924969873,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 685999132,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969875,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 121298035,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        3689622485,
+        3689622479,
+        3689622469,
+        3689622464,
+        3689622461,
+        3689622430,
+        3689607710,
+        3689607704,
+        3689607697,
+        3689607685,
+        3689607681,
+        3689607677,
+        3689607676
+      ],
+      "coordinates": [
+        [
+          -122.2439463,
+          48.5076907
+        ],
+        [
+          -122.2439658,
+          48.507613
+        ],
+        [
+          -122.2440631,
+          48.5075315
+        ],
+        [
+          -122.2441046,
+          48.5074993
+        ],
+        [
+          -122.2441335,
+          48.5074588
+        ],
+        [
+          -122.2441449,
+          48.5074147
+        ],
+        [
+          -122.2441381,
+          48.5073701
+        ],
+        [
+          -122.2441134,
+          48.5073284
+        ],
+        [
+          -122.2440789,
+          48.507297
+        ],
+        [
+          -122.2440268,
+          48.507218
+        ],
+        [
+          -122.2440054,
+          48.507147
+        ],
+        [
+          -122.2439906,
+          48.507083
+        ],
+        [
+          -122.2439732,
+          48.5070306
+        ]
+      ],
+      "wayIds": [
+        364942633,
+        364942633,
+        926470324,
+        364942646,
+        364942646,
+        364942646,
+        364942646,
+        926470323,
+        364942634,
+        364942634,
+        364942634,
+        364942634
+      ],
+      "lengthM": 80.15429550388808,
+      "fabricatedEdges": 0,
+      "id": "sr9_to_sr20",
+      "fromRoad": "nooksack_sr9",
+      "fromDir": 1,
+      "toRoad": "skagit_sr20",
+      "joinDir": 1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 10.681946699024246,
+        "metres": 38458.12300698517
+      },
+      "destinationPin": {
+        "gapM": 3.785088621590514,
+        "metres": 41.459094556146965
+      },
+      "circle": "circle_364942646",
+      "label": "SR-20 WEST / UNITED GENERAL",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 10.681946699024246,
+        "destinationGapM": 3.785088621590514,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 364942633,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "35 mph",
+            "name": "Borseth Street",
+            "oneway": "yes",
+            "parking:both": "no",
+            "ref": "SR 9;SR 20",
+            "reg_name_1": "State Route 9",
+            "reg_name_2": "State Route 20",
+            "shoulder": "no",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 926470324,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes",
+            "ref": "SR 9;SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 364942646,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes",
+            "ref": "SR 9;SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 926470323,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes",
+            "ref": "SR 9;SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 364942634,
+          "tags": {
+            "cycleway:both": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "35 mph",
+            "name": "Borseth Street",
+            "oneway": "yes",
+            "parking:both": "no",
+            "ref": "SR 9;SR 20",
+            "reg_name_1": "State Route 9",
+            "reg_name_2": "State Route 20",
+            "shoulder": "no",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    },
+    {
+      "nodes": [
+        3689607678,
+        3689607682,
+        3689607683,
+        3689607691,
+        3689607695,
+        3689607706,
+        3689622427,
+        3689622455,
+        3689622467,
+        3689622474,
+        3689622480,
+        3689622483,
+        3689622492
+      ],
+      "coordinates": [
+        [
+          -122.2439168,
+          48.5070857
+        ],
+        [
+          -122.243894,
+          48.5071434
+        ],
+        [
+          -122.2438484,
+          48.5072038
+        ],
+        [
+          -122.2438096,
+          48.507254
+        ],
+        [
+          -122.2437287,
+          48.5072863
+        ],
+        [
+          -122.2436718,
+          48.5073362
+        ],
+        [
+          -122.2436469,
+          48.5073966
+        ],
+        [
+          -122.2436564,
+          48.507464
+        ],
+        [
+          -122.2436905,
+          48.5075227
+        ],
+        [
+          -122.2437631,
+          48.5075582
+        ],
+        [
+          -122.243768,
+          48.5076063
+        ],
+        [
+          -122.2437935,
+          48.5076756
+        ],
+        [
+          -122.2438484,
+          48.507808
+        ]
+      ],
+      "wayIds": [
+        364942635,
+        364942635,
+        364942635,
+        487540328,
+        487540328,
+        487540328,
+        487540328,
+        487540328,
+        487540328,
+        364942636,
+        364942636,
+        364942636
+      ],
+      "lengthM": 91.11801527046966,
+      "fabricatedEdges": 0,
+      "id": "sr20_to_sr9",
+      "fromRoad": "skagit_sr20",
+      "fromDir": -1,
+      "toRoad": "nooksack_sr9",
+      "joinDir": -1,
+      "automatic": false,
+      "sourcePin": {
+        "gapM": 1.1112328032260121,
+        "metres": 34.932614676024244
+      },
+      "destinationPin": {
+        "gapM": 0.27958330179933616,
+        "metres": 38447.21635362492
+      },
+      "circle": "circle_364942646",
+      "label": "SR-9 NORTH / DEMING",
+      "carriagewayAdaptation": {
+        "reason": "Actual mapped approach lanes joined to shared game road references; exact node chain retained.",
+        "sourceGapM": 1.1112328032260121,
+        "destinationGapM": 0.27958330179933616,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 364942635,
+          "tags": {
+            "cycleway:both": "no",
+            "foot": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "35 mph",
+            "name": "Borseth Street",
+            "oneway": "yes",
+            "parking:both": "no",
+            "ref": "SR 9;SR 20",
+            "reg_name_1": "State Route 9",
+            "reg_name_2": "State Route 20",
+            "shoulder": "no",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 487540328,
+          "tags": {
+            "cycleway:both": "no",
+            "foot": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes",
+            "ref": "SR 9;SR 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 364942636,
+          "tags": {
+            "cycleway:both": "no",
+            "foot": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed": "35 mph",
+            "name": "Borseth Street",
+            "oneway": "yes",
+            "parking:both": "no",
+            "ref": "SR 9;SR 20",
+            "reg_name_1": "State Route 9",
+            "reg_name_2": "State Route 20",
+            "shoulder": "no",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Fourteen explicit directed road-to-road approach candidates. Replaces old same-node handoffs only after separate preparation and runtime validation."
+}

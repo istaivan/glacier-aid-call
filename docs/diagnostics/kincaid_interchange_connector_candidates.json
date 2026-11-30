@@ -1,0 +1,1085 @@
+{
+  "note": "Selected exit 226 (Kincaid Street) diamond movements from kincaid_interchange_candidates.json, shortest clean path per (kind, fromDir, joinDir). The two NB movements at the Broad/Kincaid T are registered for both turns on the same surveyed pavement (turnAtTerminal). 2026-09-18. Seam datums declared per freeway end in the measured form (seamDatum.measuredM).",
+  "interchange": "kincaid",
+  "paths": [
+    {
+      "nodes": [
+        323078245,
+        13062557793,
+        243593137,
+        36875056,
+        2196982280,
+        6264878117,
+        323078227
+      ],
+      "coordinates": [
+        [
+          -122.3346698,
+          48.4203929
+        ],
+        [
+          -122.3346057,
+          48.420145
+        ],
+        [
+          -122.3345107,
+          48.4199297
+        ],
+        [
+          -122.3337985,
+          48.4182933
+        ],
+        [
+          -122.3337015,
+          48.4179631
+        ],
+        [
+          -122.3336321,
+          48.4175942
+        ],
+        [
+          -122.3336019,
+          48.4174726
+        ]
+      ],
+      "wayIds": [
+        22710846,
+        22710846,
+        22710846,
+        1421440698,
+        297683519,
+        297683519
+      ],
+      "lengthM": 335.138345861002,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": 1,
+      "toRoad": "kincaid_st",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.12505284782772594,
+        "metres": 45953.73266146881
+      },
+      "destinationPin": {
+        "gapM": 0.28943200021842586,
+        "metres": 416.1555555553992
+      },
+      "kind": "exit",
+      "id": "kincaid_i5_sb_exit_east",
+      "automatic": false,
+      "label": "EXIT 226  KINCAID ST / SKAGIT VALLEY HOSPITAL",
+      "ways": [
+        {
+          "id": 22710846,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1421440698,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "lanes": "2",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "turn:lanes": "left|left;through;right"
+          }
+        },
+        {
+          "id": 297683519,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street",
+            "highway": "motorway_link",
+            "lanes": "2",
+            "oneway": "yes",
+            "turn:lanes": "left|left;through"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 9.0,
+        "measuredM": 7.97,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 7.97 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct. Blend 200 m: the SB off-ramp leaves the elevated mainline and reaches street grade over its first 200 m.",
+        "blendM": 200
+      }
+    },
+    {
+      "nodes": [
+        323078245,
+        13062557793,
+        243593137,
+        36875056,
+        2196982280,
+        2196982279,
+        3705722361,
+        3705722359,
+        3705722358,
+        3705722357,
+        2196982278
+      ],
+      "coordinates": [
+        [
+          -122.3346698,
+          48.4203929
+        ],
+        [
+          -122.3346057,
+          48.420145
+        ],
+        [
+          -122.3345107,
+          48.4199297
+        ],
+        [
+          -122.3337985,
+          48.4182933
+        ],
+        [
+          -122.3337015,
+          48.4179631
+        ],
+        [
+          -122.3337246,
+          48.4178159
+        ],
+        [
+          -122.3337668,
+          48.4177331
+        ],
+        [
+          -122.3338185,
+          48.4176625
+        ],
+        [
+          -122.3338694,
+          48.417625
+        ],
+        [
+          -122.3340216,
+          48.4175471
+        ],
+        [
+          -122.3341659,
+          48.4174767
+        ]
+      ],
+      "wayIds": [
+        22710846,
+        22710846,
+        22710846,
+        1421440698,
+        209490335,
+        209490335,
+        209490335,
+        209490335,
+        209490335,
+        209490335
+      ],
+      "lengthM": 348.02864510782354,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": 1,
+      "toRoad": "kincaid_st",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.12505284782772594,
+        "metres": 45953.73266146881
+      },
+      "destinationPin": {
+        "gapM": 0.36735599954710096,
+        "metres": 374.37777777789927
+      },
+      "kind": "exit",
+      "id": "kincaid_i5_sb_exit_west",
+      "automatic": false,
+      "label": "EXIT 226  KINCAID ST / SKAGIT VALLEY HOSPITAL",
+      "ways": [
+        {
+          "id": 22710846,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1421440698,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "lanes": "2",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "turn:lanes": "left|left;through;right"
+          }
+        },
+        {
+          "id": 209490335,
+          "tags": {
+            "destination": "Kincaid Street;City Center;Skagit Station",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 9.0,
+        "measuredM": 7.97,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 7.97 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct. Blend 200 m: the SB off-ramp leaves the elevated mainline and reaches street grade over its first 200 m.",
+        "blendM": 200
+      }
+    },
+    {
+      "nodes": [
+        323078273,
+        323078274,
+        323078276,
+        323078277,
+        323078278,
+        1880822210,
+        3245442590,
+        323078237,
+        243580721,
+        434855506
+      ],
+      "coordinates": [
+        [
+          -122.33151,
+          48.4141185
+        ],
+        [
+          -122.3315223,
+          48.4146626
+        ],
+        [
+          -122.3316188,
+          48.4151051
+        ],
+        [
+          -122.3317204,
+          48.415548
+        ],
+        [
+          -122.3318121,
+          48.4159815
+        ],
+        [
+          -122.3319989,
+          48.4168573
+        ],
+        [
+          -122.3320824,
+          48.4172436
+        ],
+        [
+          -122.3321133,
+          48.4173647
+        ],
+        [
+          -122.3323623,
+          48.4174224
+        ],
+        [
+          -122.3326565,
+          48.4174597
+        ]
+      ],
+      "wayIds": [
+        29370832,
+        29370832,
+        29370832,
+        29370832,
+        29370832,
+        531412304,
+        531412304,
+        177079672,
+        177079672
+      ],
+      "lengthM": 406.14826988917133,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": -1,
+      "toRoad": "kincaid_st",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 12.596491283346472,
+        "metres": 46689.9802809317
+      },
+      "destinationPin": {
+        "gapM": 0.6510962217974433,
+        "metres": 486.1127791335656
+      },
+      "kind": "exit",
+      "id": "kincaid_i5_nb_exit_west",
+      "automatic": false,
+      "label": "EXIT 226  KINCAID ST / SKAGIT VALLEY HOSPITAL",
+      "ways": [
+        {
+          "id": 29370832,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 531412304,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street;Skagit Station;City Center",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 177079672,
+          "tags": {
+            "highway": "primary",
+            "lanes": "5",
+            "lanes:backward": "3",
+            "lanes:forward": "2",
+            "name": "Broad Street",
+            "ref": "SR 536",
+            "sidewalk": "separate",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 12.596491283346472,
+        "destinationGapM": 0.6510962217974433,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 9.0,
+        "measuredM": 8.5,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 8.50 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "nodes": [
+        323078227,
+        3252255861,
+        323078247,
+        323078248,
+        323078249,
+        323078250,
+        323078252,
+        323078253,
+        323078260,
+        323078261,
+        323078264
+      ],
+      "coordinates": [
+        [
+          -122.3336019,
+          48.4174726
+        ],
+        [
+          -122.3335648,
+          48.4173779
+        ],
+        [
+          -122.3331581,
+          48.4168375
+        ],
+        [
+          -122.3328433,
+          48.4164008
+        ],
+        [
+          -122.3326038,
+          48.4160708
+        ],
+        [
+          -122.3323868,
+          48.4157233
+        ],
+        [
+          -122.3322375,
+          48.4154416
+        ],
+        [
+          -122.3320707,
+          48.4151038
+        ],
+        [
+          -122.331935,
+          48.414727
+        ],
+        [
+          -122.3318348,
+          48.4143156
+        ],
+        [
+          -122.3315553,
+          48.4125897
+        ]
+      ],
+      "wayIds": [
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518
+      ],
+      "lengthM": 570.2449742973204,
+      "fabricatedEdges": 0,
+      "fromRoad": "kincaid_st",
+      "fromDir": 1,
+      "toRoad": "harborview_i5",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.28943200021842586,
+        "metres": 416.1555555553992
+      },
+      "destinationPin": {
+        "gapM": 0.3111348612776858,
+        "metres": 46858.89938071037
+      },
+      "kind": "entry",
+      "id": "kincaid_i5_sb_entry_from_west",
+      "automatic": false,
+      "label": "I-5 SOUTH / EVERETT / SEATTLE",
+      "ways": [
+        {
+          "id": 297683518,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Vancouver British Columbia",
+            "destination:ref": "I 5 North",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.95,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 2.95 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "nodes": [
+        3705722356,
+        323078227,
+        3252255861,
+        323078247,
+        323078248,
+        323078249,
+        323078250,
+        323078252,
+        323078253,
+        323078260,
+        323078261,
+        323078264
+      ],
+      "coordinates": [
+        [
+          -122.3328063,
+          48.4174667
+        ],
+        [
+          -122.3336019,
+          48.4174726
+        ],
+        [
+          -122.3335648,
+          48.4173779
+        ],
+        [
+          -122.3331581,
+          48.4168375
+        ],
+        [
+          -122.3328433,
+          48.4164008
+        ],
+        [
+          -122.3326038,
+          48.4160708
+        ],
+        [
+          -122.3323868,
+          48.4157233
+        ],
+        [
+          -122.3322375,
+          48.4154416
+        ],
+        [
+          -122.3320707,
+          48.4151038
+        ],
+        [
+          -122.331935,
+          48.414727
+        ],
+        [
+          -122.3318348,
+          48.4143156
+        ],
+        [
+          -122.3315553,
+          48.4125897
+        ]
+      ],
+      "wayIds": [
+        22710429,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518,
+        297683518
+      ],
+      "lengthM": 629.029863555138,
+      "fabricatedEdges": 0,
+      "fromRoad": "kincaid_st",
+      "fromDir": -1,
+      "toRoad": "harborview_i5",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.47175757839041654,
+        "metres": 475.0625357900391
+      },
+      "destinationPin": {
+        "gapM": 0.3111348612776858,
+        "metres": 46858.89938071037
+      },
+      "kind": "entry",
+      "id": "kincaid_i5_sb_entry_from_east",
+      "automatic": false,
+      "label": "I-5 SOUTH / EVERETT / SEATTLE",
+      "ways": [
+        {
+          "id": 22710429,
+          "tags": {
+            "highway": "primary",
+            "lanes": "5",
+            "lanes:backward": "2",
+            "lanes:forward": "3",
+            "maxheight": "13'10\"",
+            "name": "East Kincaid Street",
+            "ref": "SR 536",
+            "sidewalk": "separate",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 297683518,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Vancouver British Columbia",
+            "destination:ref": "I 5 North",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.95,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 2.95 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "nodes": [
+        434855506,
+        243580721,
+        323078237,
+        323078239,
+        323078240,
+        3705722363,
+        3705722364,
+        323078242,
+        2718155032,
+        323078243,
+        323067855
+      ],
+      "coordinates": [
+        [
+          -122.3326565,
+          48.4174597
+        ],
+        [
+          -122.3323623,
+          48.4174224
+        ],
+        [
+          -122.3321133,
+          48.4173647
+        ],
+        [
+          -122.3322461,
+          48.4175518
+        ],
+        [
+          -122.3331332,
+          48.4184374
+        ],
+        [
+          -122.3332923,
+          48.4185949
+        ],
+        [
+          -122.3334183,
+          48.4187518
+        ],
+        [
+          -122.3335209,
+          48.4189167
+        ],
+        [
+          -122.3340395,
+          48.419727
+        ],
+        [
+          -122.334648,
+          48.4208195
+        ],
+        [
+          -122.3350395,
+          48.4213654
+        ]
+      ],
+      "wayIds": [
+        177079672,
+        177079672,
+        311046003,
+        311046003,
+        311046003,
+        311046003,
+        311046003,
+        311046003,
+        311046003,
+        311046003
+      ],
+      "lengthM": 538.7465375123438,
+      "fabricatedEdges": 0,
+      "fromRoad": "kincaid_st",
+      "fromDir": 1,
+      "toRoad": "harborview_i5",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.6510962217974433,
+        "metres": 486.1127791335656
+      },
+      "destinationPin": {
+        "gapM": 10.980706344681462,
+        "metres": 45842.408361965274
+      },
+      "kind": "entry",
+      "id": "kincaid_i5_nb_entry_from_west",
+      "automatic": false,
+      "label": "I-5 NORTH / BURLINGTON / BELLINGHAM",
+      "ways": [
+        {
+          "id": 177079672,
+          "tags": {
+            "highway": "primary",
+            "lanes": "5",
+            "lanes:backward": "3",
+            "lanes:forward": "2",
+            "name": "Broad Street",
+            "ref": "SR 536",
+            "sidewalk": "separate",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 311046003,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Vancouver British Columbia",
+            "destination:ref": "I 5 North",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "lit": "no",
+            "oneway": "yes"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 0.6510962217974433,
+        "destinationGapM": 10.980706344681462,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.02,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 2.02 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      },
+      "terminalTurns": [
+        {
+          "end": 0,
+          "minRadiusM": 20,
+          "withinM": 40,
+          "reason": "NB on-ramp origin at the Broad Street / Kincaid Street T (stop-controlled turn onto the ramp), smoothed R 23.3 m."
+        }
+      ]
+    },
+    {
+      "nodes": [
+        323078273,
+        323078274,
+        323078276,
+        323078277,
+        323078278,
+        1880822210,
+        3245442590,
+        323078237,
+        243580721,
+        434855506
+      ],
+      "coordinates": [
+        [
+          -122.33151,
+          48.4141185
+        ],
+        [
+          -122.3315223,
+          48.4146626
+        ],
+        [
+          -122.3316188,
+          48.4151051
+        ],
+        [
+          -122.3317204,
+          48.415548
+        ],
+        [
+          -122.3318121,
+          48.4159815
+        ],
+        [
+          -122.3319989,
+          48.4168573
+        ],
+        [
+          -122.3320824,
+          48.4172436
+        ],
+        [
+          -122.3321133,
+          48.4173647
+        ],
+        [
+          -122.3323623,
+          48.4174224
+        ],
+        [
+          -122.3326565,
+          48.4174597
+        ]
+      ],
+      "wayIds": [
+        29370832,
+        29370832,
+        29370832,
+        29370832,
+        29370832,
+        531412304,
+        531412304,
+        177079672,
+        177079672
+      ],
+      "lengthM": 406.14826988917133,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": -1,
+      "toRoad": "kincaid_st",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 12.596491283346472,
+        "metres": 46689.9802809317
+      },
+      "destinationPin": {
+        "gapM": 0.6510962217974433,
+        "metres": 486.1127791335656
+      },
+      "kind": "exit",
+      "id": "kincaid_i5_nb_exit_east",
+      "automatic": false,
+      "label": "EXIT 226  KINCAID ST / SKAGIT VALLEY HOSPITAL",
+      "ways": [
+        {
+          "id": 29370832,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 531412304,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Kincaid Street;Skagit Station;City Center",
+            "destination:ref": "SR 536 West",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 177079672,
+          "tags": {
+            "highway": "primary",
+            "lanes": "5",
+            "lanes:backward": "3",
+            "lanes:forward": "2",
+            "name": "Broad Street",
+            "ref": "SR 536",
+            "sidewalk": "separate",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 12.596491283346472,
+        "destinationGapM": 0.6510962217974433,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "turnAtTerminal": {
+        "end": 1,
+        "node": 434855506,
+        "reason": "NB off-ramp ends at the Broad Street / Kincaid Street T; the arrival bearing is perpendicular to kincaid_st, so the join direction is the driver's turn, not the ramp's heading. Same surveyed pavement as kincaid_i5_nb_exit_west, registered for the eastbound turn toward the hospital."
+      },
+      "seamDatum": {
+        "end": 0,
+        "heightLimitM": 9.0,
+        "measuredM": 8.5,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 8.50 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      }
+    },
+    {
+      "nodes": [
+        434855506,
+        243580721,
+        323078237,
+        323078239,
+        323078240,
+        3705722363,
+        3705722364,
+        323078242,
+        2718155032,
+        323078243,
+        323067855
+      ],
+      "coordinates": [
+        [
+          -122.3326565,
+          48.4174597
+        ],
+        [
+          -122.3323623,
+          48.4174224
+        ],
+        [
+          -122.3321133,
+          48.4173647
+        ],
+        [
+          -122.3322461,
+          48.4175518
+        ],
+        [
+          -122.3331332,
+          48.4184374
+        ],
+        [
+          -122.3332923,
+          48.4185949
+        ],
+        [
+          -122.3334183,
+          48.4187518
+        ],
+        [
+          -122.3335209,
+          48.4189167
+        ],
+        [
+          -122.3340395,
+          48.419727
+        ],
+        [
+          -122.334648,
+          48.4208195
+        ],
+        [
+          -122.3350395,
+          48.4213654
+        ]
+      ],
+      "wayIds": [
+        177079672,
+        177079672,
+        311046003,
+        311046003,
+        311046003,
+        311046003,
+        311046003,
+        311046003,
+        311046003,
+        311046003
+      ],
+      "lengthM": 538.7465375123438,
+      "fabricatedEdges": 0,
+      "fromRoad": "kincaid_st",
+      "fromDir": -1,
+      "toRoad": "harborview_i5",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.6510962217974433,
+        "metres": 486.1127791335656
+      },
+      "destinationPin": {
+        "gapM": 10.980706344681462,
+        "metres": 45842.408361965274
+      },
+      "kind": "entry",
+      "id": "kincaid_i5_nb_entry_from_east",
+      "automatic": false,
+      "label": "I-5 NORTH / BURLINGTON / BELLINGHAM",
+      "ways": [
+        {
+          "id": 177079672,
+          "tags": {
+            "highway": "primary",
+            "lanes": "5",
+            "lanes:backward": "3",
+            "lanes:forward": "2",
+            "name": "Broad Street",
+            "ref": "SR 536",
+            "sidewalk": "separate",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 311046003,
+          "tags": {
+            "bicycle": "yes",
+            "destination": "Vancouver British Columbia",
+            "destination:ref": "I 5 North",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "lit": "no",
+            "oneway": "yes"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 0.6510962217974433,
+        "destinationGapM": 10.980706344681462,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      },
+      "turnAtTerminal": {
+        "end": 0,
+        "node": 434855506,
+        "reason": "NB on-ramp begins at the Broad Street / Kincaid Street T; a westbound driver (from the hospital) turns onto the same pavement as kincaid_i5_nb_entry_from_west."
+      },
+      "seamDatum": {
+        "end": 1,
+        "heightLimitM": 3.5,
+        "measuredM": 2.02,
+        "reason": "I-5 through Mount Vernon runs on its elevated mainline over Kincaid Street and the BNSF; the gore/merge on the freeway is 2.02 m above the bare-earth 3DEP drape of the ramp end (runtime host surface, measured 2026-09-18). The seam blend is the ramp descending from / climbing to the viaduct."
+      },
+      "terminalTurns": [
+        {
+          "end": 0,
+          "minRadiusM": 20,
+          "withinM": 40,
+          "reason": "NB on-ramp origin at the Broad Street / Kincaid Street T (stop-controlled turn onto the ramp), smoothed R 23.3 m."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "whatcom_lakes_stjoe",
+    "stage": "peacearch_vgh",
+    "distance": 38761.288587550756
+  },
+  "musicHover": [],
+  "roundaboutView": null,
+  "routeIntent": [],
+  "checks": {
+    "intent": false,
+    "roundaboutView": false,
+    "music": false,
+    "choices": false,
+    "network": true,
+    "ramps": false,
+    "rampSelection": "all",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 1
+  },
+  "skytrain": null,
+  "networkTour": {
+    "done": 320,
+    "failed": 0,
+    "steps": 333,
+    "skipped": 280,
+    "fresh": 40,
+    "partial": true,
+    "runs": 8,
+    "checkpoint": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\_out\\tour-v8_16.checkpoint.json",
+    "carriedOver": 0,
+    "previousTree": null
+  },
+  "kernelVersion": 816
+}

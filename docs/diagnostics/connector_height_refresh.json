@@ -1,0 +1,137 @@
+{
+  "installed": true,
+  "rows": [
+    {
+      "id": "sunset_i5_nb_entry",
+      "originalSHA256": "f67e5c42e27b906466eb17d1cc58a6aa258bfde524e30b8445647012637963fd",
+      "deltasM": [
+        0,
+        0.0939034157005807
+      ],
+      "maxGrade": 0.038539514024158165,
+      "count": 28,
+      "lengthM": 526.450519921606
+    },
+    {
+      "id": "sunset_i5_nb_exit",
+      "originalSHA256": "fc7630f8dae75f4a09e0463955a85758b07c52dc967577ca746d1593860fe80b",
+      "deltasM": [
+        -0.4677334730275007,
+        0
+      ],
+      "maxGrade": 0.03318728828355469,
+      "count": 17,
+      "lengthM": 313.5408801295936
+    },
+    {
+      "id": "sunset_i5_sb_entry_loop",
+      "originalSHA256": "bad1721e9215f6f39edd176719dad3344df2b3ccaf138f3c38d17f95ff2bad98",
+      "deltasM": [
+        -6.817124358349247e-7,
+        -0.2663044346475374
+      ],
+      "maxGrade": 0.048573869465414296,
+      "count": 13,
+      "lengthM": 235.67008198708376
+    },
+    {
+      "id": "sunset_i5_sb_entry_west",
+      "originalSHA256": "83f617d185e156dfe9170ef727b38fbb2e894964455a0c4e74e4d4604f0cdcfa",
+      "deltasM": [
+        3.5879656934412196e-7,
+        -0.2663044346475374
+      ],
+      "maxGrade": 0.05175293308164579,
+      "count": 13,
+      "lengthM": 232.00734315319744
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_forward",
+      "originalSHA256": "5382f92d5da57752201c1a308159d6d046d153d85c02d0f8fd4095850f5e32a0",
+      "deltasM": [
+        0.14289525754382382,
+        0.16355825311879713
+      ],
+      "maxGrade": 0.013444577844031838,
+      "count": 18,
+      "lengthM": 83.27835164411243
+    },
+    {
+      "id": "lynden_vgh_circle_121294945_reverse",
+      "originalSHA256": "0dd298a735b35290e816ce0c7717910efd87d2e1c75972f4d5df0a6f59273a0e",
+      "deltasM": [
+        0.16345877996072034,
+        0.1422290802001953
+      ],
+      "maxGrade": 0.012294932718262631,
+      "count": 23,
+      "lengthM": 105.62017886448005
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_forward",
+      "originalSHA256": "d601b3d11fb387cedc4adf64f79671b7264eb38e4f3a65788c11fca628573e53",
+      "deltasM": [
+        0.16609718216454183,
+        0.13515410304766817
+      ],
+      "maxGrade": 0.014026230562016817,
+      "count": 18,
+      "lengthM": 81.05393679878051
+    },
+    {
+      "id": "lynden_vgh_circle_121297320_reverse",
+      "originalSHA256": "ead6a8b464037bd12ea5b87f466a412419ab76e28bcc116dca790f9c21d54ea3",
+      "deltasM": [
+        0.13500552578285152,
+        0.16668862771930648
+      ],
+      "maxGrade": 0.011430313341960912,
+      "count": 21,
+      "lengthM": 99.5657662517894
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_forward",
+      "originalSHA256": "5b5ba2a3674b1a1a344a012a15aa72df5eb80992a7a7e0ac7b43380e0e892188",
+      "deltasM": [
+        0.39642049737787133,
+        0.38931625806837644
+      ],
+      "maxGrade": 0.046430100952288895,
+      "count": 18,
+      "lengthM": 80.88302556143775
+    },
+    {
+      "id": "lynden_vgh_circle_121297301_reverse",
+      "originalSHA256": "f6b0dc1e9fb88341a528d1fc9985ad8f7401333625a4664bbfa1ca69a90aec0b",
+      "deltasM": [
+        0.38367652893066406,
+        0.3948523642119355
+      ],
+      "maxGrade": 0.04654905310517681,
+      "count": 21,
+      "lengthM": 98.46540745993686
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_forward",
+      "originalSHA256": "c3b083b03ee2aa47a6deadb31811fea8c8c7ace93067296763ed39c0f9b64056",
+      "deltasM": [
+        0.013488566869931162,
+        0.10277068850701276
+      ],
+      "maxGrade": 0.04349789732504111,
+      "count": 18,
+      "lengthM": 82.4651700130807
+    },
+    {
+      "id": "lynden_vgh_circle_121297328_reverse",
+      "originalSHA256": "80ec1dad329b831f2c1ae5aed5d8cba00fdfb570ec01b461a784e3157762c74a",
+      "deltasM": [
+        0.10385253923238658,
+        0.0065823493729197935
+      ],
+      "maxGrade": 0.08957327688041032,
+      "count": 22,
+      "lengthM": 102.96310874389172
+    }
+  ]
+}

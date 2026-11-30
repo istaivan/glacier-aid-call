@@ -1,0 +1,958 @@
+{
+  "note": "Candidate directed through movements only. No game payload installed. Partial road ends need explicit connecting approaches; nearby circles do not grant crossings.",
+  "paths": [
+    {
+      "nodes": [
+        1358352567,
+        4761223767,
+        4761223768,
+        1358352572,
+        1358352560,
+        1358352555,
+        4065630935,
+        1358352553,
+        1358352554,
+        37074789,
+        1358352556,
+        1358352574,
+        1358352573,
+        1358352552,
+        4065630930,
+        4761223772,
+        4761223771
+      ],
+      "coordinates": [
+        [
+          -122.288803,
+          48.8437208
+        ],
+        [
+          -122.2888581,
+          48.8436404
+        ],
+        [
+          -122.2889184,
+          48.8435865
+        ],
+        [
+          -122.2889845,
+          48.8435352
+        ],
+        [
+          -122.2890325,
+          48.8435108
+        ],
+        [
+          -122.2890677,
+          48.8434783
+        ],
+        [
+          -122.2890875,
+          48.8434388
+        ],
+        [
+          -122.2890883,
+          48.8433973
+        ],
+        [
+          -122.28907,
+          48.8433575
+        ],
+        [
+          -122.2890343,
+          48.8433232
+        ],
+        [
+          -122.2889806,
+          48.8432962
+        ],
+        [
+          -122.2889166,
+          48.843282
+        ],
+        [
+          -122.2888491,
+          48.8432822
+        ],
+        [
+          -122.2887852,
+          48.8432967
+        ],
+        [
+          -122.2887318,
+          48.8433239
+        ],
+        [
+          -122.2885469,
+          48.8433782
+        ],
+        [
+          -122.2883605,
+          48.8434259
+        ]
+      ],
+      "wayIds": [
+        121298033,
+        121298033,
+        121298033,
+        924969873,
+        924969873,
+        685999132,
+        685999132,
+        685999132,
+        685999132,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        924969875,
+        121298035,
+        121298035
+      ],
+      "lengthM": 106.37950051872524,
+      "fabricatedEdges": 0,
+      "id": "everson_north_circle_685999132_reverse",
+      "fromRoad": "everson_north",
+      "toRoad": "baker_stjoe",
+      "fromDir": -1,
+      "joinDir": -1,
+      "automatic": true,
+      "sourcePin": {
+        "gapM": 0.6942612741721872,
+        "metres": 95.71999905066386
+      },
+      "destinationPin": {
+        "gapM": 0.06534388513916092,
+        "metres": 75313.86537187923
+      },
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "since": 2009,
+      "carriagewayAdaptation": {
+        "reason": "Actual divided/splitter lanes joined to the existing shared game reference; surveyed node chain retained.",
+        "sourceGapM": 0.6942612741721872,
+        "destinationGapM": 0.06534388513916092,
+        "maximumM": 18
+      },
+      "ways": [
+        {
+          "id": 121298033,
+          "tags": {
+            "highway": "secondary",
+            "name": "Lawrence Road",
+            "oneway": "yes",
+            "postal_code": "98247",
+            "ref": "SR 9",
+            "reg_name": "State Route 9"
+          }
+        },
+        {
+          "id": 924969873,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 685999132,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 924969875,
+          "tags": {
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "junction": "roundabout",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        },
+        {
+          "id": 121298035,
+          "tags": {
+            "alt_name": "State Route 9;State Route 542",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "primary",
+            "maxspeed": "40 mph",
+            "name": "Mount Baker Highway",
+            "oneway": "yes",
+            "ref": "SR 9;SR 542",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "tiger:cfcc": "A31",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "Mount Baker",
+            "tiger:name_base_1": "State Highway 9",
+            "tiger:name_base_2": "State Highway 542"
+          }
+        }
+      ],
+      "label": "CONTINUE SR-542 EAST / GLACIER"
+    }
+  ],
+  "observations": [
+    {
+      "road": "baker_stjoe",
+      "circle": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "baker_stjoe_circle_865165246_forward",
+          "length": 58.64582187800023,
+          "from": {
+            "gapM": 0.4675439999269315,
+            "metres": 67942.96296296285
+          },
+          "to": {
+            "gapM": 0.46346596402410306,
+            "metres": 67998.12977913469
+          }
+        },
+        {
+          "id": "baker_stjoe_circle_865165246_reverse",
+          "length": 94.51469411207674,
+          "from": {
+            "gapM": 7.9888072913640045,
+            "metres": 68009.50219703163
+          },
+          "to": {
+            "gapM": 9.837215218458327,
+            "metres": 67926.66809855656
+          }
+        }
+      ]
+    },
+    {
+      "road": "baker_stjoe",
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "baker_stjoe_circle_685999132_forward",
+          "length": 73.00805233241712,
+          "from": {
+            "gapM": 4.468190582917416,
+            "metres": 75320.20983520197
+          },
+          "to": {
+            "gapM": 7.043578163797844,
+            "metres": 75387.93339110143
+          }
+        },
+        {
+          "id": "baker_stjoe_circle_685999132_reverse",
+          "length": 72.68944424835732,
+          "from": {
+            "gapM": 0.7052209051046762,
+            "metres": 75386.1923161049
+          },
+          "to": {
+            "gapM": 0.06534388513916092,
+            "metres": 75313.86537187923
+          }
+        }
+      ]
+    },
+    {
+      "road": "baker_stjoe",
+      "circle": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "baker_stjoe_circle_755687139_forward",
+          "length": 81.10502677870491,
+          "from": {
+            "gapM": 8.332290506641975,
+            "metres": 77087.71259884918
+          },
+          "to": {
+            "gapM": 10.033228234218646,
+            "metres": 77167.30601065281
+          }
+        },
+        {
+          "id": "baker_stjoe_circle_755687139_reverse",
+          "length": 86.38125100395483,
+          "from": {
+            "gapM": 1.3566764525729842,
+            "metres": 77166.68234548862
+          },
+          "to": {
+            "gapM": 0.36346736682420544,
+            "metres": 77080.54248429865
+          }
+        }
+      ]
+    },
+    {
+      "road": "guide_sr539",
+      "circle": "circle_121294945",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "guide_sr539_circle_121294945_forward",
+          "length": 83.6993655284536,
+          "from": {
+            "gapM": 0.5576083897563348,
+            "metres": 9297.57261629583
+          },
+          "to": {
+            "gapM": 0.020326102155208137,
+            "metres": 9381.154814673213
+          }
+        },
+        {
+          "id": "guide_sr539_circle_121294945_reverse",
+          "length": 91.12285441307324,
+          "from": {
+            "gapM": 9.016660741821712,
+            "metres": 9380.284211137234
+          },
+          "to": {
+            "gapM": 12.0139738322872,
+            "metres": 9289.94047329338
+          }
+        }
+      ]
+    },
+    {
+      "road": "guide_sr539",
+      "circle": "circle_121297301",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "guide_sr539_circle_121297301_forward",
+          "length": 81.69310620855745,
+          "from": {
+            "gapM": 1.0740232026851348,
+            "metres": 13445.005764296531
+          },
+          "to": {
+            "gapM": 0.28957305987521803,
+            "metres": 13526.879949591867
+          }
+        },
+        {
+          "id": "guide_sr539_circle_121297301_reverse",
+          "length": 91.74310129688678,
+          "from": {
+            "gapM": 8.648954980282687,
+            "metres": 13539.999691385668
+          },
+          "to": {
+            "gapM": 12.614427152302467,
+            "metres": 13441.425282221748
+          }
+        }
+      ]
+    },
+    {
+      "road": "guide_sr539",
+      "circle": "circle_121297328",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "guide_sr539_circle_121297328_forward",
+          "length": 83.26927677896447,
+          "from": {
+            "gapM": 1.2864960166803383,
+            "metres": 15236.913982981276
+          },
+          "to": {
+            "gapM": 0.13858640930008329,
+            "metres": 15319.210198609611
+          }
+        },
+        {
+          "id": "guide_sr539_circle_121297328_reverse",
+          "length": 82.5635139641284,
+          "from": {
+            "gapM": 10.264392714137276,
+            "metres": 15320.0
+          },
+          "to": {
+            "gapM": 12.122978840500297,
+            "metres": 15236.688975049226
+          }
+        }
+      ]
+    },
+    {
+      "road": "i5_north_peacearch",
+      "circle": "circle_111559165",
+      "name": "ROUNDABOUT",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "i5_north_peacearch",
+      "circle": "circle_31059239",
+      "name": "Mitchell Way",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "i5_north_peacearch",
+      "circle": "circle_673653968",
+      "name": "ROUNDABOUT",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "kendall_sr547",
+      "circle": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_1532813649",
+      "name": "SR-546 / BENSON ROAD",
+      "status": "future opening beyond current playable 2025 year; geometry retained for later-era authoring"
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_275087764",
+      "name": "SR 546",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_west_circle_275087764_forward",
+          "length": 82.9650912619545,
+          "from": {
+            "gapM": 7.43026116734524,
+            "metres": 2382.326032581057
+          },
+          "to": {
+            "gapM": 8.429188850091514,
+            "metres": 2462.8002823728552
+          }
+        },
+        {
+          "id": "lynden_west_circle_275087764_reverse",
+          "length": 74.60078125004652,
+          "from": {
+            "gapM": 0.938131626358442,
+            "metres": 2463.0279259941144
+          },
+          "to": {
+            "gapM": 0.7222954464116047,
+            "metres": 2388.947551362875
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_275087763",
+      "name": "SR 546",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_west_circle_275087763_forward",
+          "length": 73.18389998488632,
+          "from": {
+            "gapM": 7.963721310611368,
+            "metres": 3200.4260929337875
+          },
+          "to": {
+            "gapM": 7.735202865348565,
+            "metres": 3277.0590488322055
+          }
+        },
+        {
+          "id": "lynden_west_circle_275087763_reverse",
+          "length": 81.08046838143251,
+          "from": {
+            "gapM": 1.0239601369496556,
+            "metres": 3275.613630150128
+          },
+          "to": {
+            "gapM": 0.8424010630875036,
+            "metres": 3194.5124217456378
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_1340015167",
+      "name": "SR 546",
+      "status": "no directed circle path at surveyed host pins",
+      "direction": -1
+    },
+    {
+      "road": "lynden_west",
+      "circle": "circle_1340015167",
+      "name": "SR 546",
+      "status": "needs author review",
+      "paths": [
+        {
+          "id": "lynden_west_circle_1340015167_forward",
+          "length": 65.35632102586163,
+          "from": {
+            "gapM": 0.2523732726535924,
+            "metres": 5667.852803832486
+          },
+          "to": {
+            "gapM": 0.6067600177957423,
+            "metres": 5733.716118801216
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_vgh",
+      "circle": "circle_121294945",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_vgh_circle_121294945_forward",
+          "length": 83.6993655284536,
+          "from": {
+            "gapM": 0.4213898517828846,
+            "metres": 9708.133413407078
+          },
+          "to": {
+            "gapM": 0.2596059923498839,
+            "metres": 9791.18379308838
+          }
+        },
+        {
+          "id": "lynden_vgh_circle_121294945_reverse",
+          "length": 91.12285441307324,
+          "from": {
+            "gapM": 9.336112812888915,
+            "metres": 9790.971051557775
+          },
+          "to": {
+            "gapM": 10.744302269352232,
+            "metres": 9700.0
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_vgh",
+      "circle": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_vgh_circle_121297320_forward",
+          "length": 81.71016184260186,
+          "from": {
+            "gapM": 0.8115406244751051,
+            "metres": 12144.208269438574
+          },
+          "to": {
+            "gapM": 0.8342621612190394,
+            "metres": 12226.24625982844
+          }
+        },
+        {
+          "id": "lynden_vgh_circle_121297320_reverse",
+          "length": 81.27597145713739,
+          "from": {
+            "gapM": 12.768576448159385,
+            "metres": 12227.521583345975
+          },
+          "to": {
+            "gapM": 11.847046440593992,
+            "metres": 12140.613050421382
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_vgh",
+      "circle": "circle_121297301",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_vgh_circle_121297301_forward",
+          "length": 81.69310620855745,
+          "from": {
+            "gapM": 0.7243677515579127,
+            "metres": 13855.870390236543
+          },
+          "to": {
+            "gapM": 0.1155424667915554,
+            "metres": 13937.352152378968
+          }
+        },
+        {
+          "id": "lynden_vgh_circle_121297301_reverse",
+          "length": 81.20979446021076,
+          "from": {
+            "gapM": 12.376788133195483,
+            "metres": 13940.0
+          },
+          "to": {
+            "gapM": 12.763119437234591,
+            "metres": 13854.913001442315
+          }
+        }
+      ]
+    },
+    {
+      "road": "lynden_vgh",
+      "circle": "circle_121297328",
+      "name": "SR 539",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "lynden_vgh_circle_121297328_forward",
+          "length": 83.26927677896447,
+          "from": {
+            "gapM": 1.5844550272207687,
+            "metres": 15646.270689841687
+          },
+          "to": {
+            "gapM": 0.42096134754767695,
+            "metres": 15729.856209464671
+          }
+        },
+        {
+          "id": "lynden_vgh_circle_121297328_reverse",
+          "length": 91.472504247489,
+          "from": {
+            "gapM": 10.87951241738604,
+            "metres": 15731.403813584255
+          },
+          "to": {
+            "gapM": 9.285170902035878,
+            "metres": 15638.99705443509
+          }
+        }
+      ]
+    },
+    {
+      "road": "nooksack_sr9",
+      "circle": "circle_865165246",
+      "name": "DEMING / SR-9",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "nooksack_sr9_circle_865165246_forward",
+          "length": 54.460096871826366,
+          "from": {
+            "gapM": 0.32320653948824934,
+            "metres": 1089.3580475909644
+          },
+          "to": {
+            "gapM": 1.4862266120095942,
+            "metres": 1143.5235464305338
+          }
+        },
+        {
+          "id": "nooksack_sr9_circle_865165246_reverse",
+          "length": 116.50292652498082,
+          "from": {
+            "gapM": 8.29513308239611,
+            "metres": 1155.9750936089563
+          },
+          "to": {
+            "gapM": 6.032375417076152,
+            "metres": 1082.3560852131532
+          }
+        }
+      ]
+    },
+    {
+      "road": "nooksack_sr9",
+      "circle": "circle_169465283",
+      "name": "SR 9;SR 20",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "nooksack_sr9_circle_169465283_forward",
+          "length": 72.5618401011433,
+          "from": {
+            "gapM": 0.14046069643243692,
+            "metres": 37961.1712928325
+          },
+          "to": {
+            "gapM": 0.4818410634930221,
+            "metres": 38033.287461238804
+          }
+        },
+        {
+          "id": "nooksack_sr9_circle_169465283_reverse",
+          "length": 72.73001383400921,
+          "from": {
+            "gapM": 6.871419741930018,
+            "metres": 38034.88236658968
+          },
+          "to": {
+            "gapM": 4.866773440443236,
+            "metres": 37962.31358489147
+          }
+        }
+      ]
+    },
+    {
+      "road": "nooksack_sr9",
+      "circle": "circle_364942646",
+      "name": "SR 9;SR 20",
+      "status": "partial host: explicit approach connection required",
+      "anchors": {
+        "-1": [
+          [
+            44.90092882716079,
+            3689622492,
+            {
+              "gapM": 0.27958330179933616,
+              "metres": 38447.21635362492
+            }
+          ],
+          [
+            56.98285614492829,
+            3689622502,
+            {
+              "gapM": 0.6364155237584328,
+              "metres": 38436.91858741695
+            }
+          ],
+          [
+            65.11260579262337,
+            3689622504,
+            {
+              "gapM": 0.9704312527116297,
+              "metres": 38430.45891641402
+            }
+          ]
+        ],
+        "1": []
+      }
+    },
+    {
+      "road": "peacearch_vgh",
+      "circle": "circle_111559165",
+      "name": "ROUNDABOUT",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "peacearch_vgh",
+      "circle": "circle_673653968",
+      "name": "ROUNDABOUT",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "polerd_west",
+      "circle": "circle_121297320",
+      "name": "GUIDE MERIDIAN / POLE ROAD",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "skagit_sr20",
+      "circle": "circle_364942646",
+      "name": "SR 9;SR 20",
+      "status": "partial host: explicit approach connection required",
+      "anchors": {
+        "-1": [],
+        "1": [
+          [
+            35.04980635321755,
+            3689607678,
+            {
+              "gapM": 1.1112328032260121,
+              "metres": 34.932614676024244
+            }
+          ],
+          [
+            46.07163065466987,
+            1806299694,
+            {
+              "gapM": 0.07941613820748568,
+              "metres": 51.113522302569194
+            }
+          ],
+          [
+            54.945565325162775,
+            3689607676,
+            {
+              "gapM": 3.785088621590514,
+              "metres": 41.459094556146965
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "road": "skagit_sr20",
+      "circle": "circle_597921669",
+      "name": "Sharpes Corner",
+      "status": "nearby scenery, not host pavement"
+    },
+    {
+      "road": "skagit_sr20",
+      "circle": "circle_590249261",
+      "name": "State Route 20",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "skagit_sr20_circle_590249261_forward",
+          "length": 81.74842243496515,
+          "from": {
+            "gapM": 10.114732969505406,
+            "metres": 28545.601021771326
+          },
+          "to": {
+            "gapM": 11.244075750495714,
+            "metres": 28640.0
+          }
+        },
+        {
+          "id": "skagit_sr20_circle_590249261_reverse",
+          "length": 90.94711437742299,
+          "from": {
+            "gapM": 0.5606501094005164,
+            "metres": 28638.745279407485
+          },
+          "to": {
+            "gapM": 0.2795085070860537,
+            "metres": 28547.93791295143
+          }
+        }
+      ]
+    },
+    {
+      "road": "smith_rd",
+      "circle": "circle_755687139",
+      "name": "SMITH RD / ALLISON RD",
+      "status": "partial host: explicit approach connection required",
+      "anchors": {
+        "-1": [],
+        "1": [
+          [
+            39.311575923990766,
+            4761224173,
+            {
+              "gapM": 1.5230873798861269,
+              "metres": 46.279082528711804
+            }
+          ],
+          [
+            45.278369654572174,
+            4761224172,
+            {
+              "gapM": 1.602946555494533,
+              "metres": 51.84658038125118
+            }
+          ],
+          [
+            55.57525956505574,
+            1446663596,
+            {
+              "gapM": 0.5474881664176834,
+              "metres": 67.42076223711899
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "road": "everson_north",
+      "circle": "circle_685999132",
+      "name": "NUGENT'S CORNER",
+      "status": "authored",
+      "paths": [
+        {
+          "id": "everson_north_circle_685999132_forward",
+          "length": 39.16012778305965,
+          "from": {
+            "gapM": 5.162209242670549,
+            "metres": 25.788732694651646
+          },
+          "to": {
+            "gapM": 0.7998579751983752,
+            "metres": 88.56482430261423
+          }
+        },
+        {
+          "id": "everson_north_circle_685999132_reverse",
+          "length": 106.37950051872524,
+          "from": {
+            "gapM": 0.6942612741721872,
+            "metres": 95.71999905066386
+          },
+          "to": {
+            "gapM": 0.3894894202828754,
+            "metres": 19.133909224301934
+          }
+        }
+      ]
+    },
+    {
+      "road": "sumas_abbotsford",
+      "circle": "circle_1220666966",
+      "name": "SR-547 / KENDALL",
+      "status": "partial host: explicit approach connection required",
+      "anchors": {
+        "-1": [],
+        "1": [
+          [
+            39.761436188473034,
+            11311108617,
+            {
+              "gapM": 0.1726887302719012,
+              "metres": 38.89799253711353
+            }
+          ],
+          [
+            53.00056177362474,
+            11311108619,
+            {
+              "gapM": 5.3632752914264294,
+              "metres": 26.184185316492595
+            }
+          ],
+          [
+            54.2839459057619,
+            11311108618,
+            {
+              "gapM": 4.599475019301462,
+              "metres": 31.286570809254588
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

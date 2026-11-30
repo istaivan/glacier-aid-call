@@ -1,0 +1,76 @@
+{
+  "ok": false,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [
+    "Music hover unstable: {\"width\":1280,\"before\":{\"x\":878.796875,\"y\":250,\"w\":34.796875,\"h\":28},\"samples\":12,\"visible\":6,\"maxMovement\":759.90625,\"onScreen\":true}",
+    "Music hover links vanish crossing to readout at 1280",
+    "Music hover unstable: {\"width\":840,\"before\":{\"x\":438.796875,\"y\":250,\"w\":34.796875,\"h\":28},\"samples\":12,\"visible\":6,\"maxMovement\":348.0625,\"onScreen\":true}",
+    "Music hover links vanish crossing to readout at 840",
+    "Music hover unstable: {\"width\":600,\"before\":{\"x\":198.796875,\"y\":250,\"w\":34.796875,\"h\":28},\"samples\":12,\"visible\":6,\"maxMovement\":269.96875,\"onScreen\":false}",
+    "Music hover links vanish crossing to readout at 600"
+  ],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "transport_glacier",
+    "stage": "baker_stjoe",
+    "distance": 7738.741140520057
+  },
+  "musicHover": [
+    {
+      "width": 1280,
+      "before": {
+        "x": 878.796875,
+        "y": 250,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 6,
+      "maxMovement": 759.90625,
+      "onScreen": true,
+      "linkReachable": false
+    },
+    {
+      "width": 840,
+      "before": {
+        "x": 438.796875,
+        "y": 250,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 6,
+      "maxMovement": 348.0625,
+      "onScreen": true,
+      "linkReachable": false
+    },
+    {
+      "width": 600,
+      "before": {
+        "x": 198.796875,
+        "y": 250,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 6,
+      "maxMovement": 269.96875,
+      "onScreen": false,
+      "linkReachable": false
+    }
+  ],
+  "checks": {
+    "music": true,
+    "choices": false,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 1
+  },
+  "kernelVersion": 750
+}

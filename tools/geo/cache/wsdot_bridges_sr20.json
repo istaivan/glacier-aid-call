@@ -1,0 +1,730 @@
+{
+  "source": "https://data.wsdot.wa.gov/arcgis/rest/services/Shared/BridgeData/MapServer/0/query",
+  "provenance": "Washington State Department of Transportation \u2014 Washington State Bridge Inventory System (WSBIS), State Bridge Structures (On). Public open data.",
+  "where": "(RouteNumber='00005' OR RouteNumber='00020' OR RouteNumber='0005' OR RouteNumber='005' OR RouteNumber='020' OR RouteNumber='20' OR RouteNumber='5') AND RouteMilepost >= 30.0 AND RouteMilepost <= 65.0",
+  "count": 18,
+  "structures": [
+    {
+      "name": "SR 20 OVER STATE PARK RD",
+      "number": " 20/116",
+      "location": "25.2 E JCT SR 525",
+      "county": "Island County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 41.58,
+      "dir": "EW",
+      "length_ft": 21.0,
+      "max_span_ft": 21.0,
+      "max_height_ft": 12,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1935,
+      "lat": 48.401974,
+      "lon": -122.644638,
+      "coords": [
+        [
+          -122.64466738178054,
+          48.401984397279875
+        ],
+        [
+          -122.64469205165942,
+          48.40203595947705
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DECEPTION PASS",
+      "number": " 20/204",
+      "location": "25.4 E JCT SR 525",
+      "county": "Island County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 41.81,
+      "dir": "EW",
+      "length_ft": 976.0,
+      "max_span_ft": 550.0,
+      "max_height_ft": 180,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1935,
+      "lat": 48.405016,
+      "lon": -122.644573,
+      "coords": [
+        [
+          -122.64456145244418,
+          48.40493339651236
+        ],
+        [
+          -122.64457252373374,
+          48.4055215920743
+        ],
+        [
+          -122.64459773031005,
+          48.40637010687024
+        ],
+        [
+          -122.64461045540499,
+          48.40702400133023
+        ],
+        [
+          -122.64462405278744,
+          48.40759240912821
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "CANOE PASS",
+      "number": " 20/207",
+      "location": " 0.2 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 42.04,
+      "dir": "EW",
+      "length_ft": 511.0,
+      "max_span_ft": 350.0,
+      "max_height_ft": 180,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1935,
+      "lat": 48.408333,
+      "lon": -122.644859,
+      "coords": [
+        [
+          -122.64480528863741,
+          48.408253704471335
+        ],
+        [
+          -122.64481808575854,
+          48.40827218062321
+        ],
+        [
+          -122.64485866446617,
+          48.408330764476325
+        ],
+        [
+          -122.64531984057793,
+          48.4088172458901
+        ],
+        [
+          -122.64592207275282,
+          48.409431600889775
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "MEADOW CREEK",
+      "number": " 20/207.3",
+      "location": "2.8 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 44.71,
+      "dir": "EW",
+      "length_ft": 144.0,
+      "max_span_ft": 139.1,
+      "max_height_ft": 36,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 2008,
+      "lat": 48.427911,
+      "lon": -122.609299,
+      "coords": [
+        [
+          -122.60930750494244,
+          48.42791672685194
+        ],
+        [
+          -122.60929521288121,
+          48.42792346412265
+        ],
+        [
+          -122.60889100337135,
+          48.42819561075901
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SR 20 OVER ABANDONED RR",
+      "number": " 20/209N",
+      "location": "8.1 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "Anacortes",
+      "route": "00020",
+      "mp": 49.86,
+      "dir": "WB",
+      "length_ft": 200.0,
+      "max_span_ft": 84.9,
+      "max_height_ft": 30,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1962,
+      "lat": 48.463112,
+      "lon": -122.540359,
+      "coords": [
+        [
+          -122.54041065235995,
+          48.46309462046573
+        ],
+        [
+          -122.54002915439148,
+          48.46304212137322
+        ],
+        [
+          -122.53961902551413,
+          48.462966842876966
+        ],
+        [
+          -122.53961153566003,
+          48.4629652848578
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SR 20 OVER ABANDONED RR",
+      "number": " 20/209S",
+      "location": "8.1 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "Anacortes",
+      "route": "00020",
+      "mp": 49.87,
+      "dir": "EB",
+      "length_ft": 200.0,
+      "max_span_ft": 84.9,
+      "max_height_ft": 30,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1965,
+      "lat": 48.462944,
+      "lon": -122.540611,
+      "coords": [
+        [
+          -122.54064841357895,
+          48.462952426107
+        ],
+        [
+          -122.54023182520324,
+          48.462900171906995
+        ],
+        [
+          -122.5398568205161,
+          48.4628323959422
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SWINOMISH-D BERENTSON BR",
+      "number": " 20/211N",
+      "location": "9.3 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 50.84,
+      "dir": "WB",
+      "length_ft": 3545.0,
+      "max_span_ft": 246.0,
+      "max_height_ft": 77,
+      "min_vert_under_ft": 4500,
+      "feature": "H",
+      "year": 1981,
+      "lat": 48.45636,
+      "lon": -122.521858,
+      "coords": [
+        [
+          -122.52186916123512,
+          48.45634943916059
+        ],
+        [
+          -122.52148293795061,
+          48.45621986657576
+        ],
+        [
+          -122.52010975176879,
+          48.455833511845064
+        ],
+        [
+          -122.5192697774936,
+          48.45565637793882
+        ],
+        [
+          -122.51844067646684,
+          48.45549920355141
+        ],
+        [
+          -122.51760277864877,
+          48.45537575732372
+        ],
+        [
+          -122.51447868681839,
+          48.45490677873717
+        ],
+        [
+          -122.5077788100925,
+          48.45387844073811
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SWINOMISH-D BERENTSON BR",
+      "number": " 20/211S",
+      "location": "9.3 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 50.86,
+      "dir": "EB",
+      "length_ft": 3259.0,
+      "max_span_ft": 246.0,
+      "max_height_ft": 76,
+      "min_vert_under_ft": 4500,
+      "feature": "H",
+      "year": 1972,
+      "lat": 48.456001,
+      "lon": -122.521614,
+      "coords": [
+        [
+          -122.52163827082492,
+          48.45601328491783
+        ],
+        [
+          -122.52110237050942,
+          48.45586117451893
+        ],
+        [
+          -122.5202941375325,
+          48.45563892646636
+        ],
+        [
+          -122.51932180308776,
+          48.45543381722376
+        ],
+        [
+          -122.51844198645115,
+          48.45527078805175
+        ],
+        [
+          -122.5175431506603,
+          48.45513830725612
+        ],
+        [
+          -122.51455003333594,
+          48.45467526084331
+        ],
+        [
+          -122.50865469670063,
+          48.45377782703874
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SR 20 OVER OIL PIPELINE",
+      "number": " 20/213S",
+      "location": "12.1 E ISLAND CO",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 53.85,
+      "dir": "EB",
+      "length_ft": 73.0,
+      "max_span_ft": 68.0,
+      "max_height_ft": 0,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1972,
+      "lat": 48.446257,
+      "lon": -122.458185,
+      "coords": [
+        [
+          -122.45815246384849,
+          48.44626504955807
+        ],
+        [
+          -122.4578806518153,
+          48.446261499116474
+        ],
+        [
+          -122.45785065723754,
+          48.44626092273539
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/214N",
+      "location": "0.1 E JCT SR 536",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 55.1,
+      "dir": "WB",
+      "length_ft": 68.0,
+      "max_span_ft": 62.0,
+      "max_height_ft": 6,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 2007,
+      "lat": 48.446495,
+      "lon": -122.431267,
+      "coords": [
+        [
+          -122.43128435390084,
+          48.44651350204494
+        ],
+        [
+          -122.43104524956173,
+          48.446552119262726
+        ],
+        [
+          -122.43102412091399,
+          48.44655553138048
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/214S",
+      "location": "0.1 E JCT SR 536",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 55.11,
+      "dir": "EB",
+      "length_ft": 100.0,
+      "max_span_ft": 100.0,
+      "max_height_ft": 10,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 2007,
+      "lat": 48.446346,
+      "lon": -122.430954,
+      "coords": [
+        [
+          -122.43094918177124,
+          48.44635468206546
+        ],
+        [
+          -122.43054502091739,
+          48.44642455580745
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/217N",
+      "location": " 0.7 E JCT SR 536",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 55.64,
+      "dir": "WB",
+      "length_ft": 62.0,
+      "max_span_ft": 21.1,
+      "max_height_ft": 11,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1966,
+      "lat": 48.449043,
+      "lon": -122.420082,
+      "coords": [
+        [
+          -122.42008497185252,
+          48.44904205841392
+        ],
+        [
+          -122.41984336536824,
+          48.44908912451743
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/217S",
+      "location": "0.7 E JCT SR 536",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 55.64,
+      "dir": "EB",
+      "length_ft": 52.0,
+      "max_span_ft": 49.0,
+      "max_height_ft": 13,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 2007,
+      "lat": 48.448807,
+      "lon": -122.420135,
+      "coords": [
+        [
+          -122.42016844210002,
+          48.44878776695448
+        ],
+        [
+          -122.41996348595517,
+          48.44883119783107
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/220N",
+      "location": "1.2 E JCT SR 536",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 56.21,
+      "dir": "WB",
+      "length_ft": 74.0,
+      "max_span_ft": 25.5,
+      "max_height_ft": 12,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1968,
+      "lat": 48.451363,
+      "lon": -122.408249,
+      "coords": [
+        [
+          -122.40827402561254,
+          48.451355573004165
+        ],
+        [
+          -122.40799116437405,
+          48.45141149499909
+        ],
+        [
+          -122.40798097462485,
+          48.45141351123946
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/220S",
+      "location": "1.2 E JCT SR 356",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 56.22,
+      "dir": "EB",
+      "length_ft": 64.0,
+      "max_span_ft": 61.0,
+      "max_height_ft": 10,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 2007,
+      "lat": 48.451233,
+      "lon": -122.40789,
+      "coords": [
+        [
+          -122.40784037373813,
+          48.451215240084785
+        ],
+        [
+          -122.40762437501044,
+          48.45125953547352
+        ],
+        [
+          -122.40759484948417,
+          48.45126558978272
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/223N",
+      "location": "2.2 E JCT SR 536",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 57.14,
+      "dir": "WB",
+      "length_ft": 72.0,
+      "max_span_ft": 25.5,
+      "max_height_ft": 11,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1968,
+      "lat": 48.45525,
+      "lon": -122.388832,
+      "coords": [
+        [
+          -122.38885771628824,
+          48.45524813802461
+        ],
+        [
+          -122.38857647813036,
+          48.45531871490656
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/223S",
+      "location": " 2.2 E JCT SR 536",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 57.14,
+      "dir": "EB",
+      "length_ft": 74.0,
+      "max_span_ft": 67.0,
+      "max_height_ft": 10,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 2008,
+      "lat": 48.455048,
+      "lon": -122.388892,
+      "coords": [
+        [
+          -122.38888111022283,
+          48.45505828260939
+        ],
+        [
+          -122.38859472548558,
+          48.45512859089286
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DRAINAGE RELIEF",
+      "number": " 20/223.25",
+      "location": " 3.0 E JCT SR 536",
+      "county": "Skagit County",
+      "city": "UNINCORPORATED",
+      "route": "00020",
+      "mp": 57.9,
+      "dir": "EW",
+      "length_ft": 7.0,
+      "max_span_ft": 7.0,
+      "max_height_ft": 5,
+      "min_vert_under_ft": 0,
+      "feature": "H",
+      "year": 1965,
+      "lat": 48.459999,
+      "lon": -122.373886,
+      "coords": [
+        [
+          -122.37396294475869,
+          48.45985870899423
+        ],
+        [
+          -122.37392492109605,
+          48.459872934480664
+        ]
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    }
+  ],
+  "note": "Filtered to Island/Skagit SR-20 mainline (no ferry slips/San Juans). Source: WSDOT WSBIS State Bridge Structures (On).",
+  "deception_pass_complex": {
+    "provenance": "WSDOT WSBIS \u2014 DECEPTION PASS (20/204) structure length 976 ft, max span 550 ft, deck height 180 ft, year 1935; CANOE PASS (20/207) structure length 511 ft, max span 350 ft, deck height 180 ft, year 1935; SR 20 OVER STATE PARK RD (20/116) 21 ft, year 1935. Historic twin steel arches open July 31 1935; total steel complex ~1487 ft (Canoe 511 + Deception 976).",
+    "structures": [
+      {
+        "name": "SR 20 OVER STATE PARK RD",
+        "number": " 20/116",
+        "mp": 41.58,
+        "length_ft": 21.0,
+        "max_span_ft": 21.0,
+        "max_height_ft": 12,
+        "year": 1935,
+        "lat": 48.401974,
+        "lon": -122.644638,
+        "coords": [
+          [
+            -122.64466738178054,
+            48.401984397279875
+          ],
+          [
+            -122.64469205165942,
+            48.40203595947705
+          ]
+        ],
+        "county": "Island County"
+      },
+      {
+        "name": "DECEPTION PASS",
+        "number": " 20/204",
+        "mp": 41.81,
+        "length_ft": 976.0,
+        "max_span_ft": 550.0,
+        "max_height_ft": 180,
+        "year": 1935,
+        "lat": 48.405016,
+        "lon": -122.644573,
+        "coords": [
+          [
+            -122.64456145244418,
+            48.40493339651236
+          ],
+          [
+            -122.64457252373374,
+            48.4055215920743
+          ],
+          [
+            -122.64459773031005,
+            48.40637010687024
+          ],
+          [
+            -122.64461045540499,
+            48.40702400133023
+          ],
+          [
+            -122.64462405278744,
+            48.40759240912821
+          ]
+        ],
+        "county": "Island County"
+      },
+      {
+        "name": "CANOE PASS",
+        "number": " 20/207",
+        "mp": 42.04,
+        "length_ft": 511.0,
+        "max_span_ft": 350.0,
+        "max_height_ft": 180,
+        "year": 1935,
+        "lat": 48.408333,
+        "lon": -122.644859,
+        "coords": [
+          [
+            -122.64480528863741,
+            48.408253704471335
+          ],
+          [
+            -122.64481808575854,
+            48.40827218062321
+          ],
+          [
+            -122.64485866446617,
+            48.408330764476325
+          ],
+          [
+            -122.64531984057793,
+            48.4088172458901
+          ],
+          [
+            -122.64592207275282,
+            48.409431600889775
+          ]
+        ],
+        "county": "Skagit County"
+      }
+    ]
+  }
+}

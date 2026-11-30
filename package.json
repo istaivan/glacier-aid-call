@@ -1,0 +1,50 @@
+{
+  "name": "glacier-aid-call",
+  "version": "8.17.0",
+  "private": true,
+  "description": "Glacier Aid Call - ambulance and air rescue across Washington and British Columbia",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:steam": "electron-builder --win dir",
+    "ship:zips": "python tools/package_zips.py"
+  },
+  "devDependencies": {
+    "electron": "43.6.0",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.stoothoff.glacieraidcall",
+    "productName": "Glacier Aid Call",
+    "copyright": "Copyright (c) 2026 Douglas P. Stoothoff",
+    "files": [
+      "desktop/**",
+      "live/**",
+      "package.json"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "**/*.mp3",
+      "**/*.ogg",
+      "**/*.wav",
+      "**/*.flac"
+    ],
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "dir"
+      ],
+      "icon": "desktop/icon.ico",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": {
+      "artifactName": "GlacierAidCall-v${version}-win64.exe"
+    }
+  }
+}

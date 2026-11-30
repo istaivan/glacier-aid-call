@@ -1,0 +1,41 @@
+Third supplemental text (equal scope and detail to the second)  Focused exclusively on the critical mid-to-upper corridor from Glacier, WA (MP ~33) to the White Salmon / ski-area approach (MP ~53). This is the core ambulance-response stretch for calls originating at the ski area or Glacier itself and running downhill toward Bellingham. Use this with the prior intersection list and USGS terrain to lock road width, curve radii, vegetation density, bridge placements, and building footprints so signage and landmarks no longer drift by miles.Detailed corridor character (MP 33 → 53, eastbound)  MP 33.0 Glacier town core: Small mountain community at ~935 ft elevation. Post office, grocery, restaurants, ski/snowboard shop, realtor, fire department, modest lodges and cabins clustered tightly along the highway. Last reliable services before the National Forest. Road is still relatively straight valley-floor 2-lane with shoulders; denser roadside parking and pedestrian activity. “Entering Glacier” signage is a clear visual cue.  
+MP 33.8–34.0 USFS Glacier Public Service Center: Primary Forest Service information station just east of town. Wooden building, flagpole, parking, restrooms, maps, permits, and current conditions boards. Critical landmark for any aid call; model accurate pull-off and building scale.  
+MP 34.4 Glacier Creek Rd / Deadhorse Creek Rd junction: Left/right turn for viewpoints and trails toward Coleman Glacier side of Mt. Baker. Short FS spurs.  
+MP 35–36 Nooksack River bridge + Douglas Fir Campground: Highway crosses the North Fork; Forest Service campground on the river. Dense second-growth and old-growth conifer canopy begins to dominate; road follows the river more closely with occasional pull-outs.  
+MP 40.7 Wells Creek Rd / Nooksack Falls: Major right-hand FS spur (Rd 33) leading ~0.5–0.7 mi to the falls viewpoint and parking. Highway itself continues climbing gently; recent flood/repair zones nearby (embankment work, temporary alternating traffic historically at ~MP 41 and O’Keefe Creek ~MP 43). Old-growth Douglas-fir reserve pockets appear.  
+MP 43.8–46 Old-growth reserve → Twin Lakes / Hannegan Pass Rd: River crossing, WA State Highways maintenance area, campground access. Road begins steeper grades and tighter curves as it leaves the main valley floor.  
+MP 46–52 Final climb to ski area: Continuous series of switchbacks and sweepers gaining significant elevation. Forest thins from dense lowland conifer to mixed subalpine. Rock cuts, residual snow banks possible even in summer, limited shoulders.  
+MP 52.0 White Salmon Day Lodge / Mt. Baker Ski Area base: Left-side entry to the lower (White Salmon) base area and day lodge (built mid-1990s expansion). Parking, ski racks, equipment buildings, clear mountain views of Shuksan and Baker. This is the primary winter call origin and a major visual anchor.  
+MP 52.3–53.0 approach to Heather Meadows: Continuing climb; viewpoint of Mt. Shuksan, entry into the Heather Meadows Recreation Area proper. Road geometry becomes more alpine with tighter radii.
+
+Decade-specific cues for this exact stretch
+1950s–60s: Narrower pavement, fewer lodges, simpler wooden structures at Glacier, early ski-area access still rudimentary.
+1970s–80s: Growing recreational cabins and campgrounds, improved paving after flood events.
+1990s (voxel target era): White Salmon Day Lodge completed (1995), solid 2-lane with era-correct signage, denser but not modern ski infrastructure, classic 90s vehicles and snow-removal equipment.
+2000s–2020s: Updated guardrail, clearer mileposts, expanded lodge parking, more frequent flood-repair scars visible in embankments.Ambulance / on-rails realism notes for MP 33–53  Steep grades and tight curves after MP 46 demand accurate speed and braking modeling.  
+Limited cell coverage; response times hinge on correct placement of the Glacier PSC and White Salmon Lodge.  
+Seasonal snow walls, plows, and alternating-traffic zones are common; residual snow patches and rockfall risk increase with elevation.  
+Vegetation transition (dense river-bottom forest → open subalpine) is the strongest visual cue for distance traveled.  
+Key buildings to model precisely: Glacier town cluster, USFS PSC, Douglas Fir Campground access, White Salmon Lodge complex.
+
+This third block gives Claude a self-contained, high-fidelity reference for the most-used segment of the Glacier Aid Call route.All-new reference images focused strictly on MP 33–53 (16 images, twice the previous set)
+Every image is previously unused in this conversation and targets the Glacier-to-White Salmon corridor.
+
+GROK03-01
+a winter picture westbound into Glacier at the bottom of Forest Service Hill like Mile post 33.8
+its's between the USFS station think of it just behind you on your left as you were going west, and then you're coming up on Glacier creek.
+obviously this is a wet weather picture in the winter since the snow plow is there- ~MP 33 (Entering Glacier): Snowy highway with yellow plow truck and green “ENTERING Glacier” sign. Perfect for town-entry signage and winter road character.  
+
+GROK03-02
+Maple Falls, Service center off the south side of SR-542 as one just enters Maple Falls coming out of the hill at the east end going west. MP 26.5
+
+GROK03-03 Douglas Fir campground MP 35.5 there should be a bridge with the Nooksack river underneath it across SR 542 at this point
+
+GROK03-04 SR-542 in winter conditions, heavy snowpack at MP 53.5
+
+GROK03-05 official ski area map starting at white salmon lodge at MP 52 of SR 542
+
+GROK03-06 actual Mt Baker Ski Area buildings at MP 52-3
+
+GROK03-07 CRITICAL actual forest service rest station diagram top down of the entire run of SR 542 from MP 53 down to 33
+

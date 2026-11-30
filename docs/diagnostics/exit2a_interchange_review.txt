@@ -1,0 +1,8 @@
+file:///D:/DPS%20Phaser%20Projects/SPEED%20Micro%20Jam%2062%202026-07-31/tools/prepare_connectors.mjs:156
+  throw Error('Geometry needs review; no payload installed: '+JSON.stringify(review));
+        ^
+
+Error: Geometry needs review; no payload installed: [{"id":"exit2a_hwy99_sb_exit","end":1,"planarM":0.08521583037242289,"heightM":8.999016669627082,"reason":"Unreviewed seam"},{"id":"exit2a_hwy99_nb_exit","end":1,"planarM":0.09572954469485072,"heightM":9.249369932667577,"reason":"Unreviewed seam"},{"id":"exit2a_hwy99_nb_exit","maxGrade":0.17967223376734623,"minRadiusM":10.942599322793756},{"id":"exit2a_hwy99_sb_entry","end":0,"planarM":0.3482478192028238,"heightM":16.46824707358126,"reason":"Unreviewed seam"},{"id":"exit2a_hwy99_sb_entry","end":1,"planarM":17.694016558978245,"heightM":2.2859985011197193,"reason":"Unreviewed seam"},{"id":"exit2a_hwy99_sb_entry","maxGrade":0.1725341561766836,"minRadiusM":16.569359313250594},{"id":"exit2a_hwy99_nb_entry","end":0,"planarM":22.77471950734065,"heightM":10.75,"reason":"Unreviewed seam"},{"id":"exit2a_hwy99_nb_entry","maxGrade":0.1242144649892907,"minRadiusM":22.83857234457379}]
+    at file:///D:/DPS%20Phaser%20Projects/SPEED%20Micro%20Jam%2062%202026-07-31/tools/prepare_connectors.mjs:156:9
+
+Node.js v22.14.0

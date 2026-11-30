@@ -1,0 +1,626 @@
+{
+  "note": "Survey lat/lon projected into the runtime integration frame (origin at sample 0, initial bearing +y). Whole-track numbers include the long integration drift both variants share; the corner-local numbers re-anchor 200 m before each corner and measure 400 m after it. No runtime source modified.",
+  "summary": {
+    "roads": 10,
+    "corners": 19,
+    "cornersWhereGatheredCloser": 18
+  },
+  "perRoad": [
+    {
+      "stage": "baker_stjoe",
+      "wholeEndpointGatheredM": 15629.3,
+      "wholeEndpointUngatheredM": 15610.5,
+      "wholeRmsGatheredM": 8280.3,
+      "wholeRmsUngatheredM": 8280.9,
+      "cornersWhereGatheredCloser": 3,
+      "cornerLocalRmsGatheredM": 13.4,
+      "cornerLocalRmsUngatheredM": 25.38
+    },
+    {
+      "stage": "nooksack_sr9",
+      "wholeEndpointGatheredM": 89.3,
+      "wholeEndpointUngatheredM": 103.3,
+      "wholeRmsGatheredM": 49,
+      "wholeRmsUngatheredM": 50.1,
+      "cornersWhereGatheredCloser": 1,
+      "cornerLocalRmsGatheredM": 6.86,
+      "cornerLocalRmsUngatheredM": 16.41
+    },
+    {
+      "stage": "skagit_sr20",
+      "wholeEndpointGatheredM": 5396.8,
+      "wholeEndpointUngatheredM": 5389.6,
+      "wholeRmsGatheredM": 3640.6,
+      "wholeRmsUngatheredM": 3639.5,
+      "cornersWhereGatheredCloser": 2,
+      "cornerLocalRmsGatheredM": 11.21,
+      "cornerLocalRmsUngatheredM": 18.99
+    },
+    {
+      "stage": "kendall_sr547",
+      "wholeEndpointGatheredM": 145.3,
+      "wholeEndpointUngatheredM": 156.3,
+      "wholeRmsGatheredM": 71.9,
+      "wholeRmsUngatheredM": 73.5,
+      "cornersWhereGatheredCloser": 1,
+      "cornerLocalRmsGatheredM": 4.64,
+      "cornerLocalRmsUngatheredM": 16.83
+    },
+    {
+      "stage": "sumas_abbotsford",
+      "wholeEndpointGatheredM": 1077.2,
+      "wholeEndpointUngatheredM": 1088.1,
+      "wholeRmsGatheredM": 619.1,
+      "wholeRmsUngatheredM": 627.3,
+      "cornersWhereGatheredCloser": 3,
+      "cornerLocalRmsGatheredM": 13.72,
+      "cornerLocalRmsUngatheredM": 17.07
+    },
+    {
+      "stage": "sr9_north",
+      "wholeEndpointGatheredM": 10885.7,
+      "wholeEndpointUngatheredM": 10900.7,
+      "wholeRmsGatheredM": 6525,
+      "wholeRmsUngatheredM": 6530.7,
+      "cornersWhereGatheredCloser": 1,
+      "cornerLocalRmsGatheredM": 10.1,
+      "cornerLocalRmsUngatheredM": 16.13
+    },
+    {
+      "stage": "chuckanut_sr11",
+      "wholeEndpointGatheredM": 1071.6,
+      "wholeEndpointUngatheredM": 1056,
+      "wholeRmsGatheredM": 583.8,
+      "wholeRmsUngatheredM": 579.6,
+      "cornersWhereGatheredCloser": 2,
+      "cornerLocalRmsGatheredM": 27.96,
+      "cornerLocalRmsUngatheredM": 40.52
+    },
+    {
+      "stage": "chuckanut_sr11_bow_lakeway",
+      "wholeEndpointGatheredM": 247.3,
+      "wholeEndpointUngatheredM": 259.1,
+      "wholeRmsGatheredM": 123.3,
+      "wholeRmsUngatheredM": 127.1,
+      "cornersWhereGatheredCloser": 2,
+      "cornerLocalRmsGatheredM": 28.06,
+      "cornerLocalRmsUngatheredM": 40.51
+    },
+    {
+      "stage": "whatcom_lakes",
+      "wholeEndpointGatheredM": 1863.3,
+      "wholeEndpointUngatheredM": 1877.6,
+      "wholeRmsGatheredM": 1077.8,
+      "wholeRmsUngatheredM": 1082.7,
+      "cornersWhereGatheredCloser": 0,
+      "cornerLocalRmsGatheredM": 40.85,
+      "cornerLocalRmsUngatheredM": 29.7
+    },
+    {
+      "stage": "whistler_vgh",
+      "wholeEndpointGatheredM": 3939.1,
+      "wholeEndpointUngatheredM": 3922,
+      "wholeRmsGatheredM": 2504.6,
+      "wholeRmsUngatheredM": 2504.9,
+      "cornersWhereGatheredCloser": 3,
+      "cornerLocalRmsGatheredM": 16.36,
+      "cornerLocalRmsUngatheredM": 17.59
+    }
+  ],
+  "rows": [
+    {
+      "stage": "baker_stjoe",
+      "lengthKm": 92.46,
+      "corners": 3,
+      "whole": {
+        "gathered": {
+          "rmsM": 8280.345103564865,
+          "maxM": 15629.331723890195,
+          "maxAtKm": 92.44,
+          "endpointM": 15629.331723890195
+        },
+        "ungathered": {
+          "rmsM": 8280.891242657524,
+          "maxM": 15610.461959687347,
+          "maxAtKm": 92.44,
+          "endpointM": 15610.461959687347
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 54580,
+          "from": "Mount Baker Highway",
+          "to": null,
+          "radiusM": 29.6,
+          "gathered": {
+            "rmsM": 13.397511082124547,
+            "maxM": 25.546538844258006,
+            "exitOffsetM": 25.546538844258006
+          },
+          "ungathered": {
+            "rmsM": 19.158071620628395,
+            "maxM": 33.534388447415395,
+            "exitOffsetM": 33.534388447415395
+          }
+        },
+        {
+          "metres": 92060,
+          "from": "East Sunset Drive",
+          "to": "Ellis Street",
+          "radiusM": 25.4,
+          "gathered": {
+            "rmsM": 10.570438345474953,
+            "maxM": 22.057681449897093,
+            "exitOffsetM": 21.576684332521864
+          },
+          "ungathered": {
+            "rmsM": 25.380498038626875,
+            "maxM": 47.195085755366655,
+            "exitOffsetM": 46.7973779451197
+          }
+        },
+        {
+          "metres": 92340,
+          "from": "Ellis Street",
+          "to": "Squalicum Parkway",
+          "radiusM": 24.5,
+          "gathered": {
+            "rmsM": 7.959324367847166,
+            "maxM": 15.62615105886862,
+            "exitOffsetM": 14.43355903366648
+          },
+          "ungathered": {
+            "rmsM": 13.50242402418252,
+            "maxM": 24.2300601225408,
+            "exitOffsetM": 23.57086123325727
+          }
+        }
+      ]
+    },
+    {
+      "stage": "nooksack_sr9",
+      "lengthKm": 38.52,
+      "corners": 1,
+      "whole": {
+        "gathered": {
+          "rmsM": 49.01197292759714,
+          "maxM": 89.27696947629204,
+          "maxAtKm": 38.5,
+          "endpointM": 89.27696947629204
+        },
+        "ungathered": {
+          "rmsM": 50.066789375207485,
+          "maxM": 103.2830887146912,
+          "maxAtKm": 38.5,
+          "endpointM": 103.2830887146912
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 36840,
+          "from": "North Township Street",
+          "to": "Moore Street",
+          "radiusM": 25.9,
+          "gathered": {
+            "rmsM": 6.861252822453074,
+            "maxM": 9.21156875086907,
+            "exitOffsetM": 8.893661263094062
+          },
+          "ungathered": {
+            "rmsM": 16.411292412715223,
+            "maxM": 20.806430020783395,
+            "exitOffsetM": 20.325164251321127
+          }
+        }
+      ]
+    },
+    {
+      "stage": "skagit_sr20",
+      "lengthKm": 48.02,
+      "corners": 2,
+      "whole": {
+        "gathered": {
+          "rmsM": 3640.5582881298074,
+          "maxM": 5396.77720879916,
+          "maxAtKm": 48,
+          "endpointM": 5396.77720879916
+        },
+        "ungathered": {
+          "rmsM": 3639.489764410766,
+          "maxM": 5389.590460582642,
+          "maxAtKm": 48,
+          "endpointM": 5389.590460582642
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 7700,
+          "from": "Avon Avenue",
+          "to": "North Burlington Boulevard",
+          "radiusM": 25.5,
+          "gathered": {
+            "rmsM": 8.899515879375818,
+            "maxM": 12.052763838252577,
+            "exitOffsetM": 11.98543439866991
+          },
+          "ungathered": {
+            "rmsM": 16.06365157340742,
+            "maxM": 20.876022620501644,
+            "exitOffsetM": 18.97556897207061
+          }
+        },
+        {
+          "metres": 8400,
+          "from": "South Burlington Boulevard",
+          "to": "West Rio Vista Avenue",
+          "radiusM": 26.3,
+          "gathered": {
+            "rmsM": 11.208284232286099,
+            "maxM": 16.471956918158504,
+            "exitOffsetM": 12.19049436011095
+          },
+          "ungathered": {
+            "rmsM": 18.992514151282542,
+            "maxM": 24.720895336871017,
+            "exitOffsetM": 23.247041141803123
+          }
+        }
+      ]
+    },
+    {
+      "stage": "kendall_sr547",
+      "lengthKm": 17.2,
+      "corners": 1,
+      "whole": {
+        "gathered": {
+          "rmsM": 71.93735510147614,
+          "maxM": 145.29831757205773,
+          "maxAtKm": 17.18,
+          "endpointM": 145.29831757205773
+        },
+        "ungathered": {
+          "rmsM": 73.50110831249125,
+          "maxM": 156.312371987799,
+          "maxAtKm": 17.18,
+          "endpointM": 156.312371987799
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 15920,
+          "from": "Sumas Road",
+          "to": "Rock Road",
+          "radiusM": 25.3,
+          "gathered": {
+            "rmsM": 4.640935012640516,
+            "maxM": 7.3617091969195725,
+            "exitOffsetM": 4.2713164703335815
+          },
+          "ungathered": {
+            "rmsM": 16.834950179726015,
+            "maxM": 21.851634240969613,
+            "exitOffsetM": 18.96042402964437
+          }
+        }
+      ]
+    },
+    {
+      "stage": "sumas_abbotsford",
+      "lengthKm": 25.32,
+      "corners": 3,
+      "whole": {
+        "gathered": {
+          "rmsM": 619.0965618240064,
+          "maxM": 1077.2013109897903,
+          "maxAtKm": 25.3,
+          "endpointM": 1077.2013109897903
+        },
+        "ungathered": {
+          "rmsM": 627.3063216182242,
+          "maxM": 1088.1247051678642,
+          "maxAtKm": 25.3,
+          "endpointM": 1088.1247051678642
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 15960,
+          "from": "Sumas Road",
+          "to": "Rock Road",
+          "radiusM": 25.3,
+          "gathered": {
+            "rmsM": 13.720421281292982,
+            "maxM": 17.86369304663474,
+            "exitOffsetM": 17.57797519078409
+          },
+          "ungathered": {
+            "rmsM": 16.18293654905784,
+            "maxM": 21.12052223133996,
+            "exitOffsetM": 18.24295125995862
+          }
+        },
+        {
+          "metres": 17240,
+          "from": "Front Street",
+          "to": null,
+          "radiusM": 26.3,
+          "gathered": {
+            "rmsM": 5.4211411523287,
+            "maxM": 9.132608309468212,
+            "exitOffsetM": 3.630595350836095
+          },
+          "ungathered": {
+            "rmsM": 16.024040101650012,
+            "maxM": 20.413884808416164,
+            "exitOffsetM": 18.068335476618426
+          }
+        },
+        {
+          "metres": 21820,
+          "from": "Sumas Way",
+          "to": "Trans-Canada Highway",
+          "radiusM": 30.4,
+          "gathered": {
+            "rmsM": 8.013581042317789,
+            "maxM": 13.816181360179106,
+            "exitOffsetM": 6.309470691220857
+          },
+          "ungathered": {
+            "rmsM": 17.072861304679943,
+            "maxM": 21.53622152039876,
+            "exitOffsetM": 20.009986790344414
+          }
+        }
+      ]
+    },
+    {
+      "stage": "sr9_north",
+      "lengthKm": 21.22,
+      "corners": 1,
+      "whole": {
+        "gathered": {
+          "rmsM": 6524.9563983477965,
+          "maxM": 10885.714773917292,
+          "maxAtKm": 21.2,
+          "endpointM": 10885.714773917292
+        },
+        "ungathered": {
+          "rmsM": 6530.740274385059,
+          "maxM": 10900.686510774814,
+          "maxAtKm": 21.2,
+          "endpointM": 10900.686510774814
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 15560,
+          "from": "Nooksack Road",
+          "to": "East Badger Road",
+          "radiusM": 25.9,
+          "gathered": {
+            "rmsM": 10.10193571921359,
+            "maxM": 15.401593252146904,
+            "exitOffsetM": 15.401593252146904
+          },
+          "ungathered": {
+            "rmsM": 16.12715255052366,
+            "maxM": 22.715800700641147,
+            "exitOffsetM": 22.715800700641147
+          }
+        }
+      ]
+    },
+    {
+      "stage": "chuckanut_sr11",
+      "lengthKm": 39.46,
+      "corners": 2,
+      "whole": {
+        "gathered": {
+          "rmsM": 583.8187021035172,
+          "maxM": 1116.7906942587256,
+          "maxAtKm": 36.22,
+          "endpointM": 1071.5916780233708
+        },
+        "ungathered": {
+          "rmsM": 579.5766746659756,
+          "maxM": 1101.5208919371253,
+          "maxAtKm": 36.22,
+          "endpointM": 1056.0004553932406
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 33320,
+          "from": "12th Street",
+          "to": "Harris Avenue",
+          "radiusM": 29,
+          "gathered": {
+            "rmsM": 22.69693368363009,
+            "maxM": 33.62874307540811,
+            "exitOffsetM": 33.176525181924006
+          },
+          "ungathered": {
+            "rmsM": 26.426446103650306,
+            "maxM": 39.67632019203423,
+            "exitOffsetM": 39.37008399144857
+          }
+        },
+        {
+          "metres": 33500,
+          "from": "Harris Avenue",
+          "to": "14th Street",
+          "radiusM": 29.1,
+          "gathered": {
+            "rmsM": 27.963591009496554,
+            "maxM": 32.66082558636763,
+            "exitOffsetM": 32.214733219044135
+          },
+          "ungathered": {
+            "rmsM": 40.519706938891254,
+            "maxM": 49.48839399700014,
+            "exitOffsetM": 49.48839399700014
+          }
+        }
+      ]
+    },
+    {
+      "stage": "chuckanut_sr11_bow_lakeway",
+      "lengthKm": 27.54,
+      "corners": 2,
+      "whole": {
+        "gathered": {
+          "rmsM": 123.33821819536864,
+          "maxM": 250.23544871269547,
+          "maxAtKm": 25.64,
+          "endpointM": 247.26647977226568
+        },
+        "ungathered": {
+          "rmsM": 127.06862080100599,
+          "maxM": 261.61846235755104,
+          "maxAtKm": 25.64,
+          "endpointM": 259.0699644068858
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 21400,
+          "from": "12th Street",
+          "to": "Harris Avenue",
+          "radiusM": 29,
+          "gathered": {
+            "rmsM": 22.767512934854988,
+            "maxM": 33.728842976967236,
+            "exitOffsetM": 33.2818635216535
+          },
+          "ungathered": {
+            "rmsM": 26.555166245593096,
+            "maxM": 39.87824597980784,
+            "exitOffsetM": 39.574202821858066
+          }
+        },
+        {
+          "metres": 21580,
+          "from": "Harris Avenue",
+          "to": "14th Street",
+          "radiusM": 29.1,
+          "gathered": {
+            "rmsM": 28.063041517557522,
+            "maxM": 32.76927252106101,
+            "exitOffsetM": 32.33313735589921
+          },
+          "ungathered": {
+            "rmsM": 40.506510092846625,
+            "maxM": 49.35253171822994,
+            "exitOffsetM": 49.35253171822994
+          }
+        }
+      ]
+    },
+    {
+      "stage": "whatcom_lakes",
+      "lengthKm": 11.18,
+      "corners": 1,
+      "whole": {
+        "gathered": {
+          "rmsM": 1077.832437147619,
+          "maxM": 1863.2936941277405,
+          "maxAtKm": 11.16,
+          "endpointM": 1863.2936941277405
+        },
+        "ungathered": {
+          "rmsM": 1082.702351266144,
+          "maxM": 1877.6258804194185,
+          "maxAtKm": 11.16,
+          "endpointM": 1877.6258804194185
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 8780,
+          "from": "North Shore Drive",
+          "to": "Britton Road",
+          "radiusM": 30.6,
+          "gathered": {
+            "rmsM": 40.85050556122161,
+            "maxM": 51.472696407489416,
+            "exitOffsetM": 51.472696407489416
+          },
+          "ungathered": {
+            "rmsM": 29.698358249359877,
+            "maxM": 36.71422624811597,
+            "exitOffsetM": 35.30552735070625
+          }
+        }
+      ]
+    },
+    {
+      "stage": "whistler_vgh",
+      "lengthKm": 124.22,
+      "corners": 3,
+      "whole": {
+        "gathered": {
+          "rmsM": 2504.6362829873988,
+          "maxM": 3958.329264547318,
+          "maxAtKm": 123.18,
+          "endpointM": 3939.0936760341915
+        },
+        "ungathered": {
+          "rmsM": 2504.9292817159526,
+          "maxM": 3965.006485736766,
+          "maxAtKm": 123.14,
+          "endpointM": 3922.0386761773384
+        }
+      },
+      "cornerRows": [
+        {
+          "metres": 120180,
+          "from": "West Georgia Street",
+          "to": "Howe Street",
+          "radiusM": 25.7,
+          "gathered": {
+            "rmsM": 16.358882084106742,
+            "maxM": 23.76869213088607,
+            "exitOffsetM": 23.76869213088607
+          },
+          "ungathered": {
+            "rmsM": 17.593830841721154,
+            "maxM": 26.390855378783417,
+            "exitOffsetM": 26.390855378783417
+          }
+        },
+        {
+          "metres": 123200,
+          "from": "Granville Street",
+          "to": "West 12th Avenue",
+          "radiusM": 25.4,
+          "gathered": {
+            "rmsM": 5.992574743729367,
+            "maxM": 10.453527962404095,
+            "exitOffsetM": 10.453527962404095
+          },
+          "ungathered": {
+            "rmsM": 17.235479541807084,
+            "maxM": 24.777783568078924,
+            "exitOffsetM": 24.777783568078924
+          }
+        },
+        {
+          "metres": 124060,
+          "from": "West 12th Avenue",
+          "to": "Oak Street",
+          "radiusM": 26.3,
+          "gathered": {
+            "rmsM": 13.275845830048295,
+            "maxM": 19.755639133755377,
+            "exitOffsetM": 19.607678321455076
+          },
+          "ungathered": {
+            "rmsM": 16.43155636525699,
+            "maxM": 25.285051081208,
+            "exitOffsetM": 24.147682665556236
+          }
+        }
+      ]
+    }
+  ]
+}

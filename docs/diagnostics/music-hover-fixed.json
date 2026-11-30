@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "transport_glacier",
+    "stage": "baker_stjoe",
+    "distance": 7738.164457342393
+  },
+  "musicHover": [
+    {
+      "width": 1280,
+      "before": {
+        "x": 878.796875,
+        "y": 250,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 12,
+      "maxMovement": 0,
+      "onScreen": true,
+      "linkReachable": true
+    },
+    {
+      "width": 840,
+      "before": {
+        "x": 438.796875,
+        "y": 250,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 12,
+      "maxMovement": 0,
+      "onScreen": true,
+      "linkReachable": true
+    },
+    {
+      "width": 600,
+      "before": {
+        "x": 198.796875,
+        "y": 250,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 12,
+      "maxMovement": 0,
+      "onScreen": true,
+      "linkReachable": true
+    }
+  ],
+  "checks": {
+    "music": true,
+    "choices": false,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "itinerary": false,
+    "tally": false,
+    "junctions": false,
+    "drivingSeconds": 1
+  },
+  "kernelVersion": 750
+}

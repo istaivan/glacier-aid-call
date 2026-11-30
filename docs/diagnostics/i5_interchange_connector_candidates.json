@@ -1,0 +1,3263 @@
+{
+  "note": "Selected directed ramp movements for the Meridian (exit 256) and Burlington (exit 230) I-5 interchanges. Authoring evidence: docs/diagnostics/{meridian,burlington}_interchange_candidates.json, caches osm_feat_i5.json + osm_approach_burlington_exit230.json. Carriageway offsets are declared per end, not hidden by tolerance. Nothing installed by this file.",
+  "paths": [
+    {
+      "nodes": [
+        5756771917,
+        8456184124,
+        8456155504,
+        5756771900,
+        8456184121,
+        8456184123,
+        8456155496,
+        8456155502,
+        5756771901,
+        5756771902,
+        8456205809,
+        8456205793,
+        8456205796,
+        5756771903,
+        8456205800,
+        8456205789,
+        8456205795,
+        8456205794,
+        8456205814,
+        5756771908,
+        5756771909,
+        5756771910,
+        10821487432,
+        5756771911,
+        5756771912,
+        5756771913,
+        1038838763
+      ],
+      "coordinates": [
+        [
+          -122.4788825,
+          48.7818747
+        ],
+        [
+          -122.4802566,
+          48.7821189
+        ],
+        [
+          -122.4823133,
+          48.782471
+        ],
+        [
+          -122.4834888,
+          48.7826618
+        ],
+        [
+          -122.4837002,
+          48.7827106
+        ],
+        [
+          -122.4837923,
+          48.7827338
+        ],
+        [
+          -122.4838921,
+          48.7827603
+        ],
+        [
+          -122.4840663,
+          48.7828137
+        ],
+        [
+          -122.4842307,
+          48.7828735
+        ],
+        [
+          -122.4844181,
+          48.7829471
+        ],
+        [
+          -122.484536,
+          48.7829998
+        ],
+        [
+          -122.4847999,
+          48.7831207
+        ],
+        [
+          -122.4849218,
+          48.7831711
+        ],
+        [
+          -122.4850486,
+          48.7832182
+        ],
+        [
+          -122.4851657,
+          48.7832557
+        ],
+        [
+          -122.4852819,
+          48.7832873
+        ],
+        [
+          -122.4854057,
+          48.7833134
+        ],
+        [
+          -122.485535,
+          48.7833334
+        ],
+        [
+          -122.4856856,
+          48.7833521
+        ],
+        [
+          -122.4857873,
+          48.7833879
+        ],
+        [
+          -122.4858675,
+          48.7834222
+        ],
+        [
+          -122.4859337,
+          48.783467
+        ],
+        [
+          -122.4859685,
+          48.7834997
+        ],
+        [
+          -122.485989,
+          48.7835237
+        ],
+        [
+          -122.4860308,
+          48.7836462
+        ],
+        [
+          -122.4860314,
+          48.78376
+        ],
+        [
+          -122.4861034,
+          48.7839206
+        ]
+      ],
+      "wayIds": [
+        910686791,
+        910686791,
+        910686794,
+        910686789,
+        910686789,
+        910686789,
+        910686789,
+        910686789,
+        910686789,
+        910686789,
+        910690550,
+        910690550,
+        910690550,
+        910690550,
+        910690550,
+        910690550,
+        910690550,
+        910690550,
+        910690555,
+        910690555,
+        910690555,
+        910690555,
+        910690555,
+        910690555,
+        910690555,
+        910690555
+      ],
+      "lengthM": 604.2664682120014,
+      "fabricatedEdges": 0,
+      "fromRoad": "i5_north_peacearch",
+      "fromDir": 1,
+      "toRoad": "lynden_vgh",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 20.140492280386255,
+        "metres": 1289.0910780042882
+      },
+      "destinationPin": {
+        "gapM": 9.285959822383592,
+        "metres": 187.8444444445343
+      },
+      "kind": "exit",
+      "id": "meridian_i5_nb_exit",
+      "automatic": false,
+      "label": "EXIT 256  MERIDIAN ST / GUIDE / LYNDEN",
+      "ways": [
+        {
+          "id": 910686791,
+          "tags": {
+            "bicycle": "no",
+            "destination:lanes": "Bellis Fair - Mall Parkway|Lynden; Sumas",
+            "destination:ref": "WA 539",
+            "foot": "no",
+            "highway": "motorway_link",
+            "junction:ref": "256",
+            "lanes": "2",
+            "lit": "yes",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:county": "Whatcom, WA"
+          }
+        },
+        {
+          "id": 910686794,
+          "tags": {
+            "bicycle": "no",
+            "destination:lanes": "Bellis Fair - Mall Parkway|Lynden; Sumas",
+            "destination:ref": "WA 539",
+            "foot": "no",
+            "highway": "motorway_link",
+            "junction:ref": "256",
+            "lanes": "2",
+            "lit": "yes",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:county": "Whatcom, WA",
+            "turn:lanes": "none|slight_right"
+          }
+        },
+        {
+          "id": 910686789,
+          "tags": {
+            "destination": "Lynden; Sumas",
+            "destination:ref": "WA 539",
+            "destination:street": "Meridian Street",
+            "highway": "motorway_link",
+            "junction:ref": "256A",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 910690550,
+          "tags": {
+            "destination": "Lynden; Sumas",
+            "destination:ref": "WA 539",
+            "destination:street": "Meridian Street",
+            "highway": "motorway_link",
+            "junction:ref": "256A",
+            "lanes": "2",
+            "lit": "yes",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "turn:lanes": "left|right"
+          }
+        },
+        {
+          "id": 910690555,
+          "tags": {
+            "destination": "Lynden; Sumas",
+            "destination:ref": "WA 539 North",
+            "destination:street": "Meridian Street",
+            "highway": "motorway_link",
+            "junction:ref": "256A",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 20.140492280386255,
+        "destinationGapM": 9.285959822383592,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        37057361,
+        8456205805,
+        5756917728,
+        8456205786,
+        8456205784,
+        37057360,
+        37057359,
+        8456205801,
+        37057358,
+        37057356,
+        37057354,
+        8456235420,
+        8456205816,
+        5756917730,
+        37057349,
+        2786688717,
+        2786688716,
+        2786688715,
+        37066850,
+        37066848,
+        2786688720,
+        37006103,
+        1038838876,
+        10821487431,
+        5213266522,
+        14054553155
+      ],
+      "coordinates": [
+        [
+          -122.4925937,
+          48.7831711
+        ],
+        [
+          -122.4915147,
+          48.7830789
+        ],
+        [
+          -122.4910185,
+          48.7830337
+        ],
+        [
+          -122.4901693,
+          48.7829423
+        ],
+        [
+          -122.4899739,
+          48.782916
+        ],
+        [
+          -122.4898085,
+          48.7828854
+        ],
+        [
+          -122.4896677,
+          48.78285
+        ],
+        [
+          -122.489545,
+          48.7828089
+        ],
+        [
+          -122.4894469,
+          48.7827651
+        ],
+        [
+          -122.4893763,
+          48.7827221
+        ],
+        [
+          -122.4893237,
+          48.7826757
+        ],
+        [
+          -122.4893093,
+          48.7826556
+        ],
+        [
+          -122.4892844,
+          48.7826067
+        ],
+        [
+          -122.4892784,
+          48.7825881
+        ],
+        [
+          -122.4892689,
+          48.7825131
+        ],
+        [
+          -122.4888664,
+          48.782505
+        ],
+        [
+          -122.4886428,
+          48.7824943
+        ],
+        [
+          -122.4884476,
+          48.7824702
+        ],
+        [
+          -122.4883175,
+          48.7824515
+        ],
+        [
+          -122.488225,
+          48.7824394
+        ],
+        [
+          -122.4881305,
+          48.7824273
+        ],
+        [
+          -122.4879451,
+          48.7824142
+        ],
+        [
+          -122.4868984,
+          48.7823944
+        ],
+        [
+          -122.486373,
+          48.7823804
+        ],
+        [
+          -122.4861826,
+          48.7823751
+        ],
+        [
+          -122.4861841,
+          48.7824297
+        ]
+      ],
+      "wayIds": [
+        5254474,
+        5254474,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        607458068,
+        5255534,
+        5255534,
+        5255534,
+        5255534,
+        5255534,
+        5255534,
+        5255534,
+        377798849,
+        377798847,
+        377798847,
+        1545178261
+      ],
+      "lengthM": 502.3549988210031,
+      "fabricatedEdges": 0,
+      "fromRoad": "i5_north_peacearch",
+      "fromDir": -1,
+      "toRoad": "lynden_vgh",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.05763051137405346,
+        "metres": 2303.233770828427
+      },
+      "destinationPin": {
+        "gapM": 0.43115268072718876,
+        "metres": 19.947057826963245
+      },
+      "kind": "exit",
+      "id": "meridian_i5_sb_exit",
+      "automatic": false,
+      "label": "EXIT 256  MERIDIAN ST / GUIDE / LYNDEN",
+      "ways": [
+        {
+          "id": 5254474,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Meridian Street;Bellis Fair - Mall Parkway",
+            "destination:ref": "WA 539 North",
+            "highway": "motorway_link",
+            "junction:ref": "256",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 607458068,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Meridian Street;Bellis Fair - Mall Parkway",
+            "destination:ref": "WA 539 North",
+            "highway": "motorway_link",
+            "junction:ref": "256",
+            "lanes": "1",
+            "lit": "yes",
+            "maxspeed:advisory": "30 mph",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 5255534,
+          "tags": {
+            "highway": "residential",
+            "name": "McLeod Road",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "McLeod",
+            "tiger:reviewed": "no"
+          }
+        },
+        {
+          "id": 377798849,
+          "tags": {
+            "highway": "residential",
+            "lanes": "3",
+            "name": "McLeod Road",
+            "parking:both": "no",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "McLeod",
+            "tiger:reviewed": "no",
+            "turn:lanes:forward": "through|right"
+          }
+        },
+        {
+          "id": 377798847,
+          "tags": {
+            "highway": "residential",
+            "lanes": "3",
+            "name": "McLeod Road",
+            "sidewalk": "no",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Whatcom, WA",
+            "tiger:name_base": "McLeod",
+            "tiger:reviewed": "no",
+            "turn:lanes:backward": "left|"
+          }
+        },
+        {
+          "id": 1545178261,
+          "tags": {
+            "NHS": "yes",
+            "cycleway:both": "no",
+            "foot": "no",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "name": "Meridian Street",
+            "old_ref": "US 99A",
+            "parking:both": "no",
+            "postal_code": "98225",
+            "ref": "WA 539",
+            "reg_name": "State Route 539",
+            "shoulder": "no",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        1038838789,
+        8456205804,
+        8456235421,
+        8456205811,
+        8456205802,
+        8456205787,
+        8456205807,
+        8456205808,
+        8456235419,
+        10821660977,
+        37040581,
+        8456205790,
+        8456205815,
+        618256163,
+        37040583,
+        8456205812,
+        8456205791,
+        5756772040
+      ],
+      "coordinates": [
+        [
+          -122.4862345,
+          48.783727
+        ],
+        [
+          -122.4863599,
+          48.7835714
+        ],
+        [
+          -122.4864136,
+          48.7835268
+        ],
+        [
+          -122.4864802,
+          48.7834887
+        ],
+        [
+          -122.4865563,
+          48.7834581
+        ],
+        [
+          -122.4866304,
+          48.7834378
+        ],
+        [
+          -122.4868407,
+          48.7834049
+        ],
+        [
+          -122.4871389,
+          48.7833999
+        ],
+        [
+          -122.4874755,
+          48.7833871
+        ],
+        [
+          -122.4876803,
+          48.7833762
+        ],
+        [
+          -122.4880455,
+          48.7833561
+        ],
+        [
+          -122.4887908,
+          48.7833312
+        ],
+        [
+          -122.4891924,
+          48.7833223
+        ],
+        [
+          -122.4894888,
+          48.7833206
+        ],
+        [
+          -122.490001,
+          48.7833286
+        ],
+        [
+          -122.4908538,
+          48.7833501
+        ],
+        [
+          -122.4915747,
+          48.7833601
+        ],
+        [
+          -122.4931889,
+          48.7833863
+        ]
+      ],
+      "wayIds": [
+        910690552,
+        910690552,
+        910690552,
+        910690552,
+        910690552,
+        910690552,
+        1163592222,
+        1163592222,
+        1163592223,
+        910690553,
+        910690553,
+        910690553,
+        910690553,
+        910690553,
+        910690553,
+        910690553,
+        910690553
+      ],
+      "lengthM": 526.7188839258266,
+      "fabricatedEdges": 0,
+      "fromRoad": "lynden_vgh",
+      "fromDir": 1,
+      "toRoad": "i5_north_peacearch",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.1710333401355201,
+        "metres": 166.3395782025164
+      },
+      "destinationPin": {
+        "gapM": 20.34027700555889,
+        "metres": 2347.7379801980073
+      },
+      "kind": "entry",
+      "id": "meridian_i5_nb_entry",
+      "automatic": false,
+      "label": "I-5 NORTH / BLAINE / VANCOUVER",
+      "ways": [
+        {
+          "id": 910690552,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Vancouver",
+            "destination:ref": "I 5 North",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "lit": "no",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:county": "Whatcom, WA"
+          }
+        },
+        {
+          "id": 1163592222,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Vancouver",
+            "destination:ref": "I 5 North",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1163592223,
+          "tags": {
+            "bicycle": "no",
+            "covered": "yes",
+            "destination": "Vancouver",
+            "destination:ref": "I 5 North",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 910690553,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Vancouver",
+            "destination:ref": "I 5 North",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 0.1710333401355201,
+        "destinationGapM": 20.34027700555889,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        5213266522,
+        10821487430,
+        1038838827,
+        37005504,
+        8456167459,
+        8456167473,
+        37005505,
+        361116965,
+        8456167452
+      ],
+      "coordinates": [
+        [
+          -122.4861826,
+          48.7823751
+        ],
+        [
+          -122.4860072,
+          48.7823652
+        ],
+        [
+          -122.4856219,
+          48.7823395
+        ],
+        [
+          -122.4836659,
+          48.7822011
+        ],
+        [
+          -122.483246,
+          48.7821677
+        ],
+        [
+          -122.4828066,
+          48.7821272
+        ],
+        [
+          -122.4821142,
+          48.7820495
+        ],
+        [
+          -122.4812618,
+          48.7819516
+        ],
+        [
+          -122.4789267,
+          48.7816971
+        ]
+      ],
+      "wayIds": [
+        1163576669,
+        1163576669,
+        1163576669,
+        1163576669,
+        1163576669,
+        1163576669,
+        1163576669,
+        1163576669
+      ],
+      "lengthM": 537.7862043048797,
+      "fabricatedEdges": 0,
+      "fromRoad": "lynden_vgh",
+      "fromDir": -1,
+      "toRoad": "i5_north_peacearch",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.305687582453721,
+        "metres": 13.528663972335785
+      },
+      "destinationPin": {
+        "gapM": 0.1403869261332771,
+        "metres": 1287.9348014889022
+      },
+      "kind": "entry",
+      "id": "meridian_i5_sb_entry",
+      "automatic": false,
+      "label": "I-5 SOUTH / SEATTLE",
+      "ways": [
+        {
+          "id": 1163576669,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Seattle",
+            "destination:ref": "I 5 South",
+            "foot": "no",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:county": "Whatcom, WA"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        3015718988,
+        3015718987,
+        323075228,
+        323075229,
+        323075230,
+        1824963572,
+        323075231,
+        323075232,
+        528553661,
+        528553662,
+        1824963586,
+        528553663,
+        528553665,
+        528553666,
+        323075233,
+        323075234,
+        323075235,
+        323075237,
+        323075238,
+        11946547585,
+        323075239,
+        528556079,
+        6366277853,
+        528553851,
+        6366277858,
+        7071527871,
+        243596538,
+        7079659736,
+        12793441789,
+        243582979
+      ],
+      "coordinates": [
+        [
+          -122.3421195,
+          48.4708883
+        ],
+        [
+          -122.3421808,
+          48.4704115
+        ],
+        [
+          -122.3421728,
+          48.469514
+        ],
+        [
+          -122.3421935,
+          48.468762
+        ],
+        [
+          -122.342205,
+          48.4684257
+        ],
+        [
+          -122.34225,
+          48.4682883
+        ],
+        [
+          -122.3423066,
+          48.4682003
+        ],
+        [
+          -122.3424729,
+          48.4679978
+        ],
+        [
+          -122.3426542,
+          48.4678697
+        ],
+        [
+          -122.3428768,
+          48.4677666
+        ],
+        [
+          -122.3430973,
+          48.4676965
+        ],
+        [
+          -122.3434028,
+          48.4676501
+        ],
+        [
+          -122.3440288,
+          48.4676193
+        ],
+        [
+          -122.3448697,
+          48.4675802
+        ],
+        [
+          -122.3452297,
+          48.4675969
+        ],
+        [
+          -122.3455833,
+          48.4676625
+        ],
+        [
+          -122.3459427,
+          48.4677934
+        ],
+        [
+          -122.3461953,
+          48.4679295
+        ],
+        [
+          -122.3464018,
+          48.4681244
+        ],
+        [
+          -122.3465799,
+          48.4683569
+        ],
+        [
+          -122.3466797,
+          48.4684872
+        ],
+        [
+          -122.3468492,
+          48.4687514
+        ],
+        [
+          -122.3469175,
+          48.4688425
+        ],
+        [
+          -122.347053,
+          48.4689307
+        ],
+        [
+          -122.3468381,
+          48.4689985
+        ],
+        [
+          -122.3457827,
+          48.4693426
+        ],
+        [
+          -122.3457259,
+          48.4693611
+        ],
+        [
+          -122.3452473,
+          48.469531
+        ],
+        [
+          -122.3447227,
+          48.4697172
+        ],
+        [
+          -122.3443437,
+          48.4698517
+        ]
+      ],
+      "wayIds": [
+        32260949,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        42367223,
+        42367221,
+        42367221,
+        42367221,
+        42367221,
+        42367221,
+        42367221,
+        42367221,
+        1288207102,
+        1288207102,
+        1288207102,
+        1288207102,
+        1286935451,
+        1286935451,
+        1286935451,
+        1286935451,
+        1315725096,
+        1315725096
+      ],
+      "lengthM": 977.5519282553624,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": 1,
+      "toRoad": "skagit_sr20",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.02289957145116508,
+        "metres": 40230.19056810941
+      },
+      "destinationPin": {
+        "gapM": 0.039783123521333556,
+        "metres": 9069.495176387454
+      },
+      "kind": "exit",
+      "id": "burlington_i5_sb_exit_east",
+      "automatic": false,
+      "label": "EXIT 230  SR-20 EAST / SEDRO-WOOLLEY",
+      "ways": [
+        {
+          "id": 32260949,
+          "tags": {
+            "bicycle": "yes",
+            "bridge": "yes",
+            "destination": "Burlington;Anacortes",
+            "destination:ref": "SR 20",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "layer": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 297683406,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 42367223,
+          "tags": {
+            "bicycle": "yes",
+            "bridge": "yes",
+            "highway": "motorway_link",
+            "layer": "1",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 42367221,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "2",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1288207102,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "3",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1286935451,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "35 mph",
+            "name": "State Route 20",
+            "NHS": "STRAHNET (connector)",
+            "oneway": "yes",
+            "postal_code": "98233",
+            "ref": "SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 1315725096,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "35 mph",
+            "name": "State Route 20",
+            "NHS": "STRAHNET (connector)",
+            "oneway": "yes",
+            "postal_code": "98233",
+            "ref": "SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        3015718988,
+        3015718987,
+        323075228,
+        323075229,
+        323075230,
+        1824963572,
+        323075231,
+        323075232,
+        528553661,
+        528553662,
+        1824963586,
+        528553663,
+        528553665,
+        528553666,
+        323075233,
+        323075234,
+        323075235,
+        323075237,
+        323075238,
+        11946547585,
+        323075239,
+        528556079,
+        6366277853,
+        528553851,
+        6366277858,
+        7071527871,
+        243596538,
+        7079659736,
+        12793441789,
+        243582979
+      ],
+      "coordinates": [
+        [
+          -122.3421195,
+          48.4708883
+        ],
+        [
+          -122.3421808,
+          48.4704115
+        ],
+        [
+          -122.3421728,
+          48.469514
+        ],
+        [
+          -122.3421935,
+          48.468762
+        ],
+        [
+          -122.342205,
+          48.4684257
+        ],
+        [
+          -122.34225,
+          48.4682883
+        ],
+        [
+          -122.3423066,
+          48.4682003
+        ],
+        [
+          -122.3424729,
+          48.4679978
+        ],
+        [
+          -122.3426542,
+          48.4678697
+        ],
+        [
+          -122.3428768,
+          48.4677666
+        ],
+        [
+          -122.3430973,
+          48.4676965
+        ],
+        [
+          -122.3434028,
+          48.4676501
+        ],
+        [
+          -122.3440288,
+          48.4676193
+        ],
+        [
+          -122.3448697,
+          48.4675802
+        ],
+        [
+          -122.3452297,
+          48.4675969
+        ],
+        [
+          -122.3455833,
+          48.4676625
+        ],
+        [
+          -122.3459427,
+          48.4677934
+        ],
+        [
+          -122.3461953,
+          48.4679295
+        ],
+        [
+          -122.3464018,
+          48.4681244
+        ],
+        [
+          -122.3465799,
+          48.4683569
+        ],
+        [
+          -122.3466797,
+          48.4684872
+        ],
+        [
+          -122.3468492,
+          48.4687514
+        ],
+        [
+          -122.3469175,
+          48.4688425
+        ],
+        [
+          -122.347053,
+          48.4689307
+        ],
+        [
+          -122.3468381,
+          48.4689985
+        ],
+        [
+          -122.3457827,
+          48.4693426
+        ],
+        [
+          -122.3457259,
+          48.4693611
+        ],
+        [
+          -122.3452473,
+          48.469531
+        ],
+        [
+          -122.3447227,
+          48.4697172
+        ],
+        [
+          -122.3443437,
+          48.4698517
+        ]
+      ],
+      "wayIds": [
+        32260949,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        297683406,
+        42367223,
+        42367221,
+        42367221,
+        42367221,
+        42367221,
+        42367221,
+        42367221,
+        42367221,
+        1288207102,
+        1288207102,
+        1288207102,
+        1288207102,
+        1286935451,
+        1286935451,
+        1286935451,
+        1286935451,
+        1315725096,
+        1315725096
+      ],
+      "lengthM": 977.5519282553624,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": 1,
+      "toRoad": "skagit_sr20",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.02289957145116508,
+        "metres": 40230.19056810941
+      },
+      "destinationPin": {
+        "gapM": 0.039783123521333556,
+        "metres": 9069.495176387454
+      },
+      "kind": "exit",
+      "id": "burlington_i5_sb_exit_west",
+      "automatic": false,
+      "label": "EXIT 230  SR-20 WEST / ANACORTES",
+      "ways": [
+        {
+          "id": 32260949,
+          "tags": {
+            "bicycle": "yes",
+            "bridge": "yes",
+            "destination": "Burlington;Anacortes",
+            "destination:ref": "SR 20",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "layer": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 297683406,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 42367223,
+          "tags": {
+            "bicycle": "yes",
+            "bridge": "yes",
+            "highway": "motorway_link",
+            "layer": "1",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 42367221,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "2",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1288207102,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "3",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1286935451,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "35 mph",
+            "name": "State Route 20",
+            "NHS": "STRAHNET (connector)",
+            "oneway": "yes",
+            "postal_code": "98233",
+            "ref": "SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 1315725096,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "35 mph",
+            "name": "State Route 20",
+            "NHS": "STRAHNET (connector)",
+            "oneway": "yes",
+            "postal_code": "98233",
+            "ref": "SR 20",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        }
+      ],
+      "note": "Same surveyed exit ramp and signal as burlington_i5_sb_exit_east; the westbound turn at the SR-20 signal is a second choice on identical pavement, not a second ramp.",
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        323075212,
+        1806299790,
+        323075213,
+        1806299804,
+        323075214,
+        1806299677,
+        323075215,
+        1806299778,
+        1806299732,
+        1806299726,
+        1806299700,
+        243588071,
+        1806299665,
+        1806299825,
+        243588102,
+        1806299795,
+        1806299762,
+        36868644,
+        1806299724,
+        243588104,
+        36868646,
+        243588106,
+        1806299673,
+        36868649,
+        1806299766,
+        1806299788,
+        529142243,
+        1806299679,
+        1806299667,
+        823275363,
+        1806299805,
+        1806299688,
+        243588108,
+        529142181,
+        6366298402,
+        36868651
+      ],
+      "coordinates": [
+        [
+          -122.3415587,
+          48.4650098
+        ],
+        [
+          -122.3415075,
+          48.4655732
+        ],
+        [
+          -122.3415182,
+          48.4665718
+        ],
+        [
+          -122.3415193,
+          48.4675736
+        ],
+        [
+          -122.3415265,
+          48.4678883
+        ],
+        [
+          -122.3415185,
+          48.4680661
+        ],
+        [
+          -122.3415084,
+          48.4681822
+        ],
+        [
+          -122.3414989,
+          48.468253
+        ],
+        [
+          -122.3414774,
+          48.4683596
+        ],
+        [
+          -122.3414514,
+          48.4684417
+        ],
+        [
+          -122.3414329,
+          48.4685128
+        ],
+        [
+          -122.3414027,
+          48.4685865
+        ],
+        [
+          -122.3413656,
+          48.4686907
+        ],
+        [
+          -122.3413326,
+          48.4687625
+        ],
+        [
+          -122.3412556,
+          48.4688849
+        ],
+        [
+          -122.3411925,
+          48.4689751
+        ],
+        [
+          -122.3410127,
+          48.4692291
+        ],
+        [
+          -122.340938,
+          48.4693239
+        ],
+        [
+          -122.3407998,
+          48.4694625
+        ],
+        [
+          -122.3406932,
+          48.4695775
+        ],
+        [
+          -122.3405528,
+          48.4697192
+        ],
+        [
+          -122.3403515,
+          48.4698914
+        ],
+        [
+          -122.3403136,
+          48.4699306
+        ],
+        [
+          -122.3402534,
+          48.4699898
+        ],
+        [
+          -122.34022,
+          48.4700409
+        ],
+        [
+          -122.3401776,
+          48.4700992
+        ],
+        [
+          -122.3401452,
+          48.4701673
+        ],
+        [
+          -122.3401315,
+          48.4702468
+        ],
+        [
+          -122.3401316,
+          48.4703073
+        ],
+        [
+          -122.3401347,
+          48.4703754
+        ],
+        [
+          -122.3401491,
+          48.4704208
+        ],
+        [
+          -122.3401637,
+          48.470482
+        ],
+        [
+          -122.3401944,
+          48.4705423
+        ],
+        [
+          -122.3402294,
+          48.4705811
+        ],
+        [
+          -122.3405653,
+          48.471042
+        ],
+        [
+          -122.3406238,
+          48.4711223
+        ]
+      ],
+      "wayIds": [
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465
+      ],
+      "lengthM": 713.7562694936515,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": -1,
+      "toRoad": "skagit_sr20",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 15.421537936128212,
+        "metres": 40885.033309197264
+      },
+      "destinationPin": {
+        "gapM": 0.3547310591882749,
+        "metres": 8760.13675335351
+      },
+      "kind": "exit",
+      "id": "burlington_i5_nb_exit_east",
+      "automatic": false,
+      "label": "EXIT 230  SR-20 EAST / SEDRO-WOOLLEY",
+      "ways": [
+        {
+          "id": 29370465,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Anacortes; Burlington",
+            "destination:ref": "SR 20",
+            "highway": "motorway_link",
+            "horse": "no",
+            "lanes": "2",
+            "lit": "yes",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 15.421537936128212,
+        "destinationGapM": 0.3547310591882749,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        323075212,
+        1806299790,
+        323075213,
+        1806299804,
+        323075214,
+        1806299677,
+        323075215,
+        1806299778,
+        1806299732,
+        1806299726,
+        1806299700,
+        243588071,
+        1806299665,
+        1806299825,
+        243588102,
+        1806299795,
+        1806299762,
+        36868644,
+        1806299724,
+        243588104,
+        36868646,
+        243588106,
+        1806299673,
+        36868649,
+        1806299766,
+        1806299788,
+        529142243,
+        1806299679,
+        1806299667,
+        823275363,
+        1806299805,
+        1806299688,
+        243588108,
+        529142181,
+        6366298402,
+        36868651
+      ],
+      "coordinates": [
+        [
+          -122.3415587,
+          48.4650098
+        ],
+        [
+          -122.3415075,
+          48.4655732
+        ],
+        [
+          -122.3415182,
+          48.4665718
+        ],
+        [
+          -122.3415193,
+          48.4675736
+        ],
+        [
+          -122.3415265,
+          48.4678883
+        ],
+        [
+          -122.3415185,
+          48.4680661
+        ],
+        [
+          -122.3415084,
+          48.4681822
+        ],
+        [
+          -122.3414989,
+          48.468253
+        ],
+        [
+          -122.3414774,
+          48.4683596
+        ],
+        [
+          -122.3414514,
+          48.4684417
+        ],
+        [
+          -122.3414329,
+          48.4685128
+        ],
+        [
+          -122.3414027,
+          48.4685865
+        ],
+        [
+          -122.3413656,
+          48.4686907
+        ],
+        [
+          -122.3413326,
+          48.4687625
+        ],
+        [
+          -122.3412556,
+          48.4688849
+        ],
+        [
+          -122.3411925,
+          48.4689751
+        ],
+        [
+          -122.3410127,
+          48.4692291
+        ],
+        [
+          -122.340938,
+          48.4693239
+        ],
+        [
+          -122.3407998,
+          48.4694625
+        ],
+        [
+          -122.3406932,
+          48.4695775
+        ],
+        [
+          -122.3405528,
+          48.4697192
+        ],
+        [
+          -122.3403515,
+          48.4698914
+        ],
+        [
+          -122.3403136,
+          48.4699306
+        ],
+        [
+          -122.3402534,
+          48.4699898
+        ],
+        [
+          -122.34022,
+          48.4700409
+        ],
+        [
+          -122.3401776,
+          48.4700992
+        ],
+        [
+          -122.3401452,
+          48.4701673
+        ],
+        [
+          -122.3401315,
+          48.4702468
+        ],
+        [
+          -122.3401316,
+          48.4703073
+        ],
+        [
+          -122.3401347,
+          48.4703754
+        ],
+        [
+          -122.3401491,
+          48.4704208
+        ],
+        [
+          -122.3401637,
+          48.470482
+        ],
+        [
+          -122.3401944,
+          48.4705423
+        ],
+        [
+          -122.3402294,
+          48.4705811
+        ],
+        [
+          -122.3405653,
+          48.471042
+        ],
+        [
+          -122.3406238,
+          48.4711223
+        ]
+      ],
+      "wayIds": [
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465,
+        29370465
+      ],
+      "lengthM": 713.7562694936515,
+      "fabricatedEdges": 0,
+      "fromRoad": "harborview_i5",
+      "fromDir": -1,
+      "toRoad": "skagit_sr20",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 15.421537936128212,
+        "metres": 40885.033309197264
+      },
+      "destinationPin": {
+        "gapM": 0.3547310591882749,
+        "metres": 8760.13675335351
+      },
+      "kind": "exit",
+      "id": "burlington_i5_nb_exit_west",
+      "automatic": false,
+      "label": "EXIT 230  SR-20 WEST / ANACORTES",
+      "ways": [
+        {
+          "id": 29370465,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Anacortes; Burlington",
+            "destination:ref": "SR 20",
+            "highway": "motorway_link",
+            "horse": "no",
+            "lanes": "2",
+            "lit": "yes",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 15.421537936128212,
+        "destinationGapM": 0.3547310591882749,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "note": "Same surveyed exit ramp and signal as burlington_i5_nb_exit_east; the westbound turn is a second choice on identical pavement.",
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        243582979,
+        1824962024,
+        1824962025,
+        6366277856,
+        1824962022,
+        528553851,
+        6366277854,
+        528556044,
+        528553654,
+        528553655,
+        529142421,
+        529142424,
+        528553657,
+        529142430,
+        528553658,
+        528553659,
+        528553660,
+        323075261,
+        1824963582,
+        323075262,
+        323075264,
+        323075265,
+        323075266,
+        1824963581,
+        323075267,
+        1824963585,
+        1824963578,
+        323075270
+      ],
+      "coordinates": [
+        [
+          -122.3443437,
+          48.4698517
+        ],
+        [
+          -122.3444226,
+          48.4699456
+        ],
+        [
+          -122.34522,
+          48.4696918
+        ],
+        [
+          -122.3469274,
+          48.4691183
+        ],
+        [
+          -122.3471246,
+          48.4690522
+        ],
+        [
+          -122.347053,
+          48.4689307
+        ],
+        [
+          -122.3470519,
+          48.4687946
+        ],
+        [
+          -122.3469924,
+          48.4687084
+        ],
+        [
+          -122.3465799,
+          48.4681518
+        ],
+        [
+          -122.3464791,
+          48.4680365
+        ],
+        [
+          -122.3463063,
+          48.4678989
+        ],
+        [
+          -122.3461271,
+          48.4677811
+        ],
+        [
+          -122.3459067,
+          48.4676691
+        ],
+        [
+          -122.3456433,
+          48.4675898
+        ],
+        [
+          -122.3453193,
+          48.4675204
+        ],
+        [
+          -122.3449615,
+          48.4674905
+        ],
+        [
+          -122.3440018,
+          48.467524
+        ],
+        [
+          -122.3434219,
+          48.4675423
+        ],
+        [
+          -122.3431368,
+          48.467535
+        ],
+        [
+          -122.3428945,
+          48.4674927
+        ],
+        [
+          -122.3426432,
+          48.4674144
+        ],
+        [
+          -122.3424061,
+          48.467296
+        ],
+        [
+          -122.3422707,
+          48.46719
+        ],
+        [
+          -122.3421403,
+          48.4670463
+        ],
+        [
+          -122.3420561,
+          48.466898
+        ],
+        [
+          -122.3420153,
+          48.4667457
+        ],
+        [
+          -122.3419681,
+          48.4664228
+        ],
+        [
+          -122.3417521,
+          48.4646545
+        ]
+      ],
+      "wayIds": [
+        1315725094,
+        171472994,
+        171472994,
+        171472994,
+        177665295,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        1288391049,
+        42367234,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238
+      ],
+      "lengthM": 989.4163006410987,
+      "fabricatedEdges": 0,
+      "fromRoad": "skagit_sr20",
+      "fromDir": 1,
+      "toRoad": "harborview_i5",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.039783123521333556,
+        "metres": 9069.495176387454
+      },
+      "destinationPin": {
+        "gapM": 0.15500999266540844,
+        "metres": 40923.94444444396
+      },
+      "kind": "entry",
+      "id": "burlington_i5_sb_entry_from_east",
+      "automatic": false,
+      "label": "I-5 SOUTH / MOUNT VERNON / SEATTLE",
+      "ways": [
+        {
+          "id": 1315725094,
+          "tags": {
+            "highway": "tertiary",
+            "name": "Nevitt Road",
+            "sidewalk:both": "separate",
+            "surface": "asphalt",
+            "tiger:cfcc": "A41",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "Nevitt"
+          }
+        },
+        {
+          "id": 171472994,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "35 mph",
+            "name": "State Route 20",
+            "NHS": "STRAHNET (connector)",
+            "oneway": "yes",
+            "postal_code": "98233",
+            "ref": "SR 20",
+            "sidewalk:left": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 177665295,
+          "tags": {
+            "highway": "trunk",
+            "lanes": "3",
+            "name": "Garrett Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 29370468,
+          "tags": {
+            "bicycle": "no",
+            "highway": "motorway_link",
+            "horse": "no",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1288391049,
+          "tags": {
+            "bicycle": "no",
+            "highway": "motorway_link",
+            "horse": "no",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 42367234,
+          "tags": {
+            "bicycle": "no",
+            "bridge": "yes",
+            "highway": "motorway_link",
+            "horse": "no",
+            "layer": "1",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 42367238,
+          "tags": {
+            "bicycle": "no",
+            "highway": "motorway_link",
+            "horse": "no",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        36868651,
+        1824963576,
+        1824963583,
+        1824963575,
+        1824963584,
+        1824962024,
+        1824962025,
+        6366277856,
+        1824962022,
+        528553851,
+        6366277854,
+        528556044,
+        528553654,
+        528553655,
+        529142421,
+        529142424,
+        528553657,
+        529142430,
+        528553658,
+        528553659,
+        528553660,
+        323075261,
+        1824963582,
+        323075262,
+        323075264,
+        323075265,
+        323075266,
+        1824963581,
+        323075267,
+        1824963585,
+        1824963578,
+        323075270
+      ],
+      "coordinates": [
+        [
+          -122.3406238,
+          48.4711223
+        ],
+        [
+          -122.3406656,
+          48.4711927
+        ],
+        [
+          -122.3408212,
+          48.4711358
+        ],
+        [
+          -122.3429187,
+          48.4704565
+        ],
+        [
+          -122.343954,
+          48.4701044
+        ],
+        [
+          -122.3444226,
+          48.4699456
+        ],
+        [
+          -122.34522,
+          48.4696918
+        ],
+        [
+          -122.3469274,
+          48.4691183
+        ],
+        [
+          -122.3471246,
+          48.4690522
+        ],
+        [
+          -122.347053,
+          48.4689307
+        ],
+        [
+          -122.3470519,
+          48.4687946
+        ],
+        [
+          -122.3469924,
+          48.4687084
+        ],
+        [
+          -122.3465799,
+          48.4681518
+        ],
+        [
+          -122.3464791,
+          48.4680365
+        ],
+        [
+          -122.3463063,
+          48.4678989
+        ],
+        [
+          -122.3461271,
+          48.4677811
+        ],
+        [
+          -122.3459067,
+          48.4676691
+        ],
+        [
+          -122.3456433,
+          48.4675898
+        ],
+        [
+          -122.3453193,
+          48.4675204
+        ],
+        [
+          -122.3449615,
+          48.4674905
+        ],
+        [
+          -122.3440018,
+          48.467524
+        ],
+        [
+          -122.3434219,
+          48.4675423
+        ],
+        [
+          -122.3431368,
+          48.467535
+        ],
+        [
+          -122.3428945,
+          48.4674927
+        ],
+        [
+          -122.3426432,
+          48.4674144
+        ],
+        [
+          -122.3424061,
+          48.467296
+        ],
+        [
+          -122.3422707,
+          48.46719
+        ],
+        [
+          -122.3421403,
+          48.4670463
+        ],
+        [
+          -122.3420561,
+          48.466898
+        ],
+        [
+          -122.3420153,
+          48.4667457
+        ],
+        [
+          -122.3419681,
+          48.4664228
+        ],
+        [
+          -122.3417521,
+          48.4646545
+        ]
+      ],
+      "wayIds": [
+        1315842357,
+        1315842351,
+        1315725095,
+        1315725095,
+        1315725095,
+        171472994,
+        171472994,
+        171472994,
+        177665295,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        29370468,
+        1288391049,
+        42367234,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238,
+        42367238
+      ],
+      "lengthM": 1295.9964194027082,
+      "fabricatedEdges": 0,
+      "fromRoad": "skagit_sr20",
+      "fromDir": -1,
+      "toRoad": "harborview_i5",
+      "joinDir": 1,
+      "sourcePin": {
+        "gapM": 0.3547310591882749,
+        "metres": 8760.13675335351
+      },
+      "destinationPin": {
+        "gapM": 0.15500999266540844,
+        "metres": 40923.94444444396
+      },
+      "kind": "entry",
+      "id": "burlington_i5_sb_entry_from_west",
+      "automatic": false,
+      "label": "I-5 SOUTH / MOUNT VERNON / SEATTLE",
+      "ways": [
+        {
+          "id": 1315842357,
+          "tags": {
+            "bicycle": "no",
+            "destination": "Anacortes; Burlington",
+            "destination:ref": "SR 20",
+            "highway": "motorway_link",
+            "horse": "no",
+            "lanes": "2",
+            "lit": "yes",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 1315842351,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "35 mph",
+            "name": "State Route 20",
+            "NHS": "STRAHNET (connector)",
+            "oneway": "yes",
+            "postal_code": "98233",
+            "ref": "SR 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 1315725095,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "layer": "0",
+            "maxspeed": "35 mph",
+            "name": "State Route 20",
+            "NHS": "STRAHNET (connector)",
+            "oneway": "yes",
+            "postal_code": "98233",
+            "ref": "SR 20",
+            "sidewalk": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 171472994,
+          "tags": {
+            "expressway": "yes",
+            "hgv": "designated",
+            "hgv:national_network": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "35 mph",
+            "name": "State Route 20",
+            "NHS": "STRAHNET (connector)",
+            "oneway": "yes",
+            "postal_code": "98233",
+            "ref": "SR 20",
+            "sidewalk:left": "no",
+            "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+          }
+        },
+        {
+          "id": 177665295,
+          "tags": {
+            "highway": "trunk",
+            "lanes": "3",
+            "name": "Garrett Road",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "id": 29370468,
+          "tags": {
+            "bicycle": "no",
+            "highway": "motorway_link",
+            "horse": "no",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 1288391049,
+          "tags": {
+            "bicycle": "no",
+            "highway": "motorway_link",
+            "horse": "no",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 42367234,
+          "tags": {
+            "bicycle": "no",
+            "bridge": "yes",
+            "highway": "motorway_link",
+            "horse": "no",
+            "layer": "1",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 42367238,
+          "tags": {
+            "bicycle": "no",
+            "highway": "motorway_link",
+            "horse": "no",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        243588096,
+        6366298403,
+        1806299720,
+        1806299752,
+        1806299664,
+        243588094,
+        1806299719,
+        1806299756,
+        243588093,
+        36868634,
+        1806299760,
+        1806299683,
+        1806299715,
+        1806299660,
+        823275331,
+        243588091,
+        1806299779,
+        1806299730,
+        243588090,
+        1806299721,
+        1806299723,
+        36868631,
+        1806299797,
+        1806299722,
+        36868630,
+        323075217,
+        1806299708,
+        1806299811,
+        323075218,
+        323075220,
+        323075221,
+        362469205,
+        323075222,
+        13019628500,
+        323075224,
+        323075225
+      ],
+      "coordinates": [
+        [
+          -122.3407858,
+          48.4710661
+        ],
+        [
+          -122.3407464,
+          48.4710131
+        ],
+        [
+          -122.340602,
+          48.4708193
+        ],
+        [
+          -122.3404134,
+          48.4705663
+        ],
+        [
+          -122.3403688,
+          48.4704891
+        ],
+        [
+          -122.3403461,
+          48.4704163
+        ],
+        [
+          -122.3403295,
+          48.4703266
+        ],
+        [
+          -122.3403453,
+          48.4702642
+        ],
+        [
+          -122.3403647,
+          48.4701972
+        ],
+        [
+          -122.3404024,
+          48.4701286
+        ],
+        [
+          -122.3404515,
+          48.470057
+        ],
+        [
+          -122.3405253,
+          48.469989
+        ],
+        [
+          -122.3405903,
+          48.4699409
+        ],
+        [
+          -122.340668,
+          48.4699015
+        ],
+        [
+          -122.3407755,
+          48.4698629
+        ],
+        [
+          -122.340871,
+          48.4698369
+        ],
+        [
+          -122.340974,
+          48.4698215
+        ],
+        [
+          -122.3410653,
+          48.4698189
+        ],
+        [
+          -122.3411738,
+          48.4698277
+        ],
+        [
+          -122.3412744,
+          48.4698477
+        ],
+        [
+          -122.3413439,
+          48.4698643
+        ],
+        [
+          -122.3414435,
+          48.4698981
+        ],
+        [
+          -122.3415283,
+          48.4699345
+        ],
+        [
+          -122.3415902,
+          48.4699806
+        ],
+        [
+          -122.3416443,
+          48.470036
+        ],
+        [
+          -122.3416943,
+          48.4700828
+        ],
+        [
+          -122.3417345,
+          48.470146
+        ],
+        [
+          -122.3417655,
+          48.4702169
+        ],
+        [
+          -122.3417843,
+          48.4703254
+        ],
+        [
+          -122.3417894,
+          48.4704287
+        ],
+        [
+          -122.3417968,
+          48.4705242
+        ],
+        [
+          -122.3418295,
+          48.471188
+        ],
+        [
+          -122.3418724,
+          48.4715057
+        ],
+        [
+          -122.3419046,
+          48.4717369
+        ],
+        [
+          -122.3419368,
+          48.4719681
+        ],
+        [
+          -122.342142,
+          48.4733998
+        ]
+      ],
+      "wayIds": [
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        32260916,
+        1416819163,
+        1416819163,
+        32260913,
+        32260913
+      ],
+      "lengthM": 605.0102383329865,
+      "fabricatedEdges": 0,
+      "fromRoad": "skagit_sr20",
+      "fromDir": 1,
+      "toRoad": "harborview_i5",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.13592501611885735,
+        "metres": 8773.747728042523
+      },
+      "destinationPin": {
+        "gapM": 13.835566979649933,
+        "metres": 39951.03673143854
+      },
+      "kind": "entry",
+      "id": "burlington_i5_nb_entry_from_east",
+      "automatic": false,
+      "label": "I-5 NORTH / BELLINGHAM",
+      "ways": [
+        {
+          "id": 22710194,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 32260916,
+          "tags": {
+            "bicycle": "yes",
+            "bridge": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "layer": "1",
+            "oneway": "yes",
+            "tiger:name_base": "Exit 230",
+            "tiger:reviewed": "no",
+            "tiger:source": "tiger_import_dch_v0.6_20070829",
+            "tiger:tlid": "183650170",
+            "tiger:upload_uuid": "bulk_upload.pl-26fc54be-547f-4c4d-93e7-2f7c815ee89d"
+          }
+        },
+        {
+          "id": 1416819163,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A63",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "Exit 230",
+            "tiger:reviewed": "no"
+          }
+        },
+        {
+          "id": 32260913,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A63",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "Exit 230",
+            "tiger:reviewed": "no",
+            "turn:lanes:forward": "merge_to_left"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 0.13592501611885735,
+        "destinationGapM": 13.835566979649933,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    },
+    {
+      "nodes": [
+        1806299731,
+        1806299734,
+        6366298404,
+        1806299727,
+        1806299693,
+        1806299720,
+        1806299752,
+        1806299664,
+        243588094,
+        1806299719,
+        1806299756,
+        243588093,
+        36868634,
+        1806299760,
+        1806299683,
+        1806299715,
+        1806299660,
+        823275331,
+        243588091,
+        1806299779,
+        1806299730,
+        243588090,
+        1806299721,
+        1806299723,
+        36868631,
+        1806299797,
+        1806299722,
+        36868630,
+        323075217,
+        1806299708,
+        1806299811,
+        323075218,
+        323075220,
+        323075221,
+        362469205,
+        323075222,
+        13019628500,
+        323075224,
+        323075225
+      ],
+      "coordinates": [
+        [
+          -122.34115,
+          48.4709298
+        ],
+        [
+          -122.3409008,
+          48.4709577
+        ],
+        [
+          -122.3408348,
+          48.4709502
+        ],
+        [
+          -122.3407827,
+          48.4709346
+        ],
+        [
+          -122.3406977,
+          48.4708869
+        ],
+        [
+          -122.340602,
+          48.4708193
+        ],
+        [
+          -122.3404134,
+          48.4705663
+        ],
+        [
+          -122.3403688,
+          48.4704891
+        ],
+        [
+          -122.3403461,
+          48.4704163
+        ],
+        [
+          -122.3403295,
+          48.4703266
+        ],
+        [
+          -122.3403453,
+          48.4702642
+        ],
+        [
+          -122.3403647,
+          48.4701972
+        ],
+        [
+          -122.3404024,
+          48.4701286
+        ],
+        [
+          -122.3404515,
+          48.470057
+        ],
+        [
+          -122.3405253,
+          48.469989
+        ],
+        [
+          -122.3405903,
+          48.4699409
+        ],
+        [
+          -122.340668,
+          48.4699015
+        ],
+        [
+          -122.3407755,
+          48.4698629
+        ],
+        [
+          -122.340871,
+          48.4698369
+        ],
+        [
+          -122.340974,
+          48.4698215
+        ],
+        [
+          -122.3410653,
+          48.4698189
+        ],
+        [
+          -122.3411738,
+          48.4698277
+        ],
+        [
+          -122.3412744,
+          48.4698477
+        ],
+        [
+          -122.3413439,
+          48.4698643
+        ],
+        [
+          -122.3414435,
+          48.4698981
+        ],
+        [
+          -122.3415283,
+          48.4699345
+        ],
+        [
+          -122.3415902,
+          48.4699806
+        ],
+        [
+          -122.3416443,
+          48.470036
+        ],
+        [
+          -122.3416943,
+          48.4700828
+        ],
+        [
+          -122.3417345,
+          48.470146
+        ],
+        [
+          -122.3417655,
+          48.4702169
+        ],
+        [
+          -122.3417843,
+          48.4703254
+        ],
+        [
+          -122.3417894,
+          48.4704287
+        ],
+        [
+          -122.3417968,
+          48.4705242
+        ],
+        [
+          -122.3418295,
+          48.471188
+        ],
+        [
+          -122.3418724,
+          48.4715057
+        ],
+        [
+          -122.3419046,
+          48.4717369
+        ],
+        [
+          -122.3419368,
+          48.4719681
+        ],
+        [
+          -122.342142,
+          48.4733998
+        ]
+      ],
+      "wayIds": [
+        169468446,
+        169468446,
+        169468446,
+        169468446,
+        169468446,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        22710194,
+        32260916,
+        1416819163,
+        1416819163,
+        32260913,
+        32260913
+      ],
+      "lengthM": 620.7236561466373,
+      "fabricatedEdges": 0,
+      "fromRoad": "skagit_sr20",
+      "fromDir": -1,
+      "toRoad": "harborview_i5",
+      "joinDir": -1,
+      "sourcePin": {
+        "gapM": 0.35141608483160386,
+        "metres": 8804.344897467934
+      },
+      "destinationPin": {
+        "gapM": 13.835566979649933,
+        "metres": 39951.03673143854
+      },
+      "kind": "entry",
+      "id": "burlington_i5_nb_entry_from_west",
+      "automatic": false,
+      "label": "I-5 NORTH / BELLINGHAM",
+      "ways": [
+        {
+          "id": 169468446,
+          "tags": {
+            "highway": "motorway_link",
+            "oneway": "yes",
+            "source": "Bing"
+          }
+        },
+        {
+          "id": 22710194,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "lit": "yes",
+            "oneway": "yes"
+          }
+        },
+        {
+          "id": 32260916,
+          "tags": {
+            "bicycle": "yes",
+            "bridge": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "layer": "1",
+            "oneway": "yes",
+            "tiger:name_base": "Exit 230",
+            "tiger:reviewed": "no",
+            "tiger:source": "tiger_import_dch_v0.6_20070829",
+            "tiger:tlid": "183650170",
+            "tiger:upload_uuid": "bulk_upload.pl-26fc54be-547f-4c4d-93e7-2f7c815ee89d"
+          }
+        },
+        {
+          "id": 1416819163,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A63",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "Exit 230",
+            "tiger:reviewed": "no"
+          }
+        },
+        {
+          "id": 32260913,
+          "tags": {
+            "bicycle": "yes",
+            "highway": "motorway_link",
+            "lanes": "1",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "tiger:cfcc": "A63",
+            "tiger:county": "Skagit, WA",
+            "tiger:name_base": "Exit 230",
+            "tiger:reviewed": "no",
+            "turn:lanes:forward": "merge_to_left"
+          }
+        }
+      ],
+      "carriagewayAdaptation": {
+        "kind": "dividedCarriageway",
+        "sourceGapM": 0.35141608483160386,
+        "destinationGapM": 13.835566979649933,
+        "maximumM": 25,
+        "reason": "Shipped highway reference follows one carriageway/lane of a divided or one-way-paired road; ramp end lies on the other carriageway. Exact OSM chain retained; only the terminal seam blends the measured offset."
+      },
+      "structureApproach": {
+        "maxGrade": 0.08,
+        "reason": "Ramp approach fill eased so no climb exceeds 8% between 20 m samples; DEM samples raised toward their uphill neighbour only, never dug, never above the crest. Reported as structureApproachLiftM."
+      }
+    }
+  ]
+}

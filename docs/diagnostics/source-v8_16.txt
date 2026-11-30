@@ -1,0 +1,45 @@
+Packaging Glacier Aid Call v8.16 (itch + FULL + ARCHIVE_FULL)
+  stream DEFLATE level=6  (equal quality, lower peak — LOW_RAM_SHIP_PLAYBOOK)
+  free RAM ≈ 8.91 GB
+Road data inventory: 437 shipped datasets
+Code-lines inventory (every version bump → ROADMAP.md):
+Splash tally: 88,969 programming/header lines + 605 HTML/CSS; 183 files
+LOC inventory -> ROADMAP.md  core=1,942,000  grand=2,034,431  v8.16
+Version agreement:
+  aid_kernel.c AC_VERSION = 816 (want 816)
+  kernel.js twin ac_version = 816 (want 816)
+  UE5 kernel is byte-identical = True (86583 vs 86583 bytes)
+Harnesses:
+  smoke_kernel.mjs       SMOKE OK
+  harness.mjs            PASS 72   FAIL 0
+  harness_scenes.mjs     PASS 183   FAIL 0
+  harness_render.mjs     PASS 87   FAIL 0
+  harness_parity.mjs     PASS 603   FAIL 0
+  harness_missions.mjs   PASS 827   FAIL 0
+  harness_poles.mjs      PASS 144   FAIL 0
+  harness_land.mjs       PASS 2048   FAIL 0
+  harness_placement.mjs  PASS 264   FAIL 0
+  harness_text.mjs       PASS 67   FAIL 0
+  harness_faults.mjs     harness_faults.mjs     PASS 1578   FAIL 0
+  harness_signs.mjs      PASS 775   FAIL 0
+  harness_wildlife.mjs   PASS 39   FAIL 0
+  harness_compass.mjs    PASS 11841 FAIL 0
+  harness_control.mjs    PASS 74   FAIL 0
+  harness_stage_transition.mjs PASS 38 FAIL 0
+  harness_route_logic.mjs PASS 1892 FAIL 0
+  harness_junction_entries.mjs PASS 1589313 FAIL 0
+  harness_redispatch.mjs PASS 9279 FAIL 0
+  harness_flight.mjs     PASS 10 FAIL 0
+  harness_itineraries.mjs PASS 1476 FAIL 0
+  harness_care_geography.mjs Hospital/road ownership PASS 3412 FAIL 0
+  harness_road_choices.mjs Road-choice journeys 194; unverified choices 0; PASS 2105 FAIL 0
+  harness_roundabout_routes.mjs Roundabout command journeys 560; PASS 4824 FAIL 0
+  harness_route_intent.mjs Route intent combinations 59; PASS 303 FAIL 0
+  harness_physical_routes.mjs Calibrated journeys 23870; disconnected/unverified pairs 0; PASS 430513 FAIL 0
+  harness_highway_profiles.mjs Highway elevations PASS 30418 FAIL 0
+  harness_assets.mjs     Roads 155; missing requests 0; PASS 487 FAIL 0
+  harness_attract.mjs    PASS 9 FAIL 0
+  harness_desktop.cjs    PASS desktop asset boundary, validation, persistence, atomic replacement, backup recovery
+  harness_directed_roads.py PASS 14 authoring cases
+SOURCE CHECKS OK; browser and executable probes are separate required gates
+EXIT=0

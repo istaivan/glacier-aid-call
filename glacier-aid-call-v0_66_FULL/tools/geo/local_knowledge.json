@@ -1,0 +1,277 @@
+{
+  "_note": [
+    "Local knowledge that no public dataset carries: which roadside businesses",
+    "stood where, and in which years. Every entry here came from Douglas, who",
+    "knows the road. Nothing in this file is scraped or inferred.",
+    "",
+    "WHAT IS HONEST HERE: the placement (milepost + side), the years a place",
+    "was standing, and the building ARCHETYPE. What is NOT claimed is the",
+    "actual facade -- there is no public-domain photographic record available",
+    "to this build for most of these, so each building is constructed from its",
+    "archetype and its era, in the vernacular of a Whatcom County roadside.",
+    "",
+    "Fix any of it by editing this file and re-running build_furniture.py.",
+    "'confidence' says how firm the entry is: 'douglas' = his testimony,",
+    "'osm' = confirmed in OpenStreetMap, 'guess' = inferred placement."
+  ],
+
+  "archetypes": {
+    "roadhouse":   "long low gable, shake roof, porch across the front, gravel apron",
+    "diner":       "small rectangle, big front glazing, counter visible, neon or painted sign",
+    "aframe":      "steep A-frame, the north-west mountain idiom",
+    "log_tavern":  "log or half-log walls, low eaves, stone chimney",
+    "bavarian":    "steep gable, decorative bargeboards, shuttered upper windows",
+    "store":       "flat-front false facade, awning, fuel island possible",
+    "garage":      "roll doors, flat roof, forecourt",
+    "motel":       "single-storey L or bar of units, parking in front, pole sign",
+    "lodge":       "large gable, dormers, stone base",
+    "cabin":       "small gable cabin, shake roof",
+    "gas":         "canopy over two islands, small kiosk",
+    "powerhouse":  "brick or concrete industrial shed, penstock, tailrace",
+    "substation":  "fenced yard, steel structure, transformer bank, no building",
+    "firehall":    "apparatus bay doors, flat or shallow gable, flagpole"
+  },
+
+  "places": [
+    {
+      "id": "grahams",
+      "name": "GRAHAM'S",
+      "mp": 33.4, "side": -1,
+      "open": 1930, "close": 2100,
+      "archetype": "store",
+      "confidence": "douglas",
+      "note": "Graham's Store / Restaurant at Glacier. Substation 106 sits near it."
+    },
+    {
+      "id": "north_fork",
+      "name": "NORTH FORK",
+      "mp": 33.4, "side": 1,
+      "open": 1940, "close": 1981,
+      "archetype": "roadhouse",
+      "confidence": "douglas",
+      "note": "North Fork Restaurant, directly opposite Graham's. Closed late 70s / early 80s -- present for the 1950s, 1960s and 1970s eras, gone from the 1980s on."
+    },
+    {
+      "id": "chandelier_1",
+      "name": "THE CHANDELIER",
+      "mp": 32.6, "side": -1,
+      "open": 1955, "close": 1972,
+      "archetype": "log_tavern",
+      "confidence": "douglas",
+      "note": "First building. Burned. Rebuilt versions follow as separate entries so each era shows the one that was actually standing."
+    },
+    {
+      "id": "chandelier_2",
+      "name": "THE CHANDELIER",
+      "mp": 32.6, "side": -1,
+      "open": 1974, "close": 1994,
+      "archetype": "aframe",
+      "confidence": "douglas",
+      "note": "Second building after the first fire."
+    },
+    {
+      "id": "chandelier_3",
+      "name": "THE CHANDELIER",
+      "mp": 32.6, "side": -1,
+      "open": 1996, "close": 2100,
+      "archetype": "roadhouse",
+      "confidence": "douglas",
+      "note": "Later rebuild. Exact fire years are Douglas's to correct -- the brackets here are approximate and deliberately leave a gap where the site stood empty."
+    },
+    {
+      "id": "frosty_1",
+      "name": "FROSTY'S",
+      "mp": 27.7, "side": -1,
+      "open": 1952, "close": 1978,
+      "archetype": "diner",
+      "confidence": "douglas",
+      "note": "Frosty / Frosty's, Maple Falls. Earlier drive-in form."
+    },
+    {
+      "id": "frosty_2",
+      "name": "FROSTY INN",
+      "mp": 27.7, "side": -1,
+      "open": 1979, "close": 2100,
+      "archetype": "roadhouse",
+      "confidence": "douglas",
+      "note": "Later inn form of the same site."
+    },
+    {
+      "id": "der_storehausen",
+      "name": "DER STOREHAUSEN",
+      "mp": 27.9, "side": 1,
+      "open": 1968, "close": 2100,
+      "archetype": "bavarian",
+      "confidence": "douglas",
+      "note": "Maple Falls. Archetype chosen from the name; correct the open year if it is off."
+    },
+    {
+      "id": "la_lomita_iii",
+      "name": "LA LOMITA III",
+      "mp": 27.8, "side": -1,
+      "open": 2004, "close": 2011,
+      "archetype": "store",
+      "confidence": "douglas",
+      "note": "A short-lived restaurant in Maple Falls -- present only for the 2000s era, absent either side of it. Exactly the kind of thing the era switch is for."
+    },
+    {
+      "id": "carols_coffee_cup",
+      "name": "CAROL'S COFFEE CUP",
+      "mp": 22.5, "side": -1,
+      "open": 1948, "close": 1996,
+      "archetype": "diner",
+      "confidence": "douglas",
+      "note": "Near Deming."
+    },
+    {
+      "id": "sub_106",
+      "name": "SUBSTATION 106",
+      "mp": 33.35, "side": -1,
+      "open": 1940, "close": 2100,
+      "archetype": "substation",
+      "confidence": "douglas",
+      "note": "Puget Power / PSE, near Graham's at Glacier."
+    },
+    {
+      "id": "sub_kendall",
+      "name": "KENDALL SUBSTATION",
+      "mp": 25.4, "side": 1,
+      "open": 1948, "close": 2100,
+      "archetype": "substation",
+      "confidence": "douglas",
+      "note": "Kendall, near what is now the Texaco store."
+    },
+    {
+      "id": "glacier_po",
+      "name": "GLACIER P.O.",
+      "mp": 33.2, "side": -1,
+      "open": 1950, "close": 2100,
+      "archetype": "cabin",
+      "confidence": "douglas",
+      "note": "Glacier post office. The N 32/15 pole stands between here and the fire hall."
+    },
+    {
+      "id": "fd_hall",
+      "name": "FIRE DIST. 19",
+      "mp": 33.1, "side": -1,
+      "open": 1955, "close": 2100,
+      "archetype": "firehall",
+      "confidence": "douglas",
+      "note": "About 9950 SR-542. Douglas's anchor for the pole numbering."
+    },
+    {
+      "id": "nooksack_powerhouse",
+      "name": "NOOKSACK FALLS",
+      "mp": 41.0, "side": 1,
+      "open": 1906, "close": 2100,
+      "archetype": "powerhouse",
+      "confidence": "osm",
+      "note": "Nooksack Power Plant, 1906, Puget Sound Hydro LLC, 1.5 MW. Confirmed in OSM. Source of the 55 kV north line."
+    },
+
+    {
+      "_section": "THE SUMMIT BAND, MP 41-57",
+      "_note": "Every aid call originates between MP 44 and MP 55, so this is the most-driven stretch in the game -- and until now it was the emptiest, with nothing placed above Nooksack Falls at MP 41. These entries close that. Mileposts here are approximate and want Douglas's correction; the Heather Meadows / Picture Lake / ski area cluster is genuinely tight and the ordering matters more than the decimals."
+    },
+    {
+      "id": "ski_lodge_1",
+      "name": "MT BAKER LODGE",
+      "mp": 52.0, "side": -1,
+      "open": 1927, "close": 1931,
+      "archetype": "lodge",
+      "confidence": "douglas",
+      "note": "Like the Chandelier, the lodge at the ski area burned more than once and each rebuild looked different. This is the earliest incarnation. FIRE YEARS ARE APPROXIMATE AND WANT DOUGLAS'S CORRECTION -- the brackets deliberately leave gaps where the site stood empty, so an era lands on a burnt-out or bare site rather than silently showing the wrong building."
+    },
+    {
+      "id": "ski_lodge_2",
+      "name": "MT BAKER LODGE",
+      "mp": 52.0, "side": -1,
+      "open": 1934, "close": 1985,
+      "archetype": "lodge",
+      "confidence": "douglas",
+      "note": "The long-lived middle incarnation -- the one standing for the 1950s through 1980s eras."
+    },
+    {
+      "id": "ski_lodge_3",
+      "name": "MT BAKER LODGE",
+      "mp": 52.0, "side": -1,
+      "open": 1988, "close": 2100,
+      "archetype": "lodge",
+      "confidence": "douglas",
+      "note": "Current incarnation. Correct the rebuild year."
+    },
+    {
+      "id": "heather_meadows",
+      "name": "HEATHER MEADOWS",
+      "mp": 54.0, "side": 1,
+      "open": 1930, "close": 2100,
+      "archetype": "lodge",
+      "confidence": "douglas",
+      "note": "Stone-based day lodge. The blueberry and heather ground cover that gives the meadows their name is the seasonal material work in ROADMAP v0.58."
+    },
+    {
+      "id": "picture_lake",
+      "name": "PICTURE LAKE",
+      "mp": 55.0, "side": -1,
+      "open": 1900, "close": 2100,
+      "archetype": "lake",
+      "confidence": "douglas",
+      "note": "The set piece, and it is RIGHT IN the ski area -- Douglas: the second-to-last segment of the highway, around milepost 55, immediately before the parking lot people walk from to reach the Chain Lakes. The perimeter loop runs around it. NOT YET IN THE GEODATA: the OSM extract only carries 'Picture Lake Path' as highway=path, which build_furniture.py correctly filters out as a footpath. The water body needs a natural=water polygon fetch -- see ROADMAP v0.58. This entry is a placeholder marker so the milepost is not lost."
+    },
+    {
+      "id": "chain_lakes_lot",
+      "name": "CHAIN LAKES TRAILHEAD",
+      "mp": 55.6, "side": 1,
+      "open": 1935, "close": 2100,
+      "archetype": "cabin",
+      "confidence": "douglas",
+      "note": "The parking lot immediately above Picture Lake, where the walk to the Chain Lakes starts. Douglas's landmark for fixing Picture Lake's position: the lake is the segment before this."
+    },
+    {
+      "id": "artist_point",
+      "name": "ARTIST POINT",
+      "mp": 57.0, "side": 1,
+      "open": 1931, "close": 2100,
+      "archetype": "cabin",
+      "confidence": "osm",
+      "note": "The top of the road at MP 57.26, confirmed by the WSDOT milepost table. Snow-closed most of the year."
+    }
+  ],
+
+  "landing_zones": [
+    {
+      "id": "glacier_lz",
+      "name": "GLACIER L.Z.",
+      "mp": 33.28, "side": -1,
+      "open": 1955, "close": 1992,
+      "archetype": "clearing",
+      "confidence": "douglas",
+      "note": "The clearing behind the Glacier post office, between it and Substation 106 -- roughly where the public restroom now stands. Aid calls transferred to a helicopter here on rare occasions, current at least through the 1980s. Basis for the planned Air Transfer mission: the run ends at the meadow instead of at St Joseph, and the clock is the rotor's, not the road's. Present in the 1950s-1980s eras; the clearing is built over later."
+    }
+  ],
+
+  "developments": [
+    { "id": "the_glen", "name": "THE GLEN", "mp": 30.4, "side": 1,
+      "open": 1968, "close": 2100, "confidence": "douglas" },
+    { "id": "mt_baker_rim", "name": "MT BAKER RIM", "mp": 31.2, "side": -1,
+      "open": 1970, "close": 2100, "confidence": "douglas" },
+    { "id": "snowater", "name": "SNOWATER", "mp": 34.6, "side": 1,
+      "open": 1972, "close": 2100, "confidence": "douglas" },
+    { "id": "snowline", "name": "SNOWLINE", "mp": 34.9, "side": -1,
+      "open": 1968, "close": 2100, "confidence": "douglas" }
+  ],
+
+  "junctions": [
+    { "id": "sr547_kendall", "route": "SR 547", "name": "KENDALL",
+      "mp": 25.5, "side": 1, "kind": "state_route",
+      "note": "SR-547 leaves SR-542 at Kendall.", "confidence": "douglas" },
+    { "id": "sr9_nugents", "route": "SR 9", "name": "EVERSON",
+      "mp": 15.6, "side": 1, "kind": "state_route",
+      "note": "SR-9 runs north from Nugent's Corner to Everson.",
+      "confidence": "douglas" },
+    { "id": "sr9_deming", "route": "SR 9", "name": "SEDRO-WOOLLEY",
+      "mp": 21.2, "side": -1, "kind": "state_route",
+      "note": "SR-9 south from Deming -- the alternate run.",
+      "confidence": "douglas" }
+  ]
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Glacier Aid Call — Micro Jam 062</title>
+<meta name="description" content="An OutRun-style ambulance run down the real Mount Baker Highway, built on OpenStreetMap geometry and USGS 3DEP terrain. Micro Jam 062 · SPEED.">
+<link rel="stylesheet" href="css/style.css">
+<!-- inline so the zip never 404s a favicon on itch: a red beacon on black -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23090c14'/%3E%3Crect x='2' y='7' width='12' height='4' fill='%23e8331f'/%3E%3Crect x='2' y='7' width='5' height='4' fill='%234d6ee0'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<div id="stage">
+  <canvas id="view3d"></canvas>
+  <canvas id="hud"></canvas>
+  <div id="touch" aria-hidden="true"></div>
+</div>
+
+<div id="boot">
+  <div class="boot-inner">
+    <h1>GLACIER AID CALL</h1>
+    <p class="boot-sub">MOUNT BAKER HIGHWAY · SR-542</p>
+    <p id="boot-status">STARTING…</p>
+    <p id="kernel-note"></p>
+    <p class="boot-foot" data-aid-copyright="(c) 2026 Douglas P. Stoothoff"></p>
+  </div>
+</div>
+
+<!-- Now playing: the Stoothoff catalogue -->
+<!-- The understated in-gameplay control. Douglas: "with such a heavy HUD, keep
+     the music display system out of it except for the shuffle click button,
+     really understatedly -- and have SFX and volume sliders in gameplay, but
+     only those 3 things." So: three controls, bottom-right, low contrast. The
+     full jukebox stays on J. -->
+<!-- Labelled, because an unlabelled slider is a puzzle. Douglas asked for the
+     word next to each control in small type: a bare note glyph and two naked
+     sliders gave no way to know which one was which without dragging it and
+     finding out. Kept tiny and low-contrast so the HUD is still the loudest
+     thing on the screen. -->
+<div id="music-mini" hidden>
+  <span class="mini-lab" id="mini-shuffle-lab">SHUFFLE</span>
+  <button id="mini-shuffle" type="button" title="Shuffle music">&#9835;</button>
+  <label title="Music"><span class="mini-lab">MUSIC VOL</span><input id="mini-mus" type="range" min="0" max="1" step="0.01" value="0.5"></label>
+  <label title="Effects"><span class="mini-lab">SFX</span><input id="mini-sfx" type="range" min="0" max="1" step="0.01" value="0.55"></label>
+  <!-- HOVER THE SHUFFLE, SEE WHAT IS ALREADY PLAYING.
+       Douglas: "to remind people the music track it's already on, let hovering
+       over the shuffle button without clicking it yet re-display the music
+       display system with title, release number, and album and the URL
+       buttons ... right down to the bobbling 8th notes on either side."
+       Last child of #music-mini so a `~` sibling selector reaches it from
+       BOTH the button and its label. Positioned below the volume sliders
+       without resizing the hovered controls; its padding bridges the pointer
+       path to the service links. -->
+  <div id="mini-nowplaying">
+    <span class="eighth-note">&#9834;</span>
+    <span id="mnp-title">&mdash;</span>
+    <span id="mnp-album"></span>
+    <span class="mnp-links">
+      <a id="mnp-sc" target="_blank" rel="noopener">SC</a>
+      <a id="mnp-sp" target="_blank" rel="noopener">SP</a>
+      <a id="mnp-td" target="_blank" rel="noopener">TD</a>
+      <a id="mnp-az" target="_blank" rel="noopener">AZ</a>
+      <a id="mnp-ap" target="_blank" rel="noopener">AP</a>
+    </span>
+    <span class="eighth-note">&#9834;</span>
+  </div>
+</div>
+
+<!-- Shown for a few seconds after a shuffle, then it fades out again -- the
+     behaviour Douglas liked from the other DPS title, where the streaming
+     links surfaced briefly after the track changed. -->
+<div id="music-toast" hidden>
+  <span id="toast-title">&mdash;</span>
+  <span id="toast-album"></span>
+  <span class="mt-links">
+    <a id="toast-sc" target="_blank" rel="noopener">SC</a>
+    <a id="toast-sp" target="_blank" rel="noopener">SP</a>
+    <a id="toast-az" target="_blank" rel="noopener">AZ</a>
+    <a id="toast-ap" target="_blank" rel="noopener">AP</a>
+  </span>
+</div>
+
+<div id="music-hud" hidden>
+  <div class="mh-row mh-head">
+    <strong>MUSIC</strong>
+    <span class="mh-hint">J CLOSE &middot; [ ] TRACK &middot; SHIFT+M SHUFFLE</span>
+  </div>
+  <div class="mh-row">
+    <span id="track-title">—</span>
+    <span id="music-album"></span>
+  </div>
+  <div class="mh-row mh-transport">
+    <button id="music-prev" type="button">&#9664;&#9664;</button>
+    <button id="music-next" type="button">&#9654;&#9654;</button>
+    <span id="music-pos"></span>
+  </div>
+  <div class="mh-row">
+    <select id="music-pick" size="8"></select>
+  </div>
+  <div class="mh-row mh-links">
+    <a id="music-spotify" target="_blank" rel="noopener">SP</a>
+    <a id="music-soundcloud" target="_blank" rel="noopener">SC</a>
+    <a id="music-tidal" target="_blank" rel="noopener">TD</a>
+    <a id="music-amazon" target="_blank" rel="noopener">AZ</a>
+    <a id="music-apple" target="_blank" rel="noopener">AP</a>
+    <button id="music-shuffle" type="button">SHUF</button>
+    <button id="music-mute" type="button">MUTE</button>
+    <!-- Shown only when live/assets/music/lyrics.json actually carries a
+         sheet for the playing track; hidden entirely otherwise, so a build
+         without the library looks exactly as it did before. -->
+    <button id="music-lyrics" type="button" hidden>LYRICS</button>
+  </div>
+  <div class="mh-row mh-sliders">
+    <label>MUS <input id="music-vol" type="range" min="0" max="1" step="0.01" value="0.5"></label>
+    <label>SFX <input id="sfx-vol" type="range" min="0" max="1" step="0.01" value="0.55"></label>
+  </div>
+  <div class="mh-row mh-lyrics" id="lyrics-pane" hidden>
+    <div class="ly-head">
+      <strong id="lyrics-title">&mdash;</strong>
+      <span id="lyrics-worked"></span>
+      <button id="lyrics-close" type="button">CLOSE</button>
+    </div>
+    <pre id="lyrics-body"></pre>
+    <div class="ly-foot" id="lyrics-source"></div>
+  </div>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/kernel.js"></script>
+<script src="js/scores.js"></script>
+<script src="js/era.js"></script>
+<script src="js/data_files.js"></script>
+<script src="js/track.js"></script>
+<script src="js/worldsurface.js"></script>
+<script src="js/striping.js"></script>
+<script src="js/signs.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/tex.js"></script>
+<script src="js/poles.js"></script>
+<script src="js/nooksack_site.js"></script>
+<script src="js/cars.js"></script>
+<script src="js/hazmat.js"></script>
+<script src="js/trees.js"></script>
+<script src="js/livestock.js"></script>
+<script src="js/deer.js"></script>
+<script src="js/warkit.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/aircraft.js"></script>
+<script src="js/choppers.js"></script>
+<script src="js/flora.js"></script>
+<script src="js/daylight.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/flares.js"></script>
+<script src="js/bridges.js"></script>
+<script src="js/city.js"></script>
+<script src="js/city_metro.js"></script>
+<script src="js/furniture.js"></script>
+<script src="js/skytrain.js"></script>
+<script src="js/render3d.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/input.js"></script>
+<script src="js/game.js"></script>
+<script src="js/cutscene.js"></script>
+<script src="js/source_tally.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/copyright.js"></script>
+<script src="js/main.js"></script>
+<script src="js/MusicManager.js" defer></script>
+</body>
+</html>
+

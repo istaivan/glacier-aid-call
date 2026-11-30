@@ -1,0 +1,392 @@
+/* style.css — Glacier Aid Call
+ * (c) 2026 Douglas P. Stoothoff · Micro Jam 062 (SPEED)
+ *
+ * Press Start 2P is vendored locally (SIL Open Font Licence, see
+ * assets/fonts/OFL.txt). No font CDN — the client must boot with no network.
+ */
+
+/* Special Elite — the pole-number face. SIL OFL, vendored locally like
+ * Press Start 2P. Douglas supplied DistressedTypewriterFont.jpg as the LOOK;
+ * that specimen is a commercial OTF and is not used. This is the open face
+ * with the same character: slab-serif typewriter, heavy ink-bleed, eaten
+ * edges. See assets/fonts/typewriter/README.md. */
+@font-face {
+  font-family: 'Special Elite';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('../assets/fonts/typewriter/SpecialElite-1.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+2000-206F, U+2122, U+2212, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Special Elite';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('../assets/fonts/typewriter/SpecialElite-0.woff2') format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('../assets/fonts/PressStart2P-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('../assets/fonts/PressStart2P-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+1E00-1E9F,
+    U+2020, U+20A0-20AB, U+2C60-2C7F, U+A720-A7FF;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #05070d;
+  color: #e8e8e4;
+  font-family: 'Press Start 2P', monospace;
+  -webkit-font-smoothing: none;
+  touch-action: none;
+}
+
+#stage { position: fixed; inset: 0; }
+#view3d, #hud { position: absolute; inset: 0; display: block; }
+#hud { pointer-events: none; }
+#touch { position: absolute; inset: 0; }
+
+/* ---- boot ---------------------------------------------------------------- */
+#boot {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    repeating-linear-gradient(90deg, #12161f 0 24px, #0b0e15 24px 48px),
+    #05070d;
+  z-index: 40;
+  text-align: center;
+}
+.boot-inner { padding: 2rem; max-width: 46rem; }
+#boot h1 {
+  font-size: clamp(1.1rem, 4.4vw, 2.4rem);
+  margin: 0 0 .8rem;
+  color: #f2b21c;
+  letter-spacing: .06em;
+  text-shadow: 0 3px 0 #7a1a10;
+}
+.boot-sub { font-size: .62rem; color: #4de0e0; margin: 0 0 2rem; }
+#boot-status { font-size: .58rem; color: #e8e8e4; margin: 0 0 .8rem; }
+#kernel-note { font-size: .5rem; color: #7a7a72; margin: 0 0 2rem; }
+.boot-foot { font-size: .48rem; margin: 0; }
+
+/* ---- the cascading copyright: "Beacon Sweep" ------------------------------ */
+.aid-copyright { display: inline-block; line-height: 1.9; position: relative; }
+.aid-copyright__bar { display: inline-flex; flex-wrap: wrap; justify-content: center; }
+
+.aid-copyright__cell {
+  position: relative;
+  display: inline-block;
+  animation:
+    aid-bob 2.6s ease-in-out infinite,
+    aid-chroma 5.2s linear infinite,
+    aid-lift 3.1s ease-in-out infinite;
+}
+.aid-copyright__glyph { position: relative; z-index: 2; }
+
+/* the bright pass running along the bar at its own rate */
+.aid-copyright__sweep {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  color: #fff;
+  opacity: 0;
+  animation: aid-sweep 2.2s linear infinite;
+  text-shadow: 0 0 8px currentColor;
+  pointer-events: none;
+}
+
+.aid-copyright__scan {
+  position: absolute;
+  left: 0; right: 0; bottom: -2px;
+  height: 1px;
+  background: linear-gradient(90deg,
+    transparent, rgba(232,51,31,.9), rgba(77,110,224,.9), transparent);
+  background-size: 220% 100%;
+  animation: aid-scan 3.4s linear infinite;
+}
+
+@keyframes aid-bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-2px); }
+}
+@keyframes aid-lift {
+  0%, 100% { transform: none; }
+  50%      { letter-spacing: .04em; }
+}
+/* red -> blue -> amber: the lightbar, then the older gumball */
+@keyframes aid-chroma {
+  0%   { color: #e8331f; }
+  33%  { color: #4d6ee0; }
+  66%  { color: #f2b21c; }
+  100% { color: #e8331f; }
+}
+@keyframes aid-sweep {
+  0%, 82%  { opacity: 0; }
+  88%      { opacity: .95; }
+  100%     { opacity: 0; }
+}
+@keyframes aid-scan {
+  0%   { background-position: 120% 0; }
+  100% { background-position: -120% 0; }
+}
+
+.aid-copyright.is-dispatch .aid-copyright__cell { animation-duration: 1.0s, 1.4s, 1.2s; }
+.aid-copyright.is-arrive   .aid-copyright__cell { animation-duration: 1.6s, 2.0s, 1.8s; }
+.aid-copyright.is-lost     .aid-copyright__cell { filter: grayscale(1) contrast(1.3); }
+
+@media (prefers-reduced-motion: reduce) {
+  .aid-copyright__cell,
+  .aid-copyright__sweep,
+  .aid-copyright__scan { animation: none; }
+  .aid-copyright__cell { color: #f2b21c; }
+}
+
+/* ---- music HUD ------------------------------------------------------------ */
+#music-hud {
+  position: fixed;
+  left: 10px;
+  top: 10px;
+  z-index: 30;
+  background: rgba(4, 8, 20, .62);
+  border: 1px solid rgba(242, 178, 28, .35);
+  padding: 6px 8px;
+  font-size: .42rem;
+  line-height: 1.7;
+  max-width: min(46vw, 22rem);
+  pointer-events: auto;
+}
+#music-hud[hidden] { display: none; }
+
+/* The jukebox. 69 tracks of Douglas's own catalogue ship in the zip and until
+ * v2.02 exactly one of them was reachable -- the panel carried `hidden` and
+ * nothing took it off. J opens it. */
+.mh-head { justify-content: space-between; border-bottom: 1px solid rgba(242,178,28,.25); margin-bottom: 4px; padding-bottom: 3px; }
+.mh-head strong { color: #f2b21c; letter-spacing: .08em; }
+.mh-hint { color: #6f6f68; font-size: .34rem; }
+.mh-transport { gap: 8px; }
+.mh-transport button {
+  background: rgba(242,178,28,.12); color: #f2b21c;
+  border: 1px solid rgba(242,178,28,.45);
+  font: inherit; padding: 1px 7px; cursor: pointer;
+}
+.mh-transport button:hover { background: rgba(242,178,28,.28); }
+#music-pos { color: #7a7a72; margin-left: auto; }
+#music-pick {
+  width: 100%; margin-top: 3px;
+  background: rgba(4,8,20,.85); color: #cfcfc6;
+  border: 1px solid rgba(242,178,28,.30);
+  font: inherit; font-size: .36rem; padding: 2px;
+  outline: none;
+}
+#music-pick option { padding: 1px 3px; }
+#music-pick option:checked { background: rgba(242,178,28,.30); color: #fff; }
+.mh-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+#track-title { color: #f2b21c; }
+#music-album { color: #7a7a72; }
+.mh-links a, .mh-links button {
+  color: #4de0e0;
+  background: none;
+  border: 1px solid rgba(77, 224, 224, .4);
+  padding: 1px 4px;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.mh-links a:hover, .mh-links button:hover { color: #fff; border-color: #fff; }
+.mh-sliders label { display: inline-flex; gap: 4px; align-items: center; color: #7a7a72; }
+.mh-sliders input { width: 68px; }
+
+/* ---- THE LYRICS PANE (v6.73) ---------------------------------------------
+ * Sits inside the music HUD as one more row rather than floating over the
+ * road, so it inherits the panel's placement and cannot cover the drive.
+ * Capped height + its own scroll: a long sheet must never grow the HUD off
+ * the screen. `hidden` is respected explicitly because the pane is a flex
+ * row and would otherwise still lay out. */
+.mh-lyrics { display: block; border-top: 1px solid #4a4a44; padding-top: 4px; }
+.mh-lyrics[hidden] { display: none; }
+.ly-head {
+  display: flex; align-items: baseline; gap: 6px;
+  color: #d8c58a; margin-bottom: 3px;
+}
+.ly-head strong { color: #f0e3b0; }
+#lyrics-worked { color: #7a7a72; font-size: .82em; }
+#lyrics-close {
+  margin-left: auto; background: none; color: #7a7a72;
+  border: 1px solid #4a4a44; cursor: pointer; font: inherit; padding: 0 4px;
+}
+#lyrics-close:hover { color: #fff; border-color: #fff; }
+#lyrics-body {
+  margin: 0; max-height: 34vh; overflow-y: auto; overflow-x: hidden;
+  white-space: pre-wrap; overflow-wrap: anywhere;
+  color: #cfcfc4; font: inherit; line-height: 1.45;
+}
+.ly-foot { color: #6a6a62; font-size: .78em; margin-top: 3px; }
+
+@media (max-width: 640px) {
+  #music-hud { font-size: .36rem; max-width: 60vw; }
+}
+
+
+/* --- the understated in-gameplay music control --------------------------
+ * Three things only, right side, deliberately quiet. The HUD is already
+ * carrying a Pole Position score strip, a tachometer, a patient monitor and a
+ * destination readout; this must not compete with any of it. */
+/* PLACEMENT IS MEASURED, NOT EYEBALLED. harness_text.mjs draws the real
+ * gameplay HUD, takes a box round every string, and tests these rectangles
+ * against them -- the first attempt put both of these straight through the
+ * tachometer and the GEAR readout.
+ *
+ * Default top:250 clears TIME/BEST when no route map is drawn. While the
+ * OutRun mission diagram is up, ui.js sets style.top each frame to sit just
+ * BELOW the diagram box (bottom of the bottom-most segment/footer), so the
+ * shuffle + volume row no longer overlaps mid-diagram on multi-leg missions. */
+#music-mini {
+  position: fixed; right: 12px; top: 250px; z-index: 28;
+  display: flex; align-items: center; gap: 10px;
+  max-width: calc(100vw - 24px);
+  /* Was opacity .34 (near-invisible). Brighten hard so the row reads at a glance. */
+  opacity: .92; transition: opacity .25s ease;
+  pointer-events: auto;
+}
+#music-mini:hover { opacity: 1; }
+#music-mini[hidden] { display: none; }
+#mini-shuffle {
+  background: rgba(4,8,20,.82); color: #ffd24a;
+  border: 1px solid rgba(255,210,74,.95);
+  font: inherit; font-size: 1rem; line-height: 1;  /* was .5rem — 2× */
+  padding: 5px 12px; cursor: pointer; border-radius: 2px;
+  text-shadow: 0 0 6px rgba(255,210,74,.55);
+  box-shadow: 0 0 8px rgba(242,178,28,.35);
+}
+#mini-shuffle:hover { background: rgba(242,178,28,.45); color: #fff; }
+#music-mini input[type=range] {
+  width: 88px; height: 6px; accent-color: #ffd24a; cursor: pointer;
+  filter: brightness(1.25) saturate(1.15);
+}
+/* Labels: 2× type, full amber — SHUFFLE / MUSIC VOL / SFX */
+#music-mini label { display: flex; align-items: center; gap: 6px; }
+#music-mini .mini-lab {
+  font-size: .68rem; letter-spacing: .06em; line-height: 1;  /* was .34rem — 2× */
+  color: #ffd24a; white-space: nowrap; user-select: none;
+  text-shadow: 0 0 5px rgba(255,210,74,.45);
+  font-weight: 700;
+}
+#mini-shuffle-lab { cursor: pointer; }
+
+/* --- HOVER-THE-SHUFFLE NOW-PLAYING (v6.75) --------------------------------
+ * Douglas: hovering the shuffle -- without clicking -- re-displays the full
+ * music display (title, release numeral, album, URL buttons, bobbling 8th
+ * notes either side), on "the row below the volume sliders", at "the same
+ * understated dot-pitch and color as the rest of the system but an
+ * interestingly different color than the sliders and the button".
+ *
+ * Pitch is held at the mini row's own .68rem so it is unmistakably the same
+ * system. The COLOUR is the game's other established voice -- the HUD cyan
+ * that DEST / TIME / BEST already speak in -- so it reads as a second line
+ * of the same instrument rather than a new widget. Amber stays the control
+ * colour; cyan is the readout colour.
+ *
+ * The readout is anchored below the controls, outside their intrinsic sizing.
+ * An in-flow display:none/flex child changed the right-anchored row's width,
+ * moving the hovered button and repeatedly opening/closing its own trigger. */
+#music-mini { flex-wrap: wrap; }
+#mini-nowplaying {
+  position: absolute; top: 100%; right: 0;
+  width: max-content; max-width: calc(100vw - 24px); box-sizing: border-box;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px;
+  visibility: hidden; pointer-events: none;
+  font-size: .68rem; letter-spacing: .06em; line-height: 1;
+  color: #6fd7c8; white-space: normal; overflow-wrap: anywhere;
+  text-shadow: 0 0 5px rgba(111,215,200,.40);
+  /* Padding belongs to the hit area: no dead gap en route to the links. */
+  user-select: none; padding-top: 10px;
+}
+/* Revealed from the button OR its label -- both precede it, so `~` reaches.
+ * Kept open while the pointer is on the panel itself, or the URL buttons
+ * would vanish before they could be clicked. */
+#mini-shuffle:hover ~ #mini-nowplaying,
+#mini-shuffle-lab:hover ~ #mini-nowplaying,
+#music-mini:focus-within #mini-nowplaying,
+#mini-nowplaying:focus-within,
+#mini-nowplaying:hover { visibility: visible; pointer-events: auto; }
+/* ALWAYS ON WHILE DRIVING (2026-09-17). Douglas: "the name of the music being
+ * played right below the music shuffle controls, the next row down in
+ * text-height ... with those bobbing up and down 8th notes ... and restore
+ * the streaming service URL buttons ... while we're driving the ambulance".
+ * The hover reveal above stays for the epilogue/attract cases; while the
+ * mini row is up (it only exists in PLAYING/JUNCTION) the readout is simply
+ * shown. It sits in the absolute slot below the sliders, right-aligned, so
+ * it can never share pixels with the range controls; ui.js reserves its
+ * height when it keeps the row above the tachometer band. */
+#music-mini:not([hidden]) #mini-nowplaying { visibility: visible; pointer-events: auto; }
+#mnp-title { font-weight: 700; color: #8ff0e0; }
+#mnp-album { color: #4fa89c; }
+.mnp-links { display: inline-flex; gap: 5px; }
+.mnp-links a {
+  color: #6fd7c8; text-decoration: none; cursor: pointer;
+  border: 1px solid rgba(111,215,200,.55); border-radius: 2px;
+  padding: 0 3px; font-size: .60rem;
+}
+.mnp-links a:hover { color: #fff; border-color: #fff; }
+/* the bobbling 8th notes, a beat out of phase with each other */
+.eighth-note {
+  display: inline-block; color: #6fd7c8;
+  animation: mnpBob 1.05s ease-in-out infinite;
+}
+#mini-nowplaying .eighth-note:last-child { animation-delay: .52s; }
+@keyframes mnpBob {
+  0%, 100% { transform: translateY(1px)  rotate(-6deg); }
+  50%      { transform: translateY(-3px) rotate(6deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eighth-note { animation: none; }
+}
+
+/* --- the post-shuffle toast --------------------------------------------
+ * Appears when the track changes, holds a few seconds, fades. Carries the
+ * streaming links so the catalogue is reachable without opening the jukebox. */
+/* And the toast goes bottom-CENTRE-LEFT: clear of the patient monitor, which
+ * owns x 12-220, and clear of the tachometer, which owns x 784 rightward. */
+#music-toast {
+  position: fixed; left: 246px; bottom: 22px; z-index: 29;
+  background: rgba(4,8,20,.72);
+  border-left: 2px solid #f2b21c;
+  padding: 5px 9px; font-size: .38rem; line-height: 1.7;
+  max-width: min(46vw, 20rem);
+  opacity: 0; transition: opacity .4s ease;
+  pointer-events: auto;
+}
+#music-toast.show { opacity: 1; }
+#music-toast[hidden] { display: none; }
+#toast-title { color: #f2b21c; }
+#toast-album { color: #7a7a72; margin-left: 6px; }
+.mt-links { margin-left: 8px; }
+.mt-links a {
+  color: #4de0e0; text-decoration: none; margin-left: 5px;
+  border-bottom: 1px solid rgba(77,224,224,.4);
+}
+.mt-links a:hover { color: #fff; }

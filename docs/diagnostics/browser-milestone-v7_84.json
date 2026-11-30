@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "root": "D:\\DPS Phaser Projects\\SPEED Micro Jam 62 2026-07-31\\live",
+  "errors": [],
+  "nanGeometry": 0,
+  "stateNaN": "",
+  "finalState": {
+    "phase": "PLAYING",
+    "mission": "hannegan_high_sumas",
+    "stage": "hannegan_rd",
+    "distance": 8448.559574985502
+  },
+  "musicHover": [
+    {
+      "width": 1280,
+      "before": {
+        "x": 878.796875,
+        "y": 424,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 12,
+      "maxMovement": 0,
+      "onScreen": true
+    },
+    {
+      "width": 840,
+      "before": {
+        "x": 438.796875,
+        "y": 339,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 12,
+      "maxMovement": 0,
+      "onScreen": true
+    },
+    {
+      "width": 600,
+      "before": {
+        "x": 198.796875,
+        "y": 274,
+        "w": 34.796875,
+        "h": 28
+      },
+      "samples": 12,
+      "visible": 12,
+      "maxMovement": 0,
+      "onScreen": true
+    }
+  ],
+  "roundaboutView": null,
+  "routeIntent": [
+    {
+      "stayCases": 2,
+      "handoffMetres": 40000,
+      "careDest": "HARBORVIEW MEDICAL CENTER"
+    },
+    {
+      "circle": "baker_stjoe",
+      "goal": 54658.05190973291,
+      "exit": 54618.05190973291,
+      "remainingM": 40
+    }
+  ],
+  "checks": {
+    "intent": true,
+    "roundaboutView": false,
+    "music": true,
+    "choices": true,
+    "network": false,
+    "ramps": false,
+    "rampSelection": "all",
+    "rampDriver": "lane-hold + curvature-safe braking (0.30 g)",
+    "itinerary": true,
+    "tally": true,
+    "junctions": false,
+    "drivingSeconds": 3
+  },
+  "skytrain": null,
+  "kernelVersion": 784
+}

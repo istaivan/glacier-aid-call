@@ -1,0 +1,20 @@
+pull in all the imagery and all the text up to GROK17...txt and GROK17-xx.jpg and get Harborview run fully fleshed, then the SR-9/SR-20 kind of missing stuff done, then Silver Lake
+  Road/Approaches to Canada, then the entire Canada stuff implemented. issues a) in playtesting the user doesnt understand why the score un upper left corner is zero until their entire
+  mission is over it should increment by 10's per the speed as the player progresses just like pole position b) when driving up to pick up the patient in a mission starting at MP 33 going
+  up to the ski lodge, the patient should not be in the ambulance yet, therefore its condition shouldnt be in the HUD and its loss-condition shouldnt be an issue until they pick up the
+  patient. c) on this particular playtest where this was happening the road signage was inverted in lettering because it was showing the back sides, we would want to flip them around so
+  their proper readable surfaces would appear to be the same way, or rather the best solution is like in real life all signage should have its double-sidedness exactly like Washington
+  State road signs for-real. d) on this particular playtest, in addition to the backwardsness of the road signs, critically the player's input with left and right arrows was inverted
+  (left arrow deflected the ambulance right-ward) so please fix that inversion in these cases.  Add to the extra bling / extra credit of the deferred features that when the player is
+  entering their initials or is done entering their initials after a mission that ends in a helicopter transfer, we should have some cool scenes where the helicopter continues on its way
+  and we can see it realistically flying over the 3D scenery to its destination at high speed (presumably usually to Harborview or to the next facility whichever it is, like VHG in
+  Vancouver BC or something).  Also add to deferred features the need for extra missions that end at United General Hospital between Sedro-Wooley westbound to Burlington on SR 20.  We
+  also for extra fun want a mission where a patient needs to be transferred from Point Roberts which is technically United States territory, northeast through Tsawassen thru Richmond up
+  to the VGH facility in Vancouver BC. those will be deferred to later but they should be firmly added to the Game's overall far-vision roadmap as ultimate goals.  And probably also Point
+  Roberts to St. Joe's in Bellingham too (which entails going through Peace Arch southbound down I-5).  Further crazy things would be Air-only transfers from Victoria BC to VGH and maybe
+  something fancy involving the San Juan Islands. add those and find out how they would integrate realistically by scraping the stale internet data to form the concepts.  Air transfer
+  from Victoria to Harborview would equally be funny.  So these last are kind of all Helicopter rides.  Also purely Canadian-only skiing accidents on Whistler that have to ambulance south
+  to Vancouver. throw that in eventual goals too.  Immediately, enhance the curved and angled surfaces insofar as they create increased realism, on the 3D models of all vehicles
+  including the player's and all the buildings and other entities, by a factor of 8:1.  In upgrading the game now that most of the asset data and theme are in, go with stable releases so
+  that the core of the game is always playable and submittable as a release, as the jam deadline nears.  Carefully bring the harborview missions on line then canada and united general
+  hospital missions to Sedro Woolley.  Then point roberts and the helicopter missions and then the wild stuff with Victoria and San Juans and Whistler. Put a splash screen in there at the end of the splash screen sequence in the credits DEDICATED TO THE BRAVE MEN AND WOMEN OF THE EMS/FIRE/POLICE/RESCUE SERVICES OF WASHINGTON STATE AND BRITISH COLUMBIA"

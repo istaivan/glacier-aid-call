@@ -1,0 +1,363 @@
+{
+ "game": "glacier-aid-call",
+ "at": "2026-09-19 18:47",
+ "model": "claude-sonnet-5",
+ "cap_usd": 5.0,
+ "slices": [
+  {
+   "id": "decide:deer.pickFrom",
+   "kind": "decide",
+   "file": "live/js/deer.js",
+   "fn": "pickFrom",
+   "line": 499,
+   "excerpt": "  function pickFrom(pool, r) {\n    var total = 0, i;\n    if (!pool || !pool.length) return KINDS[0];\n    for (i = 0; i < pool.length; i++) total += pool[i].share;\n    if (total <= 0) return KINDS[0];\n    var x = r * total;\n    for (i = 0; i < pool.length; i++) {\n      x -= pool[i].share;\n      if (x <= 0) return kindById(pool[i].id);\n    }\n    return kindById(pool[pool.length - 1].id);\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 461,
+   "max_tokens": 400,
+   "worst_usd": 0.012305,
+   "score": 3.55,
+   "notes": [
+    "3 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.planCareTransfer",
+   "kind": "decide",
+   "file": "live/js/game.js",
+   "fn": "planCareTransfer",
+   "line": 11718,
+   "excerpt": "  function planCareTransfer() {\n    var route = G._careTransfer, t = G.track;\n    if (!route || !t) return false;\n    route.track = t;\n    route.exit = careRouteExit(G.stage.id, t, G.distance, G.careDest);\n    if (!route.exit) {\n      say('DISPATCH: CONNECTING ROUTE UNAVAILABLE - HOLD POSITION', 4);\n      return false;\n    }\n    G.goal = route.exit.metres;\n    G.legLength = Math.abs(G.goal - G.distance);\n    G.roaming = false;\n    G.time = Math.max(G.time || 0, secondsFor(G.legLength, G.difficulty, missionTimeMul(G.mission)));\n    G.needReverse = (G.goal - G.distance) * G.dir < -30 ||\n      !!(route.exit.approachDir && route.exit.approachDir !== G.dir);\n    if (G.needReverse && !G.turn) armTurnaround('CARE CONNECTION');\n    armCheckpoints();\n    return true;\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 588,
+   "max_tokens": 400,
+   "worst_usd": 0.01294,
+   "score": 3.55,
+   "notes": [
+    "3 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.planChoiceTransfer",
+   "kind": "decide",
+   "file": "live/js/game.js",
+   "fn": "planChoiceTransfer",
+   "line": 11772,
+   "excerpt": "\n  function planChoiceTransfer() {\n    var route = G._choiceTransfer, t = G.track;\n    if (!route || !t) return false;\n    var hosts = {}; hosts[route.target] = 1;\n    route.track = t;\n    route.exit = physicalRouteExit(G.stage.id, t, G.distance, hosts);\n    if (!route.exit) return false;\n    G.goal = route.exit.metres;\n    G.legLength = Math.abs(G.goal - G.distance);\n    G.time = Math.max(G.time || 0, secondsFor(G.legLength, G.difficulty));\n    G.needReverse = (G.goal - G.distance) * G.dir < -30 ||\n      !!(route.exit.approachDir && route.exit.approachDir !== G.dir);\n    if (G.needReverse && !G.turn) armTurnaround('CONNECTING ROAD');\n    armCheckpoints();\n    return true;\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 560,
+   "max_tokens": 400,
+   "worst_usd": 0.0128,
+   "score": 3.55,
+   "notes": [
+    "3 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.planMissionTransfer",
+   "kind": "decide",
+   "file": "live/js/game.js",
+   "fn": "planMissionTransfer",
+   "line": 11654,
+   "excerpt": "\n  function planMissionTransfer() {\n    var route = G._legTransfer, L = G._pendingLeg, t = G.track;\n    if (!route || !L || !t || route.mission !== G.mission || route.legIndex !== G.legIndex) return false;\n    route.track = t;\n    route.exit = stageRouteExit(G.stage.id, t, G.distance, route.target);\n    G.startDistance = G.distance;\n    G.roaming = false;\n    if (!route.exit) {\n      say('DISPATCH: ROUTE UNAVAILABLE - HOLD POSITION', 4);\n      return false;\n    }\n    G.goal = route.exit.metres;\n    G.legLength = Math.abs(G.goal - G.distance);\n    G.time = Math.max(G.time || 0, secondsFor(G.legLength, G.difficulty, missionTimeMul(G.mission)));\n    G.needReverse = (G.goal - G.distance) * G.dir < -30 ||\n      !!(route.exit.approachDir && route.exit.approachDir !== G.dir);\n    if (G.needReverse && !G.turn) armTurnaround('NEXT LEG');\n    armCheckpoints();\n    return true;\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 626,
+   "max_tokens": 400,
+   "worst_usd": 0.01313,
+   "score": 3.55,
+   "notes": [
+    "3 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:ui.drawDispatch",
+   "kind": "speak",
+   "file": "live/js/ui.js",
+   "fn": "drawDispatch",
+   "line": 3259,
+   "excerpt": "\n  function drawDispatch(G, t) {\n    var scale = panel('DISPATCH', G.era.label + '  \u00b7  ' +\n                      global.AidGame.seasonName(G.month));\n    var call = G.call || {};\n    var M = G.mission;\n    var stg = G.stage;\n    var baker = !!(call.bakerScene || (global.AidGame.isBakerSceneMission &&\n                  global.AidGame.isBakerSceneMission(M)));\n    /* Same ticket quality every corridor: agency, unit, route, severity,\n     * kind, road condition, destination. Baker still owns the ski-area MP. */\n    var agency = call.agency || 'WHATCOM COUNTY FIRE DISTRICT 14';\n    var unit = call.unit || 'GLACIER FIRE & RESCUE';\n    var route = call.route || ((stg && stg.name) || (M && M.stage) || 'ROUTE');\n    var destLine = (M && M.kind === 'RESPONSE' ? 'RESPOND TO ' : 'TRANSPORT TO ') +\n      ((M && (M.returnDest && M.kind === 'RESPONSE' ? 'THE SCENE' : M.dest)) ||\n       (stg && stg.dest) || '-');\n    var lines;\n    if (baker) {\n      lines = [\n        agency, unit, '',\n        'AID CALL  ' + (call.severity || ''),\n        'SR-542  MILEPOST ' + (call.mp != null ? call.mp.toFixed(1) : '\u2014'),\n        call.kind || '',\n        '',\n        call.snow ? 'ROADWAY: SNOW AND ICE' : 'ROADWAY: BARE AND WET',\n        'SURFACE GRIP ' + ((call.grip || 0) * 100).toFixed(0) + '%',\n        '',\n        destLine\n      ];\n    } else {\n      lines = [\n        agency, unit, '',\n        'AID CALL  ' +\n  \u2026",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 787,
+   "max_tokens": 400,
+   "worst_usd": 0.013935,
+   "score": 3.25,
+   "notes": [
+    "5 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:poles.designName",
+   "kind": "decide",
+   "file": "live/js/poles.js",
+   "fn": "designName",
+   "line": 1716,
+   "excerpt": "\n  function designName(i) {\n    return ['crossarm_pin_4', 'crossarm_pin_4_tall', 'crossarm_pin_4_double',\n            'crossarm_post_low', 'crossarm_susp_v', 'armless_retrofit',\n            'davit_vertical', 'davit_wide_avian', 'composite_vertical',\n            'crossarm_pin_E'][i] || '?';\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 427,
+   "max_tokens": 400,
+   "worst_usd": 0.012135,
+   "score": 3.0,
+   "notes": [
+    "0 branches",
+    "1 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:ui.drawDispatchTree",
+   "kind": "speak",
+   "file": "live/js/ui.js",
+   "fn": "drawDispatchTree",
+   "line": 1404,
+   "excerpt": "  function drawDispatchTree(G, scale) {\n    var M = G.mission;\n    if (!M) {\n      _dispatchTreeLayout = null;\n      positionMusicMini();\n      return;\n    }\n    if (G.phase === 'FLIGHT') {\n      _dispatchTreeLayout = null;\n      positionMusicMini();\n      return;\n    }\n\n    var plan = diagramLegs(G);\n    var legs = plan.legs;\n    var cur = plan.cur;\n    if (!legs || !legs.length) {\n      _dispatchTreeLayout = null;\n      positionMusicMini();\n      return;\n    }\n    var n = legs.length;\n    /* hospital terminal \u2014 planned care, never \"THE SCENE\" */\n    var hospital = plannedCareName(G, M);\n    var nNodes = n + 1;   /* shown legs + hospital terminal */\n\n    var slabH = 20 * scale;\n    var titleH = 32 * scale;\n    var footH = 10 * scale;\n    var boxW = Math.min(236 * scale, W * 0.30);\n    var boxH = titleH + footH + nNodes * (slabH + 9 * scale) + 16 * scale;\n    /* keep on screen above tach */\n    var maxH = H - 150 * scale;\n    if (boxH > maxH) {\n      slabH = Math.max(14 * scale, (maxH - titleH - footH - 16 * scale) / nNodes - 9 * scale);\n      boxH = titleH + footH + nNodes * (slabH + 9 * scale) + 16 * scale;\n    }\n    var bx = W - boxW - 10 * scale;\n    var by = Math.max(68 * scale, Math.min(H * 0.14, H - boxH - 120 * scale));\n\n    X.fillStyle = 'rgba(0,0,0,0.82)';\n    X.fillRect(bx, by, boxW, boxH);\n    X.strokeStyle = AMBER;\n    X.lineWidth = Math.max(2, 2 * scale);\n    X.st\n  \u2026",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 789,
+   "max_tokens": 400,
+   "worst_usd": 0.013945,
+   "score": 2.9,
+   "notes": [
+    "4 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:ui.initialDispatchPlan",
+   "kind": "speak",
+   "file": "live/js/ui.js",
+   "fn": "initialDispatchPlan",
+   "line": 1156,
+   "excerpt": "  function initialDispatchPlan(all, M, G) {\n    if ((!all || !all.length) && M && (M.kind === 'RESPONSE' || M.toScene)) {\n      return [syntheticEmptyLeg(M, G)];\n    }\n    if (!all || !all.length) return [];\n    var split = careSplitIndex(all);\n    /* hard cap: exactly one empty pre-scene leg, never a multi-leg empty tour */\n    var prefix = split > 0 ? [all[0]] : [];\n    var care = all.slice(split);\n    var mode = initialCareMode(M);\n    var careLin = singularCarePlan(care, mode);\n    if (!careLin.length && !prefix.length && all.length) {\n      careLin = singularCarePlan(all, mode);\n    }\n    return prefix.concat(careLin);\n  }",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 534,
+   "max_tokens": 400,
+   "worst_usd": 0.01267,
+   "score": 2.9,
+   "notes": [
+    "4 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "advise:bridges.guideStones",
+   "kind": "advise",
+   "file": "live/js/bridges.js",
+   "fn": "guideStones",
+   "line": 1101,
+   "excerpt": "\n  function guideStones(B, at, b0, b1, stepM, opts) {\n    opts = opts || {};\n    /* Jepperson: ~18 ft nominal, deliberately non-uniform */\n    var nom = opts.spacingM || BOLLARD_SPACING_M;\n    var approachM = opts.approachM != null ? opts.approachM : 80.0;\n    var s0 = b0 * stepM;\n    var s1 = b1 * stepM;\n    /* outside the shoulder \u2014 frames the carriageway through the park */\n    var half = HALF + 0.55;\n\n    function placeLine(run0, run1) {\n      var stations = [];\n      var m = run0;\n      var i = 0;\n      while (m <= run1 + 0.05) {\n        /* non-uniform spacing \u00b112% (features 6 & 10) */\n        var jitter = 1.0 + (((i * 17 + 3) % 7) - 3) * 0.04;\n        stations.push(m);\n        m += nom * jitter;\n        i++;\n      }\n      if (stations[stations.length - 1] < run1 - 0.5) stations.push(run1);\n\n      for (var side = -1; side <= 1; side += 2) {\n        var lat = side * half;\n        for (var bi = 0; bi < stations.length; bi++) {\n          var st = stations[bi] / stepM;\n          cccStoneBollard(B, at, st, lat, bi * 13 + (side + 1) * 7);\n          /* intermediate pipe post halfway to next bollard */\n          if (bi < stations.length - 1) {\n            var midM = 0.5 * (stations[bi] + stations[bi + 1]);\n            interPipePost(B, at, midM / stepM, lat);\n            /* log rail: discontinuous at bollard centers (feature 7) \u2014\n             * span from just past this bollard to j\n  \u2026",
+   "why": "the code already tells the player something; Jev could tell them the right thing",
+   "ask": "Given this player's state and these candidate lines, which single line helps most right now, or write a better one under 140 characters?",
+   "shape": "{\"line\": \"<\u2264140 chars>\", \"picked\": \"<candidate id or new>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 822,
+   "max_tokens": 400,
+   "worst_usd": 0.01411,
+   "score": 2.85,
+   "notes": [
+    "3 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:hazmat.pickCargo",
+   "kind": "decide",
+   "file": "live/js/hazmat.js",
+   "fn": "pickCargo",
+   "line": 123,
+   "excerpt": "  function pickCargo(seed) {\n    var s = (seed >>> 0) || 1;\n    s = (s ^ 0x9E3779B9) >>> 0;\n    s = Math.imul(s ^ (s >>> 16), 0x85ebca6b) >>> 0;\n    s = Math.imul(s ^ (s >>> 13), 0xc2b2ae35) >>> 0;\n    s = (s ^ (s >>> 16)) >>> 0;\n    var r = (s >>> 8) / 16777216 * TOTAL_W;\n    var acc = 0;\n    for (var i = 0; i < MATERIALS.length; i++) {\n      acc += MATERIALS[i].weight;\n      if (r <= acc) return MATERIALS[i];\n    }\n    return MATERIALS[0];\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 480,
+   "max_tokens": 400,
+   "worst_usd": 0.0124,
+   "score": 2.85,
+   "notes": [
+    "1 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "advise:hazmat.tipInk",
+   "kind": "advise",
+   "file": "live/js/hazmat.js",
+   "fn": "tipInk",
+   "line": 55,
+   "excerpt": "\n  function tipInk(cls) {\n    if (cls === '8') return '#FFFFFF';\n    if (cls === '2.2' || cls === '2.1' || cls === '3' ||\n        cls.indexOf('1.') === 0 || cls === '1.1' || cls === '1.4' ||\n        cls === '1.5') return '#FFFFFF';\n    return '#111111';\n  }",
+   "why": "the code already tells the player something; Jev could tell them the right thing",
+   "ask": "Given this player's state and these candidate lines, which single line helps most right now, or write a better one under 140 characters?",
+   "shape": "{\"line\": \"<\u2264140 chars>\", \"picked\": \"<candidate id or new>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 430,
+   "max_tokens": 400,
+   "worst_usd": 0.01215,
+   "score": 2.5,
+   "notes": [
+    "2 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "tune:cars.eraCarves",
+   "kind": "tune",
+   "file": "live/js/cars.js",
+   "fn": "eraCarves",
+   "line": 2257,
+   "excerpt": "  function eraCarves(decade, extra) {\n    var E = bodyEra(decade);\n    var list = [];\n    function add(fn) { if (fn) list.push(fn); }\n    add(tumblehome(E.tumble));\n    add(crownTop(E.crown));\n    add(cokeBottle(E.coke));\n    add(wedgeLine(E.wedge));\n    add(chamferCorners(E.chamfer));\n    add(aeroPlan(E.aero));\n    add(shoulderCrease(E.crease));\n    add(pontoonWaist(E.fender));\n    /* fast was in BODY_ERA forever but never applied \u2014 modern rooflines\n     * were staying square because of that miss */\n    add(fastback(E.fast));\n    if (extra) for (var i = 0; i < extra.length; i++) add(extra[i]);\n    return anyOf(list);\n  }",
+   "why": "a number the designer set by hand could be set by the situation",
+   "ask": "Given these readings, propose one value within the stated bounds and the single reason.",
+   "shape": "{\"value\": 0, \"bounds\": [0, 0], \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 531,
+   "max_tokens": 400,
+   "worst_usd": 0.012655,
+   "score": 2.2,
+   "notes": [
+    "2 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "tune:kernel.eraClamp",
+   "kind": "tune",
+   "file": "live/js/kernel.js",
+   "fn": "eraClamp",
+   "line": 28,
+   "excerpt": "  function eraClamp(e) { return e < 0 ? 0 : (e > 7 ? 7 : e | 0); }",
+   "why": "a number the designer set by hand could be set by the situation",
+   "ask": "Given these readings, propose one value within the stated bounds and the single reason.",
+   "shape": "{\"value\": 0, \"bounds\": [0, 0], \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 339,
+   "max_tokens": 400,
+   "worst_usd": 0.011695,
+   "score": 2.2,
+   "notes": [
+    "2 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:game.dispatchSympathy",
+   "kind": "speak",
+   "file": "live/js/game.js",
+   "fn": "dispatchSympathy",
+   "line": 6696,
+   "excerpt": "  function dispatchSympathy() {\n    if (!isHorrorRun()) return 0;\n    var slip = 0;\n    try { slip = horrorSlipFactor(); } catch (e) { slip = 0; }\n    /* base sympathy on any horror call; more when ice/flood/snow is fighting you */\n    return Math.min(1, 0.58 + Math.min(0.42, slip * 0.55));\n  }",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 418,
+   "max_tokens": 400,
+   "worst_usd": 0.01209,
+   "score": 1.85,
+   "notes": [
+    "1 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "advise:poles.braceTip",
+   "kind": "advise",
+   "file": "live/js/poles.js",
+   "fn": "braceTip",
+   "line": 280,
+   "excerpt": "  function braceTip(width, y, braceSide, rise) {\n    var half = width / 2;\n    var len = Math.sqrt(half * half + rise * rise) || 1;\n    var ux = -braceSide * half / len, uy = rise / len;   // foot -> tip\n    var total = len + BRACE_OVER;\n    return {\n      x: braceSide * half + ux * total,\n      y: y + uy * total,\n      len: total\n    };\n  }",
+   "why": "the code already tells the player something; Jev could tell them the right thing",
+   "ask": "Given this player's state and these candidate lines, which single line helps most right now, or write a better one under 140 characters?",
+   "shape": "{\"line\": \"<\u2264140 chars>\", \"picked\": \"<candidate id or new>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 466,
+   "max_tokens": 400,
+   "worst_usd": 0.01233,
+   "score": 1.8,
+   "notes": [
+    "0 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "tune:track.scaleFor",
+   "kind": "tune",
+   "file": "live/js/track.js",
+   "fn": "scaleFor",
+   "line": 1312,
+   "excerpt": "\n  function scaleFor(id) {\n    return MP_SCALE[id] ||\n           { start: 0, dir: 1, unit: 'mi', conf: 'along' };\n  }",
+   "why": "a number the designer set by hand could be set by the situation",
+   "ask": "Given these readings, propose one value within the stated bounds and the single reason.",
+   "shape": "{\"value\": 0, \"bounds\": [0, 0], \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 356,
+   "max_tokens": 400,
+   "worst_usd": 0.01178,
+   "score": 1.5,
+   "notes": [
+    "0 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  }
+ ],
+ "roadmap_hits": [
+  {
+   "line": 13521,
+   "text": "30% workflow innovation: move validation to bounded journey commands and one shared registry of physical nodes, so many mission/difficulty/dispatch combinations reuse the same transition evidence. The"
+  },
+  {
+   "line": 13541,
+   "text": "Desktop gate now PASSED: actual unpacked and portable v7.31.0 executables both exited0, loaded WASM731, drove in PLAYING, saved native scores, retained renderer isolation and captured zero errors. Rep"
+  },
+  {
+   "line": 13727,
+   "text": "Status: SOON. Pure roadmap; no code, asset or mission exists for this yet. Douglas: \"roadmap a fictional Mach Rider shooting battle between U.S. border patrol people and bandits on Hannegan Pass Road "
+  },
+  {
+   "line": 13729,
+   "text": "WHERE IT LIVES. Only in missions flagged skull-and-crossbones (the highest difficulty tier), only on hannegan_rd (and, later, church_mtn_rd as a spur), and weighted toward bad weather: blizzard, freez"
+  },
+  {
+   "line": 13773,
+   "text": "- FAKED CITY DEPTH. Douglas: when the rig comes off the freeway into Seattle or Vancouver, \"hints of the nearby stuff that at least goes a quarter or a half mile of faking the actual city\" -- streets "
+  },
+  {
+   "line": 13840,
+   "text": "Next: the 100% push, in value order: folded-terrain shared world surface (Astra's _out/world_surface_candidate.js; SR-542 WB MP 55-49 is the test); Oak Street Bridge deck + water on fraser/lynden and "
+  },
+  {
+   "line": 13875,
+   "text": "5. HANNEGAN RUN -- IN SOURCE. live/js/combat.js (sim, road frame), live/js/warkit.js (40 original bandit designs + 2 patrol, palette per decade), renderer `drawCombat` (pooled groups, muzzle / sparks "
+  }
+ ],
+ "learnings": [
+  "16 candidate places across 41 files: advise 3, decide 6, speak 4, tune 3",
+  "worst case per question at claude-sonnet-5: $0.0117\u2013$0.0141; a $5 sweep buys 354+ questions of the dearest shape",
+  "the ROADMAP names 7 deferred decision/advice promises \u2014 read them before the code; a promised advisor is a better slice than a found rng"
+ ]
+}

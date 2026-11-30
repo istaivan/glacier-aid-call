@@ -1,0 +1,36 @@
+MISSION DUMP  2026-08-07T20:09:51.856Z
+requested: mission=2  stage=baker_stjoe  era=5  seed=20260806
+
+-- IDENTITY (the mismatch that hides) --
+  mission.id                     air_glacier_harborview
+  mission.stage DECLARED         baker_stjoe
+  track LOADED                   baker_stjoe
+  STAGE MATCH                    ok
+
+-- GEOMETRY --
+  dir                            1
+  distance                       20587
+  startDistance                  20584
+  goal                           37836
+  milepost now                   44.00
+  milepost at goal               33.28
+  track length m                 92441
+
+-- DESTINATION --
+  careDest                       GLACIER L.Z.
+  mission.dest                   HARBORVIEW MEDICAL CENTER
+  campus resolves to             37836 (MP 33.28)
+  needReverse                    false
+  next checkpoint                NOOKSACK FALLS
+
+-- AFTER 5s OF THROTTLE --
+  distance                       20596
+  milepost                       43.99
+  distance moved                 9 m
+  milepost moved                 -0.01 (counting down)
+
+-- CONSOLE (0 line(s)) --
+  (clean)
+
+-- NaN --
+  0 NaN geometry report(s)

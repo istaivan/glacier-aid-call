@@ -1,0 +1,2 @@
+(node:8580) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(Use `Glacier Aid Call --trace-deprecation ...` to show where the warning was created)

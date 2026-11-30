@@ -1,0 +1,44 @@
+GROK-10 here STARTS THE CANADA STUFF
+Tenth supplemental text (equal size) – Hypothetical ground ambulance north from Exit 255 I-5 to Vancouver General Hospital (VGH), BCThis is the VIP “implausible ground transfer” leg: continuous on-rails ambulance from Exit 255 (SR 542 / Sunset Drive) north on I-5 through the Peace Arch border and onward...
+
+in so doing mention how they would normally be Airlifted instead and we'll also do that helicopter work post-jam for Canada
+
+Thought for 39s
+
+Tenth supplemental text (equal size) – Hypothetical VIP ground ambulance north from Exit 255 I-5 to Vancouver General Hospital (BC Level 1 trauma analogue)In reality a critical VIP patient originating near Glacier / Bellingham would almost always be airlifted (Airlift Northwest helicopter or fixed-wing, or coordinated BCEHS Critical Care Transport) rather than driven across the border. Ground transport is used here only for the on-rails game scenario and post-jam helicopter expansion. The logical Harborview analogue is Vancouver General Hospital (VGH) – British Columbia’s designated Adult Level 1 / quaternary provincial trauma centre (with Royal Columbian Hospital as the other Level 1). VGH ED is at the corner of Laurel Street and West 10th Avenue.Ordered route from Exit 255 northboundExit 255 northbound merge – Leave the SR 542 / Sunset Drive area, join I-5 north. Immediate urban Bellingham segment (Exits 256 Meridian / Bellis Fair, 257 Northwest, 258 Bakerview / airport). Multi-lane freeway, commercial strips, then open forested corridor.  
+Ferndale / rural Whatcom (Exits 260–270) – Slater Road, Main Street Ferndale, Portal Way, Grandview / Custer, Birch Bay-Lynden. Flat farmland, Nooksack River crossings, increasing rural character, speed 70 mph.  
+Blaine approach (Exits 274–276) – Peace Portal Drive, SR 543 (truck / Pacific Highway alternate crossing), then Exit 276 SR 548 / Peace Arch State Park. Speed drops to 35 mph; NEXUS lanes, customs plazas, and the white Peace Arch monument appear in the median.  
+Peace Arch Border Crossing – I-5 ends; continues as BC Highway 99 north. Canadian customs plaza, then short run through Surrey / Delta (King George Blvd, Hwy 91, Steveston, Bridgeport).  
+Final Vancouver approach – Hwy 99 / Oak Street Bridge or alternate into Vancouver; local arterials (Cambie, Broadway, or Oak / 12th) to VGH campus. Ambulance entrance / ED at Laurel & 10th; campus is a dense multi-building complex with clear “Emergency” signage.
+
+Approximate distance: ~55–60 miles / 1–1.5 hours under lights-and-sirens (border delay variable). Decade cues mirror earlier I-5 notes: 1950s–60s two-lane U.S. 99 remnants near Blaine; 1970s–90s full Interstate + Peace Arch plazas; 2000s–2020s NEXUS, modern canopies, LED signs, and expanded VGH towers.Ambulance / VIP realism notesBorder procedures (even for emergency vehicles) require coordination; game can simplify with a “priority clearance” sequence.  
+Progressive density: dense Bellingham → open farmland → tight Blaine plaza → Canadian suburban freeways → dense Vancouver urban.  
+Final approach is steeper grades and tighter city streets than the rural I-5 stretch.
+
+Future post-jam helicopter roadmap (Canada)After the jam, Claude can add an aerial leg: lift from St. Joseph or a Bellingham LZ, cross the border corridor, land on VGH’s helipad (or nearby), then short ground transfer into the trauma bay—mirroring the Harborview airlift plan.This block supplies Claude a clean, sequential northbound reference matching the Harborview ground-leg style while flagging the realistic airlift preference.
+
+IMAGE REFERENCES
+GROK10-01:
+what grok actually did with 10-01 was accidentally give us a northbound Samish Lake area I-5 that we can flip around and use for Harborview Missions
+notice its kind of around Exit 250 northbound a little south of Bellingham
+
+GROK10-02: as with 10-01 Grok messed up and gave what really would be useful for Harborview runs instead: this is Exit 252 around Samish Way just south of Bellingham kind of where Samish Theater used to be in the 1980's
+
+GROK10-03: here's finally a Canada relevant thing:
+Peace Arch Canadian customs plaza: Northbound vehicle queues and canopy structure at the border.  
+
+GROK10-04:Peace Arch monument and approach road: Classic white arch with U.S./Canadian flags and border traffic.  
+
+GROK10-05:
+Peace Arch close-up (“Children of a Common Mother”): Iconic landmark for the crossing sequence.  
+
+
+GROK10-06:
+Aerial of Peace Arch border complex: Overall plaza, arch, and roadway layout for voxel placement.  
+MARK 10-06 as super helpful for the whole Peace Arch border crossing transition phase
+
+GROK10-07
+Vancouver General Hospital Emergency entrance: Red “Emergency” canopy and bay for the final arrival.  
+that's sort of an inside Vancouver shot.
+
+

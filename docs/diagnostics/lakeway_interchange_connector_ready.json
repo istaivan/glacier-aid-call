@@ -1,0 +1,362 @@
+{
+  "note": "Prepared geometry only; runtime registration and driving checks are separate. No existing corridor changed.",
+  "rows": [
+    {
+      "id": "lakeway_i5_sb_exit_east",
+      "lengthM": 325.05070595463326,
+      "count": 18,
+      "maxGrade": 0.038939758251966716,
+      "minRadiusM": 10.581442743548594,
+      "adaptation": [
+        {
+          "delta": [
+            0.28391605683943055,
+            -0.08320079279798165
+          ],
+          "dz": 0.12056695127268569,
+          "host": "harborview_i5",
+          "metres": 3069.8830446684806,
+          "planarM": 0.29585587581365264
+        },
+        {
+          "delta": [
+            -0.013139345974177985,
+            -0.2426020660351469
+          ],
+          "dz": 0,
+          "host": "chuckanut_sr11",
+          "metres": 37919.55864293971,
+          "planarM": 0.2429576194671633
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.705046580648741e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [
+        {
+          "end": 1,
+          "minRadiusM": 10,
+          "withinM": 40,
+          "reason": "SB off-ramp terminal: signalised right/left turn onto Lakeway Drive (secondary); surveyed vertex R 9.0 m, 21 m from the end. Freeway gore guard (25 m) does not describe a signal turn onto an arterial."
+        }
+      ],
+      "seamDatum": null
+    },
+    {
+      "id": "lakeway_i5_sb_exit_west",
+      "lengthM": 305.43769343825875,
+      "count": 17,
+      "maxGrade": 0.03916854847919786,
+      "minRadiusM": 128.53731420908744,
+      "adaptation": [
+        {
+          "delta": [
+            0.2839154798788286,
+            -0.08320079279798165
+          ],
+          "dz": 0.12056695127268569,
+          "host": "harborview_i5",
+          "metres": 3069.8830446684806,
+          "planarM": 0.2958553221374227
+        },
+        {
+          "delta": [
+            0.11565289091988262,
+            0.6609553589802886
+          ],
+          "dz": 0,
+          "host": "chuckanut_sr11",
+          "metres": 37899.17504276387,
+          "planarM": 0.6709974498780814
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.705046580648741e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 0
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "lakeway_i5_nb_exit_east",
+      "lengthM": 408.5709197484485,
+      "count": 22,
+      "maxGrade": 0.0711194336123756,
+      "minRadiusM": 36.27823233867398,
+      "adaptation": [
+        {
+          "delta": [
+            -18.518318253753733,
+            7.183070125422262
+          ],
+          "dz": 0.06553114855535824,
+          "host": "harborview_i5",
+          "metres": 3300.85572686497,
+          "planarM": 19.8626435142466
+        },
+        {
+          "delta": [
+            -0.011507582797381843,
+            -0.21247501276548064
+          ],
+          "dz": 0.28956566077454227,
+          "host": "chuckanut_sr11",
+          "metres": 38118.41737356902,
+          "planarM": 0.21278640819265163
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0.000001535770813632098
+        },
+        {
+          "planarM": 0,
+          "heightM": 3.7926452023384627e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "lakeway_i5_nb_exit_west",
+      "lengthM": 416.8253606138635,
+      "count": 22,
+      "maxGrade": 0.07810294566848958,
+      "minRadiusM": 21.39414741138559,
+      "adaptation": [
+        {
+          "delta": [
+            -18.518332845918195,
+            7.183070125422262
+          ],
+          "dz": 0.06553114855535824,
+          "host": "harborview_i5",
+          "metres": 3300.85572686497,
+          "planarM": 19.862657118798243
+        },
+        {
+          "delta": [
+            0.017411674722945136,
+            0.3214873790471984
+          ],
+          "dz": -0.12560214722111596,
+          "host": "chuckanut_sr11",
+          "metres": 38105.02408588884,
+          "planarM": 0.3219585397272367
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0.000001535770813632098
+        },
+        {
+          "planarM": 0,
+          "heightM": 5.749468527938006e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [
+        {
+          "end": 1,
+          "minRadiusM": 20,
+          "withinM": 40,
+          "reason": "King Street -> Lakeway Drive signal turn at the ramp terminal; surveyed vertex R 7.9 m, 14 m from the end (smoothed 21.4 m)."
+        }
+      ],
+      "seamDatum": null
+    },
+    {
+      "id": "lakeway_i5_sb_entry_from_west",
+      "lengthM": 481.9258470098769,
+      "count": 26,
+      "maxGrade": 0.0700170389342514,
+      "minRadiusM": 28.793191220588437,
+      "adaptation": [
+        {
+          "delta": [
+            0.00978804203970185,
+            0.17426387768637142
+          ],
+          "dz": 0.5,
+          "host": "chuckanut_sr11",
+          "metres": 37826.46913624224,
+          "planarM": 0.17453854827304363
+        },
+        {
+          "delta": [
+            -0.2789467775460217,
+            0
+          ],
+          "dz": 0.05810563828960369,
+          "host": "harborview_i5",
+          "metres": 3780.7777777781826,
+          "planarM": 0.2789467775460217
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0
+        },
+        {
+          "planarM": 0,
+          "heightM": 1.695396036893726e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "lakeway_i5_sb_entry_from_east",
+      "lengthM": 411.3222566532832,
+      "count": 22,
+      "maxGrade": 0.07030437479594154,
+      "minRadiusM": 296.0633176767817,
+      "adaptation": [
+        {
+          "delta": [
+            0.11565810327871873,
+            0.6609553589802886
+          ],
+          "dz": 0,
+          "host": "chuckanut_sr11",
+          "metres": 37899.17504276387,
+          "planarM": 0.6709983482981109
+        },
+        {
+          "delta": [
+            -0.27894966150847367,
+            0
+          ],
+          "dz": 0.05810563828960369,
+          "host": "harborview_i5",
+          "metres": 3780.7777777781826,
+          "planarM": 0.27894966150847367
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 0
+        },
+        {
+          "planarM": 0,
+          "heightM": 1.695396036893726e-7
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    },
+    {
+      "id": "lakeway_i5_nb_entry_from_west",
+      "lengthM": 452.3233109291401,
+      "count": 24,
+      "maxGrade": 0.04643081866993515,
+      "minRadiusM": 21.394210240949995,
+      "adaptation": [
+        {
+          "delta": [
+            0.017411543802050705,
+            0.3214873790471984
+          ],
+          "dz": -0.12560214722111596,
+          "host": "chuckanut_sr11",
+          "metres": 38105.02408588884,
+          "planarM": 0.3219585326469975
+        },
+        {
+          "delta": [
+            -20.696219806088394,
+            5.306638405104422
+          ],
+          "dz": -0.06882864684816781,
+          "host": "harborview_i5",
+          "metres": 2913.2144304652143,
+          "planarM": 21.36571846263202
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 5.749468527938006e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 6.408449593209298e-8
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [
+        {
+          "end": 0,
+          "minRadiusM": 20,
+          "withinM": 40,
+          "reason": "Lakeway Drive -> King Street signal turn at the ramp origin; surveyed vertex R 7.9 m, 14 m from the start (smoothed 21.4 m)."
+        }
+      ],
+      "seamDatum": null
+    },
+    {
+      "id": "lakeway_i5_nb_entry_from_east",
+      "lengthM": 443.92016578358675,
+      "count": 24,
+      "maxGrade": 0.03899961138986656,
+      "minRadiusM": 83.23414898728387,
+      "adaptation": [
+        {
+          "delta": [
+            -0.011507492286941812,
+            -0.21247501276548064
+          ],
+          "dz": 0.28956566077454227,
+          "host": "chuckanut_sr11",
+          "metres": 38118.41737356902,
+          "planarM": 0.2127864032978263
+        },
+        {
+          "delta": [
+            -20.696196333893237,
+            5.306638405104422
+          ],
+          "dz": -0.06882864684816781,
+          "host": "harborview_i5",
+          "metres": 2913.2144304652143,
+          "planarM": 21.36569572594314
+        }
+      ],
+      "gaps": [
+        {
+          "planarM": 0,
+          "heightM": 3.7926452023384627e-7
+        },
+        {
+          "planarM": 0,
+          "heightM": 6.408449593209298e-8
+        }
+      ],
+      "structureApproachLiftM": 0,
+      "terminalTurns": [],
+      "seamDatum": null
+    }
+  ]
+}

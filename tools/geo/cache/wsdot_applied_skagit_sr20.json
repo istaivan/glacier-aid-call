@@ -1,0 +1,276 @@
+{
+  "stage": "skagit_sr20",
+  "source": "Washington State Department of Transportation \u2014 Washington State Bridge Inventory System (WSBIS), State Bridge Structures (On). Public open data.",
+  "applied": [
+    {
+      "name": "SR 20 OVER STATE PARK RD",
+      "number": " 20/116",
+      "mp": 41.58,
+      "length_ft": 21.0,
+      "min_vert_under_ft": 0,
+      "i0": 1880,
+      "i1": 1882,
+      "length_m": 60.0,
+      "mp_span": [
+        41.71,
+        41.68
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DECEPTION PASS",
+      "number": " 20/204",
+      "mp": 41.81,
+      "length_ft": 976.0,
+      "min_vert_under_ft": 0,
+      "i0": 1849,
+      "i1": 1864,
+      "length_m": 320.0,
+      "mp_span": [
+        42.09,
+        41.91
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "CANOE PASS",
+      "number": " 20/207",
+      "mp": 42.04,
+      "length_ft": 511.0,
+      "min_vert_under_ft": 0,
+      "i0": 1837,
+      "i1": 1846,
+      "length_m": 200.0,
+      "mp_span": [
+        42.24,
+        42.13
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "MEADOW CREEK",
+      "number": " 20/207.3",
+      "mp": 44.71,
+      "length_ft": 144.0,
+      "min_vert_under_ft": 0,
+      "i0": 1627,
+      "i1": 1631,
+      "length_m": 100.0,
+      "mp_span": [
+        44.85,
+        44.8
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SR 20 OVER ABANDONED RR",
+      "number": " 20/209N",
+      "mp": 49.86,
+      "length_ft": 200.0,
+      "min_vert_under_ft": 0,
+      "i0": 1218,
+      "i1": 1222,
+      "length_m": 100.0,
+      "mp_span": [
+        49.93,
+        49.88
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SR 20 OVER ABANDONED RR",
+      "number": " 20/209S",
+      "mp": 49.87,
+      "length_ft": 200.0,
+      "min_vert_under_ft": 0,
+      "i0": 1219,
+      "i1": 1223,
+      "length_m": 100.0,
+      "mp_span": [
+        49.92,
+        49.87
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SWINOMISH-D BERENTSON BR",
+      "number": " 20/211N",
+      "mp": 50.84,
+      "length_ft": 3545.0,
+      "min_vert_under_ft": 4500,
+      "i0": 1089,
+      "i1": 1144,
+      "length_m": 1120.0,
+      "mp_span": [
+        51.54,
+        50.85
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SWINOMISH-D BERENTSON BR",
+      "number": " 20/211S",
+      "mp": 50.86,
+      "length_ft": 3259.0,
+      "min_vert_under_ft": 4500,
+      "i0": 1092,
+      "i1": 1142,
+      "length_m": 1020.0,
+      "mp_span": [
+        51.5,
+        50.88
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "SR 20 OVER OIL PIPELINE",
+      "number": " 20/213S",
+      "mp": 53.85,
+      "length_ft": 73.0,
+      "min_vert_under_ft": 0,
+      "i0": 899,
+      "i1": 901,
+      "length_m": 60.0,
+      "mp_span": [
+        53.9,
+        53.87
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/214N",
+      "mp": 55.1,
+      "length_ft": 68.0,
+      "min_vert_under_ft": 0,
+      "i0": 799,
+      "i1": 801,
+      "length_m": 60.0,
+      "mp_span": [
+        55.14,
+        55.12
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/214S",
+      "mp": 55.11,
+      "length_ft": 100.0,
+      "min_vert_under_ft": 0,
+      "i0": 798,
+      "i1": 800,
+      "length_m": 60.0,
+      "mp_span": [
+        55.15,
+        55.13
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/217N",
+      "mp": 55.64,
+      "length_ft": 62.0,
+      "min_vert_under_ft": 0,
+      "i0": 756,
+      "i1": 758,
+      "length_m": 60.0,
+      "mp_span": [
+        55.67,
+        55.65
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/217S",
+      "mp": 55.64,
+      "length_ft": 52.0,
+      "min_vert_under_ft": 0,
+      "i0": 756,
+      "i1": 758,
+      "length_m": 60.0,
+      "mp_span": [
+        55.67,
+        55.65
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/220N",
+      "mp": 56.21,
+      "length_ft": 74.0,
+      "min_vert_under_ft": 0,
+      "i0": 710,
+      "i1": 712,
+      "length_m": 60.0,
+      "mp_span": [
+        56.25,
+        56.22
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/220S",
+      "mp": 56.22,
+      "length_ft": 64.0,
+      "min_vert_under_ft": 0,
+      "i0": 709,
+      "i1": 711,
+      "length_m": 60.0,
+      "mp_span": [
+        56.26,
+        56.23
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/223N",
+      "mp": 57.14,
+      "length_ft": 72.0,
+      "min_vert_under_ft": 0,
+      "i0": 635,
+      "i1": 637,
+      "length_m": 60.0,
+      "mp_span": [
+        57.18,
+        57.15
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "HIGGINS SLOUGH",
+      "number": " 20/223S",
+      "mp": 57.14,
+      "length_ft": 74.0,
+      "min_vert_under_ft": 0,
+      "i0": 635,
+      "i1": 637,
+      "length_m": 60.0,
+      "mp_span": [
+        57.18,
+        57.15
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    },
+    {
+      "name": "DRAINAGE RELIEF",
+      "number": " 20/223.25",
+      "mp": 57.9,
+      "length_ft": 7.0,
+      "min_vert_under_ft": 0,
+      "i0": 575,
+      "i1": 576,
+      "length_m": 40.0,
+      "mp_span": [
+        57.92,
+        57.91
+      ],
+      "source": "WSDOT WSBIS State Bridge Structures (On)"
+    }
+  ]
+}

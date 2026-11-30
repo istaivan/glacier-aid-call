@@ -1,0 +1,26 @@
+Fourth supplemental text (equal scope and detail to the previous)  This block covers the lower foothills corridor from the SR 547 junction at Kendall (MP ~22.91) eastbound through Maple Falls to Glacier, WA (MP ~33). This is the primary downhill run for most ambulance calls originating higher up, and the last stretch with reliable services before the National Forest climb. Pair it with the earlier milepost intersection list and USGS terrain so Claude can correctly place town nodes, gas stations, the Nooksack River valley floor, and the transition into denser forest.Detailed corridor character (MP 23 → 33, eastbound)  MP 22.91–23.5 Kendall / SR 547 junction: Modern roundabout at the southern terminus of SR 547. Kendall community with school, grocery, gas, and limited services. Flat-to-gently-rolling valley floor; road is standard 2-lane with good shoulders. Views open toward Sumas Mountain and the Canadian border corridor to the north.  
+MP 24–25 Tree farms and rural approaches: Private tree farms, horse ranches, and scattered residences. Black Mountain visible to the left. Road remains relatively straight with occasional gentle curves; mixed farmland and second-growth forest.  
+MP 25.8 Maple Falls town core: Key service node and last reliable gas/fuel stop before Glacier and the ski area. Post office, public service / visitor center, grocery, restaurants, cabin rentals, 9-hole golf course nearby, Silver Lake Road junction (access to Silver Lake Park). Bavarian-style architecture appears on some buildings. Seasonal visitor information. Highway slows through the small commercial strip; denser roadside parking and pedestrian activity.  
+MP 26–28 Silver Lake / airfield / CCC area: Silver Lake Road access, private RV camps, Mt. Baker Airfield (fly-in lodging), historic Civilian Conservation Corps camp site. Road begins to follow the North Fork Nooksack more closely; vegetation densifies.  
+MP 28–30.9 River valley transition: Increasing conifer canopy, occasional river glimpses, private lodging (Glacier Guest Suites area). Highway remains 2-lane with moderate curves; elevation still low (~800–900 ft).  
+MP 30.9–33 Nooksack River crossing and final approach to Glacier: Bridge over the North Fork, denser forest, rising grade begins subtly. Enter the outskirts of Glacier with the first clusters of cabins, ski shops, and services. Road character shifts from open valley to more enclosed forested corridor.
+
+Decade-specific cues for this stretch
+1950s–1960s: Narrower pavement, simpler rural signage, fewer commercial buildings in Maple Falls and Kendall, more open farmland.
+1970s–1980s: Growing cabin and lodging development, improved paving, early Bavarian-style storefronts appearing in Maple Falls.
+1990s (voxel target): Solid 2-lane asphalt, era-correct WA DOT signs and mileposts, classic small-town gas stations and grocery fronts, moderate recreational traffic.
+2000s–2020s: Roundabout at SR 547, updated visitor centers, more cabin rentals, clearer striping, but the overall rural scale remains.Ambulance / on-rails realism notes for MP 23–33  Maple Falls is the critical last fuel and staging point; place the gas station, grocery, and visitor center accurately so response logistics feel real.  
+Valley floor is faster and flatter than the upper switchbacks—model higher average speeds and longer sight lines.  
+Nooksack River proximity means occasional fog, wet pavement, and debris after storms.  
+Transition from open farmland (Kendall) → small-town commercial (Maple Falls) → denser forest (approaching Glacier) is the strongest visual progress cue.  
+Key buildings: Kendall school/gas area, Maple Falls commercial strip + Silver Lake Rd junction, early Glacier outskirts.
+
+This fourth block completes the continuous coverage from Kendall through Glacier, giving Claude a full, consistent reference set for the entire lower-to-mid route used in most aid calls.Equal number of new reference images (16) focused on Kendall (MP ~23) through Maple Falls to Glacier (MP 33)  
+
+REFERENCE IMAGES
+
+GROK04-01
+this is an image in Maple Falls right at the east end of maple falls where Crossroads grocery (which is in Der Storehausen's building since the 2010's approximately maybe earlier)
+looks southwest across SR-542 and its junction with the road going up north to Silver Lake (silver lake road) "catty-corner" at Maple Fuels. obviously the state liquor building which is no longer the liquor store is south of maple fuels just behind it.
+
+

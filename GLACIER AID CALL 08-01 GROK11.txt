@@ -1,0 +1,44 @@
+Refined U.S. segment – Exit 257 north to the border (Axton / Ferndale / Blaine detail)Starting just north of Exit 255, the sequence tightens:Exit 257 Northwest Avenue – Residential / commercial edge of Bellingham.
+Exit 258 Bakerview Road – Bellingham International Airport access; industrial and light commercial.
+Exit 260 Slater Road – Lummi Island connection; transition into more open Whatcom farmland.
+Exit 262 Main Street / Axton Road – Critical Ferndale interchange. West into Ferndale city centre (Main Street crosses the Nooksack River on older spans); east on Axton Road toward Laurel / SR 539. Steel-truss Nooksack River bridges immediately adjacent. Parclo geometry, frontage roads (La Bounty / Barrett).
+Exit 263 Portal Way – Old U.S. 99 alignment; rural residential and agricultural.
+Exit 266 SR 548 / Grandview Road – Custer access; SR 548 loops west toward Birch Bay.
+Exit 270 Birch Bay–Lynden Road – Broader rural lowland.
+Exit 274 Peace Portal Drive / Semiahmoo – Enters Blaine; old U.S. 99 character, Dakota Creek.
+Exit 275 SR 543 – Pacific Highway truck / commercial border crossing (continues as BC 15).
+Exit 276 SR 548 / Peace Arch State Park – Final U.S. exit; speed drops to 35 mph, NEXUS lanes, customs plazas, and the white Peace Arch monument in the median. I-5 ends; roadway becomes BC Highway 99 north.
+
+This stretch shifts from urban Bellingham density through open Fraser Lowland farmland and river crossings into the tight, landscaped border plaza—excellent for progressive visual compression in voxels.BC Highway 99 core focus (Peace Arch → VGH)After Canadian customs the freeway continues through Surrey (Exits 2 / 8th Ave, 4 / 16th Ave, 10 / King George Blvd), then Delta. Key sequence:Junctions with Hwy 91 and Hwy 17 / 17A (Tsawwassen ferry terminal and South Fraser Perimeter Road access appear to the west; Tsawwassen itself is visible as a coastal industrial / ferry hub but not directly on the main ambulance path).
+George Massey Tunnel (critical racing-game asset) – Immersed-tube tunnel under the South Arm of the Fraser River connecting Delta (Deas Island side) to Richmond (Lulu Island). Opened 1959 as Deas Island Tunnel (renamed 1967); ~630 m long, four lanes (two each direction) with reversible-lane capability for peak direction. Concrete portals, overhead lane-control signals (red X / green arrows), height limit ~4.15 m, continuous concrete centre wall. Approaches feature Deas Slough bridges and flat delta farmland / industrial edges. Currently the subject of a major replacement project (new eight-lane immersed tube ~40 m upstream, expected ~2031, with dedicated transit and multi-use path). For the mid-1990s–2020s voxel eras model the classic four-lane tube with its characteristic portal architecture, interior lighting, and the sudden transition from open sky to enclosed concrete. Counterflow operations and the reversible barrier system add dynamic visual interest.
+Richmond segment – Emerges into Richmond on Lulu Island. Exits for Steveston Highway (32), Westminster Highway, Bridgeport Road / Sea Island Way (airport / YVR access). Flat, suburban, commercial / residential mix with Canada Line light-rail crossings nearby. Density increases northward.
+Oak Street Bridge – Four-lane girder bridge (opened 1957) over the North Arm of the Fraser River (and Canada Line). Steel plate girders, concrete piers in the water, yellow steel elements visible on the structure. Freeway standard ends at the north end; signed exits 41A/B for Southwest Marine Drive. Dramatic water crossing with industrial and residential edges, mountains in the background on clear days.
+South Oak Street into Vancouver (Marpole neighbourhood) – Immediately north of the bridge the route becomes surface arterial Oak Street. Highway 99 continues briefly on Oak then jogs west on 70th Avenue before rejoining other alignments, but the ambulance path stays on Oak Street northward through Marpole’s commercial / residential corridor (tree-lined, multi-lane with street parking, denser urban fabric). Continue north on Oak / local arterials (or via 12th Avenue) to the VGH campus at Laurel Street & West 10th / 12th Avenue. ED entrance remains the red “Emergency” canopy at Laurel & 10th; campus is a dense cluster of towers and pavilions.
+
+Total post-border distance is roughly 40–45 km; overall Exit 255 to VGH remains ~55–65 miles depending on exact routing and border time. Decade cues: 1950s–60s original tunnel and bridge construction era; 1970s–90s full freeway maturation and reversible lanes; 2000s–2020s NEXUS expansion, seismic upgrades, and ongoing tunnel replacement planning.Voxel / racing-game notes unique to this legTunnel interior is a high-value set-piece: sudden darkness, concrete walls, overhead signals, and the psychological “under the river” compression perfect for Namco-style pacing.
+Oak Street Bridge provides the classic elevated water crossing with open views before the urban street grid.
+Progressive density: open farmland → tunnel → suburban Richmond → bridge → dense Vancouver arterials.
+Border plaza and Ferndale river bridges supply earlier landmark punctuation.
+
+This longer block (approximately 20 % more detailed than the previous Canada supplement) gives Claude precise sequential geometry, especially the tunnel and Oak Street approach, while reinforcing that airlift remains the realistic default and helicopter modelling is queued for post-jam work.Image set (20 % more – 19–20 images) focused on Ferndale–Blaine, Massey Tunnel, Richmond, Oak Street Bridge, and south Oak Street
+
+GROK11-01: George Massey Tunnel northbound portal entrance: Classic concrete portals, lane-control signals, and vehicles entering the tube under the Fraser.  
+
+GROK11-02:Aerial / plan of existing vs. future Massey Tunnel alignment: Shows Deas Island, Richmond, and the river crossing context critical for accurate placement.  
+
+GROK11-03:Modern / conceptual interior view of multi-lane tunnel geometry: Useful reference for lighting, barriers, and scale (adapt for classic four-lane era).  
+NOTE: this is generalized rather than George Massey specifically but you could go right ahead and use it by interpolation
+
+GROK11-04:Cross-section diagram of immersed-tube tunnel under the river: Engineering detail for voxel accuracy of the underwater structure.  
+like 11-03 this is also generalized but i think high fidelity since it came from the hwy99CA website so it must be intended to nearly look the same
+
+GROK11-05:Oak Street Bridge structure over the North Arm Fraser: Steel girders, concrete piers, and water views from the Richmond / Vancouver side.  
+
+GROK11-06:Oak Street urban arterial character in Vancouver: Tree-lined multi-lane street with residential / commercial edges typical of the Marpole approach.  
+
+GROK11-07:
+I-5 northbound rural / forested stretch toward Ferndale–Blaine: Typical mid-corridor geometry after Bellingham.  
+
+
+
+
